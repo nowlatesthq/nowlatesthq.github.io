@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-13T22:01:16+00:00",
+  "updated": "2026-12-13T22:26:16+00:00",
   "items": [
     {
       "topic": "real madrid",
       "slug": "real-madrid",
-      "traffic": 20400,
+      "traffic": 14500,
       "geos": [
         "SG",
         "PH",
         "ZA",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -18,20 +17,9 @@
       ]
     },
     {
-      "topic": "real madrid vs osasuna",
-      "slug": "real-madrid-vs-osasuna",
-      "traffic": 22000,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "palace vs man utd",
       "slug": "palace-vs-man-utd",
-      "traffic": 11000,
+      "traffic": 16000,
       "geos": [
         "NZ",
         "SG",
@@ -39,65 +27,68 @@
       ]
     },
     {
-      "topic": "paul martin",
-      "slug": "paul-martin",
-      "traffic": 10000,
+      "topic": "real madrid vs osasuna",
+      "slug": "real-madrid-vs-osasuna",
+      "traffic": 12100,
       "geos": [
-        "CA"
+        "NZ",
+        "SG",
+        "PK",
+        "HK"
       ]
     },
     {
-      "topic": "nfl standings tampa bay",
-      "slug": "nfl-standings-tampa-bay",
-      "traffic": 5000,
+      "topic": "kylian mbappé",
+      "slug": "kylian-mbappe",
+      "traffic": 4200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "panthers nfl standings",
-      "slug": "panthers-nfl-standings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pacers vs pistons",
-      "slug": "pacers-vs-pistons",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
-      "traffic": 2500,
-      "geos": [
+        "US",
         "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "asda",
+      "slug": "asda",
+      "traffic": 10000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "seahawks game today",
-      "slug": "seahawks-game-today",
-      "traffic": 2000,
+      "topic": "rockets vs bulls",
+      "slug": "rockets-vs-bulls",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alianza lima - universitario",
-      "slug": "alianza-lima-universitario",
-      "traffic": 2000,
+      "topic": "napoli",
+      "slug": "napoli",
+      "traffic": 3500,
       "geos": [
-        "US"
+        "CA",
+        "ZA",
+        "KE"
       ]
     },
     {
-      "topic": "afc north",
-      "slug": "afc-north",
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 6100,
+      "geos": [
+        "SG",
+        "KE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "blake corum",
+      "slug": "blake-corum",
       "traffic": 2000,
       "geos": [
         "US"
@@ -117,45 +108,83 @@
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 1900,
-      "geos": [
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "porto vs estrela amadora",
       "slug": "porto-vs-estrela-amadora",
-      "traffic": 1100,
+      "traffic": 1300,
       "geos": [
         "AU",
         "IE",
+        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "napoli vs milan",
-      "slug": "napoli-vs-milan",
-      "traffic": 1500,
+      "topic": "arda güler",
+      "slug": "arda-guler",
+      "traffic": 1000,
       "geos": [
-        "MY",
-        "PK",
-        "AE"
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "NG"
       ]
     },
     {
       "topic": "la liga",
       "slug": "la-liga",
-      "traffic": 2200,
+      "traffic": 1400,
       "geos": [
-        "KE",
+        "SG",
+        "PH",
+        "PK",
+        "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "jude bellingham",
+      "slug": "jude-bellingham",
+      "traffic": 900,
+      "geos": [
+        "IN",
+        "GB",
+        "NG"
+      ]
+    },
+    {
+      "topic": "blue jackets vs rangers",
+      "slug": "blue-jackets-vs-rangers",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "49er game today",
+      "slug": "49er-game-today",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "active shooter bloomington",
+      "slug": "active-shooter-bloomington",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bernardo silva",
+      "slug": "bernardo-silva",
+      "traffic": 1500,
+      "geos": [
+        "IN",
+        "NG"
       ]
     },
     {
@@ -171,53 +200,52 @@
       ]
     },
     {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
+      "topic": "madrid vs osasuna",
+      "slug": "madrid-vs-osasuna",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ja'kobe walter",
+      "slug": "ja-kobe-walter",
       "traffic": 1200,
       "geos": [
-        "NZ",
-        "SG"
+        "CA",
+        "PH"
       ]
     },
     {
-      "topic": "gian van veen",
-      "slug": "gian-van-veen",
-      "traffic": 1000,
+      "topic": "vinícius júnior",
+      "slug": "vinicius-junior",
+      "traffic": 700,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "napoli",
-      "slug": "napoli",
-      "traffic": 1500,
-      "geos": [
+        "GB",
         "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 1300,
-      "geos": [
-        "MY",
         "NG",
         "GH"
       ]
     },
     {
-      "topic": "chicago bears standings",
-      "slug": "chicago-bears-standings",
-      "traffic": 700,
+      "topic": "ufc fights",
+      "slug": "ufc-fights",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "bernardo silva",
-      "slug": "bernardo-silva",
+      "topic": "mitch marsh ipl retirement",
+      "slug": "mitch-marsh-ipl-retirement",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "carlos espí",
+      "slug": "carlos-espi",
       "traffic": 600,
       "geos": [
         "IN",
@@ -234,57 +262,38 @@
       ]
     },
     {
-      "topic": "fred warner",
-      "slug": "fred-warner",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "omarion hampton",
-      "slug": "omarion-hampton",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion f.c. vs everton f.c. standings",
-      "slug": "brighton-hove-albion-f-c-vs-everton-f-c-standings",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "arda güler",
-      "slug": "arda-guler",
-      "traffic": 500,
-      "geos": [
-        "IN",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "hoffenheim vs bayern",
-      "slug": "hoffenheim-vs-bayern",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
       "topic": "thunder vs raptors",
       "slug": "thunder-vs-raptors",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
         "IN",
         "NZ",
         "ZA",
         "NG"
+      ]
+    },
+    {
+      "topic": "mccaffrey",
+      "slug": "mccaffrey",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kittle",
+      "slug": "kittle",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ut arlington vs arkansas",
+      "slug": "ut-arlington-vs-arkansas",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
