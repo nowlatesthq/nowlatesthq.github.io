@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T15:01:21+00:00",
+  "updated": "2026-12-13T15:23:39+00:00",
   "items": [
     {
       "topic": "arsenal vs bournemouth",
       "slug": "arsenal-vs-bournemouth",
-      "traffic": 23700,
+      "traffic": 28700,
       "geos": [
         "AU",
         "NZ",
@@ -16,24 +16,9 @@
       ]
     },
     {
-      "topic": "sunderland vs nottm forest",
-      "slug": "sunderland-vs-nottm-forest",
-      "traffic": 9100,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "IE",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "inter vs torino",
       "slug": "inter-vs-torino",
-      "traffic": 4500,
+      "traffic": 7100,
       "geos": [
         "CA",
         "AU",
@@ -47,61 +32,24 @@
       ]
     },
     {
-      "topic": "hibernian vs rangers",
-      "slug": "hibernian-vs-rangers",
-      "traffic": 10000,
+      "topic": "arsenal",
+      "slug": "arsenal",
+      "traffic": 20000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "atlético vs valencia",
-      "slug": "atletico-vs-valencia",
-      "traffic": 8600,
-      "geos": [
-        "AU",
-        "SG",
-        "PH",
-        "KE",
-        "GH"
+        "NG",
+        "KE"
       ]
     },
     {
       "topic": "brighton vs everton",
       "slug": "brighton-vs-everton",
-      "traffic": 5100,
+      "traffic": 5600,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "IE",
         "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "deportivo vs athletic",
-      "slug": "deportivo-vs-athletic",
-      "traffic": 2800,
-      "geos": [
-        "IN",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
         "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "atletico madrid",
-      "slug": "atletico-madrid",
-      "traffic": 4700,
-      "geos": [
-        "CA",
-        "ZA",
-        "NG",
-        "KE",
         "GH"
       ]
     },
@@ -114,6 +62,32 @@
       ]
     },
     {
+      "topic": "sunderland vs nottm forest",
+      "slug": "sunderland-vs-nottm-forest",
+      "traffic": 3100,
+      "geos": [
+        "AU",
+        "SG",
+        "IE",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "deportivo vs athletic",
+      "slug": "deportivo-vs-athletic",
+      "traffic": 3000,
+      "geos": [
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
       "topic": "nathan lyon test squad omission",
       "slug": "nathan-lyon-test-squad-omission",
       "traffic": 5000,
@@ -122,88 +96,50 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 5000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "dv vs gg",
-      "slug": "dv-vs-gg",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "s.s. lazio vs as roma standings",
-      "slug": "s-s-lazio-vs-as-roma-standings",
-      "traffic": 3000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "nationwide statement",
-      "slug": "nationwide-statement",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "arsenal",
-      "slug": "arsenal",
-      "traffic": 5000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
       "topic": "lee majors",
       "slug": "lee-majors",
-      "traffic": 1500,
+      "traffic": 2200,
       "geos": [
         "AU",
-        "IE"
+        "SG",
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "birmingham city vs liverpool",
-      "slug": "birmingham-city-vs-liverpool",
-      "traffic": 2200,
+      "topic": "atletico madrid",
+      "slug": "atletico-madrid",
+      "traffic": 2300,
       "geos": [
-        "ZA",
-        "NG"
+        "CA",
+        "GB",
+        "KE",
+        "GH"
       ]
     },
     {
       "topic": "deportivo - athletic",
       "slug": "deportivo-athletic",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new york jets",
-      "slug": "new-york-jets",
-      "traffic": 1000,
+      "topic": "atlético madrid vs valencia cf standings",
+      "slug": "atletico-madrid-vs-valencia-cf-standings",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "jessica lange",
-      "slug": "jessica-lange",
-      "traffic": 1000,
+      "topic": "atlético vs valencia",
+      "slug": "atletico-vs-valencia",
+      "traffic": 1100,
       "geos": [
-        "US"
+        "AU",
+        "PH"
       ]
     },
     {
@@ -239,27 +175,20 @@
       ]
     },
     {
-      "topic": "james hill",
-      "slug": "james-hill",
-      "traffic": 1000,
+      "topic": "s.s. lazio vs as roma standings",
+      "slug": "s-s-lazio-vs-as-roma-standings",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "AE"
       ]
     },
     {
-      "topic": "hearts vs motherwell",
-      "slug": "hearts-vs-motherwell",
-      "traffic": 1000,
+      "topic": "dv vs gg",
+      "slug": "dv-vs-gg",
+      "traffic": 2200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nationwide fraudulent texts festive season",
-      "slug": "nationwide-fraudulent-texts-festive-season",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -271,22 +200,89 @@
       ]
     },
     {
+      "topic": "bordeaux bègles vs stormers",
+      "slug": "bordeaux-begles-vs-stormers",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 2000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tyler adams",
+      "slug": "tyler-adams",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "kyle monangai",
+      "slug": "kyle-monangai",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tragedi",
+      "slug": "tragedi",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "groningen vs feyenoord",
       "slug": "groningen-vs-feyenoord",
-      "traffic": 1300,
+      "traffic": 700,
       "geos": [
         "MY",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "kusal mendis",
+      "slug": "kusal-mendis",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "birmingham city vs liverpool",
+      "slug": "birmingham-city-vs-liverpool",
+      "traffic": 600,
+      "geos": [
+        "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 700,
+      "topic": "babar azam",
+      "slug": "babar-azam",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "SG"
+        "IN"
       ]
     }
   ]
