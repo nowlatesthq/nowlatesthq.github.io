@@ -5,10 +5,10 @@
 site:
   name: "NowLatestHQ"                       # your site name
   tagline: "Every trend. Every hour."
-  url: "https://example.com"               # Part B4: set to https://USERNAME.github.io ; Part D: switch to https://nowlatesthq.com
+  url: "https://nowlatesthq.github.io"               # Part B4: set to https://USERNAME.github.io ; Part D: switch to https://nowlatesthq.com
   custom_domain: ""                        # Part D: set to nowlatesthq.com once DNS is live
   author: "NowLatestHQ Desk"                # byline shown on posts
-  contact_email: "you@example.com"
+  contact_email: "sdsblank@gmail.com"
   language: "en"
 
 # Countries to watch on Google Trends (2-letter codes)
