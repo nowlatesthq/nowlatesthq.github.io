@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-13T21:01:20+00:00",
+  "updated": "2026-12-13T21:14:06+00:00",
   "items": [
     {
-      "topic": "palace vs man utd",
-      "slug": "palace-vs-man-utd",
-      "traffic": 52700,
+      "topic": "real madrid vs osasuna",
+      "slug": "real-madrid-vs-osasuna",
+      "traffic": 43700,
       "geos": [
         "NZ",
         "SG",
         "PH",
         "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 18100,
+      "geos": [
+        "IN",
+        "NG",
         "PK",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "real madrid vs osasuna",
-      "slug": "real-madrid-vs-osasuna",
-      "traffic": 40200,
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 4800,
+      "geos": [
+        "IN",
+        "CA",
+        "GB",
+        "IE",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "nebraska volleyball score",
+      "slug": "nebraska-volleyball-score",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "palace vs man utd",
+      "slug": "palace-vs-man-utd",
+      "traffic": 8000,
       "geos": [
         "NZ",
         "SG",
-        "PH",
-        "IE",
-        "MY",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hoffenheim vs bayern munich standings",
-      "slug": "hoffenheim-vs-bayern-munich-standings",
-      "traffic": 20000,
-      "geos": [
-        "ZA",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nebraska volleyball",
-      "slug": "nebraska-volleyball",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nebraska volleyball game today",
-      "slug": "nebraska-volleyball-game-today",
-      "traffic": 10000,
-      "geos": [
-        "US"
+        "HK"
       ]
     },
     {
@@ -65,6 +65,17 @@
       "traffic": 10000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 8000,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -77,52 +88,14 @@
       ]
     },
     {
-      "topic": "napoli vs milan",
-      "slug": "napoli-vs-milan",
-      "traffic": 3600,
-      "geos": [
-        "IE",
-        "ZA",
-        "MY",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "usa vs jamaica",
-      "slug": "usa-vs-jamaica",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "AU",
-        "ZA",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "shea lacey",
-      "slug": "shea-lacey",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "GB",
-        "IE"
-      ]
-    },
-    {
       "topic": "porto vs estrela amadora",
       "slug": "porto-vs-estrela-amadora",
-      "traffic": 2300,
+      "traffic": 2200,
       "geos": [
+        "IN",
         "CA",
         "IE",
         "ZA",
-        "NG",
         "KE",
         "GH"
       ]
@@ -138,41 +111,97 @@
       ]
     },
     {
-      "topic": "severe thunderstorm watch",
-      "slug": "severe-thunderstorm-watch",
-      "traffic": 2000,
+      "topic": "napoli vs milan",
+      "slug": "napoli-vs-milan",
+      "traffic": 1900,
       "geos": [
-        "US"
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
-      "traffic": 2000,
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 2500,
       "geos": [
-        "US"
+        "IN",
+        "NG",
+        "HK"
       ]
     },
     {
-      "topic": "lee majors",
-      "slug": "lee-majors",
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 3200,
+      "geos": [
+        "AU",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "usa vs jamaica",
+      "slug": "usa-vs-jamaica",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "nets vs celtics",
+      "slug": "nets-vs-celtics",
       "traffic": 2200,
       "geos": [
         "NZ",
-        "SG"
+        "PH",
+        "IE"
       ]
     },
     {
-      "topic": "saquon barkley",
-      "slug": "saquon-barkley",
-      "traffic": 1000,
+      "topic": "premier league games",
+      "slug": "premier-league-games",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "yegor sidorov",
-      "slug": "yegor-sidorov",
+      "topic": "strike",
+      "slug": "strike",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "premier league fixtures",
+      "slug": "premier-league-fixtures",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "napoli",
+      "slug": "napoli",
+      "traffic": 2500,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "28-year-old reliever leaves brewers",
+      "slug": "28-year-old-reliever-leaves-brewers",
       "traffic": 1000,
       "geos": [
         "US"
@@ -188,23 +217,11 @@
       ]
     },
     {
-      "topic": "nets vs celtics",
-      "slug": "nets-vs-celtics",
-      "traffic": 1200,
+      "topic": "nfl games",
+      "slug": "nfl-games",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "PH"
-      ]
-    },
-    {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "IE",
-        "PK",
-        "AE"
+        "CA"
       ]
     },
     {
@@ -217,65 +234,52 @@
       ]
     },
     {
-      "topic": "real madrid - osasuna",
-      "slug": "real-madrid-osasuna",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "ZA",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "real madrid vs osasuna lineups",
-      "slug": "real-madrid-vs-osasuna-lineups",
+      "topic": "la liga",
+      "slug": "la-liga",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "jean-philippe mateta",
-      "slug": "jean-philippe-mateta",
-      "traffic": 700,
+      "topic": "epl",
+      "slug": "epl",
+      "traffic": 1200,
       "geos": [
-        "IN",
-        "KE"
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "ajax",
-      "slug": "ajax",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "whitney lauenstein",
-      "slug": "whitney-lauenstein",
+      "topic": "rams game today",
+      "slug": "rams-game-today",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonah coleman",
-      "slug": "jonah-coleman",
+      "topic": "bryan cook",
+      "slug": "bryan-cook",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arsenal f.c. vs afc bournemouth standings",
-      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
-      "traffic": 1000,
+      "topic": "cavan sullivan",
+      "slug": "cavan-sullivan",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "brent vigen",
+      "slug": "brent-vigen",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -285,15 +289,6 @@
       "geos": [
         "AU",
         "PH"
-      ]
-    },
-    {
-      "topic": "49ers vs rams",
-      "slug": "49ers-vs-rams",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
       ]
     }
   ]
