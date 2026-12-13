@@ -1,51 +1,47 @@
 {
-  "updated": "2026-12-13T14:21:00+00:00",
+  "updated": "2026-12-13T14:43:31+00:00",
   "items": [
     {
       "topic": "arsenal vs bournemouth",
       "slug": "arsenal-vs-bournemouth",
-      "traffic": 32000,
+      "traffic": 48000,
       "geos": [
         "AU",
         "SG",
         "PH",
         "IE",
         "MY",
-        "PK",
         "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "inter vs torino",
-      "slug": "inter-vs-torino",
-      "traffic": 6800,
-      "geos": [
-        "IN",
-        "CA",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "sunderland vs nottm forest",
       "slug": "sunderland-vs-nottm-forest",
-      "traffic": 7900,
+      "traffic": 9200,
       "geos": [
         "CA",
         "AU",
         "SG",
         "IE",
         "MY",
-        "NG",
         "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "brighton vs everton",
+      "slug": "brighton-vs-everton",
+      "traffic": 4000,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "IE",
+        "MY",
+        "PK",
         "AE",
         "GH"
       ]
@@ -64,25 +60,31 @@
       ]
     },
     {
-      "topic": "brighton vs everton",
-      "slug": "brighton-vs-everton",
-      "traffic": 3100,
+      "topic": "inter vs torino",
+      "slug": "inter-vs-torino",
+      "traffic": 3700,
       "geos": [
         "CA",
         "AU",
         "SG",
         "IE",
         "MY",
+        "KE",
+        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "uae new year 2027 holiday",
-      "slug": "uae-new-year-2027-holiday",
-      "traffic": 10000,
+      "topic": "atletico madrid",
+      "slug": "atletico-madrid",
+      "traffic": 4400,
       "geos": [
-        "AE"
+        "CA",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -94,26 +96,6 @@
       ]
     },
     {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 2300,
-      "geos": [
-        "US",
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "avishka fernando",
-      "slug": "avishka-fernando",
-      "traffic": 2400,
-      "geos": [
-        "GB",
-        "MY",
-        "AE"
-      ]
-    },
-    {
       "topic": "lotto result today",
       "slug": "lotto-result-today",
       "traffic": 5000,
@@ -122,32 +104,39 @@
       ]
     },
     {
-      "topic": "mariah carey",
-      "slug": "mariah-carey",
-      "traffic": 2000,
+      "topic": "lee majors",
+      "slug": "lee-majors",
+      "traffic": 1500,
       "geos": [
-        "GB"
+        "AU",
+        "IE"
       ]
     },
     {
-      "topic": "atletico madrid",
-      "slug": "atletico-madrid",
-      "traffic": 2200,
+      "topic": "russia",
+      "slug": "russia",
+      "traffic": 1200,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
+        "GB",
+        "PH"
       ]
     },
     {
       "topic": "groningen vs feyenoord",
       "slug": "groningen-vs-feyenoord",
-      "traffic": 1100,
+      "traffic": 1400,
       "geos": [
         "US",
-        "IN",
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "new york jets",
+      "slug": "new-york-jets",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -199,74 +188,57 @@
       ]
     },
     {
-      "topic": "helicopter crashed in alabang",
-      "slug": "helicopter-crashed-in-alabang",
+      "topic": "helicopter crash alabang",
+      "slug": "helicopter-crash-alabang",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "lee majors",
-      "slug": "lee-majors",
-      "traffic": 700,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "IE"
+        "HK"
       ]
     },
     {
-      "topic": "pmgc 2026",
-      "slug": "pmgc-2026",
-      "traffic": 600,
+      "topic": "dv vs gg",
+      "slug": "dv-vs-gg",
+      "traffic": 1000,
       "geos": [
         "IN",
         "PK"
       ]
     },
     {
-      "topic": "nfl week 14",
-      "slug": "nfl-week-14",
+      "topic": "deportivo - athletic",
+      "slug": "deportivo-athletic",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "prison",
-      "slug": "prison",
+      "topic": "putin goals for nato",
+      "slug": "putin-goals-for-nato",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "maria shriver",
-      "slug": "maria-shriver",
-      "traffic": 500,
+      "topic": "stolen christmas tree police probe",
+      "slug": "stolen-christmas-tree-police-probe",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
-      "topic": "football on tv today",
-      "slug": "football-on-tv-today",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "birmingham city vs liverpool",
-      "slug": "birmingham-city-vs-liverpool",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "openai mathematics",
-      "slug": "openai-mathematics",
+      "topic": "nationwide fraudulent texts festive season",
+      "slug": "nationwide-fraudulent-texts-festive-season",
       "traffic": 500,
       "geos": [
         "GB"
@@ -281,11 +253,36 @@
       ]
     },
     {
-      "topic": "emergency landing",
-      "slug": "emergency-landing",
+      "topic": "umar sadiq",
+      "slug": "umar-sadiq",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. vs afc bournemouth standings",
+      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "NG"
+      ]
+    },
+    {
+      "topic": "s.s. lazio vs as roma standings",
+      "slug": "s-s-lazio-vs-as-roma-standings",
+      "traffic": 1000,
+      "geos": [
+        "PK"
       ]
     }
   ]
