@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:22:56+00:00",
+  "updated": "2026-12-13T18:01:21+00:00",
   "items": [
     {
       "topic": "bangladesh vs south africa",
@@ -13,90 +13,88 @@
       ]
     },
     {
-      "topic": "arsenal f.c. vs afc bournemouth standings",
-      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
-      "traffic": 20200,
-      "geos": [
-        "NZ",
-        "IE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "coventry vs aston villa",
       "slug": "coventry-vs-aston-villa",
-      "traffic": 9900,
+      "traffic": 9700,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "IE",
-        "MY",
         "PK",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "arsenal vs bournemouth",
-      "slug": "arsenal-vs-bournemouth",
-      "traffic": 6500,
+      "topic": "arsenal f.c. vs afc bournemouth standings",
+      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
+      "traffic": 15200,
       "geos": [
-        "AU",
         "NZ",
-        "HK"
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "pakistan women's national cricket team vs west indies women",
+      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women",
+      "traffic": 15000,
+      "geos": [
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "hoffenheim vs bayern",
       "slug": "hoffenheim-vs-bayern",
-      "traffic": 4400,
+      "traffic": 4800,
       "geos": [
+        "AU",
         "SG",
         "IE",
         "MY",
         "PK",
-        "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "terremoto",
+      "slug": "terremoto",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "taylor swift",
+      "slug": "taylor-swift",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "sunderland a.f.c. vs nottingham forest standings",
       "slug": "sunderland-a-f-c-vs-nottingham-forest-standings",
-      "traffic": 4400,
+      "traffic": 5000,
       "geos": [
-        "CA",
         "MY",
         "NG",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "bbc",
-      "slug": "bbc",
-      "traffic": 5000,
+      "topic": "real sociedad vs getafe",
+      "slug": "real-sociedad-vs-getafe",
+      "traffic": 3100,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lee majors",
-      "slug": "lee-majors",
-      "traffic": 2600,
-      "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "delhi govt holiday guru tegh bahadur",
-      "slug": "delhi-govt-holiday-guru-tegh-bahadur",
-      "traffic": 5000,
-      "geos": [
-        "IN"
+        "IN",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -108,15 +106,11 @@
       ]
     },
     {
-      "topic": "real sociedad vs getafe",
-      "slug": "real-sociedad-vs-getafe",
-      "traffic": 1900,
+      "topic": "panthers game today",
+      "slug": "panthers-game-today",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "ZA",
-        "NG",
-        "KE",
-        "GH"
+        "US"
       ]
     },
     {
@@ -136,13 +130,12 @@
       ]
     },
     {
-      "topic": "inter vs torino",
-      "slug": "inter-vs-torino",
-      "traffic": 2700,
+      "topic": "sunderland vs nottm forest",
+      "slug": "sunderland-vs-nottm-forest",
+      "traffic": 2000,
       "geos": [
         "AU",
-        "SG",
-        "GH"
+        "SG"
       ]
     },
     {
@@ -154,36 +147,33 @@
       ]
     },
     {
-      "topic": "newfoundland winter storm",
-      "slug": "newfoundland-winter-storm",
-      "traffic": 2000,
+      "topic": "lee majors",
+      "slug": "lee-majors",
+      "traffic": 1100,
       "geos": [
-        "CA"
+        "IN",
+        "NZ",
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "sunderland vs nottm forest",
-      "slug": "sunderland-vs-nottm-forest",
-      "traffic": 1500,
+      "topic": "inter vs torino",
+      "slug": "inter-vs-torino",
+      "traffic": 1200,
       "geos": [
         "AU",
-        "SG"
+        "SG",
+        "IE"
       ]
     },
     {
-      "topic": "darren waller",
-      "slug": "darren-waller",
-      "traffic": 1000,
+      "topic": "bundesliga",
+      "slug": "bundesliga",
+      "traffic": 1100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "real sociedad - getafe",
-      "slug": "real-sociedad-getafe",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IN",
+        "AE"
       ]
     },
     {
@@ -195,34 +185,20 @@
       ]
     },
     {
-      "topic": "fenerbahçe vs trabzonspor",
-      "slug": "fenerbahce-vs-trabzonspor",
-      "traffic": 1200,
+      "topic": "hibernian vs rangers",
+      "slug": "hibernian-vs-rangers",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "MY",
-        "KE",
-        "PK"
+        "IE"
       ]
     },
     {
-      "topic": "ban vs sa",
-      "slug": "ban-vs-sa",
-      "traffic": 700,
+      "topic": "arsenal vs bournemouth",
+      "slug": "arsenal-vs-bournemouth",
+      "traffic": 1500,
       "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "parma vs fiorentina",
-      "slug": "parma-vs-fiorentina",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "GB",
-        "NG",
-        "KE"
+        "NZ",
+        "HK"
       ]
     },
     {
@@ -242,28 +218,60 @@
       ]
     },
     {
+      "topic": "saps",
+      "slug": "saps",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "nicolas jackson",
       "slug": "nicolas-jackson",
       "traffic": 700,
       "geos": [
         "IN",
-        "GB"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "brighton & hove albion f.c. vs everton f.c. standings",
-      "slug": "brighton-hove-albion-f-c-vs-everton-f-c-standings",
-      "traffic": 1000,
+      "topic": "fenerbahçe vs trabzonspor",
+      "slug": "fenerbahce-vs-trabzonspor",
+      "traffic": 900,
       "geos": [
-        "CA"
+        "AU",
+        "MY",
+        "PK"
       ]
     },
     {
-      "topic": "brighton vs everton",
-      "slug": "brighton-vs-everton",
-      "traffic": 1000,
+      "topic": "bayern munich",
+      "slug": "bayern-munich",
+      "traffic": 1300,
       "geos": [
-        "AU"
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "bengals vs chiefs",
+      "slug": "bengals-vs-chiefs",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "spain u-17 vs italy u-17",
+      "slug": "spain-u-17-vs-italy-u-17",
+      "traffic": 800,
+      "geos": [
+        "MY",
+        "NG",
+        "AE"
       ]
     },
     {
@@ -272,14 +280,6 @@
       "traffic": 1500,
       "geos": [
         "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dreams vs asante kotoko",
-      "slug": "dreams-vs-asante-kotoko",
-      "traffic": 2000,
-      "geos": [
         "GH"
       ]
     }
