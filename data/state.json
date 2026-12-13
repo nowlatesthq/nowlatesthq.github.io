@@ -1,9 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/real-madrid-vs-osasuna/",
-    "https://nowlatesthq.github.io/real-madrid/",
-    "https://nowlatesthq.github.io/who-is-real-madrid/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2026-12-13": 40
   },
