@@ -1,0 +1,73 @@
+# =============================================================
+#  TREND SITE SETTINGS  (AGGRESSIVE / HIGH-VOLUME VERSION)  -  this is the only file you need to edit
+# =============================================================
+
+site:
+  name: "NowLatestHQ"                       # your site name
+  tagline: "Every trend. Every hour."
+  url: "https://example.com"               # Part B4: set to https://USERNAME.github.io ; Part D: switch to https://nowlatesthq.com
+  custom_domain: ""                        # Part D: set to nowlatesthq.com once DNS is live
+  author: "NowLatestHQ Desk"                # byline shown on posts
+  contact_email: "you@example.com"
+  language: "en"
+
+# Countries to watch on Google Trends (2-letter codes)
+countries: [US, IN, CA, AU, GB, NZ, SG, PH, IE, ZA, MY, NG, KE, PK, AE, HK, GH]
+country_weight: {US: 1.0, GB: 0.8, CA: 0.7, AU: 0.7, IN: 0.7, NZ: 0.5, IE: 0.5, SG: 0.5, ZA: 0.4, PH: 0.4, AE: 0.5, HK: 0.4, MY: 0.4, NG: 0.3, KE: 0.3, PK: 0.3, GH: 0.3}   # US traffic pays the most AdSense
+
+autopilot:
+  posts_per_run: [2, 3]        # random number of posts each hourly run (min, max)
+  skip_chance: 0.0            # chance a run posts nothing -> irregular, human-looking schedule
+  quiet_hours_utc: [99, 99]    # (2am-5am India time) fewer posts: skip chance doubles
+  max_posts_per_day: 40        # hard daily cap
+  min_traffic: 200             # ignore trends with fewer searches than this
+  refresh_after_hours: 8      # if an old topic trends again, add a "Latest update" to that post
+  evergreen_chance: 0.25       # chance a run writes a buying guide from the list below
+  review_mode: false           # true = posts saved as drafts; you publish by setting "draft": false
+  keywords_per_post: 30        # related Google searches collected per post
+  followups_per_trend: 2       # extra pages per big trend ("X net worth", "who is X's wife"); 0 = off
+  followup_min_traffic: 2000
+
+# Buying-guide topics (these use your affiliate products from affiliates.csv)
+evergreen_topics:
+  - "best graphics card"
+  - "best budget gaming laptop"
+  - "best wireless earbuds"
+  - "best smartphone under 20000 rupees"
+  - "best mechanical keyboard"
+  - "best camera for youtube beginners"
+  - "best gaming monitor"
+  - "best smartwatch"
+
+# Topics containing any of these words are never written about
+blocklist: [porn, nude, nsfw, leaked video, mms, onlyfans, sex, rape, suicide, lottery result, satta, matka, betting tips]
+
+categories: [Entertainment, Sports, Tech, Gaming, Business, Politics, World, Science, Lifestyle, Viral, Deals]
+
+llm:
+  # The AI writer. It tries these in order and automatically switches when one hits its free daily limit.
+  # Key 1 (required): free Gemini key from aistudio.google.com  -> GitHub secret LLM_API_KEY
+  # Key 2 (optional backup): free Groq key from console.groq.com -> GitHub secret GROQ_API_KEY
+  min_seconds_between_calls: 13      # keeps under free per-minute limits
+  providers:
+    - name: gemini
+      base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+      key_env: LLM_API_KEY
+      models: ["gemini-flash-lite-latest", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.6-flash"]
+    - name: groq
+      base_url: "https://api.groq.com/openai/v1"
+      key_env: GROQ_API_KEY
+      models: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+
+
+writing:
+  min_words: 550
+  max_words: 1000
+  faq_count: "6-8"
+
+ads:
+  adsense_client: ""
+
+verification:          # paste codes from Search Console / Bing Webmaster ("HTML tag" method), content="..." part only
+  google: ""
+  bing: ""     # paste your ca-pub-XXXXXXXXXXXXXXXX after AdSense approves you

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+{% if trending_now %}
+<section class="board">
+  <h2>🔥 What people are searching right now</h2>
+  <div class="chips big">{% for t in trending_now %}{% if t.post %}<a href="{{ t.post.url }}">{{ t.topic }} <small>{{ '{:,}'.format(t.traffic) }}+</small></a>{% else %}<span>{{ t.topic }} <small>{{ '{:,}'.format(t.traffic) }}+</small></span>{% endif %}{% endfor %}</div>
+</section>
+{% endif %}
+<h1 class="page-h">{{ heading or 'Latest trending stories' }}</h1>
+{% if posts %}
+<a class="lead card" href="{{ posts[0].url }}">
+  <img src="/assets/img/{{ posts[0].image.file }}" alt="{{ posts[0].title }}" width="1000" height="560">
+  <div><span class="cat">{{ posts[0].category }}</span><h2>{{ posts[0].title }}</h2><p>{{ posts[0].meta_description }}</p>
+  <span class="meta">{{ posts[0].date_human }} · {{ posts[0].read_min }} min read</span></div>
+</a>
+<div class="cards">
+{% for p in posts[1:] %}
+  <a class="card" href="{{ p.url }}">
+    <img src="/assets/img/{{ p.image.file }}" alt="{{ p.title }}" loading="lazy" width="1000" height="560">
+    <span class="cat">{{ p.category }}</span><h3>{{ p.title }}</h3>
+    <span class="meta">{{ p.date_human }} · {{ p.read_min }} min read</span>
+  </a>
+{% endfor %}
+</div>
+{% else %}<p>First stories are on the way — check back in an hour.</p>{% endif %}
+{% if pages > 1 %}<nav class="pager">
+  {% if page > 1 %}<a href="{{ '/' if page == 2 else '/page/' ~ (page-1) ~ '/' }}">← Newer</a>{% endif %}
+  <span>Page {{ page }} of {{ pages }}</span>
+  {% if page < pages %}<a href="/page/{{ page+1 }}/">Older →</a>{% endif %}
+</nav>{% endif %}
+{% endblock %}

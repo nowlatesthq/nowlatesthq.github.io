@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="page-h">Top deals & picks</h1>
+<p class="muted">Products we like from trusted stores. We may earn a commission when you buy through these links.</p>
+{% for cat, items in groups.items() %}
+<section class="aff"><h2>{{ cat }}</h2>
+  {% for pr in items %}<div class="aff-item">
+    {% if pr.image_url %}<img src="{{ pr.image_url }}" alt="{{ pr.product_name }}" loading="lazy">{% endif %}
+    <div><strong>{{ pr.product_name }}</strong><br><small>{{ pr.store }}{% if pr.price_note %} · {{ pr.price_note }}{% endif %}</small></div>
+    <a class="btn" href="{{ pr.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank">{{ pr.button_text or 'View deal' }}</a>
+  </div>{% endfor %}
+</section>
+{% else %}<p>Deals coming soon.</p>{% endfor %}
+{% endblock %}

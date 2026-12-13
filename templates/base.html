@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+{% if keywords %}<meta name="keywords" content="{{ keywords }}">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:type" content="{{ og_type or 'website' }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ og_image or site.url ~ '/assets/logo.png' }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.google_verify %}<meta name="google-site-verification" content="{{ site.google_verify }}">{% endif %}
+{% if site.bing_verify %}<meta name="msvalidate.01" content="{{ site.bing_verify }}">{% endif %}
+<link rel="icon" href="/assets/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+{% if schema %}<script type="application/ld+json">{{ schema | safe }}</script>{% endif %}
+{% if site.adsense %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense }}" crossorigin="anonymous"></script>{% endif %}
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34"> {{ site.name }}</a>
+    <nav>
+      <a href="/trending/" class="hot">🔥 Trending</a>
+      {% for c in (categories|reject('equalto','Deals')|list)[:6] %}<a href="/category/{{ c|slug }}/">{{ c }}</a>{% endfor %}
+      <a href="/deals/">Deals</a>
+    </nav>
+  </div>
+</header>
+<div class="ticker"><div class="wrap"><strong>Trending now:</strong>
+  {% for t in sidebar_trending[:6] %}<a href="{{ t.post.url }}">{{ t.topic }}</a>{% endfor %}
+</div></div>
+<main class="wrap grid">
+  <div class="main">{% block content %}{% endblock %}</div>
+  <aside class="side">
+    <div class="box"><h3>🔥 Trending now</h3><ol class="trend-list">
+      {% for t in sidebar_trending %}<li><a href="{{ t.post.url }}">{{ t.post.title }}</a></li>{% endfor %}
+    </ol><a class="more" href="/trending/">See all trends →</a></div>
+    <div class="box"><h3>Topics</h3><div class="chips">
+      {% for c in categories %}<a href="/category/{{ c|slug }}/">{{ c }}</a>{% endfor %}
+    </div></div>
+  </aside>
+</main>
+<footer class="foot"><div class="wrap">
+  <p><strong>{{ site.name }}</strong> — {{ site.tagline }}</p>
+  <p><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/feed.xml">RSS</a></p>
+  <p class="muted">© {{ year }} {{ site.name }}</p>
+</div></footer>
+</body>
+</html>

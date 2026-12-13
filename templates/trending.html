@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="page-h">🔥 Trending now on Google</h1>
+<p class="muted">Searches surging across the US, India, Canada and Australia. Updated every hour{% if updated %} · last update {{ updated[:16]|replace('T',' ') }} UTC{% endif %}.</p>
+<table class="trend-table"><thead><tr><th>#</th><th>Topic</th><th>Searches</th><th>Where</th></tr></thead><tbody>
+{% for t in trending_now %}<tr><td>{{ loop.index }}</td>
+<td>{% if t.post %}<a href="{{ t.post.url }}">{{ t.topic }}</a>{% else %}{{ t.topic }}{% endif %}</td>
+<td>{{ '{:,}'.format(t.traffic) }}+</td><td>{{ t.geos|join(' ') }}</td></tr>{% endfor %}
+</tbody></table>
+{% endblock %}

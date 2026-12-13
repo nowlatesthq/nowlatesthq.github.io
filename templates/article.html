@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="post">
+  <nav class="crumbs"><a href="/">Home</a> › <a href="/category/{{ post.category|slug }}/">{{ post.category }}</a></nav>
+  <h1>{{ post.title }}</h1>
+  <p class="meta">By <a href="/about/">{{ post.author }}</a> · {{ post.date_human }}{% if post.updates %} · <strong>Updated</strong>{% endif %} · {{ post.read_min }} min read
+  {% if post.geos %} · Trending in {{ post.geos|join(', ') }}{% endif %}</p>
+  <figure class="hero"><img src="/assets/img/{{ post.image.file }}" alt="{{ post.title }}" width="1000" height="560">
+    {% if post.image.credit %}<figcaption>{% if post.image.credit_url %}<a href="{{ post.image.credit_url }}" rel="nofollow noopener" target="_blank">{{ post.image.credit }}</a>{% else %}{{ post.image.credit }}{% endif %}</figcaption>{% endif %}
+  </figure>
+  {% if post.key_points %}<div class="keys"><strong>Key points</strong><ul>{% for k in post.key_points %}<li>{{ k }}</li>{% endfor %}</ul></div>{% endif %}
+  {% for u in post.updates %}<div class="update"><span class="tag">Latest update</span>{{ u.html | safe }}</div>{% endfor %}
+  {% if post.parent %}<p class="keys">📰 Full story: <a href="/{{ post.parent }}/">read the main article</a></p>{% endif %}
+  <div class="body">{{ post.body_html | safe }}</div>
+  {% if post.followups %}<section class="keys"><strong>People also search</strong><ul>
+    {% for f in post.followups %}<li><a href="/{{ f.slug }}/">{{ f.title }}</a></li>{% endfor %}</ul></section>{% endif %}
+
+  {% if products %}
+  <section class="aff"><h2>Recommended picks</h2>
+    {% for pr in products %}<div class="aff-item">
+      {% if pr.image_url %}<img src="{{ pr.image_url }}" alt="{{ pr.product_name }}" loading="lazy">{% endif %}
+      <div><strong>{{ pr.product_name }}</strong><br><small>{{ pr.store }}{% if pr.price_note %} · {{ pr.price_note }}{% endif %}</small></div>
+      <a class="btn" href="{{ pr.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank">{{ pr.button_text or 'View deal' }}</a>
+    </div>{% endfor %}
+    <p class="muted">We may earn a commission from these links. <a href="/disclaimer/">Learn more</a>.</p>
+  </section>
+  {% endif %}
+
+  {% if post.faq %}<section class="faq"><h2>Frequently asked questions</h2>
+    {% for f in post.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</section>{% endif %}
+  {% if post.sources %}<section class="sources"><h2>Sources</h2><ul>
+    {% for s in post.sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.title }}</a> — {{ s.source }}</li>{% endfor %}</ul></section>{% endif %}
+  {% if post.tags %}<div class="chips">{% for t in post.tags %}{% set ts = t|slug %}{% if ts in tag_pages %}<a href="/tag/{{ ts }}/">#{{ t }}</a>{% else %}<span>#{{ t }}</span>{% endif %}{% endfor %}</div>{% endif %}
+</article>
+{% if related %}<section class="related"><h2>Read next</h2><div class="cards">
+  {% for p in related %}<a class="card" href="{{ p.url }}"><img src="/assets/img/{{ p.image.file }}" alt="{{ p.title }}" loading="lazy" width="1000" height="560"><h3>{{ p.title }}</h3></a>{% endfor %}
+</div></section>{% endif %}
+{% endblock %}
