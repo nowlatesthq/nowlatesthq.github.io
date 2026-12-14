@@ -1,110 +1,115 @@
 {
-  "updated": "2026-12-14T03:01:21+00:00",
+  "updated": "2026-12-14T03:52:35+00:00",
   "items": [
+    {
+      "topic": "la mansion vip",
+      "slug": "la-mansion-vip",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "real madrid",
       "slug": "real-madrid",
-      "traffic": 13000,
+      "traffic": 11000,
       "geos": [
         "ZA",
         "KE",
-        "PK",
         "GH"
       ]
     },
     {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 10500,
+      "topic": "canada vs nepal",
+      "slug": "canada-vs-nepal",
+      "traffic": 6000,
       "geos": [
-        "NZ",
+        "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "pat cummins",
-      "slug": "pat-cummins",
-      "traffic": 10000,
+      "topic": "bills schedule",
+      "slug": "bills-schedule",
+      "traffic": 5000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 3400,
+      "traffic": 2200,
       "geos": [
-        "GB",
         "NZ",
         "SG",
-        "MY",
+        "ZA",
         "NG",
         "AE",
         "HK"
       ]
     },
     {
-      "topic": "crystal palace f.c. vs manchester united f.c. standings",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan",
-      "slug": "ssc-napoli-vs-ac-milan",
+      "topic": "icon siam",
+      "slug": "icon-siam",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "leafs score",
-      "slug": "leafs-score",
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "IE"
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 3200,
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 3500,
       "geos": [
-        "IE",
         "KE",
-        "GH"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
-      "traffic": 2100,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "luis romo",
-      "slug": "luis-romo",
+      "topic": "70 year old woman tased in oklahoma",
+      "slug": "70-year-old-woman-tased-in-oklahoma",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "usa vs jamaica",
-      "slug": "usa-vs-jamaica",
-      "traffic": 1800,
+      "topic": "uaap basketball finals",
+      "slug": "uaap-basketball-finals",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "IE",
-        "KE",
-        "PK",
-        "AE"
+        "PH"
+      ]
+    },
+    {
+      "topic": "michael porter jr.",
+      "slug": "michael-porter-jr",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
+      "traffic": 1300,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH"
       ]
     },
     {
@@ -116,136 +121,88 @@
       ]
     },
     {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 3000,
-      "geos": [
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "israel protests",
-      "slug": "israel-protests",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "victor wembanyama",
-      "slug": "victor-wembanyama",
-      "traffic": 1200,
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 1100,
       "geos": [
         "CA",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "jj watt",
-      "slug": "jj-watt",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spurs game tonight",
-      "slug": "spurs-game-tonight",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "avery johnson",
-      "slug": "avery-johnson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "icon siam",
-      "slug": "icon-siam",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "michael porter jr.",
-      "slug": "michael-porter-jr",
-      "traffic": 2000,
-      "geos": [
-        "PH"
+        "AU"
       ]
     },
     {
       "topic": "kings vs pelicans",
       "slug": "kings-vs-pelicans",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "josé castillo",
+      "slug": "jose-castillo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gasoline",
+      "slug": "gasoline",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "porto vs estrela amadora",
-      "slug": "porto-vs-estrela-amadora",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
+      "topic": "nab rba rate cut forecast",
+      "slug": "nab-rba-rate-cut-forecast",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "justin langer test cricket criticism",
-      "slug": "justin-langer-test-cricket-criticism",
+      "topic": "trevor gleeson",
+      "slug": "trevor-gleeson",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "carter bryant",
-      "slug": "carter-bryant",
+      "topic": "usa vs jamaica",
+      "slug": "usa-vs-jamaica",
+      "traffic": 800,
+      "geos": [
+        "SG",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "school closings",
+      "slug": "school-closings",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "spurs score",
-      "slug": "spurs-score",
+      "topic": "playstation free single player game",
+      "slug": "playstation-free-single-player-game",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "diego campillo",
-      "slug": "diego-campillo",
-      "traffic": 500,
+      "topic": "christmas meals for inmates",
+      "slug": "christmas-meals-for-inmates",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hilary duff",
-      "slug": "hilary-duff",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -257,11 +214,52 @@
       ]
     },
     {
-      "topic": "real madrid – osasuna",
-      "slug": "real-madrid-osasuna",
+      "topic": "porto vs estrela amadora",
+      "slug": "porto-vs-estrela-amadora",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "yves missi",
+      "slug": "yves-missi",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "fc porto vs estrela amadora standings",
+      "slug": "fc-porto-vs-estrela-amadora-standings",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "rthk",
+      "slug": "rthk",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "mohit malhotra",
+      "slug": "mohit-malhotra",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kk goswami failures web series",
+      "slug": "kk-goswami-failures-web-series",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
