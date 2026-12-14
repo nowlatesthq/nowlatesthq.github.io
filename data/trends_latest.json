@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-14T15:01:30+00:00",
+  "updated": "2026-12-14T15:08:46+00:00",
   "items": [
-    {
-      "topic": "toronto weather flooding",
-      "slug": "toronto-weather-flooding",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "facebook whatsapp outage",
       "slug": "facebook-whatsapp-outage",
       "traffic": 50000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "new nissan skyline sedan",
+      "slug": "new-nissan-skyline-sedan",
+      "traffic": 10000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -61,6 +61,14 @@
       ]
     },
     {
+      "topic": "aer lingus",
+      "slug": "aer-lingus",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "jamey johnson cancelled tour dates",
       "slug": "jamey-johnson-cancelled-tour-dates",
       "traffic": 2000,
@@ -85,11 +93,12 @@
       ]
     },
     {
-      "topic": "pick n pay",
-      "slug": "pick-n-pay",
-      "traffic": 5000,
+      "topic": "regina king",
+      "slug": "regina-king",
+      "traffic": 1200,
       "geos": [
-        "ZA"
+        "US",
+        "CA"
       ]
     },
     {
@@ -102,35 +111,11 @@
       ]
     },
     {
-      "topic": "regina king",
-      "slug": "regina-king",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "politics",
-      "slug": "politics",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "bunnings hack customer records",
       "slug": "bunnings-hack-customer-records",
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "aer lingus",
-      "slug": "aer-lingus",
-      "traffic": 2000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -166,8 +151,8 @@
       ]
     },
     {
-      "topic": "is kim chiu pregnant",
-      "slug": "is-kim-chiu-pregnant",
+      "topic": "kim chui",
+      "slug": "kim-chui",
       "traffic": 2000,
       "geos": [
         "PH"
@@ -190,6 +175,15 @@
       ]
     },
     {
+      "topic": "sikandar raza",
+      "slug": "sikandar-raza",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "arrest",
       "slug": "arrest",
       "traffic": 1100,
@@ -199,21 +193,19 @@
       ]
     },
     {
-      "topic": "nissan skyline",
-      "slug": "nissan-skyline",
-      "traffic": 800,
+      "topic": "new nissan skyline",
+      "slug": "new-nissan-skyline",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "IE",
-        "AE"
+        "CA"
       ]
     },
     {
-      "topic": "dc vs adkr",
-      "slug": "dc-vs-adkr",
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
@@ -248,6 +240,15 @@
       "traffic": 2000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "monica crowley",
+      "slug": "monica-crowley",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB"
       ]
     }
   ]
