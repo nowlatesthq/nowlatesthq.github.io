@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-14T11:07:00+00:00",
+  "updated": "2026-12-14T12:01:27+00:00",
   "items": [
     {
-      "topic": "instagram outages",
-      "slug": "instagram-outages",
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 200000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "facebook instagram outage",
+      "slug": "facebook-instagram-outage",
       "traffic": 50000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "whatsapp 死",
-      "slug": "whatsapp",
-      "traffic": 20100,
+      "topic": "clima",
+      "slug": "clima",
+      "traffic": 20000,
       "geos": [
-        "HK",
-        "HK"
+        "US"
       ]
     },
     {
@@ -35,25 +42,15 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 15000,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
       "topic": "fred vasseur",
       "slug": "fred-vasseur",
-      "traffic": 4600,
+      "traffic": 4900,
       "geos": [
         "CA",
         "AU",
         "SG",
         "PH",
         "IE",
-        "ZA",
         "MY",
         "AE"
       ]
@@ -67,11 +64,11 @@
       ]
     },
     {
-      "topic": "buffalo bills standings",
-      "slug": "buffalo-bills-standings",
-      "traffic": 10000,
+      "topic": "december 2026 sassa grant dates",
+      "slug": "december-2026-sassa-grant-dates",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
@@ -83,44 +80,35 @@
       ]
     },
     {
-      "topic": "sensex moneycontrol",
-      "slug": "sensex-moneycontrol",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "porter airlines strike",
-      "slug": "porter-airlines-strike",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "glazer ownership of manchester united",
-      "slug": "glazer-ownership-of-manchester-united",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
       "topic": "delivery",
       "slug": "delivery",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
-      "traffic": 2000,
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "IE"
+      ]
+    },
+    {
+      "topic": "john dobson",
+      "slug": "john-dobson",
+      "traffic": 10000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "allowance",
+      "slug": "allowance",
+      "traffic": 5000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -148,12 +136,11 @@
       ]
     },
     {
-      "topic": "manchester city financial breaches appeal",
-      "slug": "manchester-city-financial-breaches-appeal",
-      "traffic": 1200,
+      "topic": "weather channel",
+      "slug": "weather-channel",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "NG"
+        "US"
       ]
     },
     {
@@ -165,14 +152,6 @@
       ]
     },
     {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "garda síochána",
       "slug": "garda-siochana",
       "traffic": 2000,
@@ -181,25 +160,36 @@
       ]
     },
     {
-      "topic": "drone warfare",
-      "slug": "drone-warfare",
-      "traffic": 2000,
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
+      "traffic": 1000,
       "geos": [
+        "AU",
         "AE"
       ]
     },
     {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 1200,
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 900,
       "geos": [
-        "SG",
-        "MY"
+        "PH",
+        "ZA",
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "jamie carragher",
-      "slug": "jamie-carragher",
+      "topic": "new nissan skyline",
+      "slug": "new-nissan-skyline",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "howard foster",
+      "slug": "howard-foster",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -214,40 +204,48 @@
       ]
     },
     {
-      "topic": "alan peter cayetano",
-      "slug": "alan-peter-cayetano",
+      "topic": "benni mccarthy fifa dispute fkf",
+      "slug": "benni-mccarthy-fifa-dispute-fkf",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "new streaming shows dec 14 20",
-      "slug": "new-streaming-shows-dec-14-20",
+      "topic": "voter id",
+      "slug": "voter-id",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "india canada trade deal immigration",
-      "slug": "india-canada-trade-deal-immigration",
+      "topic": "tripura vs karnataka",
+      "slug": "tripura-vs-karnataka",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "battlestate escape from tarkov downtime",
-      "slug": "battlestate-escape-from-tarkov-downtime",
+      "topic": "pavithra gowda",
+      "slug": "pavithra-gowda",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "luke bateman",
+      "slug": "luke-bateman",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "allowance",
-      "slug": "allowance",
+      "topic": "dollar to naira",
+      "slug": "dollar-to-naira",
       "traffic": 2000,
       "geos": [
         "NG"
