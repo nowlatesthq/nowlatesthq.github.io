@@ -1,126 +1,127 @@
 {
-  "updated": "2026-12-14T19:01:28+00:00",
+  "updated": "2026-12-14T20:01:23+00:00",
   "items": [
     {
-      "topic": "kim chiu",
-      "slug": "kim-chiu",
-      "traffic": 20200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "christian barmore",
-      "slug": "christian-barmore",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "oracle stock",
-      "slug": "oracle-stock",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sabres vs senators",
-      "slug": "sabres-vs-senators",
-      "traffic": 4000,
+      "topic": "hull vs spurs",
+      "slug": "hull-vs-spurs",
+      "traffic": 30100,
       "geos": [
         "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "mel tiangco",
-      "slug": "mel-tiangco",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "commander banned cards",
-      "slug": "commander-banned-cards",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "besiktas",
-      "slug": "besiktas",
-      "traffic": 2800,
-      "geos": [
+        "IN",
         "CA",
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "lanorris sellers",
-      "slug": "lanorris-sellers",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ap top 25 basketball",
-      "slug": "ap-top-25-basketball",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "south africa fuel price drop",
-      "slug": "south-africa-fuel-price-drop",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 1800,
-      "geos": [
         "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
         "MY",
+        "NG",
+        "KE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "microsoft outages",
-      "slug": "microsoft-outages",
-      "traffic": 2000,
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
+      "traffic": 5600,
       "geos": [
-        "GB"
+        "IN",
+        "CA",
+        "AU",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "ilt20",
-      "slug": "ilt20",
+      "topic": "espanyol vs celta",
+      "slug": "espanyol-vs-celta",
+      "traffic": 4100,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "kim chiu",
+      "slug": "kim-chiu",
+      "traffic": 20000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
+      "traffic": 5200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "blake miller",
+      "slug": "blake-miller",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "rcd espanyol - celta de vigo",
+      "slug": "rcd-espanyol-celta-de-vigo",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "SG",
+        "MY",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "benfica vs braga",
+      "slug": "benfica-vs-braga",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "GB",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "microsoft",
+      "slug": "microsoft",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -133,11 +134,13 @@
       ]
     },
     {
-      "topic": "ap poll basketball",
-      "slug": "ap-poll-basketball",
-      "traffic": 1000,
+      "topic": "sparta prague",
+      "slug": "sparta-prague",
+      "traffic": 1400,
       "geos": [
-        "US"
+        "US",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -146,15 +149,6 @@
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "nissan skyline 2027",
-      "slug": "nissan-skyline-2027",
-      "traffic": 1500,
-      "geos": [
-        "MY",
-        "AE"
       ]
     },
     {
@@ -167,8 +161,16 @@
       ]
     },
     {
-      "topic": "tommy robinson court",
-      "slug": "tommy-robinson-court",
+      "topic": "justin timberlake documentary 2026",
+      "slug": "justin-timberlake-documentary-2026",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "harry potter tv series",
+      "slug": "harry-potter-tv-series",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -199,6 +201,14 @@
       ]
     },
     {
+      "topic": "egyptian premier league",
+      "slug": "egyptian-premier-league",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "persib vs pss sleman standings",
       "slug": "persib-vs-pss-sleman-standings",
       "traffic": 2000,
@@ -207,20 +217,21 @@
       ]
     },
     {
-      "topic": "the hunt for gollum",
-      "slug": "the-hunt-for-gollum",
-      "traffic": 1000,
+      "topic": "price",
+      "slug": "price",
+      "traffic": 1500,
       "geos": [
-        "CA"
+        "IE",
+        "GH"
       ]
     },
     {
-      "topic": "ipl auction",
-      "slug": "ipl-auction",
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
       "traffic": 1200,
       "geos": [
-        "IN",
-        "PK"
+        "ZA",
+        "KE"
       ]
     },
     {
@@ -240,17 +251,32 @@
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
-      "traffic": 1000,
+      "topic": "ryan williams",
+      "slug": "ryan-williams",
+      "traffic": 500,
       "geos": [
-        "IE",
-        "GH"
+        "US"
       ]
     },
     {
-      "topic": "hunger games prequel dropped theaters",
-      "slug": "hunger-games-prequel-dropped-theaters",
+      "topic": "gta 6 ps5 discount",
+      "slug": "gta-6-ps5-discount",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bud dupree",
+      "slug": "bud-dupree",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "skydive",
+      "slug": "skydive",
       "traffic": 500,
       "geos": [
         "US"
