@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:57:31+00:00",
+  "updated": "2026-12-14T13:01:26+00:00",
   "items": [
     {
       "topic": "kim min-su",
@@ -44,7 +44,7 @@
     {
       "topic": "fred vasseur",
       "slug": "fred-vasseur",
-      "traffic": 3600,
+      "traffic": 4100,
       "geos": [
         "AU",
         "SG",
@@ -134,6 +134,25 @@
       ]
     },
     {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 800,
+      "geos": [
+        "CA",
+        "PH",
+        "ZA",
+        "AE"
+      ]
+    },
+    {
       "topic": "fighter jets vs houthi drones",
       "slug": "fighter-jets-vs-houthi-drones",
       "traffic": 1000,
@@ -183,17 +202,6 @@
       ]
     },
     {
-      "topic": "nissan skyline",
-      "slug": "nissan-skyline",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "PH",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
       "topic": "george russell",
       "slug": "george-russell",
       "traffic": 700,
@@ -220,14 +228,6 @@
       ]
     },
     {
-      "topic": "travel visa",
-      "slug": "travel-visa",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
       "topic": "iran",
       "slug": "iran",
       "traffic": 800,
@@ -246,8 +246,8 @@
       ]
     },
     {
-      "topic": "galway",
-      "slug": "galway",
+      "topic": "electric picnic ticket fraud ireland",
+      "slug": "electric-picnic-ticket-fraud-ireland",
       "traffic": 1000,
       "geos": [
         "IE"
