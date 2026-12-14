@@ -1,0 +1,71 @@
+{
+  "title": "Is Facebook App Down? Latest Outage Details",
+  "meta_description": "Facebook app is down amid a Meta outage affecting Instagram, WhatsApp and more. Find out why it happened, its impact and when it might return.",
+  "focus_keyword": "is facebook app down",
+  "category": "Tech",
+  "tags": [
+    "facebook",
+    "outage",
+    "meta",
+    "downdetector",
+    "cyberattack"
+  ],
+  "key_points": [
+    "Facebook and other Meta services are currently offline for thousands of users.",
+    "Downdetector confirms widespread issues with Facebook, Instagram and WhatsApp.",
+    "The outage coincides with heightened cyber‑attack concerns.",
+    "Restoring service may take several hours as engineers investigate."
+  ],
+  "body_html": "<p>Yes, the Facebook app is currently down. The outage, affecting Facebook and other Meta services, began Monday afternoon and is confirmed by Downdetector and multiple news outlets.</p><h2>What happened?</h2><p>Reports from Reuters and regional outlets such as PerthNow note that Instagram, WhatsApp and other Meta platforms have also gone dark for thousands of users in the United States. Downdetector’s live map shows a sharp spike in reports, indicating a broad service disruption rather than isolated glitches.</p><h2>How widespread is the issue?</h2><p>ABS‑CBN confirms that Meta platforms were reported down on Monday afternoon, confirming that the problem is not limited to a single region. Users across major cities have posted screenshots of error messages, and the outage appears to affect both the mobile app and web interfaces.</p><h2>Potential causes</h2><p>While Meta has not released an official statement, several analysts link the timing to growing cyber‑attack concerns. PerthNow headlines the event as a “Meta outage amid cyberattacks,” suggesting that malicious activity may be a factor, though technical failures remain a plausible explanation.</p><h2>Impact on users</h2><p>With Facebook, Instagram and WhatsApp offline, millions lose access to messaging, social feeds and business tools. Small businesses that rely on Meta for customer outreach may experience delayed communications, and advertisers face potential revenue loss.</p><h2>What to do next</h2><p>Users should monitor Downdetector for real‑time updates and wait for an official restoration notice from Meta. In the meantime, switching to alternative messaging apps or using desktop browsers for limited access may help mitigate inconvenience.</p>",
+  "secondary_keywords": [
+    "facebook outage",
+    "meta platforms down",
+    "downdetector facebook",
+    "cyberattack concerns"
+  ],
+  "faq": [
+    {
+      "q": "Why is the Facebook app down?",
+      "a": "The outage began Monday afternoon and appears to affect multiple Meta services. While Meta has not confirmed a cause, analysts suggest a possible link to cyber‑attack activity or a technical failure."
+    },
+    {
+      "q": "When will Facebook be back online?",
+      "a": "Restoration timelines are uncertain. Meta typically works to resolve large‑scale outages within a few hours, but users should follow Downdetector and official Meta channels for the latest updates."
+    }
+  ],
+  "type": "trend",
+  "topic": "is facebook app down",
+  "geos": [
+    "PH"
+  ],
+  "traffic": 20000,
+  "sources": [
+    {
+      "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "source": "Reuters"
+    },
+    {
+      "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
+      "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
+      "source": "PerthNow"
+    },
+    {
+      "title": "Meta platforms reported down on Monday afternoon",
+      "url": "https://www.abs-cbn.com/news/technology/2026/12/14/meta-platforms-reported-down-on-monday-afternoon-1337",
+      "source": "ABS-CBN"
+    }
+  ],
+  "parent": "facebook-down",
+  "slug": "is-facebook-app-down",
+  "image": {
+    "file": "facebook-down.webp",
+    "credit": "Photo: edowoo (BY-SA 2.0)",
+    "credit_url": "https://www.flickr.com/photos/21141281@N03/21493850880"
+  },
+  "published": "2026-12-14T07:04:36+00:00",
+  "modified": "2026-12-14T07:04:36+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}

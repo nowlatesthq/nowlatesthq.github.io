@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-14T06:01:22+00:00",
+  "updated": "2026-12-14T07:01:24+00:00",
   "items": [
     {
-      "topic": "bills nfl standings",
-      "slug": "bills-nfl-standings",
-      "traffic": 200000,
+      "topic": "is instagram down",
+      "slug": "is-instagram-down",
+      "traffic": 80500,
       "geos": [
-        "US"
+        "CA",
+        "GB",
+        "NZ",
+        "IE"
       ]
     },
     {
       "topic": "whatsapp down",
       "slug": "whatsapp-down",
-      "traffic": 55000,
+      "traffic": 40000,
       "geos": [
         "SG",
-        "MY",
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "nfl standings packers",
-      "slug": "nfl-standings-packers",
-      "traffic": 50000,
+      "topic": "kolkata",
+      "slug": "kolkata",
+      "traffic": 20000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "is instagram down",
-      "slug": "is-instagram-down",
-      "traffic": 35000,
+      "topic": "whatsapp 死",
+      "slug": "whatsapp",
+      "traffic": 20100,
       "geos": [
-        "CA",
-        "GB",
-        "NZ"
+        "HK",
+        "HK"
       ]
     },
     {
@@ -47,24 +47,6 @@
       ]
     },
     {
-      "topic": "whatsapp",
-      "slug": "whatsapp",
-      "traffic": 20000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "telegram",
-      "slug": "telegram",
-      "traffic": 6500,
-      "geos": [
-        "IN",
-        "PH",
-        "MY"
-      ]
-    },
-    {
       "topic": "flood warning toronto",
       "slug": "flood-warning-toronto",
       "traffic": 10000,
@@ -73,30 +55,43 @@
       ]
     },
     {
-      "topic": "is whatsapp down",
-      "slug": "is-whatsapp-down",
-      "traffic": 6000,
+      "topic": "new orleans pelicans vs sacramento kings",
+      "slug": "new-orleans-pelicans-vs-sacramento-kings",
+      "traffic": 5000,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
-      "traffic": 6000,
+      "topic": "trump news",
+      "slug": "trump-news",
+      "traffic": 5000,
       "geos": [
-        "KE",
-        "GH"
+        "US"
       ]
     },
     {
       "topic": "lakeside",
       "slug": "lakeside",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "whatsapp send唔到相",
+      "slug": "whatsapp-send",
+      "traffic": 10000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "buffalo bills standings",
+      "slug": "buffalo-bills-standings",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -108,38 +103,73 @@
       ]
     },
     {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 5000,
+      "topic": "ukraine",
+      "slug": "ukraine",
+      "traffic": 1900,
       "geos": [
+        "AU",
+        "NZ",
+        "PH",
         "IE"
       ]
     },
     {
-      "topic": "microsoft",
-      "slug": "microsoft",
-      "traffic": 2600,
-      "geos": [
-        "SG",
-        "PH",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "trump news",
-      "slug": "trump-news",
+      "topic": "tarkov maintenance",
+      "slug": "tarkov-maintenance",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "whatsapp send唔到相",
-      "slug": "whatsapp-send",
+      "topic": "indigo",
+      "slug": "indigo",
+      "traffic": 3000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "telegram",
+      "slug": "telegram",
+      "traffic": 3000,
+      "geos": [
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "is whatsapp down",
+      "slug": "is-whatsapp-down",
+      "traffic": 4000,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "pochettino january transfer demand ratcliffe",
+      "slug": "pochettino-january-transfer-demand-ratcliffe",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "madrid vs osasuna",
+      "slug": "madrid-vs-osasuna",
       "traffic": 5000,
       "geos": [
-        "HK"
+        "GH"
+      ]
+    },
+    {
+      "topic": "cambodia national cricket team vs indonesia national cricket team match scorecard",
+      "slug": "cambodia-national-cricket-team-vs-indonesia-national-cricket-team-matc",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -168,14 +198,6 @@
       ]
     },
     {
-      "topic": "new orleans pelicans vs sacramento kings",
-      "slug": "new-orleans-pelicans-vs-sacramento-kings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "willer ditta",
       "slug": "willer-ditta",
       "traffic": 1000,
@@ -184,35 +206,17 @@
       ]
     },
     {
-      "topic": "christmas meals for inmates",
-      "slug": "christmas-meals-for-inmates",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
-      "traffic": 1100,
-      "geos": [
-        "NZ",
-        "IE",
-        "ZA"
+        "IE"
       ]
     },
     {
       "topic": "canada vs nepal",
       "slug": "canada-vs-nepal",
-      "traffic": 700,
+      "traffic": 800,
       "geos": [
         "CA",
         "GB",
@@ -220,18 +224,9 @@
       ]
     },
     {
-      "topic": "yair lapid",
-      "slug": "yair-lapid",
-      "traffic": 1100,
-      "geos": [
-        "ZA",
-        "AE"
-      ]
-    },
-    {
       "topic": "kings vs pelicans",
       "slug": "kings-vs-pelicans",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "GB",
         "NZ",
@@ -240,24 +235,25 @@
       ]
     },
     {
-      "topic": "gm",
-      "slug": "gm",
-      "traffic": 1000,
+      "topic": "yair lapid",
+      "slug": "yair-lapid",
+      "traffic": 1200,
       "geos": [
-        "IN"
+        "ZA",
+        "AE"
       ]
     },
     {
-      "topic": "net",
-      "slug": "net",
-      "traffic": 1000,
+      "topic": "helikopter",
+      "slug": "helikopter",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "al jazeera live",
-      "slug": "al-jazeera-live",
+      "topic": "tick bite meat allergy australia",
+      "slug": "tick-bite-meat-allergy-australia",
       "traffic": 1000,
       "geos": [
         "AU"
