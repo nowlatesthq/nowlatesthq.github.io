@@ -1,12 +1,31 @@
 {
-  "updated": "2026-12-14T03:52:35+00:00",
+  "updated": "2026-12-14T04:01:18+00:00",
   "items": [
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c. standings",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 50000,
+      "geos": [
+        "IE"
+      ]
+    },
     {
       "topic": "la mansion vip",
       "slug": "la-mansion-vip",
       "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "canada vs nepal",
+      "slug": "canada-vs-nepal",
+      "traffic": 6700,
+      "geos": [
+        "CA",
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -20,34 +39,11 @@
       ]
     },
     {
-      "topic": "canada vs nepal",
-      "slug": "canada-vs-nepal",
-      "traffic": 6000,
-      "geos": [
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "bills schedule",
       "slug": "bills-schedule",
       "traffic": 5000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "spurs vs clippers",
-      "slug": "spurs-vs-clippers",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "AE",
-        "HK"
       ]
     },
     {
@@ -67,6 +63,18 @@
       ]
     },
     {
+      "topic": "spurs vs clippers",
+      "slug": "spurs-vs-clippers",
+      "traffic": 2000,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA",
+        "NG",
+        "AE"
+      ]
+    },
+    {
       "topic": "ssc napoli vs ac milan standings",
       "slug": "ssc-napoli-vs-ac-milan-standings",
       "traffic": 3500,
@@ -77,8 +85,24 @@
       ]
     },
     {
-      "topic": "70 year old woman tased in oklahoma",
-      "slug": "70-year-old-woman-tased-in-oklahoma",
+      "topic": "scarlett johansson",
+      "slug": "scarlett-johansson",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trump g20 summit",
+      "slug": "trump-g20-summit",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "josé castillo",
+      "slug": "jose-castillo",
       "traffic": 2000,
       "geos": [
         "US"
@@ -123,28 +147,10 @@
     {
       "topic": "microsoft outage",
       "slug": "microsoft-outage",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "CA",
         "AU"
-      ]
-    },
-    {
-      "topic": "kings vs pelicans",
-      "slug": "kings-vs-pelicans",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "josé castillo",
-      "slug": "jose-castillo",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -156,16 +162,24 @@
       ]
     },
     {
-      "topic": "nab rba rate cut forecast",
-      "slug": "nab-rba-rate-cut-forecast",
+      "topic": "bcci",
+      "slug": "bcci",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "trevor gleeson",
+      "slug": "trevor-gleeson",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "trevor gleeson",
-      "slug": "trevor-gleeson",
+      "topic": "nepal vs canada",
+      "slug": "nepal-vs-canada",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -182,16 +196,24 @@
       ]
     },
     {
-      "topic": "school closings",
-      "slug": "school-closings",
+      "topic": "santiago sandoval",
+      "slug": "santiago-sandoval",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "playstation free single player game",
-      "slug": "playstation-free-single-player-game",
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "school closings",
+      "slug": "school-closings",
       "traffic": 500,
       "geos": [
         "US"
@@ -214,11 +236,20 @@
       ]
     },
     {
-      "topic": "porto vs estrela amadora",
-      "slug": "porto-vs-estrela-amadora",
+      "topic": "la liga",
+      "slug": "la-liga",
       "traffic": 1000,
       "geos": [
         "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "laliga",
+      "slug": "laliga",
+      "traffic": 1000,
+      "geos": [
+        "PK",
         "GH"
       ]
     },
@@ -228,38 +259,6 @@
       "traffic": 1000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "fc porto vs estrela amadora standings",
-      "slug": "fc-porto-vs-estrela-amadora-standings",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "rthk",
-      "slug": "rthk",
-      "traffic": 1000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "mohit malhotra",
-      "slug": "mohit-malhotra",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kk goswami failures web series",
-      "slug": "kk-goswami-failures-web-series",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]
