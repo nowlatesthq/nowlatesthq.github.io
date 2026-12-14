@@ -1,22 +1,55 @@
 {
-  "updated": "2026-12-14T17:01:29+00:00",
+  "updated": "2026-12-14T18:01:36+00:00",
   "items": [
     {
-      "topic": "ten commandments",
-      "slug": "ten-commandments",
-      "traffic": 20000,
+      "topic": "who killed jonbenet",
+      "slug": "who-killed-jonbenet",
+      "traffic": 21000,
       "geos": [
-        "US"
+        "US",
+        "AU"
       ]
     },
     {
       "topic": "kim chiu",
       "slug": "kim-chiu",
-      "traffic": 20300,
+      "traffic": 20400,
       "geos": [
         "AU",
         "PH",
         "AE"
+      ]
+    },
+    {
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 3900,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "the hunt for gollum",
+      "slug": "the-hunt-for-gollum",
+      "traffic": 3200,
+      "geos": [
+        "US",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "usc trojans men's basketball vs texas tech red raiders men's basketball",
+      "slug": "usc-trojans-men-s-basketball-vs-texas-tech-red-raiders-men-s-basketbal",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -28,152 +61,72 @@
       ]
     },
     {
-      "topic": "geminid meteor shower",
-      "slug": "geminid-meteor-shower",
+      "topic": "south africa petrol cost outlook",
+      "slug": "south-africa-petrol-cost-outlook",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "ZA"
       ]
     },
     {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 3000,
+      "topic": "besiktas",
+      "slug": "besiktas",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "mtg commander update",
-      "slug": "mtg-commander-update",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "chess",
-      "slug": "chess",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "olivia ponton",
-      "slug": "olivia-ponton",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tampa international airport",
-      "slug": "tampa-international-airport",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "medicaid work requirements",
-      "slug": "medicaid-work-requirements",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "smouha vs zamalek",
-      "slug": "smouha-vs-zamalek",
-      "traffic": 2500,
-      "geos": [
+        "US",
         "ZA",
-        "AE"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "ferrari f1 fred vasseur",
-      "slug": "ferrari-f1-fred-vasseur",
+      "topic": "dax",
+      "slug": "dax",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "eskimo curlew",
-      "slug": "eskimo-curlew",
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "gaziantep vs beşiktaş",
-      "slug": "gaziantep-vs-besiktas",
-      "traffic": 1000,
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1100,
       "geos": [
-        "US",
-        "GB"
+        "CA",
+        "IE"
       ]
     },
     {
-      "topic": "weather chicago",
-      "slug": "weather-chicago",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mtg news",
-      "slug": "mtg-news",
+      "topic": "atalanta - genoa",
+      "slug": "atalanta-genoa",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bunnings hack customer records",
-      "slug": "bunnings-hack-customer-records",
+      "topic": "bunnings new zealand data breach",
+      "slug": "bunnings-new-zealand-data-breach",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "g20 summit",
-      "slug": "g20-summit",
-      "traffic": 1000,
+      "topic": "youlin chen",
+      "slug": "youlin-chen",
+      "traffic": 1200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chloe watson trial",
-      "slug": "chloe-watson-trial",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "covid variant perijove",
-      "slug": "covid-variant-perijove",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "shooting star today",
-      "slug": "shooting-star-today",
-      "traffic": 2000,
-      "geos": [
-        "PH"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -201,22 +154,6 @@
       ]
     },
     {
-      "topic": "south africa petrol cost outlook",
-      "slug": "south-africa-petrol-cost-outlook",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "eymael questions kaizer chiefs coach",
-      "slug": "eymael-questions-kaizer-chiefs-coach",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "persib vs pss sleman standings",
       "slug": "persib-vs-pss-sleman-standings",
       "traffic": 2000,
@@ -225,28 +162,101 @@
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1100,
-      "geos": [
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "india women vs england women",
-      "slug": "india-women-vs-england-women",
+      "topic": "finn allen",
+      "slug": "finn-allen",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
+      "topic": "cheese",
+      "slug": "cheese",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "li auto l8 suv",
+      "slug": "li-auto-l8-suv",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "g20",
+      "slug": "g20",
+      "traffic": 800,
+      "geos": [
+        "KE",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "gold price in pakistan today",
+      "slug": "gold-price-in-pakistan-today",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "mayor of kingstown",
+      "slug": "mayor-of-kingstown",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "teslarati",
+      "slug": "teslarati",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "burger king snoopy beanie",
+      "slug": "burger-king-snoopy-beanie",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "meteor shower nz",
+      "slug": "meteor-shower-nz",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     }
   ]
