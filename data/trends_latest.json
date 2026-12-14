@@ -1,26 +1,49 @@
 {
-  "updated": "2026-12-14T04:01:18+00:00",
+  "updated": "2026-12-14T05:01:21+00:00",
   "items": [
     {
-      "topic": "crystal palace f.c. vs manchester united f.c. standings",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
-      "traffic": 50000,
+      "topic": "is instagram down",
+      "slug": "is-instagram-down",
+      "traffic": 15500,
       "geos": [
-        "IE"
+        "CA",
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "la mansion vip",
-      "slug": "la-mansion-vip",
+      "topic": "whatsapp down",
+      "slug": "whatsapp-down",
+      "traffic": 8500,
+      "geos": [
+        "SG",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "flood warning toronto",
+      "slug": "flood-warning-toronto",
       "traffic": 10000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "whatsapp",
+      "slug": "whatsapp",
+      "traffic": 6200,
+      "geos": [
+        "GB",
+        "HK",
+        "HK"
       ]
     },
     {
       "topic": "canada vs nepal",
       "slug": "canada-vs-nepal",
-      "traffic": 6700,
+      "traffic": 4500,
       "geos": [
         "CA",
         "MY",
@@ -29,21 +52,20 @@
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
-      "traffic": 11000,
+      "topic": "ipo gmp",
+      "slug": "ipo-gmp",
+      "traffic": 5000,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "bills schedule",
-      "slug": "bills-schedule",
-      "traffic": 5000,
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 6000,
       "geos": [
-        "US"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -63,158 +85,63 @@
       ]
     },
     {
-      "topic": "spurs vs clippers",
-      "slug": "spurs-vs-clippers",
-      "traffic": 2000,
+      "topic": "whatsapp business",
+      "slug": "whatsapp-business",
+      "traffic": 1600,
       "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 3500,
-      "geos": [
-        "KE",
+        "IN",
         "PK",
-        "AE"
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "scarlett johansson",
-      "slug": "scarlett-johansson",
+      "topic": "instagram outage",
+      "slug": "instagram-outage",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "trump g20 summit",
-      "slug": "trump-g20-summit",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "josé castillo",
-      "slug": "jose-castillo",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uaap basketball finals",
-      "slug": "uaap-basketball-finals",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "michael porter jr.",
-      "slug": "michael-porter-jr",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
-      "traffic": 1300,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "microsoft azure outage",
-      "slug": "microsoft-azure-outage",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "AU"
       ]
     },
     {
       "topic": "gasoline",
       "slug": "gasoline",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "bcci",
-      "slug": "bcci",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "trevor gleeson",
-      "slug": "trevor-gleeson",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nepal vs canada",
-      "slug": "nepal-vs-canada",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "usa vs jamaica",
-      "slug": "usa-vs-jamaica",
-      "traffic": 800,
+      "topic": "microsoft",
+      "slug": "microsoft",
+      "traffic": 2200,
       "geos": [
         "SG",
-        "IE",
-        "KE"
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "santiago sandoval",
-      "slug": "santiago-sandoval",
-      "traffic": 500,
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 3000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "nfc wild card standings",
+      "slug": "nfc-wild-card-standings",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jennifer garner",
-      "slug": "jennifer-garner",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "school closings",
-      "slug": "school-closings",
-      "traffic": 500,
+      "topic": "downdetector",
+      "slug": "downdetector",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -222,43 +149,122 @@
     {
       "topic": "christmas meals for inmates",
       "slug": "christmas-meals-for-inmates",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 1000,
+      "topic": "darius acuff jr.",
+      "slug": "darius-acuff-jr",
+      "traffic": 900,
       "geos": [
-        "NZ"
+        "CA",
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "la liga",
-      "slug": "la-liga",
-      "traffic": 1000,
+      "topic": "sassa status check",
+      "slug": "sassa-status-check",
+      "traffic": 2000,
       "geos": [
-        "KE",
-        "GH"
+        "ZA"
       ]
     },
     {
       "topic": "laliga",
       "slug": "laliga",
-      "traffic": 1000,
+      "traffic": 1200,
       "geos": [
-        "PK",
+        "ZA",
+        "KE",
         "GH"
       ]
     },
     {
-      "topic": "yves missi",
-      "slug": "yves-missi",
+      "topic": "buffalo bills",
+      "slug": "buffalo-bills",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "AU"
+      ]
+    },
+    {
+      "topic": "kings vs pelicans",
+      "slug": "kings-vs-pelicans",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "fc porto vs estrela amadora standings",
+      "slug": "fc-porto-vs-estrela-amadora-standings",
+      "traffic": 1100,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "meta outage",
+      "slug": "meta-outage",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "darius acuff",
+      "slug": "darius-acuff",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "walton goggins",
+      "slug": "walton-goggins",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robert eggers",
+      "slug": "robert-eggers",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "IE"
       ]
     }
   ]
