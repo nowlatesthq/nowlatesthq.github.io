@@ -1,25 +1,67 @@
 {
-  "updated": "2026-12-14T05:01:21+00:00",
+  "updated": "2026-12-14T06:01:22+00:00",
   "items": [
     {
-      "topic": "is instagram down",
-      "slug": "is-instagram-down",
-      "traffic": 15500,
+      "topic": "bills nfl standings",
+      "slug": "bills-nfl-standings",
+      "traffic": 200000,
       "geos": [
-        "CA",
-        "AU",
-        "PH"
+        "US"
       ]
     },
     {
       "topic": "whatsapp down",
       "slug": "whatsapp-down",
-      "traffic": 8500,
+      "traffic": 55000,
       "geos": [
         "SG",
         "MY",
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "nfl standings packers",
+      "slug": "nfl-standings-packers",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is instagram down",
+      "slug": "is-instagram-down",
+      "traffic": 35000,
+      "geos": [
+        "CA",
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "facebook down",
+      "slug": "facebook-down",
+      "traffic": 20000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "whatsapp",
+      "slug": "whatsapp",
+      "traffic": 20000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "telegram",
+      "slug": "telegram",
+      "traffic": 6500,
+      "geos": [
+        "IN",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -31,32 +73,13 @@
       ]
     },
     {
-      "topic": "whatsapp",
-      "slug": "whatsapp",
-      "traffic": 6200,
+      "topic": "is whatsapp down",
+      "slug": "is-whatsapp-down",
+      "traffic": 6000,
       "geos": [
-        "GB",
-        "HK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "canada vs nepal",
-      "slug": "canada-vs-nepal",
-      "traffic": 4500,
-      "geos": [
-        "CA",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ipo gmp",
-      "slug": "ipo-gmp",
-      "traffic": 5000,
-      "geos": [
-        "IN"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -66,6 +89,14 @@
       "geos": [
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "lakeside",
+      "slug": "lakeside",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -85,40 +116,38 @@
       ]
     },
     {
-      "topic": "whatsapp business",
-      "slug": "whatsapp-business",
-      "traffic": 1600,
+      "topic": "microsoft",
+      "slug": "microsoft",
+      "traffic": 2600,
       "geos": [
-        "IN",
-        "PK",
-        "AE",
-        "HK"
+        "SG",
+        "PH",
+        "MY",
+        "PK"
       ]
     },
     {
-      "topic": "instagram outage",
-      "slug": "instagram-outage",
+      "topic": "trump news",
+      "slug": "trump-news",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
+      "topic": "whatsapp send唔到相",
+      "slug": "whatsapp-send",
       "traffic": 5000,
       "geos": [
-        "ZA"
+        "HK"
       ]
     },
     {
-      "topic": "microsoft",
-      "slug": "microsoft",
-      "traffic": 2200,
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "PH",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -131,16 +160,24 @@
       ]
     },
     {
-      "topic": "nfc wild card standings",
-      "slug": "nfc-wild-card-standings",
+      "topic": "kick",
+      "slug": "kick",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "downdetector",
-      "slug": "downdetector",
+      "topic": "new orleans pelicans vs sacramento kings",
+      "slug": "new-orleans-pelicans-vs-sacramento-kings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "willer ditta",
+      "slug": "willer-ditta",
       "traffic": 1000,
       "geos": [
         "US"
@@ -155,39 +192,40 @@
       ]
     },
     {
-      "topic": "darius acuff jr.",
-      "slug": "darius-acuff-jr",
-      "traffic": 900,
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "AU",
-        "PH"
+        "AE"
       ]
     },
     {
-      "topic": "sassa status check",
-      "slug": "sassa-status-check",
-      "traffic": 2000,
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
+      "traffic": 1100,
       "geos": [
+        "NZ",
+        "IE",
         "ZA"
       ]
     },
     {
-      "topic": "laliga",
-      "slug": "laliga",
-      "traffic": 1200,
+      "topic": "canada vs nepal",
+      "slug": "canada-vs-nepal",
+      "traffic": 700,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "CA",
+        "GB",
+        "ZA"
       ]
     },
     {
-      "topic": "buffalo bills",
-      "slug": "buffalo-bills",
-      "traffic": 1000,
+      "topic": "yair lapid",
+      "slug": "yair-lapid",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "ZA",
+        "AE"
       ]
     },
     {
@@ -198,73 +236,31 @@
         "GB",
         "NZ",
         "SG",
-        "MY"
+        "ZA"
       ]
     },
     {
-      "topic": "fc porto vs estrela amadora standings",
-      "slug": "fc-porto-vs-estrela-amadora-standings",
-      "traffic": 1100,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "meta outage",
-      "slug": "meta-outage",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "darius acuff",
-      "slug": "darius-acuff",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "walton goggins",
-      "slug": "walton-goggins",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robert eggers",
-      "slug": "robert-eggers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
+      "topic": "gm",
+      "slug": "gm",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
+      "topic": "net",
+      "slug": "net",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
-      "traffic": 700,
+      "topic": "al jazeera live",
+      "slug": "al-jazeera-live",
+      "traffic": 1000,
       "geos": [
-        "NZ",
-        "IE"
+        "AU"
       ]
     }
   ]
