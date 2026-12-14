@@ -1,15 +1,27 @@
 {
-  "updated": "2026-12-14T00:01:27+00:00",
+  "updated": "2026-12-14T00:12:43+00:00",
   "items": [
     {
       "topic": "real madrid vs osasuna",
       "slug": "real-madrid-vs-osasuna",
-      "traffic": 32200,
+      "traffic": 30200,
       "geos": [
-        "NZ",
         "PK",
         "AE",
         "HK"
+      ]
+    },
+    {
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 11000,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -26,29 +38,12 @@
       ]
     },
     {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 22000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "oklahoma city thunder vs toronto raptors timeline",
-      "slug": "oklahoma-city-thunder-vs-toronto-raptors-timeline",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c. standings",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
+      "topic": "jsn",
+      "slug": "jsn",
       "traffic": 5500,
       "geos": [
-        "NZ",
-        "PH"
+        "US",
+        "CA"
       ]
     },
     {
@@ -60,49 +55,31 @@
       ]
     },
     {
-      "topic": "jsn",
-      "slug": "jsn",
-      "traffic": 2100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
       "topic": "usa vs jamaica",
       "slug": "usa-vs-jamaica",
-      "traffic": 2000,
+      "traffic": 2500,
       "geos": [
         "SG",
         "IE",
         "MY",
         "KE",
         "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 4000,
-      "geos": [
-        "MY",
-        "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "jaxon smith njigba",
-      "slug": "jaxon-smith-njigba",
-      "traffic": 2000,
+      "topic": "crystal palace f.c. vs manchester united f.c. standings",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
       "topic": "bulls vs rockets",
       "slug": "bulls-vs-rockets",
-      "traffic": 2300,
+      "traffic": 2700,
       "geos": [
         "GB",
         "NZ",
@@ -112,11 +89,19 @@
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 1700,
+      "traffic": 2200,
       "geos": [
         "AU",
         "GB",
         "PH"
+      ]
+    },
+    {
+      "topic": "santa fe - bucaramanga",
+      "slug": "santa-fe-bucaramanga",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -131,11 +116,11 @@
       ]
     },
     {
-      "topic": "stefano utoikamanu",
-      "slug": "stefano-utoikamanu",
+      "topic": "business insider africa",
+      "slug": "business-insider-africa",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -149,11 +134,12 @@
       ]
     },
     {
-      "topic": "josh jacobs",
-      "slug": "josh-jacobs",
-      "traffic": 1000,
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -165,31 +151,19 @@
       ]
     },
     {
-      "topic": "santa fe - bucaramanga",
-      "slug": "santa-fe-bucaramanga",
+      "topic": "josh jacobs",
+      "slug": "josh-jacobs",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arda güler",
-      "slug": "arda-guler",
-      "traffic": 900,
+      "topic": "tutu atwell",
+      "slug": "tutu-atwell",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "la liga",
-      "slug": "la-liga",
-      "traffic": 1600,
-      "geos": [
-        "PK",
-        "HK",
-        "GH"
+        "US"
       ]
     },
     {
@@ -234,6 +208,14 @@
       ]
     },
     {
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "hospital",
       "slug": "hospital",
       "traffic": 1000,
@@ -271,13 +253,27 @@
       ]
     },
     {
-      "topic": "49ers vs rams",
-      "slug": "49ers-vs-rams",
-      "traffic": 600,
+      "topic": "upton stout",
+      "slug": "upton-stout",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "PH",
-        "IE"
+        "US"
+      ]
+    },
+    {
+      "topic": "super bowl 2026",
+      "slug": "super-bowl-2026",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jackson smith njigba",
+      "slug": "jackson-smith-njigba",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
