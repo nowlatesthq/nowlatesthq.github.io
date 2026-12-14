@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:01:25+00:00",
+  "updated": "2026-12-14T11:01:25+00:00",
   "items": [
     {
       "topic": "instagram outages",
@@ -7,15 +7,6 @@
       "traffic": 50000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "meta outage",
-      "slug": "meta-outage",
-      "traffic": 21000,
-      "geos": [
-        "PH",
-        "IE"
       ]
     },
     {
@@ -28,32 +19,59 @@
       ]
     },
     {
-      "topic": "whatsapp down",
-      "slug": "whatsapp-down",
+      "topic": "whatsapp outage",
+      "slug": "whatsapp-outage",
       "traffic": 20000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 3600,
+      "topic": "whatsapp outage uae",
+      "slug": "whatsapp-outage-uae",
+      "traffic": 20000,
       "geos": [
-        "US",
-        "IN",
-        "AU",
-        "GB",
-        "SG",
-        "MY"
+        "AE"
       ]
     },
     {
-      "topic": "toronto flood warning",
-      "slug": "toronto-flood-warning",
+      "topic": "fred vasseur",
+      "slug": "fred-vasseur",
+      "traffic": 4100,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "PH",
+        "IE",
+        "ZA",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 12000,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "meta outages",
+      "slug": "meta-outages",
+      "traffic": 20000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "kerala lottery result today live",
+      "slug": "kerala-lottery-result-today-live",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -65,11 +83,11 @@
       ]
     },
     {
-      "topic": "desert vipers vs gulf giants",
-      "slug": "desert-vipers-vs-gulf-giants",
-      "traffic": 20000,
+      "topic": "weather near me",
+      "slug": "weather-near-me",
+      "traffic": 5000,
       "geos": [
-        "PK"
+        "US"
       ]
     },
     {
@@ -81,71 +99,61 @@
       ]
     },
     {
-      "topic": "whatsapp send唔到相",
-      "slug": "whatsapp-send",
-      "traffic": 10000,
+      "topic": "porter airlines strike",
+      "slug": "porter-airlines-strike",
+      "traffic": 5000,
       "geos": [
-        "HK"
+        "CA"
       ]
     },
     {
-      "topic": "whatsapp outage",
-      "slug": "whatsapp-outage",
-      "traffic": 10000,
+      "topic": "glazer ownership of manchester united",
+      "slug": "glazer-ownership-of-manchester-united",
+      "traffic": 2500,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "delivery",
+      "slug": "delivery",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "desert vipers vs gulf giants",
+      "slug": "desert-vipers-vs-gulf-giants",
+      "traffic": 5000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 10000,
+      "topic": "manchester city financial breaches appeal",
+      "slug": "manchester-city-financial-breaches-appeal",
+      "traffic": 1200,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 1400,
-      "geos": [
-        "AU",
         "GB",
-        "MY",
-        "AE"
+        "NG"
       ]
     },
     {
-      "topic": "russian cyber attack",
-      "slug": "russian-cyber-attack",
-      "traffic": 2000,
+      "topic": "miles teller",
+      "slug": "miles-teller",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "microsoft outage",
-      "slug": "microsoft-outage",
-      "traffic": 2200,
+      "topic": "ben affleck jennifer garner samuel",
+      "slug": "ben-affleck-jennifer-garner-samuel",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "coventry city fc vs aston villa",
-      "slug": "coventry-city-fc-vs-aston-villa",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "when will australian heatwave break",
-      "slug": "when-will-australian-heatwave-break",
-      "traffic": 2000,
-      "geos": [
-        "AU"
+        "US"
       ]
     },
     {
@@ -157,11 +165,37 @@
       ]
     },
     {
-      "topic": "delivery",
-      "slug": "delivery",
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
       "traffic": 2000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "garda síochána",
+      "slug": "garda-siochana",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "drone warfare",
+      "slug": "drone-warfare",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -174,17 +208,16 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 1200,
+      "topic": "jamie carragher",
+      "slug": "jamie-carragher",
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA"
+        "GB"
       ]
     },
     {
-      "topic": "jinggoy estrada",
-      "slug": "jinggoy-estrada",
+      "topic": "estrada suspension blocks impeachment vote",
+      "slug": "estrada-suspension-blocks-impeachment-vote",
       "traffic": 2000,
       "geos": [
         "PH"
@@ -199,14 +232,6 @@
       ]
     },
     {
-      "topic": "pensioner",
-      "slug": "pensioner",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "india canada trade deal immigration",
       "slug": "india-canada-trade-deal-immigration",
       "traffic": 1000,
@@ -215,43 +240,19 @@
       ]
     },
     {
-      "topic": "meta",
-      "slug": "meta",
-      "traffic": 2000,
+      "topic": "battlestate escape from tarkov downtime",
+      "slug": "battlestate-escape-from-tarkov-downtime",
+      "traffic": 1000,
       "geos": [
-        "NG"
+        "AU"
       ]
     },
     {
-      "topic": "cbk abc bank receivership",
-      "slug": "cbk-abc-bank-receivership",
-      "traffic": 2000,
+      "topic": "meteor shower melbourne",
+      "slug": "meteor-shower-melbourne",
+      "traffic": 1000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "whatsapp business",
-      "slug": "whatsapp-business",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "covid symptoms",
-      "slug": "covid-symptoms",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "florida state seminoles football",
-      "slug": "florida-state-seminoles-football",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "AU"
       ]
     }
   ]
