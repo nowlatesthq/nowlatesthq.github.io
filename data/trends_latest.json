@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-14T20:01:23+00:00",
+  "updated": "2026-12-14T21:01:24+00:00",
   "items": [
     {
       "topic": "hull vs spurs",
       "slug": "hull-vs-spurs",
-      "traffic": 30100,
+      "traffic": 66000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
         "NZ",
         "SG",
         "IE",
@@ -23,31 +19,24 @@
       ]
     },
     {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 5600,
+      "topic": "facebook instagram whatsapp outages",
+      "slug": "facebook-instagram-whatsapp-outages",
+      "traffic": 50000,
       "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
+        "AU"
       ]
     },
     {
       "topic": "espanyol vs celta",
       "slug": "espanyol-vs-celta",
-      "traffic": 4100,
+      "traffic": 7100,
       "geos": [
-        "US",
         "IN",
-        "GB",
+        "CA",
         "ZA",
         "NG",
         "KE",
+        "PK",
         "AE",
         "GH"
       ]
@@ -61,86 +50,152 @@
       ]
     },
     {
-      "topic": "darts tonight",
-      "slug": "darts-tonight",
-      "traffic": 5200,
+      "topic": "juventus",
+      "slug": "juventus",
+      "traffic": 3500,
       "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "blake miller",
-      "slug": "blake-miller",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rcd espanyol - celta de vigo",
-      "slug": "rcd-espanyol-celta-de-vigo",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "AU",
-        "SG",
+        "ZA",
         "MY",
-        "PK",
-        "GH"
+        "NG",
+        "KE"
       ]
     },
     {
       "topic": "benfica vs braga",
       "slug": "benfica-vs-braga",
-      "traffic": 1100,
+      "traffic": 3600,
       "geos": [
         "US",
-        "GB",
+        "IN",
         "ZA",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "mel tiangco",
+      "slug": "mel-tiangco",
+      "traffic": 10100,
+      "geos": [
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "AU",
+        "IE",
+        "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "microsoft",
-      "slug": "microsoft",
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jamie ohara",
+      "slug": "jamie-ohara",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
       "topic": "dubai capitals vs abu dhabi knight riders standings",
       "slug": "dubai-capitals-vs-abu-dhabi-knight-riders-standings",
-      "traffic": 2500,
+      "traffic": 3000,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "sparta prague",
-      "slug": "sparta-prague",
-      "traffic": 1400,
+      "topic": "an",
+      "slug": "an",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "NG",
+        "IN"
+      ]
+    },
+    {
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
+      "traffic": 2200,
+      "geos": [
+        "ZA",
         "KE"
+      ]
+    },
+    {
+      "topic": "benfica - braga",
+      "slug": "benfica-braga",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chatgpt skydive",
+      "slug": "chatgpt-skydive",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ryan williams",
+      "slug": "ryan-williams",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gta 6 ps5 discount",
+      "slug": "gta-6-ps5-discount",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "blake miller",
+      "slug": "blake-miller",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "husband",
+      "slug": "husband",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -152,28 +207,21 @@
       ]
     },
     {
+      "topic": "aircraft pilot",
+      "slug": "aircraft-pilot",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "IE"
+      ]
+    },
+    {
       "topic": "youlin chen",
       "slug": "youlin-chen",
       "traffic": 1200,
       "geos": [
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "justin timberlake documentary 2026",
-      "slug": "justin-timberlake-documentary-2026",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -201,37 +249,21 @@
       ]
     },
     {
-      "topic": "egyptian premier league",
-      "slug": "egyptian-premier-league",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "persib vs pss sleman standings",
-      "slug": "persib-vs-pss-sleman-standings",
+      "topic": "klasemen persib bandung vs pss sleman",
+      "slug": "klasemen-persib-bandung-vs-pss-sleman",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
-      "traffic": 1500,
+      "topic": "benfica",
+      "slug": "benfica",
+      "traffic": 1100,
       "geos": [
-        "IE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 1200,
-      "geos": [
+        "CA",
         "ZA",
-        "KE"
+        "NG"
       ]
     },
     {
@@ -243,43 +275,12 @@
       ]
     },
     {
-      "topic": "isha ambani",
-      "slug": "isha-ambani",
-      "traffic": 2000,
+      "topic": "sparta prague",
+      "slug": "sparta-prague",
+      "traffic": 1200,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "ryan williams",
-      "slug": "ryan-williams",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gta 6 ps5 discount",
-      "slug": "gta-6-ps5-discount",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bud dupree",
-      "slug": "bud-dupree",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "skydive",
-      "slug": "skydive",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NG",
+        "KE"
       ]
     }
   ]
