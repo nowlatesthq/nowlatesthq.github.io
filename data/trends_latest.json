@@ -1,53 +1,29 @@
 {
-  "updated": "2026-12-14T14:01:26+00:00",
+  "updated": "2026-12-14T15:01:30+00:00",
   "items": [
     {
-      "topic": "kim min-su",
-      "slug": "kim-min-su",
-      "traffic": 100000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "facebook instagram outage",
-      "slug": "facebook-instagram-outage",
+      "topic": "toronto weather flooding",
+      "slug": "toronto-weather-flooding",
       "traffic": 50000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "kerala blasters vs punjab",
-      "slug": "kerala-blasters-vs-punjab",
-      "traffic": 22200,
+      "topic": "facebook whatsapp outage",
+      "slug": "facebook-whatsapp-outage",
+      "traffic": 50000,
       "geos": [
-        "IN",
-        "GB",
-        "AE"
+        "MY"
       ]
     },
     {
       "topic": "kim chiu",
       "slug": "kim-chiu",
-      "traffic": 10400,
+      "traffic": 10200,
       "geos": [
-        "US",
-        "CA",
         "AU",
         "PH"
-      ]
-    },
-    {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 4100,
-      "geos": [
-        "AU",
-        "SG",
-        "IE",
-        "AE",
-        "HK"
       ]
     },
     {
@@ -59,11 +35,12 @@
       ]
     },
     {
-      "topic": "eamonn holmes service belfast",
-      "slug": "eamonn-holmes-service-belfast",
-      "traffic": 5000,
+      "topic": "kerala blasters vs punjab",
+      "slug": "kerala-blasters-vs-punjab",
+      "traffic": 5100,
       "geos": [
-        "GB"
+        "CA",
+        "AE"
       ]
     },
     {
@@ -75,6 +52,39 @@
       ]
     },
     {
+      "topic": "fred vasseur",
+      "slug": "fred-vasseur",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "jamey johnson cancelled tour dates",
+      "slug": "jamey-johnson-cancelled-tour-dates",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mel tiangco",
+      "slug": "mel-tiangco",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "severe thunderstorm warning",
+      "slug": "severe-thunderstorm-warning",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "pick n pay",
       "slug": "pick-n-pay",
       "traffic": 5000,
@@ -83,32 +93,25 @@
       ]
     },
     {
-      "topic": "cbk abc bank receivership",
-      "slug": "cbk-abc-bank-receivership",
-      "traffic": 5000,
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 2500,
       "geos": [
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "u17 fifa world cup",
-      "slug": "u17-fifa-world-cup",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "elizabeth holmes",
-      "slug": "elizabeth-holmes",
+      "topic": "regina king",
+      "slug": "regina-king",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "waymo empty robotaxi miles",
-      "slug": "waymo-empty-robotaxi-miles",
+      "topic": "politics",
+      "slug": "politics",
       "traffic": 1000,
       "geos": [
         "US"
@@ -123,16 +126,16 @@
       ]
     },
     {
-      "topic": "electric picnic ticket fraud ireland",
-      "slug": "electric-picnic-ticket-fraud-ireland",
+      "topic": "aer lingus",
+      "slug": "aer-lingus",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "storm chloe met eireann",
-      "slug": "storm-chloe-met-eireann",
+      "topic": "electric picnic ticket fraud ireland",
+      "slug": "electric-picnic-ticket-fraud-ireland",
       "traffic": 2000,
       "geos": [
         "IE"
@@ -147,8 +150,8 @@
       ]
     },
     {
-      "topic": "state pension",
-      "slug": "state-pension",
+      "topic": "drumsheds closing",
+      "slug": "drumsheds-closing",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -163,6 +166,14 @@
       ]
     },
     {
+      "topic": "is kim chiu pregnant",
+      "slug": "is-kim-chiu-pregnant",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
       "topic": "sss",
       "slug": "sss",
       "traffic": 2000,
@@ -171,36 +182,38 @@
       ]
     },
     {
-      "topic": "mel tiangco",
-      "slug": "mel-tiangco",
+      "topic": "ferrari fred vasseur",
+      "slug": "ferrari-fred-vasseur",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "severe thunderstorm warning",
-      "slug": "severe-thunderstorm-warning",
-      "traffic": 2000,
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1100,
       "geos": [
-        "ZA"
+        "SG",
+        "GH"
       ]
     },
     {
-      "topic": "stock",
-      "slug": "stock",
-      "traffic": 700,
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 800,
       "geos": [
-        "US",
-        "IN"
+        "SG",
+        "IE",
+        "AE"
       ]
     },
     {
-      "topic": "canada india trade deal immigration",
-      "slug": "canada-india-trade-deal-immigration",
+      "topic": "dc vs adkr",
+      "slug": "dc-vs-adkr",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -220,39 +233,21 @@
       ]
     },
     {
-      "topic": "nissan skyline",
-      "slug": "nissan-skyline",
-      "traffic": 800,
-      "geos": [
-        "SG",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
+      "topic": "chelsea 58m boost xabi alonso",
+      "slug": "chelsea-58m-boost-xabi-alonso",
       "traffic": 900,
       "geos": [
-        "SG",
-        "KE",
-        "GH"
+        "GB",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "meteor shower nz",
-      "slug": "meteor-shower-nz",
-      "traffic": 1000,
+      "topic": "kenya power",
+      "slug": "kenya-power",
+      "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "KE"
       ]
     }
   ]
