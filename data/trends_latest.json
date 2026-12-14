@@ -1,58 +1,68 @@
 {
-  "updated": "2026-12-14T01:01:20+00:00",
+  "updated": "2026-12-14T01:57:47+00:00",
   "items": [
     {
       "topic": "real madrid vs osasuna standings",
       "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 13000,
+      "traffic": 12500,
       "geos": [
         "NZ",
         "SG",
-        "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "real madrid vs osasuna",
-      "slug": "real-madrid-vs-osasuna",
-      "traffic": 20200,
-      "geos": [
-        "AE",
-        "HK"
-      ]
-    },
-    {
       "topic": "real madrid",
       "slug": "real-madrid",
-      "traffic": 13200,
+      "traffic": 13000,
       "geos": [
         "ZA",
         "KE",
         "PK",
-        "HK",
         "GH"
       ]
     },
     {
-      "topic": "john ramsey now",
-      "slug": "john-ramsey-now",
+      "topic": "météo pour demain",
+      "slug": "meteo-pour-demain",
       "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "49ers standings",
-      "slug": "49ers-standings",
-      "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "woolworths update",
-      "slug": "woolworths-update",
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "spurs vs clippers",
+      "slug": "spurs-vs-clippers",
+      "traffic": 2400,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY",
+        "NG",
+        "HK"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs ac milan",
+      "slug": "ssc-napoli-vs-ac-milan",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "coles supermarkets",
+      "slug": "coles-supermarkets",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -72,55 +82,11 @@
       ]
     },
     {
-      "topic": "spurs vs clippers",
-      "slug": "spurs-vs-clippers",
-      "traffic": 1300,
-      "geos": [
-        "IN",
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "packers schedule",
-      "slug": "packers-schedule",
+      "topic": "hailee steinfeld",
+      "slug": "hailee-steinfeld",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "taylor sheridan",
-      "slug": "taylor-sheridan",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "matthew stafford",
-      "slug": "matthew-stafford",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan",
-      "slug": "ssc-napoli-vs-ac-milan",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c. standings",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "PK"
       ]
     },
     {
@@ -135,67 +101,60 @@
       ]
     },
     {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
+      "topic": "indonesia vs cambodia",
+      "slug": "indonesia-vs-cambodia",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "maple leafs score",
+      "slug": "maple-leafs-score",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 3000,
-      "geos": [
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "la liga",
-      "slug": "la-liga",
-      "traffic": 1700,
-      "geos": [
-        "SG",
-        "PK",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 900,
-      "geos": [
-        "IE",
-        "PK",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "christian watson",
-      "slug": "christian-watson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "duke women's soccer",
-      "slug": "duke-women-s-soccer",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woolworths checkout changes",
-      "slug": "woolworths-checkout-changes",
+      "topic": "porter airlines strike update",
+      "slug": "porter-airlines-strike-update",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "CA"
+      ]
+    },
+    {
+      "topic": "météo demain",
+      "slug": "meteo-demain",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "waymo",
+      "slug": "waymo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "playstation plus",
+      "slug": "playstation-plus",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "principal outage",
+      "slug": "principal-outage",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -207,16 +166,16 @@
       ]
     },
     {
-      "topic": "green bay packers",
-      "slug": "green-bay-packers",
+      "topic": "judd caulfield",
+      "slug": "judd-caulfield",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
+      "topic": "origin subsidiary 1bill data breach",
+      "slug": "origin-subsidiary-1bill-data-breach",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -234,37 +193,70 @@
       ]
     },
     {
-      "topic": "fc porto vs estrela amadora standings",
-      "slug": "fc-porto-vs-estrela-amadora-standings",
-      "traffic": 800,
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "ZA",
-        "MY"
+        "KE"
       ]
     },
     {
-      "topic": "dj moore",
-      "slug": "dj-moore",
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 700,
+      "geos": [
+        "IE",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "greg rousseau",
+      "slug": "greg-rousseau",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "49ers record",
-      "slug": "49ers-record",
+      "topic": "kevin zeitler",
+      "slug": "kevin-zeitler",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hawker centre",
-      "slug": "hawker-centre",
+      "topic": "terrel bernard",
+      "slug": "terrel-bernard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "snow storm",
+      "slug": "snow-storm",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "musician",
+      "slug": "musician",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
