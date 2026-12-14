@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-13T23:01:21+00:00",
+  "updated": "2026-12-14T00:01:27+00:00",
   "items": [
     {
       "topic": "real madrid vs osasuna",
       "slug": "real-madrid-vs-osasuna",
-      "traffic": 34100,
+      "traffic": 32200,
       "geos": [
         "NZ",
-        "SG",
         "PK",
         "AE",
         "HK"
@@ -16,116 +15,127 @@
     {
       "topic": "real madrid",
       "slug": "real-madrid",
-      "traffic": 8300,
+      "traffic": 13300,
       "geos": [
         "SG",
         "ZA",
         "KE",
         "PK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "palace vs man utd",
-      "slug": "palace-vs-man-utd",
-      "traffic": 11000,
-      "geos": [
-        "SG",
-        "HK"
-      ]
-    },
-    {
-      "topic": "mike evans",
-      "slug": "mike-evans",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "real madrid - osasuna",
-      "slug": "real-madrid-osasuna",
-      "traffic": 6200,
-      "geos": [
-        "IE",
-        "AE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "hoffenheim vs bayern munich standings",
-      "slug": "hoffenheim-vs-bayern-munich-standings",
-      "traffic": 6200,
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 22000,
       "geos": [
         "SG",
-        "KE",
-        "PK"
+        "MY"
       ]
     },
     {
-      "topic": "usa vs jamaica",
-      "slug": "usa-vs-jamaica",
-      "traffic": 2200,
+      "topic": "oklahoma city thunder vs toronto raptors timeline",
+      "slug": "oklahoma-city-thunder-vs-toronto-raptors-timeline",
+      "traffic": 10000,
       "geos": [
-        "SG",
-        "IE",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
+        "PH"
       ]
     },
     {
       "topic": "crystal palace f.c. vs manchester united f.c. standings",
       "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 5500,
+      "geos": [
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "ducks vs maple leafs",
+      "slug": "ducks-vs-maple-leafs",
       "traffic": 5000,
       "geos": [
-        "NZ"
+        "CA"
+      ]
+    },
+    {
+      "topic": "jsn",
+      "slug": "jsn",
+      "traffic": 2100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "usa vs jamaica",
+      "slug": "usa-vs-jamaica",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "IE",
+        "MY",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 4000,
+      "geos": [
+        "MY",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jaxon smith njigba",
+      "slug": "jaxon-smith-njigba",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bulls vs rockets",
+      "slug": "bulls-vs-rockets",
+      "traffic": 2300,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "spurs vs clippers",
+      "slug": "spurs-vs-clippers",
+      "traffic": 1700,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
       ]
     },
     {
       "topic": "porto vs estrela amadora",
       "slug": "porto-vs-estrela-amadora",
-      "traffic": 2000,
+      "traffic": 1700,
       "geos": [
-        "AU",
         "IE",
-        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
-      "traffic": 2200,
+      "topic": "stefano utoikamanu",
+      "slug": "stefano-utoikamanu",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "arda güler",
-      "slug": "arda-guler",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "GB",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "la liga",
-      "slug": "la-liga",
-      "traffic": 1800,
-      "geos": [
-        "PH",
-        "MY",
-        "KE",
-        "PK"
+        "AU"
       ]
     },
     {
@@ -139,157 +149,135 @@
       ]
     },
     {
-      "topic": "pacers vs pistons",
-      "slug": "pacers-vs-pistons",
-      "traffic": 1300,
-      "geos": [
-        "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "isaiah likely",
-      "slug": "isaiah-likely",
+      "topic": "josh jacobs",
+      "slug": "josh-jacobs",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "club de fútbol cruz azul",
-      "slug": "club-de-futbol-cruz-azul",
+      "topic": "rob reiner",
+      "slug": "rob-reiner",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "skattebo",
-      "slug": "skattebo",
+      "topic": "santa fe - bucaramanga",
+      "slug": "santa-fe-bucaramanga",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "natalie portman",
-      "slug": "natalie-portman",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "MY",
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "thunder vs raptors",
-      "slug": "thunder-vs-raptors",
-      "traffic": 800,
+      "topic": "arda güler",
+      "slug": "arda-guler",
+      "traffic": 900,
       "geos": [
         "IN",
-        "NZ",
         "ZA",
         "NG"
       ]
     },
     {
-      "topic": "fc porto vs estrela amadora",
-      "slug": "fc-porto-vs-estrela-amadora",
-      "traffic": 1000,
+      "topic": "la liga",
+      "slug": "la-liga",
+      "traffic": 1600,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kedudukan atlético madrid lwn valencia cf",
-      "slug": "kedudukan-atletico-madrid-lwn-valencia-cf",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "napoli",
-      "slug": "napoli",
-      "traffic": 1500,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "vinícius júnior",
-      "slug": "vinicius-junior",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "ZA",
-        "NG",
+        "PK",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "blue jackets vs rangers",
-      "slug": "blue-jackets-vs-rangers",
+      "topic": "real madrid - osasuna",
+      "slug": "real-madrid-osasuna",
+      "traffic": 1200,
+      "geos": [
+        "IE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "palace vs man utd",
+      "slug": "palace-vs-man-utd",
+      "traffic": 2000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "indigo",
+      "slug": "indigo",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "clippers vs spurs",
+      "slug": "clippers-vs-spurs",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "mitch marsh ipl retirement",
-      "slug": "mitch-marsh-ipl-retirement",
+      "topic": "angelina jolie",
+      "slug": "angelina-jolie",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hospital",
+      "slug": "hospital",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "goldie hawn",
-      "slug": "goldie-hawn",
-      "traffic": 600,
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 700,
       "geos": [
-        "AU",
-        "GB"
+        "IE",
+        "KE",
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "carlos espí",
       "slug": "carlos-espi",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "NG"
+      ]
+    },
+    {
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "PK"
+      ]
+    },
+    {
+      "topic": "49ers vs rams",
+      "slug": "49ers-vs-rams",
       "traffic": 600,
       "geos": [
-        "IN",
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "bulls vs rockets",
-      "slug": "bulls-vs-rockets",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "bernardo silva",
-      "slug": "bernardo-silva",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "NG"
+        "NZ",
+        "PH",
+        "IE"
       ]
     }
   ]

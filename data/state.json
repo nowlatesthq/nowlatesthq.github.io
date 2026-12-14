@@ -1,7 +1,14 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/jsn/",
+    "https://nowlatesthq.github.io/who-is-jsn-in-football/",
+    "https://nowlatesthq.github.io/ssc-napoli-vs-ac-milan-standings/",
+    "https://nowlatesthq.github.io/jaxon-smith-njigba/",
+    "https://nowlatesthq.github.io/what-is-jaxon-smith-njigba-nationality/",
+    "https://nowlatesthq.github.io/why-jaxon-smith-njigba/"
+  ],
   "daily": {
-    "2026-12-13": 40
+    "2026-12-14": 6
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
