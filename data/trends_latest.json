@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T08:01:28+00:00",
+  "updated": "2026-12-14T08:40:29+00:00",
   "items": [
     {
-      "topic": "instagram down",
-      "slug": "instagram-down",
-      "traffic": 50000,
+      "topic": "instagram outage",
+      "slug": "instagram-outage",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
@@ -67,14 +67,6 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
       "topic": "whatsapp send唔到相",
       "slug": "whatsapp-send",
       "traffic": 10000,
@@ -83,21 +75,11 @@
       ]
     },
     {
-      "topic": "green bay packers standings",
-      "slug": "green-bay-packers-standings",
-      "traffic": 5000,
+      "topic": "whatsapp outage",
+      "slug": "whatsapp-outage",
+      "traffic": 10000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
-      "traffic": 2300,
-      "geos": [
-        "AU",
-        "NZ",
-        "IE"
+        "PK"
       ]
     },
     {
@@ -118,60 +100,12 @@
       ]
     },
     {
-      "topic": "tube strikes",
-      "slug": "tube-strikes",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pochettino january transfer demand ratcliffe",
-      "slug": "pochettino-january-transfer-demand-ratcliffe",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "clat result 2027",
-      "slug": "clat-result-2027",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "ssc napoli vs ac milan standings",
       "slug": "ssc-napoli-vs-ac-milan-standings",
       "traffic": 3000,
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "codex",
-      "slug": "codex",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kick",
-      "slug": "kick",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -184,6 +118,14 @@
       ]
     },
     {
+      "topic": "beauden barrett",
+      "slug": "beauden-barrett",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "alan peter cayetano",
       "slug": "alan-peter-cayetano",
       "traffic": 2000,
@@ -192,8 +134,8 @@
       ]
     },
     {
-      "topic": "cancer horoscope today",
-      "slug": "cancer-horoscope-today",
+      "topic": "premier league manchester united",
+      "slug": "premier-league-manchester-united",
       "traffic": 1000,
       "geos": [
         "IN"
@@ -208,6 +150,30 @@
       ]
     },
     {
+      "topic": "nick riewoldt sarah abo channel 7",
+      "slug": "nick-riewoldt-sarah-abo-channel-7",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dale steyn glenn maxwell bbl",
+      "slug": "dale-steyn-glenn-maxwell-bbl",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "aflw draft",
+      "slug": "aflw-draft",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "whatsapp business",
       "slug": "whatsapp-business",
       "traffic": 2000,
@@ -216,8 +182,42 @@
       ]
     },
     {
-      "topic": "mariah carey",
-      "slug": "mariah-carey",
+      "topic": "gina rinehart",
+      "slug": "gina-rinehart",
+      "traffic": 900,
+      "geos": [
+        "ZA",
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "golf course near me",
+      "slug": "golf-course-near-me",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "asts",
+      "slug": "asts",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "road",
+      "slug": "road",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "python",
+      "slug": "python",
       "traffic": 500,
       "geos": [
         "US"
@@ -240,11 +240,13 @@
       ]
     },
     {
-      "topic": "joanne young",
-      "slug": "joanne-young",
+      "topic": "fast",
+      "slug": "fast",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA",
+        "PH",
+        "AE"
       ]
     }
   ]
