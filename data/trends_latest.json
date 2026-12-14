@@ -1,73 +1,61 @@
 {
-  "updated": "2026-12-14T07:01:24+00:00",
+  "updated": "2026-12-14T08:01:28+00:00",
   "items": [
     {
-      "topic": "is instagram down",
-      "slug": "is-instagram-down",
-      "traffic": 80500,
+      "topic": "instagram down",
+      "slug": "instagram-down",
+      "traffic": 50000,
       "geos": [
-        "CA",
-        "GB",
-        "NZ",
-        "IE"
+        "CA"
+      ]
+    },
+    {
+      "topic": "meta",
+      "slug": "meta",
+      "traffic": 20500,
+      "geos": [
+        "IE",
+        "HK"
       ]
     },
     {
       "topic": "whatsapp down",
       "slug": "whatsapp-down",
-      "traffic": 40000,
-      "geos": [
-        "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "kolkata",
-      "slug": "kolkata",
       "traffic": 20000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
-      "topic": "whatsapp 死",
-      "slug": "whatsapp",
-      "traffic": 20100,
-      "geos": [
-        "HK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "facebook down",
-      "slug": "facebook-down",
+      "topic": "meta outage",
+      "slug": "meta-outage",
       "traffic": 20000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "flood warning toronto",
-      "slug": "flood-warning-toronto",
+      "topic": "toronto flood warning",
+      "slug": "toronto-flood-warning",
       "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "new orleans pelicans vs sacramento kings",
-      "slug": "new-orleans-pelicans-vs-sacramento-kings",
-      "traffic": 5000,
+      "topic": "desert vipers vs gulf giants",
+      "slug": "desert-vipers-vs-gulf-giants",
+      "traffic": 20000,
       "geos": [
-        "US"
+        "PK"
       ]
     },
     {
-      "topic": "trump news",
-      "slug": "trump-news",
-      "traffic": 5000,
+      "topic": "is instagram down",
+      "slug": "is-instagram-down",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -79,6 +67,14 @@
       ]
     },
     {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "whatsapp send唔到相",
       "slug": "whatsapp-send",
       "traffic": 10000,
@@ -87,65 +83,46 @@
       ]
     },
     {
-      "topic": "buffalo bills standings",
-      "slug": "buffalo-bills-standings",
+      "topic": "green bay packers standings",
+      "slug": "green-bay-packers-standings",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "icon siam",
-      "slug": "icon-siam",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "ukraine",
       "slug": "ukraine",
-      "traffic": 1900,
+      "traffic": 2300,
       "geos": [
         "AU",
         "NZ",
-        "PH",
         "IE"
-      ]
-    },
-    {
-      "topic": "tarkov maintenance",
-      "slug": "tarkov-maintenance",
-      "traffic": 2000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "indigo",
       "slug": "indigo",
-      "traffic": 3000,
+      "traffic": 4000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "telegram",
-      "slug": "telegram",
-      "traffic": 3000,
+      "topic": "bbc licence fee non payment decriminalisation",
+      "slug": "bbc-licence-fee-non-payment-decriminalisation",
+      "traffic": 2000,
       "geos": [
-        "PH",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "is whatsapp down",
-      "slug": "is-whatsapp-down",
-      "traffic": 4000,
+      "topic": "tube strikes",
+      "slug": "tube-strikes",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "KE"
+        "GB"
       ]
     },
     {
@@ -157,16 +134,8 @@
       ]
     },
     {
-      "topic": "madrid vs osasuna",
-      "slug": "madrid-vs-osasuna",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "cambodia national cricket team vs indonesia national cricket team match scorecard",
-      "slug": "cambodia-national-cricket-team-vs-indonesia-national-cricket-team-matc",
+      "topic": "clat result 2027",
+      "slug": "clat-result-2027",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -190,48 +159,19 @@
       ]
     },
     {
+      "topic": "codex",
+      "slug": "codex",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "kick",
       "slug": "kick",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "willer ditta",
-      "slug": "willer-ditta",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "canada vs nepal",
-      "slug": "canada-vs-nepal",
-      "traffic": 800,
-      "geos": [
-        "CA",
-        "GB",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "kings vs pelicans",
-      "slug": "kings-vs-pelicans",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA"
       ]
     },
     {
@@ -244,19 +184,67 @@
       ]
     },
     {
-      "topic": "helikopter",
-      "slug": "helikopter",
+      "topic": "alan peter cayetano",
+      "slug": "alan-peter-cayetano",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "PH"
       ]
     },
     {
-      "topic": "tick bite meat allergy australia",
-      "slug": "tick-bite-meat-allergy-australia",
+      "topic": "cancer horoscope today",
+      "slug": "cancer-horoscope-today",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "canada india trade deal",
+      "slug": "canada-india-trade-deal",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "whatsapp business",
+      "slug": "whatsapp-business",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "mariah carey",
+      "slug": "mariah-carey",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "drone warfare",
+      "slug": "drone-warfare",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "joanne young",
+      "slug": "joanne-young",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]

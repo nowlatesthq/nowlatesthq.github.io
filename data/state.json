@@ -1,12 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/kolkata/",
-    "https://nowlatesthq.github.io/what-is-kolkata-famous-for/",
-    "https://nowlatesthq.github.io/facebook-down/",
-    "https://nowlatesthq.github.io/is-facebook-app-down/",
-    "https://nowlatesthq.github.io/why-facebook-down/",
-    "https://nowlatesthq.github.io/flood-warning-toronto/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2026-12-14": 42
   },
