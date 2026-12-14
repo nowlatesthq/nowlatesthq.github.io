@@ -1,8 +1,6 @@
 name: Autopilot
 
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -53,7 +51,34 @@ jobs:
           git config user.name "autopilot"
           git config user.email "actions@users.noreply.github.com"
           git add content data
-          git diff --cached --quiet || (git commit -m "autopilot $(date -u '+%F %H:%M')" && git pull --rebase && git push)
+          if git diff --cached --quiet; then
+            echo "no new content this run"
+          else
+            git commit -m "autopilot $(date -u '+%F %H:%M')"
+            saved=0
+            for i in 1 2 3 4 5; do
+              git fetch origin main
+              if git rebase origin/main; then
+                if git push origin HEAD:main; then
+                  saved=1
+                  break
+                fi
+                git rebase --abort || true
+              else
+                git rebase --abort || true
+                git fetch origin main
+                git merge -X ours --no-edit origin/main -m "autopilot merge"
+                if git push origin HEAD:main; then
+                  saved=1
+                  break
+                fi
+              fi
+              sleep $((RANDOM % 10 + 5))
+            done
+            if [ "$saved" != "1" ]; then
+              echo "::error::could not save posts after retries, will retry next run"
+            fi
+          fi
 
       - name: Build website
         run: python -m engine.build
