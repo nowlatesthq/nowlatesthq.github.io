@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T11:01:25+00:00",
+  "updated": "2026-12-14T11:07:00+00:00",
   "items": [
     {
       "topic": "instagram outages",
@@ -35,9 +35,18 @@
       ]
     },
     {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 15000,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
       "topic": "fred vasseur",
       "slug": "fred-vasseur",
-      "traffic": 4100,
+      "traffic": 4600,
       "geos": [
         "CA",
         "AU",
@@ -50,28 +59,11 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 12000,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
       "topic": "meta outages",
       "slug": "meta-outages",
       "traffic": 20000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "kerala lottery result today live",
-      "slug": "kerala-lottery-result-today-live",
-      "traffic": 10000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -83,19 +75,19 @@
       ]
     },
     {
-      "topic": "weather near me",
-      "slug": "weather-near-me",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "is instagram down",
       "slug": "is-instagram-down",
       "traffic": 10000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "sensex moneycontrol",
+      "slug": "sensex-moneycontrol",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -124,11 +116,35 @@
       ]
     },
     {
+      "topic": "stock market today",
+      "slug": "stock-market-today",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cbk abc bank receivership",
+      "slug": "cbk-abc-bank-receivership",
+      "traffic": 5000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
       "topic": "desert vipers vs gulf giants",
       "slug": "desert-vipers-vs-gulf-giants",
       "traffic": 5000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "meteor shower melbourne",
+      "slug": "meteor-shower-melbourne",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -138,22 +154,6 @@
       "geos": [
         "GB",
         "NG"
-      ]
-    },
-    {
-      "topic": "miles teller",
-      "slug": "miles-teller",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ben affleck jennifer garner samuel",
-      "slug": "ben-affleck-jennifer-garner-samuel",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -186,16 +186,6 @@
       "traffic": 2000,
       "geos": [
         "AE"
-      ]
-    },
-    {
-      "topic": "nissan skyline",
-      "slug": "nissan-skyline",
-      "traffic": 800,
-      "geos": [
-        "GB",
-        "PH",
-        "MY"
       ]
     },
     {
@@ -232,6 +222,14 @@
       ]
     },
     {
+      "topic": "new streaming shows dec 14 20",
+      "slug": "new-streaming-shows-dec-14-20",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "india canada trade deal immigration",
       "slug": "india-canada-trade-deal-immigration",
       "traffic": 1000,
@@ -248,11 +246,11 @@
       ]
     },
     {
-      "topic": "meteor shower melbourne",
-      "slug": "meteor-shower-melbourne",
-      "traffic": 1000,
+      "topic": "allowance",
+      "slug": "allowance",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "NG"
       ]
     }
   ]
