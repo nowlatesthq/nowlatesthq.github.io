@@ -1,20 +1,12 @@
 {
-  "updated": "2026-12-14T16:52:58+00:00",
+  "updated": "2026-12-14T17:01:29+00:00",
   "items": [
     {
-      "topic": "supreme court",
-      "slug": "supreme-court",
+      "topic": "ten commandments",
+      "slug": "ten-commandments",
       "traffic": 20000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "facebook whatsapp outage",
-      "slug": "facebook-whatsapp-outage",
-      "traffic": 50000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -28,14 +20,6 @@
       ]
     },
     {
-      "topic": "clat 2027 provisional allotment list",
-      "slug": "clat-2027-provisional-allotment-list",
-      "traffic": 20000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
       "topic": "is instagram down",
       "slug": "is-instagram-down",
       "traffic": 10000,
@@ -44,8 +28,8 @@
       ]
     },
     {
-      "topic": "meteor shower",
-      "slug": "meteor-shower",
+      "topic": "geminid meteor shower",
+      "slug": "geminid-meteor-shower",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -61,11 +45,54 @@
       ]
     },
     {
+      "topic": "mtg commander update",
+      "slug": "mtg-commander-update",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "chess",
+      "slug": "chess",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "olivia ponton",
+      "slug": "olivia-ponton",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tampa international airport",
+      "slug": "tampa-international-airport",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "medicaid work requirements",
       "slug": "medicaid-work-requirements",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "smouha vs zamalek",
+      "slug": "smouha-vs-zamalek",
+      "traffic": 2500,
+      "geos": [
+        "ZA",
+        "AE"
       ]
     },
     {
@@ -85,20 +112,20 @@
       ]
     },
     {
-      "topic": "chess",
-      "slug": "chess",
-      "traffic": 2000,
+      "topic": "gaziantep vs beşiktaş",
+      "slug": "gaziantep-vs-besiktas",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "mtg commander update",
-      "slug": "mtg-commander-update",
-      "traffic": 1200,
+      "topic": "weather chicago",
+      "slug": "weather-chicago",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "GB"
+        "US"
       ]
     },
     {
@@ -110,45 +137,11 @@
       ]
     },
     {
-      "topic": "tampa international airport",
-      "slug": "tampa-international-airport",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "bunnings hack customer records",
       "slug": "bunnings-hack-customer-records",
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "iran war",
-      "slug": "iran-war",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "gaziantep vs beşiktaş",
-      "slug": "gaziantep-vs-besiktas",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "smouha vs zamalek",
-      "slug": "smouha-vs-zamalek",
-      "traffic": 1500,
-      "geos": [
-        "ZA",
-        "AE"
       ]
     },
     {
@@ -246,6 +239,14 @@
       "traffic": 1000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     }
   ]
