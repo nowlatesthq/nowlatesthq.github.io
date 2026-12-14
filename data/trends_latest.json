@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-14T01:57:47+00:00",
+  "updated": "2026-12-14T03:01:21+00:00",
   "items": [
-    {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 12500,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
     {
       "topic": "real madrid",
       "slug": "real-madrid",
@@ -24,11 +13,13 @@
       ]
     },
     {
-      "topic": "météo pour demain",
-      "slug": "meteo-pour-demain",
-      "traffic": 10000,
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 10500,
       "geos": [
-        "CA"
+        "NZ",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -42,14 +33,23 @@
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 2400,
+      "traffic": 3400,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "MY",
         "NG",
+        "AE",
         "HK"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c. standings",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -61,131 +61,46 @@
       ]
     },
     {
-      "topic": "coles supermarkets",
-      "slug": "coles-supermarkets",
+      "topic": "leafs score",
+      "slug": "leafs-score",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 3200,
+      "geos": [
+        "IE",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "luis romo",
+      "slug": "luis-romo",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "usa vs jamaica",
       "slug": "usa-vs-jamaica",
-      "traffic": 2000,
+      "traffic": 1800,
       "geos": [
         "SG",
-        "IE",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hailee steinfeld",
-      "slug": "hailee-steinfeld",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "porto vs estrela amadora",
-      "slug": "porto-vs-estrela-amadora",
-      "traffic": 1700,
-      "geos": [
-        "IE",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "indonesia vs cambodia",
-      "slug": "indonesia-vs-cambodia",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "maple leafs score",
-      "slug": "maple-leafs-score",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "porter airlines strike update",
-      "slug": "porter-airlines-strike-update",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "météo demain",
-      "slug": "meteo-demain",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "waymo",
-      "slug": "waymo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "playstation plus",
-      "slug": "playstation-plus",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "principal outage",
-      "slug": "principal-outage",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "microsoft azure outage",
-      "slug": "microsoft-azure-outage",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "judd caulfield",
-      "slug": "judd-caulfield",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "origin subsidiary 1bill data breach",
-      "slug": "origin-subsidiary-1bill-data-breach",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 700,
-      "geos": [
         "IE",
         "KE",
         "PK",
@@ -193,59 +108,141 @@
       ]
     },
     {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "topic": "microsoft azure outage",
+      "slug": "microsoft-azure-outage",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "GB"
       ]
     },
     {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 700,
+      "topic": "ssc napoli vs ac milan standings",
+      "slug": "ssc-napoli-vs-ac-milan-standings",
+      "traffic": 3000,
       "geos": [
-        "IE",
-        "PK",
-        "GH"
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
+      "topic": "israel protests",
+      "slug": "israel-protests",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "victor wembanyama",
+      "slug": "victor-wembanyama",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "jj watt",
+      "slug": "jj-watt",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spurs game tonight",
+      "slug": "spurs-game-tonight",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "avery johnson",
+      "slug": "avery-johnson",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "icon siam",
+      "slug": "icon-siam",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "michael porter jr.",
+      "slug": "michael-porter-jr",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "kings vs pelicans",
+      "slug": "kings-vs-pelicans",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "porto vs estrela amadora",
+      "slug": "porto-vs-estrela-amadora",
       "traffic": 1200,
       "geos": [
         "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "greg rousseau",
-      "slug": "greg-rousseau",
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "justin langer test cricket criticism",
+      "slug": "justin-langer-test-cricket-criticism",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "carter bryant",
+      "slug": "carter-bryant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kevin zeitler",
-      "slug": "kevin-zeitler",
+      "topic": "spurs score",
+      "slug": "spurs-score",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "terrel bernard",
-      "slug": "terrel-bernard",
+      "topic": "diego campillo",
+      "slug": "diego-campillo",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "snow storm",
-      "slug": "snow-storm",
+      "topic": "hilary duff",
+      "slug": "hilary-duff",
       "traffic": 500,
       "geos": [
         "US"
