@@ -1,17 +1,16 @@
 {
-  "updated": "2026-12-14T21:01:24+00:00",
+  "updated": "2026-12-14T22:01:26+00:00",
   "items": [
     {
       "topic": "hull vs spurs",
       "slug": "hull-vs-spurs",
-      "traffic": 66000,
+      "traffic": 63000,
       "geos": [
         "NZ",
         "SG",
         "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -19,22 +18,20 @@
       ]
     },
     {
-      "topic": "facebook instagram whatsapp outages",
-      "slug": "facebook-instagram-whatsapp-outages",
-      "traffic": 50000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
       "geos": [
-        "AU"
+        "IE"
       ]
     },
     {
       "topic": "espanyol vs celta",
       "slug": "espanyol-vs-celta",
-      "traffic": 7100,
+      "traffic": 4700,
       "geos": [
-        "IN",
-        "CA",
         "ZA",
-        "NG",
+        "MY",
         "KE",
         "PK",
         "AE",
@@ -42,20 +39,53 @@
       ]
     },
     {
-      "topic": "kim chiu",
-      "slug": "kim-chiu",
-      "traffic": 20000,
+      "topic": "airbnb",
+      "slug": "airbnb",
+      "traffic": 5000,
       "geos": [
-        "PH"
+        "US"
+      ]
+    },
+    {
+      "topic": "college basketball top 25",
+      "slug": "college-basketball-top-25",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
+      "traffic": 3200,
+      "geos": [
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "juventus",
       "slug": "juventus",
-      "traffic": 3500,
+      "traffic": 3000,
       "geos": [
-        "US",
-        "AU",
+        "IN",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 2400,
+      "geos": [
+        "IN",
+        "IE",
         "ZA",
         "MY",
         "NG",
@@ -65,63 +95,30 @@
     {
       "topic": "benfica vs braga",
       "slug": "benfica-vs-braga",
-      "traffic": 3600,
+      "traffic": 2100,
       "geos": [
-        "US",
         "IN",
+        "AU",
         "ZA",
         "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "mel tiangco",
-      "slug": "mel-tiangco",
-      "traffic": 10100,
-      "geos": [
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "hull city",
-      "slug": "hull-city",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "AU",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 2000,
-      "geos": [
-        "IE",
-        "MY",
-        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "jamie ohara",
-      "slug": "jamie-ohara",
+      "topic": "sabres",
+      "slug": "sabres",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "james comey",
+      "slug": "james-comey",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -134,57 +131,43 @@
       ]
     },
     {
-      "topic": "an",
-      "slug": "an",
+      "topic": "gate 2027 exam dates",
+      "slug": "gate-2027-exam-dates",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 2200,
+      "topic": "orcl stock",
+      "slug": "orcl-stock",
+      "traffic": 2000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "juventus fc",
+      "slug": "juventus-fc",
+      "traffic": 1800,
+      "geos": [
+        "IN",
         "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "benfica - braga",
-      "slug": "benfica-braga",
+      "topic": "jamie ohara",
+      "slug": "jamie-ohara",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chatgpt skydive",
-      "slug": "chatgpt-skydive",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ryan williams",
-      "slug": "ryan-williams",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gta 6 ps5 discount",
-      "slug": "gta-6-ps5-discount",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blake miller",
-      "slug": "blake-miller",
+      "topic": "is tuten playing today",
+      "slug": "is-tuten-playing-today",
       "traffic": 1000,
       "geos": [
         "US"
@@ -207,21 +190,28 @@
       ]
     },
     {
-      "topic": "aircraft pilot",
-      "slug": "aircraft-pilot",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
       "topic": "youlin chen",
       "slug": "youlin-chen",
       "traffic": 1200,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "chatgpt skydive",
+      "slug": "chatgpt-skydive",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "oracle stock",
+      "slug": "oracle-stock",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -241,27 +231,26 @@
       ]
     },
     {
-      "topic": "sss",
-      "slug": "sss",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "klasemen persib bandung vs pss sleman",
-      "slug": "klasemen-persib-bandung-vs-pss-sleman",
+      "topic": "persib vs pss sleman standings",
+      "slug": "persib-vs-pss-sleman-standings",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
+      "topic": "ss rajamouli varanasi",
+      "slug": "ss-rajamouli-varanasi",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "benfica",
       "slug": "benfica",
-      "traffic": 1100,
+      "traffic": 1500,
       "geos": [
-        "CA",
         "ZA",
         "NG"
       ]
@@ -275,12 +264,20 @@
       ]
     },
     {
-      "topic": "sparta prague",
-      "slug": "sparta-prague",
-      "traffic": 1200,
+      "topic": "skydive",
+      "slug": "skydive",
+      "traffic": 600,
       "geos": [
-        "NG",
-        "KE"
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "doge mass layoffs halt settlement",
+      "slug": "doge-mass-layoffs-halt-settlement",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
