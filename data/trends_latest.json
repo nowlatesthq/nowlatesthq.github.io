@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14T08:40:29+00:00",
+  "updated": "2026-12-14T09:01:29+00:00",
   "items": [
     {
-      "topic": "instagram outage",
-      "slug": "instagram-outage",
+      "topic": "norwich",
+      "slug": "norwich",
       "traffic": 20000,
       "geos": [
         "GB"
@@ -21,6 +21,14 @@
     {
       "topic": "whatsapp down",
       "slug": "whatsapp-down",
+      "traffic": 20000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lakeside",
+      "slug": "lakeside",
       "traffic": 20000,
       "geos": [
         "SG"
@@ -59,14 +67,6 @@
       ]
     },
     {
-      "topic": "lakeside",
-      "slug": "lakeside",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "whatsapp send唔到相",
       "slug": "whatsapp-send",
       "traffic": 10000,
@@ -75,11 +75,11 @@
       ]
     },
     {
-      "topic": "whatsapp outage",
-      "slug": "whatsapp-outage",
-      "traffic": 10000,
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
+      "traffic": 5000,
       "geos": [
-        "PK"
+        "IN"
       ]
     },
     {
@@ -92,20 +92,11 @@
       ]
     },
     {
-      "topic": "bbc licence fee non payment decriminalisation",
-      "slug": "bbc-licence-fee-non-payment-decriminalisation",
-      "traffic": 2000,
+      "topic": "coventry city fc vs aston villa",
+      "slug": "coventry-city-fc-vs-aston-villa",
+      "traffic": 5000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 3000,
-      "geos": [
-        "KE",
-        "GH"
+        "KE"
       ]
     },
     {
@@ -118,8 +109,8 @@
       ]
     },
     {
-      "topic": "beauden barrett",
-      "slug": "beauden-barrett",
+      "topic": "russia",
+      "slug": "russia",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -134,19 +125,19 @@
       ]
     },
     {
-      "topic": "premier league manchester united",
-      "slug": "premier-league-manchester-united",
-      "traffic": 1000,
+      "topic": "pensioner",
+      "slug": "pensioner",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
-      "topic": "canada india trade deal",
-      "slug": "canada-india-trade-deal",
+      "topic": "when will australian heatwave break",
+      "slug": "when-will-australian-heatwave-break",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -158,19 +149,12 @@
       ]
     },
     {
-      "topic": "dale steyn glenn maxwell bbl",
-      "slug": "dale-steyn-glenn-maxwell-bbl",
-      "traffic": 1000,
+      "topic": "china earthquake today",
+      "slug": "china-earthquake-today",
+      "traffic": 700,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "aflw draft",
-      "slug": "aflw-draft",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "GB",
+        "SG"
       ]
     },
     {
@@ -200,27 +184,11 @@
       ]
     },
     {
-      "topic": "asts",
-      "slug": "asts",
-      "traffic": 500,
+      "topic": "delivery",
+      "slug": "delivery",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "road",
-      "slug": "road",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "python",
-      "slug": "python",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -232,21 +200,52 @@
       ]
     },
     {
-      "topic": "drone warfare",
-      "slug": "drone-warfare",
-      "traffic": 1000,
+      "topic": "ukraine",
+      "slug": "ukraine",
+      "traffic": 700,
       "geos": [
-        "AE"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "fast",
-      "slug": "fast",
+      "topic": "killer whales cardigan bay",
+      "slug": "killer-whales-cardigan-bay",
       "traffic": 500,
       "geos": [
-        "CA",
-        "PH",
-        "AE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "jinggoy estrada",
+      "slug": "jinggoy-estrada",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "telegram",
+      "slug": "telegram",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "malaysia east coast rail link",
+      "slug": "malaysia-east-coast-rail-link",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "former bnm manager dismissal appeal",
+      "slug": "former-bnm-manager-dismissal-appeal",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
