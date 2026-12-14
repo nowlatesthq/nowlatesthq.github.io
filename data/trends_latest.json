@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-14T16:01:24+00:00",
+  "updated": "2026-12-14T16:52:58+00:00",
   "items": [
+    {
+      "topic": "supreme court",
+      "slug": "supreme-court",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "facebook whatsapp outage",
       "slug": "facebook-whatsapp-outage",
@@ -12,24 +20,17 @@
     {
       "topic": "kim chiu",
       "slug": "kim-chiu",
-      "traffic": 20200,
+      "traffic": 20300,
       "geos": [
         "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "uae whatsapp outage",
-      "slug": "uae-whatsapp-outage",
-      "traffic": 20000,
-      "geos": [
+        "PH",
         "AE"
       ]
     },
     {
       "topic": "clat 2027 provisional allotment list",
       "slug": "clat-2027-provisional-allotment-list",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "IN"
       ]
@@ -43,8 +44,8 @@
       ]
     },
     {
-      "topic": "geminid meteor shower",
-      "slug": "geminid-meteor-shower",
+      "topic": "meteor shower",
+      "slug": "meteor-shower",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -60,27 +61,27 @@
       ]
     },
     {
-      "topic": "aer lingus",
-      "slug": "aer-lingus",
-      "traffic": 5000,
+      "topic": "medicaid work requirements",
+      "slug": "medicaid-work-requirements",
+      "traffic": 2000,
       "geos": [
-        "IE"
+        "US"
       ]
     },
     {
-      "topic": "kerala blasters vs punjab",
-      "slug": "kerala-blasters-vs-punjab",
-      "traffic": 5000,
+      "topic": "ferrari f1 fred vasseur",
+      "slug": "ferrari-f1-fred-vasseur",
+      "traffic": 2000,
       "geos": [
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "mel tiangco",
-      "slug": "mel-tiangco",
-      "traffic": 5000,
+      "topic": "eskimo curlew",
+      "slug": "eskimo-curlew",
+      "traffic": 2000,
       "geos": [
-        "PH"
+        "CA"
       ]
     },
     {
@@ -92,24 +93,33 @@
       ]
     },
     {
-      "topic": "medicaid work requirements",
-      "slug": "medicaid-work-requirements",
+      "topic": "mtg commander update",
+      "slug": "mtg-commander-update",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "mtg news",
+      "slug": "mtg-news",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "monica crowley",
-      "slug": "monica-crowley",
+      "topic": "tampa international airport",
+      "slug": "tampa-international-airport",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bunnings new zealand data breach",
-      "slug": "bunnings-new-zealand-data-breach",
+      "topic": "bunnings hack customer records",
+      "slug": "bunnings-hack-customer-records",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -121,6 +131,64 @@
       "traffic": 2000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "gaziantep vs beşiktaş",
+      "slug": "gaziantep-vs-besiktas",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "smouha vs zamalek",
+      "slug": "smouha-vs-zamalek",
+      "traffic": 1500,
+      "geos": [
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "g20 summit",
+      "slug": "g20-summit",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "chloe watson trial",
+      "slug": "chloe-watson-trial",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "covid variant perijove",
+      "slug": "covid-variant-perijove",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "shooting star today",
+      "slug": "shooting-star-today",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "fred vasseur ferrari",
+      "slug": "fred-vasseur-ferrari",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -140,8 +208,16 @@
       ]
     },
     {
-      "topic": "edson castillo",
-      "slug": "edson-castillo",
+      "topic": "south africa petrol cost outlook",
+      "slug": "south-africa-petrol-cost-outlook",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "eymael questions kaizer chiefs coach",
+      "slug": "eymael-questions-kaizer-chiefs-coach",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -165,86 +241,11 @@
       ]
     },
     {
-      "topic": "li auto l8 suv",
-      "slug": "li-auto-l8-suv",
+      "topic": "india women vs england women",
+      "slug": "india-women-vs-england-women",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "who killed jonbenét",
-      "slug": "who-killed-jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kenya power",
-      "slug": "kenya-power",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "cai",
-      "slug": "cai",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "chelsea 58m boost xabi alonso",
-      "slug": "chelsea-58m-boost-xabi-alonso",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "tampa international airport",
-      "slug": "tampa-international-airport",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia",
-      "slug": "australia",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "meteor shower nz",
-      "slug": "meteor-shower-nz",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "kerry",
-      "slug": "kerry",
-      "traffic": 1000,
-      "geos": [
-        "IE"
+        "IN"
       ]
     }
   ]
