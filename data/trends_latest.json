@@ -1,33 +1,106 @@
 {
-  "updated": "2026-12-14T18:01:36+00:00",
+  "updated": "2026-12-14T19:01:28+00:00",
   "items": [
-    {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 21000,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
     {
       "topic": "kim chiu",
       "slug": "kim-chiu",
-      "traffic": 20400,
+      "traffic": 20200,
       "geos": [
         "AU",
-        "PH",
-        "AE"
+        "PH"
+      ]
+    },
+    {
+      "topic": "christian barmore",
+      "slug": "christian-barmore",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oracle stock",
+      "slug": "oracle-stock",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sabres vs senators",
+      "slug": "sabres-vs-senators",
+      "traffic": 4000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "mel tiangco",
+      "slug": "mel-tiangco",
+      "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "commander banned cards",
+      "slug": "commander-banned-cards",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "besiktas",
+      "slug": "besiktas",
+      "traffic": 2800,
+      "geos": [
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "lanorris sellers",
+      "slug": "lanorris-sellers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ap top 25 basketball",
+      "slug": "ap-top-25-basketball",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "south africa fuel price drop",
+      "slug": "south-africa-fuel-price-drop",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
       ]
     },
     {
       "topic": "atalanta vs genoa",
       "slug": "atalanta-vs-genoa",
-      "traffic": 3900,
+      "traffic": 1800,
       "geos": [
-        "US",
-        "IN",
-        "CA",
+        "AU",
         "MY",
         "PK",
         "AE",
@@ -35,78 +108,33 @@
       ]
     },
     {
-      "topic": "the hunt for gollum",
-      "slug": "the-hunt-for-gollum",
-      "traffic": 3200,
+      "topic": "microsoft outages",
+      "slug": "microsoft-outages",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "usc trojans men's basketball vs texas tech red raiders men's basketball",
-      "slug": "usc-trojans-men-s-basketball-vs-texas-tech-red-raiders-men-s-basketbal",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is instagram down",
-      "slug": "is-instagram-down",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "south africa petrol cost outlook",
-      "slug": "south-africa-petrol-cost-outlook",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "besiktas",
-      "slug": "besiktas",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "dax",
-      "slug": "dax",
+      "topic": "ilt20",
+      "slug": "ilt20",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
-      "traffic": 2000,
+      "topic": "dubai capitals vs abu dhabi knight riders standings",
+      "slug": "dubai-capitals-vs-abu-dhabi-knight-riders-standings",
+      "traffic": 2500,
       "geos": [
-        "CA"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
-      "topic": "atalanta - genoa",
-      "slug": "atalanta-genoa",
+      "topic": "ap poll basketball",
+      "slug": "ap-poll-basketball",
       "traffic": 1000,
       "geos": [
         "US"
@@ -121,12 +149,29 @@
       ]
     },
     {
+      "topic": "nissan skyline 2027",
+      "slug": "nissan-skyline-2027",
+      "traffic": 1500,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
       "topic": "youlin chen",
       "slug": "youlin-chen",
       "traffic": 1200,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "tommy robinson court",
+      "slug": "tommy-robinson-court",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -162,101 +207,53 @@
       ]
     },
     {
-      "topic": "finn allen",
-      "slug": "finn-allen",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cheese",
-      "slug": "cheese",
+      "topic": "the hunt for gollum",
+      "slug": "the-hunt-for-gollum",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "li auto l8 suv",
-      "slug": "li-auto-l8-suv",
-      "traffic": 1000,
+      "topic": "ipl auction",
+      "slug": "ipl-auction",
+      "traffic": 1200,
       "geos": [
-        "AU"
+        "IN",
+        "PK"
       ]
     },
     {
-      "topic": "g20",
-      "slug": "g20",
-      "traffic": 800,
-      "geos": [
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "gold price in pakistan today",
-      "slug": "gold-price-in-pakistan-today",
+      "topic": "geminids meteor showers",
+      "slug": "geminids-meteor-showers",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "mayor of kingstown",
-      "slug": "mayor-of-kingstown",
+      "topic": "isha ambani",
+      "slug": "isha-ambani",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "price",
+      "slug": "price",
+      "traffic": 1000,
+      "geos": [
+        "IE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "hunger games prequel dropped theaters",
+      "slug": "hunger-games-prequel-dropped-theaters",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "teslarati",
-      "slug": "teslarati",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "burger king snoopy beanie",
-      "slug": "burger-king-snoopy-beanie",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "meteor shower nz",
-      "slug": "meteor-shower-nz",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 1000,
-      "geos": [
-        "AE"
       ]
     }
   ]
