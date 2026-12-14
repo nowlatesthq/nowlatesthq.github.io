@@ -1,20 +1,29 @@
 {
-  "updated": "2026-12-14T09:01:29+00:00",
+  "updated": "2026-12-14T10:01:25+00:00",
   "items": [
     {
-      "topic": "norwich",
-      "slug": "norwich",
-      "traffic": 20000,
+      "topic": "instagram outages",
+      "slug": "instagram-outages",
+      "traffic": 50000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "meta",
-      "slug": "meta",
-      "traffic": 20500,
+      "topic": "meta outage",
+      "slug": "meta-outage",
+      "traffic": 21000,
       "geos": [
-        "IE",
+        "PH",
+        "IE"
+      ]
+    },
+    {
+      "topic": "whatsapp 死",
+      "slug": "whatsapp",
+      "traffic": 20100,
+      "geos": [
+        "HK",
         "HK"
       ]
     },
@@ -27,24 +36,29 @@
       ]
     },
     {
-      "topic": "lakeside",
-      "slug": "lakeside",
-      "traffic": 20000,
+      "topic": "fred vasseur",
+      "slug": "fred-vasseur",
+      "traffic": 3600,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "meta outage",
-      "slug": "meta-outage",
-      "traffic": 20000,
-      "geos": [
-        "PH"
+        "US",
+        "IN",
+        "AU",
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "toronto flood warning",
       "slug": "toronto-flood-warning",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "buffalo bills standings",
+      "slug": "buffalo-bills-standings",
       "traffic": 10000,
       "geos": [
         "CA"
@@ -75,20 +89,47 @@
       ]
     },
     {
-      "topic": "abhishek sharma",
-      "slug": "abhishek-sharma",
-      "traffic": 5000,
+      "topic": "whatsapp outage",
+      "slug": "whatsapp-outage",
+      "traffic": 10000,
       "geos": [
-        "IN"
+        "PK"
       ]
     },
     {
-      "topic": "indigo",
-      "slug": "indigo",
-      "traffic": 4000,
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
+      "traffic": 1400,
+      "geos": [
+        "AU",
+        "GB",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "russian cyber attack",
+      "slug": "russian-cyber-attack",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 2200,
       "geos": [
         "SG",
-        "MY"
+        "ZA"
       ]
     },
     {
@@ -100,20 +141,53 @@
       ]
     },
     {
-      "topic": "yair lapid",
-      "slug": "yair-lapid",
-      "traffic": 1200,
+      "topic": "when will australian heatwave break",
+      "slug": "when-will-australian-heatwave-break",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "russia",
-      "slug": "russia",
-      "traffic": 1000,
+      "topic": "bunnings hack customer records",
+      "slug": "bunnings-hack-customer-records",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "delivery",
+      "slug": "delivery",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 1200,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "jinggoy estrada",
+      "slug": "jinggoy-estrada",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -133,28 +207,27 @@
       ]
     },
     {
-      "topic": "when will australian heatwave break",
-      "slug": "when-will-australian-heatwave-break",
+      "topic": "india canada trade deal immigration",
+      "slug": "india-canada-trade-deal-immigration",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "nick riewoldt sarah abo channel 7",
-      "slug": "nick-riewoldt-sarah-abo-channel-7",
-      "traffic": 1000,
+      "topic": "meta",
+      "slug": "meta",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "NG"
       ]
     },
     {
-      "topic": "china earthquake today",
-      "slug": "china-earthquake-today",
-      "traffic": 700,
+      "topic": "cbk abc bank receivership",
+      "slug": "cbk-abc-bank-receivership",
+      "traffic": 2000,
       "geos": [
-        "GB",
-        "SG"
+        "KE"
       ]
     },
     {
@@ -166,86 +239,19 @@
       ]
     },
     {
-      "topic": "gina rinehart",
-      "slug": "gina-rinehart",
-      "traffic": 900,
-      "geos": [
-        "ZA",
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "golf course near me",
-      "slug": "golf-course-near-me",
+      "topic": "covid symptoms",
+      "slug": "covid-symptoms",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "delivery",
-      "slug": "delivery",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "killer whales cardigan bay",
-      "slug": "killer-whales-cardigan-bay",
+      "topic": "florida state seminoles football",
+      "slug": "florida-state-seminoles-football",
       "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jinggoy estrada",
-      "slug": "jinggoy-estrada",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "telegram",
-      "slug": "telegram",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "malaysia east coast rail link",
-      "slug": "malaysia-east-coast-rail-link",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "former bnm manager dismissal appeal",
-      "slug": "former-bnm-manager-dismissal-appeal",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "US"
       ]
     }
   ]
