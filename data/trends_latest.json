@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:08:46+00:00",
+  "updated": "2026-12-14T16:01:24+00:00",
   "items": [
     {
       "topic": "facebook whatsapp outage",
@@ -10,20 +10,28 @@
       ]
     },
     {
-      "topic": "new nissan skyline sedan",
-      "slug": "new-nissan-skyline-sedan",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "kim chiu",
       "slug": "kim-chiu",
-      "traffic": 10200,
+      "traffic": 20200,
       "geos": [
         "AU",
         "PH"
+      ]
+    },
+    {
+      "topic": "uae whatsapp outage",
+      "slug": "uae-whatsapp-outage",
+      "traffic": 20000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "clat 2027 provisional allotment list",
+      "slug": "clat-2027-provisional-allotment-list",
+      "traffic": 10000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -35,17 +43,8 @@
       ]
     },
     {
-      "topic": "kerala blasters vs punjab",
-      "slug": "kerala-blasters-vs-punjab",
-      "traffic": 5100,
-      "geos": [
-        "CA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "meteor shower melbourne",
-      "slug": "meteor-shower-melbourne",
+      "topic": "geminid meteor shower",
+      "slug": "geminid-meteor-shower",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -69,11 +68,11 @@
       ]
     },
     {
-      "topic": "jamey johnson cancelled tour dates",
-      "slug": "jamey-johnson-cancelled-tour-dates",
-      "traffic": 2000,
+      "topic": "kerala blasters vs punjab",
+      "slug": "kerala-blasters-vs-punjab",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "AE"
       ]
     },
     {
@@ -85,74 +84,48 @@
       ]
     },
     {
-      "topic": "severe thunderstorm warning",
-      "slug": "severe-thunderstorm-warning",
-      "traffic": 5000,
+      "topic": "chess",
+      "slug": "chess",
+      "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "regina king",
-      "slug": "regina-king",
-      "traffic": 1200,
-      "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 2500,
+      "topic": "medicaid work requirements",
+      "slug": "medicaid-work-requirements",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "bunnings hack customer records",
-      "slug": "bunnings-hack-customer-records",
+      "topic": "monica crowley",
+      "slug": "monica-crowley",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bunnings new zealand data breach",
+      "slug": "bunnings-new-zealand-data-breach",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "electric picnic ticket fraud ireland",
-      "slug": "electric-picnic-ticket-fraud-ireland",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "air taxi",
-      "slug": "air-taxi",
+      "topic": "iran war",
+      "slug": "iran-war",
       "traffic": 2000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "drumsheds closing",
-      "slug": "drumsheds-closing",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "paulo avelino",
       "slug": "paulo-avelino",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "kim chui",
-      "slug": "kim-chui",
       "traffic": 2000,
       "geos": [
         "PH"
@@ -167,20 +140,19 @@
       ]
     },
     {
-      "topic": "ferrari fred vasseur",
-      "slug": "ferrari-fred-vasseur",
+      "topic": "edson castillo",
+      "slug": "edson-castillo",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "sikandar raza",
-      "slug": "sikandar-raza",
-      "traffic": 1500,
+      "topic": "persib vs pss sleman standings",
+      "slug": "persib-vs-pss-sleman-standings",
+      "traffic": 2000,
       "geos": [
-        "PK",
-        "AE"
+        "MY"
       ]
     },
     {
@@ -190,22 +162,6 @@
       "geos": [
         "SG",
         "GH"
-      ]
-    },
-    {
-      "topic": "new nissan skyline",
-      "slug": "new-nissan-skyline",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -225,16 +181,6 @@
       ]
     },
     {
-      "topic": "chelsea 58m boost xabi alonso",
-      "slug": "chelsea-58m-boost-xabi-alonso",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "NG",
-        "KE"
-      ]
-    },
-    {
       "topic": "kenya power",
       "slug": "kenya-power",
       "traffic": 2000,
@@ -243,12 +189,62 @@
       ]
     },
     {
-      "topic": "monica crowley",
-      "slug": "monica-crowley",
-      "traffic": 400,
+      "topic": "cai",
+      "slug": "cai",
+      "traffic": 600,
       "geos": [
-        "US",
-        "GB"
+        "IN",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chelsea 58m boost xabi alonso",
+      "slug": "chelsea-58m-boost-xabi-alonso",
+      "traffic": 1200,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "tampa international airport",
+      "slug": "tampa-international-airport",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia",
+      "slug": "australia",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "meteor shower nz",
+      "slug": "meteor-shower-nz",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "kerry",
+      "slug": "kerry",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
