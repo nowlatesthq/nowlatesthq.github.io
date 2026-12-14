@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T12:01:27+00:00",
+  "updated": "2026-12-14T12:57:31+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
+      "topic": "kim min-su",
+      "slug": "kim-min-su",
+      "traffic": 100000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
@@ -14,23 +14,15 @@
       "slug": "facebook-instagram-outage",
       "traffic": 50000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "clima",
-      "slug": "clima",
+      "topic": "taylor swift 37th birthday wish",
+      "slug": "taylor-swift-37th-birthday-wish",
       "traffic": 20000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "whatsapp outage",
-      "slug": "whatsapp-outage",
-      "traffic": 20000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -42,33 +34,31 @@
       ]
     },
     {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 4900,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "PH",
-        "IE",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "meta outages",
-      "slug": "meta-outages",
-      "traffic": 20000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "december 2026 sassa grant dates",
       "slug": "december-2026-sassa-grant-dates",
       "traffic": 20000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "fred vasseur",
+      "slug": "fred-vasseur",
+      "traffic": 3600,
+      "geos": [
+        "AU",
+        "SG",
+        "IE",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "john cena classic",
+      "slug": "john-cena-classic",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -88,19 +78,11 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 10000,
+      "topic": "eamonn holmes service belfast",
+      "slug": "eamonn-holmes-service-belfast",
+      "traffic": 2000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "john dobson",
-      "slug": "john-dobson",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
@@ -120,11 +102,11 @@
       ]
     },
     {
-      "topic": "desert vipers vs gulf giants",
-      "slug": "desert-vipers-vs-gulf-giants",
-      "traffic": 5000,
+      "topic": "hyderabad cricket team vs haryana cricket team",
+      "slug": "hyderabad-cricket-team-vs-haryana-cricket-team",
+      "traffic": 2000,
       "geos": [
-        "PK"
+        "IN"
       ]
     },
     {
@@ -136,8 +118,8 @@
       ]
     },
     {
-      "topic": "weather channel",
-      "slug": "weather-channel",
+      "topic": "the weather channel",
+      "slug": "the-weather-channel",
       "traffic": 1000,
       "geos": [
         "US"
@@ -152,95 +134,81 @@
       ]
     },
     {
-      "topic": "garda síochána",
-      "slug": "garda-siochana",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "AE"
-      ]
-    },
-    {
-      "topic": "nissan skyline",
-      "slug": "nissan-skyline",
-      "traffic": 900,
-      "geos": [
-        "PH",
-        "ZA",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "new nissan skyline",
-      "slug": "new-nissan-skyline",
+      "topic": "fighter jets vs houthi drones",
+      "slug": "fighter-jets-vs-houthi-drones",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "howard foster",
-      "slug": "howard-foster",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "estrada suspension blocks impeachment vote",
-      "slug": "estrada-suspension-blocks-impeachment-vote",
+      "topic": "sss",
+      "slug": "sss",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "benni mccarthy fifa dispute fkf",
-      "slug": "benni-mccarthy-fifa-dispute-fkf",
+      "topic": "kim chiu",
+      "slug": "kim-chiu",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "mel tiangco",
+      "slug": "mel-tiangco",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "pick n pay",
+      "slug": "pick-n-pay",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "voter id",
-      "slug": "voter-id",
+      "topic": "robert pattinson",
+      "slug": "robert-pattinson",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA",
+        "ZA"
       ]
     },
     {
-      "topic": "tripura vs karnataka",
-      "slug": "tripura-vs-karnataka",
-      "traffic": 1000,
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 700,
       "geos": [
-        "IN"
+        "CA",
+        "PH",
+        "ZA",
+        "AE"
       ]
     },
     {
-      "topic": "pavithra gowda",
-      "slug": "pavithra-gowda",
-      "traffic": 1000,
+      "topic": "george russell",
+      "slug": "george-russell",
+      "traffic": 700,
       "geos": [
-        "IN"
+        "GB",
+        "ZA"
       ]
     },
     {
-      "topic": "luke bateman",
-      "slug": "luke-bateman",
-      "traffic": 1000,
+      "topic": "ben affleck",
+      "slug": "ben-affleck",
+      "traffic": 700,
       "geos": [
-        "AU"
+        "AU",
+        "ZA"
       ]
     },
     {
@@ -249,6 +217,40 @@
       "traffic": 2000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "travel visa",
+      "slug": "travel-visa",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 800,
+      "geos": [
+        "SG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "meteor shower nz",
+      "slug": "meteor-shower-nz",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "galway",
+      "slug": "galway",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
