@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:01:21+00:00",
+  "updated": "2026-12-15T14:01:24+00:00",
   "items": [
     {
       "topic": "sydney sixers vs brisbane heat standings",
@@ -20,97 +20,93 @@
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 9000,
+      "topic": "sainsbury's cyber attack",
+      "slug": "sainsbury-s-cyber-attack",
+      "traffic": 10000,
       "geos": [
-        "IE",
-        "ZA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 2500,
+      "geos": [
+        "US",
+        "CA",
+        "GB",
         "MY",
+        "KE",
         "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "iv wellness infusions hospitalisations australia",
-      "slug": "iv-wellness-infusions-hospitalisations-australia",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 5000,
-      "geos": [
-        "SG"
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "sultan selangor",
       "slug": "sultan-selangor",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "theweathernetwork",
-      "slug": "theweathernetwork",
+      "topic": "trent alexander-arnold",
+      "slug": "trent-alexander-arnold",
+      "traffic": 2300,
+      "geos": [
+        "GB",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bbl scores",
-      "slug": "bbl-scores",
+      "topic": "australia points test",
+      "slug": "australia-points-test",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "christa pike",
-      "slug": "christa-pike",
-      "traffic": 1000,
+      "topic": "jfk airport",
+      "slug": "jfk-airport",
+      "traffic": 1500,
       "geos": [
-        "CA",
-        "GB"
+        "IE",
+        "AE"
       ]
     },
     {
-      "topic": "christian horner",
-      "slug": "christian-horner",
+      "topic": "ppi report",
+      "slug": "ppi-report",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "uob dbs share price drop",
-      "slug": "uob-dbs-share-price-drop",
+      "topic": "jumanji cast",
+      "slug": "jumanji-cast",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore bank stocks sell-off",
+      "slug": "singapore-bank-stocks-sell-off",
       "traffic": 2000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "katie price",
-      "slug": "katie-price",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "avengers doomsday",
-      "slug": "avengers-doomsday",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "HK"
       ]
     },
     {
@@ -123,20 +119,19 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 2200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "vehicle",
-      "slug": "vehicle",
+      "topic": "racing post",
+      "slug": "racing-post",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "lotto result today 9pm",
+      "slug": "lotto-result-today-9pm",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -148,76 +143,73 @@
       ]
     },
     {
-      "topic": "india vs thailand u19 asia cup",
-      "slug": "india-vs-thailand-u19-asia-cup",
-      "traffic": 1000,
+      "topic": "south african social security agency",
+      "slug": "south-african-social-security-agency",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
-      "topic": "david reynolds",
-      "slug": "david-reynolds",
+      "topic": "weather edmonton",
+      "slug": "weather-edmonton",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "djr signs david reynolds",
+      "slug": "djr-signs-david-reynolds",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jfk airport",
-      "slug": "jfk-airport",
-      "traffic": 1000,
-      "geos": [
-        "IE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "zendaya",
-      "slug": "zendaya",
-      "traffic": 800,
-      "geos": [
-        "CA",
-        "IE",
-        "NG"
-      ]
-    },
-    {
-      "topic": "electricity",
-      "slug": "electricity",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
+      "topic": "dune 3",
+      "slug": "dune-3",
       "traffic": 700,
       "geos": [
-        "CA",
-        "PK"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
+      "topic": "bucky irving",
+      "slug": "bucky-irving",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "el nino",
-      "slug": "el-nino",
+      "topic": "ppi",
+      "slug": "ppi",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "doomsday",
-      "slug": "doomsday",
+      "topic": "avengers doomsday",
+      "slug": "avengers-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "rts link",
+      "slug": "rts-link",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -232,28 +224,35 @@
       ]
     },
     {
-      "topic": "singapore ai economic boom",
-      "slug": "singapore-ai-economic-boom",
+      "topic": "publican ordered pay sky damages",
+      "slug": "publican-ordered-pay-sky-damages",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 700,
+      "topic": "former munster rugby concussion claim",
+      "slug": "former-munster-rugby-concussion-claim",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "IE"
       ]
     },
     {
-      "topic": "racing post",
-      "slug": "racing-post",
+      "topic": "travel visa",
+      "slug": "travel-visa",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "mduduzi shabalala kaizer chiefs milestone",
+      "slug": "mduduzi-shabalala-kaizer-chiefs-milestone",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
       ]
     }
   ]
