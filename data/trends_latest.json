@@ -1,27 +1,33 @@
 {
-  "updated": "2026-12-15T07:01:20+00:00",
+  "updated": "2026-12-15T08:01:22+00:00",
   "items": [
     {
-      "topic": "hull vs spurs",
-      "slug": "hull-vs-spurs",
-      "traffic": 30000,
+      "topic": "woolworths group",
+      "slug": "woolworths-group",
+      "traffic": 20000,
       "geos": [
-        "KE",
-        "GH"
+        "NZ"
       ]
     },
     {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 3600,
+      "topic": "sri lanka vs australia",
+      "slug": "sri-lanka-vs-australia",
+      "traffic": 7900,
       "geos": [
         "GB",
-        "NZ",
         "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "sydney sixers vs brisbane heat match scorecard",
+      "slug": "sydney-sixers-vs-brisbane-heat-match-scorecard",
+      "traffic": 7000,
+      "geos": [
+        "IN",
+        "PK"
       ]
     },
     {
@@ -33,76 +39,76 @@
       ]
     },
     {
-      "topic": "hull city vs tottenham standings",
-      "slug": "hull-city-vs-tottenham-standings",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sri lanka vs australia",
-      "slug": "sri-lanka-vs-australia",
-      "traffic": 4400,
-      "geos": [
-        "GB",
-        "ZA",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "pastor bolaji idowu",
-      "slug": "pastor-bolaji-idowu",
-      "traffic": 10000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "dubai air taxi pricing",
-      "slug": "dubai-air-taxi-pricing",
-      "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "darts results",
-      "slug": "darts-results",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "uganda vs italy",
-      "slug": "uganda-vs-italy",
-      "traffic": 2200,
-      "geos": [
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 1500,
+      "traffic": 4000,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "new zealand vs bangladesh",
-      "slug": "new-zealand-vs-bangladesh",
-      "traffic": 2300,
+      "topic": "hull vs spurs",
+      "slug": "hull-vs-spurs",
+      "traffic": 10000,
       "geos": [
-        "SG",
-        "ZA",
-        "PK"
+        "GH"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "fitness",
+      "slug": "fitness",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gta 6 march 2027",
+      "slug": "gta-6-march-2027",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zendaya tom holland costume battle",
+      "slug": "zendaya-tom-holland-costume-battle",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "government employee incentive marcos",
+      "slug": "government-employee-incentive-marcos",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "hea vs six",
+      "slug": "hea-vs-six",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hugh jackman sutton foster rumours",
+      "slug": "hugh-jackman-sutton-foster-rumours",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -115,11 +121,14 @@
       ]
     },
     {
-      "topic": "gta 6 march 2027",
-      "slug": "gta-6-march-2027",
-      "traffic": 1000,
+      "topic": "lakers vs pelicans",
+      "slug": "lakers-vs-pelicans",
+      "traffic": 1400,
       "geos": [
-        "US"
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -131,94 +140,59 @@
       ]
     },
     {
-      "topic": "zendaya",
-      "slug": "zendaya",
+      "topic": "rotten tomatoes",
+      "slug": "rotten-tomatoes",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "denis villeneuve",
-      "slug": "denis-villeneuve",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "white ferns",
-      "slug": "white-ferns",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "government employee incentive marcos",
-      "slug": "government-employee-incentive-marcos",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "jazz vs timberwolves",
-      "slug": "jazz-vs-timberwolves",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NZ",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "abhishek banerjee",
-      "slug": "abhishek-banerjee",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "weather vancouver",
-      "slug": "weather-vancouver",
+      "topic": "vancouver weather",
+      "slug": "vancouver-weather",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "uae vs kuwait",
-      "slug": "uae-vs-kuwait",
-      "traffic": 2000,
+      "topic": "canberra fire",
+      "slug": "canberra-fire",
+      "traffic": 1000,
       "geos": [
-        "PK"
+        "AU"
       ]
     },
     {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "hayden panettiere",
-      "slug": "hayden-panettiere",
+      "topic": "restaurant",
+      "slug": "restaurant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "next",
-      "slug": "next",
+      "topic": "jfk airport",
+      "slug": "jfk-airport",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cybercrime",
+      "slug": "cybercrime",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
+      ]
+    },
+    {
+      "topic": "uob dbs share price drop",
+      "slug": "uob-dbs-share-price-drop",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -230,32 +204,50 @@
       ]
     },
     {
-      "topic": "richard corrigan business losses",
-      "slug": "richard-corrigan-business-losses",
+      "topic": "bihar vs tamil nadu vijay hazare",
+      "slug": "bihar-vs-tamil-nadu-vijay-hazare",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "AE"
       ]
     },
     {
-      "topic": "danny o'carroll",
-      "slug": "danny-o-carroll",
-      "traffic": 1000,
+      "topic": "grizzlies vs warriors",
+      "slug": "grizzlies-vs-warriors",
+      "traffic": 800,
       "geos": [
-        "IE"
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "ps5",
-      "slug": "ps5",
+      "topic": "baroness casey",
+      "slug": "baroness-casey",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sridevi",
-      "slug": "sridevi",
+      "topic": "malou tiquia subpoenaed",
+      "slug": "malou-tiquia-subpoenaed",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "udhayanidhi stalin",
+      "slug": "udhayanidhi-stalin",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "king cast",
+      "slug": "king-cast",
       "traffic": 500,
       "geos": [
         "IN"

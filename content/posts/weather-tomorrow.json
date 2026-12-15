@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Severe cold waves and heavy rain warnings sweep across different regions in India while separate weather concerns impact the upcoming football showdown.",
     "Jacksonville and Pittsburgh are set to clash on Monday Night Football.",
     "Forecasts warn of soaking rain and lightning threats in Florida.",
     "DFS players are closely monitoring conditions for Trevor Lawrence and Brenton Strange."
@@ -51,6 +52,21 @@
   "traffic": 20000,
   "sources": [
     {
+      "title": "Delhi braces for colder days as mercury may drop to 6°C",
+      "url": "https://inshorts.com/en/news/delhi-braces-for-colder-days-as-mercury-may-drop-to-6-c-1797306123206",
+      "source": "Inshorts"
+    },
+    {
+      "title": "Dense fog blankets North India, IMD warns of cold days and ground frost",
+      "url": "https://www.indiatoday.in/science/story/dense-fog-blankets-north-india-imd-warns-of-cold-days-and-ground-frost-temperature-3061002-2026-12-15",
+      "source": "India Today"
+    },
+    {
+      "title": "Weather tomorrow, December 15: Tamil Nadu, Kerala may see heavy rain; Rajashtan face severe cold wave warn",
+      "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-december-15-tamil-nadu-kerala-may-see-heavy-rain-rajashtan-face-severe-cold-wave-warning-check-state-wise-forecast/articleshow/136726050.cms",
+      "source": "The Economic Times"
+    },
+    {
       "title": "NFL DFS, Jaguars vs. Steelers: Top daily Fantasy picks, lineups, advice for 'Monday Night Football'",
       "url": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-steelers-daily-fantasy-picks-strategy-draftkings-fanudel-lineups-strategy-advice-monday-night-football-contests/",
       "source": "CBS Sports"
@@ -73,10 +89,15 @@
     "credit_url": "https://www.flickr.com/photos/43296902@N00/32434001807"
   },
   "published": "2026-12-15T00:02:26+00:00",
-  "modified": "2026-12-15T00:02:26+00:00",
+  "modified": "2026-12-15T08:04:00+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-15T08:04:00+00:00",
+      "html": "<p>While fans prepare for the upcoming gridiron matchup, broader weather disruptions are unfolding across different regions. Meteorological authorities have issued warnings for dense fog, potential ground frost, and severe cold waves gripping parts of North India. In the capital, temperatures could plunge to 6 degrees Celsius as colder conditions set in.</p><p>Meanwhile, southern regions face entirely different atmospheric challenges. Southern areas including Tamil Nadu and Kerala are bracing for heavy downpours. Details are still emerging regarding how these widespread weather shifts might impact travel and daily routines outside the stadium.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "Is tomorrow's weather bad for the Monday Night Football game?",
