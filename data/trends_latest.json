@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-15T09:01:30+00:00",
+  "updated": "2026-12-15T10:01:24+00:00",
   "items": [
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 12000,
+      "geos": [
+        "AU",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -10,82 +21,46 @@
       ]
     },
     {
-      "topic": "mar a lago",
-      "slug": "mar-a-lago",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "adelaide united vs brisbane roar",
-      "slug": "adelaide-united-vs-brisbane-roar",
-      "traffic": 2600,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "azure",
-      "slug": "azure",
-      "traffic": 1600,
-      "geos": [
-        "US",
-        "AU",
-        "GB"
-      ]
-    },
-    {
       "topic": "sydney sixers vs brisbane heat",
       "slug": "sydney-sixers-vs-brisbane-heat",
-      "traffic": 5200,
+      "traffic": 5500,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "fitness",
-      "slug": "fitness",
+      "topic": "christmas",
+      "slug": "christmas",
       "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "child care",
-      "slug": "child-care",
+      "topic": "financial regulator drops car redress",
+      "slug": "financial-regulator-drops-car-redress",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "callum vidler",
+      "slug": "callum-vidler",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 2200,
+      "topic": "john f. kennedy international airport",
+      "slug": "john-f-kennedy-international-airport",
+      "traffic": 1200,
       "geos": [
-        "PH",
-        "PK"
-      ]
-    },
-    {
-      "topic": "chicago weather snowfall",
-      "slug": "chicago-weather-snowfall",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "GB",
+        "IE",
+        "AE"
       ]
     },
     {
@@ -97,28 +72,44 @@
       ]
     },
     {
+      "topic": "uob dbs share price drop",
+      "slug": "uob-dbs-share-price-drop",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "donald trump",
       "slug": "donald-trump",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "ZA",
         "NG"
       ]
     },
     {
-      "topic": "waterfall estate municipal debt",
-      "slug": "waterfall-estate-municipal-debt",
+      "topic": "trump g20 summit miami",
+      "slug": "trump-g20-summit-miami",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ford raptors impounded by mashaba",
+      "slug": "ford-raptors-impounded-by-mashaba",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "jack edwards",
-      "slug": "jack-edwards",
-      "traffic": 1000,
+      "topic": "hanafisah jais",
+      "slug": "hanafisah-jais",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
@@ -138,8 +129,16 @@
       ]
     },
     {
-      "topic": "callum vidler",
-      "slug": "callum-vidler",
+      "topic": "who killed jonbenet",
+      "slug": "who-killed-jonbenet",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "tszyu lara rematch clause",
+      "slug": "tszyu-lara-rematch-clause",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -154,50 +153,24 @@
       ]
     },
     {
-      "topic": "juventus fc vs ac monza standings",
-      "slug": "juventus-fc-vs-ac-monza-standings",
+      "topic": "espanyol vs rc celta de vigo standings",
+      "slug": "espanyol-vs-rc-celta-de-vigo-standings",
       "traffic": 2000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 900,
-      "geos": [
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "spectrum outage",
-      "slug": "spectrum-outage",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "what is the mystery virus going around",
-      "slug": "what-is-the-mystery-virus-going-around",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uob dbs share price drop",
-      "slug": "uob-dbs-share-price-drop",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "GH"
       ]
     },
     {
       "topic": "new euro notes",
       "slug": "new-euro-notes",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -212,40 +185,68 @@
       ]
     },
     {
-      "topic": "katie price",
-      "slug": "katie-price",
+      "topic": "azure",
+      "slug": "azure",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "zendaya",
+      "slug": "zendaya",
+      "traffic": 500,
+      "geos": [
+        "AU",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "christmas songs",
+      "slug": "christmas-songs",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "malou tiquia subpoenaed",
-      "slug": "malou-tiquia-subpoenaed",
-      "traffic": 1000,
+      "topic": "lloyds share price",
+      "slug": "lloyds-share-price",
+      "traffic": 500,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
+      "topic": "gqeberha",
+      "slug": "gqeberha",
       "traffic": 1000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "bbl live",
-      "slug": "bbl-live",
-      "traffic": 500,
+      "topic": "roadblock",
+      "slug": "roadblock",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
-      "topic": "bar association",
-      "slug": "bar-association",
+      "topic": "icloud 送apple tv",
+      "slug": "icloud-apple-tv",
+      "traffic": 700,
+      "geos": [
+        "HK",
+        "HK"
+      ]
+    },
+    {
+      "topic": "om",
+      "slug": "om",
       "traffic": 500,
       "geos": [
         "IN"
