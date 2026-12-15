@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:01:24+00:00",
+  "updated": "2026-12-15T15:01:32+00:00",
   "items": [
     {
       "topic": "sydney sixers vs brisbane heat standings",
@@ -20,21 +20,57 @@
       ]
     },
     {
-      "topic": "sainsbury's cyber attack",
-      "slug": "sainsbury-s-cyber-attack",
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
+      "traffic": 5300,
+      "geos": [
+        "CA",
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "us housing market mortgage rates",
+      "slug": "us-housing-market-mortgage-rates",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bucky irving",
+      "slug": "bucky-irving",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 3200,
+      "geos": [
+        "US",
+        "IN",
+        "ZA",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "gratuity pay for government employees",
+      "slug": "gratuity-pay-for-government-employees",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
       "topic": "forex factory",
       "slug": "forex-factory",
-      "traffic": 2500,
+      "traffic": 3100,
       "geos": [
-        "US",
         "CA",
-        "GB",
         "MY",
         "KE",
         "PK",
@@ -43,29 +79,20 @@
       ]
     },
     {
-      "topic": "sultan selangor",
-      "slug": "sultan-selangor",
-      "traffic": 10000,
+      "topic": "doomsday",
+      "slug": "doomsday",
+      "traffic": 3000,
       "geos": [
-        "MY"
+        "NZ",
+        "SG"
       ]
     },
     {
-      "topic": "trent alexander-arnold",
-      "slug": "trent-alexander-arnold",
-      "traffic": 2300,
-      "geos": [
-        "GB",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "kevin o'leary",
-      "slug": "kevin-o-leary",
+      "topic": "chanmari fc vs gokulam kerala fc standings",
+      "slug": "chanmari-fc-vs-gokulam-kerala-fc-standings",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -77,25 +104,25 @@
       ]
     },
     {
-      "topic": "jfk airport",
-      "slug": "jfk-airport",
-      "traffic": 1500,
+      "topic": "chess",
+      "slug": "chess",
+      "traffic": 1200,
       "geos": [
-        "IE",
-        "AE"
+        "CA",
+        "IE"
       ]
     },
     {
-      "topic": "ppi report",
-      "slug": "ppi-report",
+      "topic": "world chess",
+      "slug": "world-chess",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jumanji cast",
-      "slug": "jumanji-cast",
+      "topic": "devin cochran",
+      "slug": "devin-cochran",
       "traffic": 1000,
       "geos": [
         "US"
@@ -110,33 +137,24 @@
       ]
     },
     {
-      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team",
-      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
-      "traffic": 1500,
+      "topic": "pub",
+      "slug": "pub",
+      "traffic": 2000,
       "geos": [
-        "MY",
-        "AE"
+        "IE"
       ]
     },
     {
-      "topic": "racing post",
-      "slug": "racing-post",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lotto result today 9pm",
-      "slug": "lotto-result-today-9pm",
+      "topic": "6/58 lotto result",
+      "slug": "6-58-lotto-result",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "jru vs san beda",
-      "slug": "jru-vs-san-beda",
+      "topic": "jru",
+      "slug": "jru",
       "traffic": 2000,
       "geos": [
         "PH"
@@ -151,16 +169,8 @@
       ]
     },
     {
-      "topic": "weather edmonton",
-      "slug": "weather-edmonton",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "djr signs david reynolds",
-      "slug": "djr-signs-david-reynolds",
+      "topic": "iv wellness infusions hospitalisations australia",
+      "slug": "iv-wellness-infusions-hospitalisations-australia",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -176,40 +186,56 @@
       ]
     },
     {
-      "topic": "bucky irving",
-      "slug": "bucky-irving",
+      "topic": "marvel avengers doomsday premiere",
+      "slug": "marvel-avengers-doomsday-premiere",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "pastor bolaji",
+      "slug": "pastor-bolaji",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "colin farrell",
+      "slug": "colin-farrell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ppi",
-      "slug": "ppi",
+      "topic": "kodansha",
+      "slug": "kodansha",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "avengers doomsday",
-      "slug": "avengers-doomsday",
+      "topic": "new zealand cyber attacks",
+      "slug": "new-zealand-cyber-attacks",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "rts link",
-      "slug": "rts-link",
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "rts link",
+      "slug": "rts-link",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -224,35 +250,11 @@
       ]
     },
     {
-      "topic": "publican ordered pay sky damages",
-      "slug": "publican-ordered-pay-sky-damages",
+      "topic": "christmas posting deadlines",
+      "slug": "christmas-posting-deadlines",
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "former munster rugby concussion claim",
-      "slug": "former-munster-rugby-concussion-claim",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "travel visa",
-      "slug": "travel-visa",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mduduzi shabalala kaizer chiefs milestone",
-      "slug": "mduduzi-shabalala-kaizer-chiefs-milestone",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
       ]
     }
   ]
