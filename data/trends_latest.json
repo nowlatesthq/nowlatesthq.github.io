@@ -1,21 +1,14 @@
 {
-  "updated": "2026-12-15T16:01:22+00:00",
+  "updated": "2026-12-15T17:01:26+00:00",
   "items": [
     {
-      "topic": "al-hazem vs al qadsiah",
-      "slug": "al-hazem-vs-al-qadsiah",
-      "traffic": 7600,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 130000,
       "geos": [
-        "US",
-        "CA",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
+        "NZ",
         "PK",
-        "AE",
-        "GH"
+        "AE"
       ]
     },
     {
@@ -27,11 +20,11 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "topic": "neige",
+      "slug": "neige",
+      "traffic": 10000,
       "geos": [
-        "NZ"
+        "CA"
       ]
     },
     {
@@ -43,18 +36,11 @@
       ]
     },
     {
-      "topic": "us housing market mortgage rates",
-      "slug": "us-housing-market-mortgage-rates",
-      "traffic": 5000,
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 3100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 3500,
-      "geos": [
+        "CA",
         "MY",
         "KE",
         "PK",
@@ -63,28 +49,11 @@
       ]
     },
     {
-      "topic": "doomsday",
-      "slug": "doomsday",
-      "traffic": 3000,
+      "topic": "marvel avengers doomsday review",
+      "slug": "marvel-avengers-doomsday-review",
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "avión",
-      "slug": "avion",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "AU"
       ]
     },
     {
@@ -96,30 +65,6 @@
       ]
     },
     {
-      "topic": "6/58 lotto result today",
-      "slug": "6-58-lotto-result-today",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "leading candidate replace fred vasseur",
-      "slug": "leading-candidate-replace-fred-vasseur",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "recalled chicken nuggets canada",
-      "slug": "recalled-chicken-nuggets-canada",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "australia points test",
       "slug": "australia-points-test",
       "traffic": 2000,
@@ -128,8 +73,18 @@
       ]
     },
     {
-      "topic": "superdrag",
-      "slug": "superdrag",
+      "topic": "al-ahli vs al-ettifaq",
+      "slug": "al-ahli-vs-al-ettifaq",
+      "traffic": 1500,
+      "geos": [
+        "IN",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "ufc rankings",
+      "slug": "ufc-rankings",
       "traffic": 1000,
       "geos": [
         "US"
@@ -144,52 +99,51 @@
       ]
     },
     {
-      "topic": "gang",
-      "slug": "gang",
+      "topic": "doomsday",
+      "slug": "doomsday",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "christmas posting deadlines",
+      "slug": "christmas-posting-deadlines",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "ella rutherford",
-      "slug": "ella-rutherford",
+      "topic": "december 25 snow forecast uk",
+      "slug": "december-25-snow-forecast-uk",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ryan searle",
-      "slug": "ryan-searle",
+      "topic": "university of nottingham cyberattack costs",
+      "slug": "university-of-nottingham-cyberattack-costs",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mamelodi sundowns south american signing",
-      "slug": "mamelodi-sundowns-south-american-signing",
+      "topic": "6/58 lotto result",
+      "slug": "6-58-lotto-result",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "liam livingstone",
-      "slug": "liam-livingstone",
-      "traffic": 1000,
+      "topic": "dentistry board exam 2026 result",
+      "slug": "dentistry-board-exam-2026-result",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "PH"
       ]
     },
     {
@@ -201,33 +155,59 @@
       ]
     },
     {
-      "topic": "marvel avengers doomsday premiere",
-      "slug": "marvel-avengers-doomsday-premiere",
+      "topic": "psl 12",
+      "slug": "psl-12",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "kevin o'leary",
-      "slug": "kevin-o-leary",
-      "traffic": 700,
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 800,
       "geos": [
-        "GB",
-        "IE"
+        "MY",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "colin farrell",
-      "slug": "colin-farrell",
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "product recall",
+      "slug": "product-recall",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "las vegas raiders football",
-      "slug": "las-vegas-raiders-football",
+      "topic": "ncis cbs mark harmon news",
+      "slug": "ncis-cbs-mark-harmon-news",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sherrod brown",
+      "slug": "sherrod-brown",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "heidi klum avengers doomsday premiere",
+      "slug": "heidi-klum-avengers-doomsday-premiere",
       "traffic": 500,
       "geos": [
         "US"
@@ -236,6 +216,14 @@
     {
       "topic": "pedestrian",
       "slug": "pedestrian",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "slug": "avengers-doomsday",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -255,6 +243,15 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "carabao cup",
+      "slug": "carabao-cup",
+      "traffic": 1100,
+      "geos": [
+        "IE",
+        "NG"
       ]
     }
   ]
