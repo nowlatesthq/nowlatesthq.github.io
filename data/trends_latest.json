@@ -1,14 +1,12 @@
 {
-  "updated": "2026-12-15T03:01:25+00:00",
+  "updated": "2026-12-15T04:01:25+00:00",
   "items": [
     {
       "topic": "hull vs spurs",
       "slug": "hull-vs-spurs",
-      "traffic": 40000,
+      "traffic": 30000,
       "geos": [
-        "SG",
         "KE",
-        "AE",
         "GH"
       ]
     },
@@ -21,20 +19,11 @@
       ]
     },
     {
-      "topic": "facebook login",
-      "slug": "facebook-login",
-      "traffic": 20000,
+      "topic": "oyo ipo gmp today",
+      "slug": "oyo-ipo-gmp-today",
+      "traffic": 10000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "hull city vs tottenham standings",
-      "slug": "hull-city-vs-tottenham-standings",
-      "traffic": 11000,
-      "geos": [
-        "IE",
-        "PK"
+        "IN"
       ]
     },
     {
@@ -46,56 +35,72 @@
       ]
     },
     {
-      "topic": "espanyol vs celta",
-      "slug": "espanyol-vs-celta",
-      "traffic": 3700,
+      "topic": "hull city vs tottenham standings",
+      "slug": "hull-city-vs-tottenham-standings",
+      "traffic": 10000,
       "geos": [
-        "KE",
-        "PK",
-        "AE",
-        "GH"
+        "IE"
       ]
     },
     {
       "topic": "grizzlies vs warriors",
       "slug": "grizzlies-vs-warriors",
-      "traffic": 1600,
+      "traffic": 2200,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
+        "NG",
+        "KE",
+        "AE",
         "HK"
       ]
     },
     {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
+      "topic": "new zealand vs bangladesh",
+      "slug": "new-zealand-vs-bangladesh",
       "traffic": 2700,
       "geos": [
-        "IN",
         "AU",
-        "PH"
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
+      "topic": "uae vs kuwait",
+      "slug": "uae-vs-kuwait",
+      "traffic": 2300,
+      "geos": [
+        "AU",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "darnell washington",
+      "slug": "darnell-washington",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hull city",
-      "slug": "hull-city",
-      "traffic": 2100,
+      "topic": "luka doncic",
+      "slug": "luka-doncic",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "NG",
-        "KE",
-        "GH"
+        "US"
+      ]
+    },
+    {
+      "topic": "hollywoodbets",
+      "slug": "hollywoodbets",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -109,107 +114,98 @@
       ]
     },
     {
-      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team match scorecard",
-      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
-      "traffic": 2000,
+      "topic": "espanyol vs celta",
+      "slug": "espanyol-vs-celta",
+      "traffic": 3000,
       "geos": [
-        "IN"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "bigg boss episode 100",
-      "slug": "bigg-boss-episode-100",
-      "traffic": 2000,
+      "topic": "lakers vs pelicans",
+      "slug": "lakers-vs-pelicans",
+      "traffic": 900,
       "geos": [
-        "IN"
+        "GB",
+        "NZ",
+        "SG",
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "toronto maple leafs nhl",
-      "slug": "toronto-maple-leafs-nhl",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "baylor scheierman",
-      "slug": "baylor-scheierman",
+      "topic": "lakers schedule",
+      "slug": "lakers-schedule",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "surfing",
-      "slug": "surfing",
+      "topic": "cam heyward",
+      "slug": "cam-heyward",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cna",
+      "slug": "cna",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "magic vs 76ers",
-      "slug": "magic-vs-76ers",
-      "traffic": 1000,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "benfica vs braga",
-      "slug": "benfica-vs-braga",
-      "traffic": 1200,
-      "geos": [
-        "MY",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hollywoodbets",
-      "slug": "hollywoodbets",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "suns vs hawks",
-      "slug": "suns-vs-hawks",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "silver",
-      "slug": "silver",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "al jazeera english",
-      "slug": "al-jazeera-english",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
       "topic": "jaguars vs steelers",
       "slug": "jaguars-vs-steelers",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 1600,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "stephen curry",
+      "slug": "stephen-curry",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "sl-w vs au-w",
+      "slug": "sl-w-vs-au-w",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "cedric coward",
+      "slug": "cedric-coward",
       "traffic": 600,
       "geos": [
         "GB",
-        "NZ"
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -221,51 +217,60 @@
       ]
     },
     {
-      "topic": "wrestlemania 43",
-      "slug": "wrestlemania-43",
+      "topic": "multan sultans",
+      "slug": "multan-sultans",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "norman powell",
+      "slug": "norman-powell",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "marlo thomas",
+      "slug": "marlo-thomas",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aew revolution 2027",
-      "slug": "aew-revolution-2027",
+      "topic": "jj watt",
+      "slug": "jj-watt",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "oregon state basketball",
-      "slug": "oregon-state-basketball",
+      "topic": "selena gomez",
+      "slug": "selena-gomez",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is luka playing tonight",
-      "slug": "is-luka-playing-tonight",
-      "traffic": 500,
+      "topic": "woolworths group",
+      "slug": "woolworths-group",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "kyle davis the voice",
-      "slug": "kyle-davis-the-voice",
-      "traffic": 500,
+      "topic": "nz-w vs banw",
+      "slug": "nz-w-vs-banw",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kevin owens",
-      "slug": "kevin-owens",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     }
   ]
