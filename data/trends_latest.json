@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-15T10:01:24+00:00",
+  "updated": "2026-12-15T11:01:35+00:00",
   "items": [
     {
       "topic": "marvel avengers doomsday",
       "slug": "marvel-avengers-doomsday",
-      "traffic": 12000,
+      "traffic": 14500,
       "geos": [
         "AU",
+        "IE",
+        "ZA",
         "MY",
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "sensex index",
+      "slug": "sensex-index",
+      "traffic": 20000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -21,46 +31,69 @@
       ]
     },
     {
+      "topic": "ny knicks",
+      "slug": "ny-knicks",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "sydney sixers vs brisbane heat",
       "slug": "sydney-sixers-vs-brisbane-heat",
-      "traffic": 5500,
+      "traffic": 11000,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "christmas",
-      "slug": "christmas",
+      "topic": "new covid variant perijove",
+      "slug": "new-covid-variant-perijove",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "baroness casey benefits bill review",
+      "slug": "baroness-casey-benefits-bill-review",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "financial regulator drops car redress",
-      "slug": "financial-regulator-drops-car-redress",
-      "traffic": 2000,
+      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team",
+      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
+      "traffic": 2200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "callum vidler",
-      "slug": "callum-vidler",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "john f. kennedy international airport",
-      "slug": "john-f-kennedy-international-airport",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "IE",
+        "MY",
         "AE"
+      ]
+    },
+    {
+      "topic": "ss550",
+      "slug": "ss550",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "porter airlines pilots strike update",
+      "slug": "porter-airlines-pilots-strike-update",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mark carney trump g20",
+      "slug": "mark-carney-trump-g20",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -89,16 +122,24 @@
       ]
     },
     {
-      "topic": "trump g20 summit miami",
-      "slug": "trump-g20-summit-miami",
+      "topic": "steven pressley",
+      "slug": "steven-pressley",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ford raptors impounded by mashaba",
-      "slug": "ford-raptors-impounded-by-mashaba",
+      "topic": "lotto result dec 15 2026",
+      "slug": "lotto-result-dec-15-2026",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "gqeberha",
+      "slug": "gqeberha",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -121,27 +162,20 @@
       ]
     },
     {
-      "topic": "susan boyle red carpet",
-      "slug": "susan-boyle-red-carpet",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "tszyu lara rematch clause",
       "slug": "tszyu-lara-rematch-clause",
       "traffic": 1000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "john f. kennedy international airport",
+      "slug": "john-f-kennedy-international-airport",
+      "traffic": 1000,
+      "geos": [
+        "IE",
+        "AE"
       ]
     },
     {
@@ -153,11 +187,44 @@
       ]
     },
     {
-      "topic": "espanyol vs rc celta de vigo standings",
-      "slug": "espanyol-vs-rc-celta-de-vigo-standings",
-      "traffic": 2000,
+      "topic": "zendaya",
+      "slug": "zendaya",
+      "traffic": 600,
       "geos": [
-        "GH"
+        "AU",
+        "NG"
+      ]
+    },
+    {
+      "topic": "servicio de ciudadanía e inmigración de los estados unidos",
+      "slug": "servicio-de-ciudadania-e-inmigracion-de-los-estados-unidos",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "school closures",
+      "slug": "school-closures",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "slug": "avengers-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "singapore ai economic boom",
+      "slug": "singapore-ai-economic-boom",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -169,87 +236,20 @@
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 1000,
+      "topic": "skydive chatgpt",
+      "slug": "skydive-chatgpt",
+      "traffic": 700,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "bihar vs tamil nadu vijay hazare",
-      "slug": "bihar-vs-tamil-nadu-vijay-hazare",
-      "traffic": 1000,
-      "geos": [
+        "MY",
         "AE"
       ]
     },
     {
-      "topic": "azure",
-      "slug": "azure",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "zendaya",
-      "slug": "zendaya",
-      "traffic": 500,
-      "geos": [
-        "AU",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
+      "topic": "trump g20 summit miami",
+      "slug": "trump-g20-summit-miami",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "lloyds share price",
-      "slug": "lloyds-share-price",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gqeberha",
-      "slug": "gqeberha",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "roadblock",
-      "slug": "roadblock",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "icloud 送apple tv",
-      "slug": "icloud-apple-tv",
-      "traffic": 700,
-      "geos": [
-        "HK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "om",
-      "slug": "om",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]

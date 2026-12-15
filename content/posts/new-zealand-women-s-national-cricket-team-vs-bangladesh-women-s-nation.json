@@ -11,6 +11,7 @@
     "new zealand cricket"
   ],
   "key_points": [
+    "Amelia Kerr reclaims the number one spot in the ICC women's T20I all-rounder rankings after the series sweep.",
     "Maddy Green and the bowling attack secured a decisive series victory for New Zealand.",
     "Bangladesh faced two heavy defeats during the tour, highlighting ongoing struggles for the Tigresses.",
     "Young talent Izzy Sharp drew inspiration from a former captain to power the White Ferns to an opening win."
@@ -40,6 +41,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "ICC Rankings: Kerr Displaces Hayley Matthews To Return To T20I All-Rounders’ Summit",
+      "url": "https://ommcomnews.com/sports-news/icc-rankings-kerr-displaces-hayley-matthews-to-return-to-t20i-all-rounders-summit/",
+      "source": "Ommcom News"
+    },
+    {
+      "title": "AMELIA KERR RECLAIMS NO. 1 SPOT IN ICC WOMEN’S T20I ALL-ROUNDER RANKINGS",
+      "url": "https://www.icc-cricket.com/media-releases/amelia-kerr-reclaims-no-1-spot-in-icc-women-s-t20i-all-rounder-rankings",
+      "source": "ICC"
+    },
+    {
+      "title": "New Zealand skipper regains top ranking for T20I all-rounders",
+      "url": "https://www.icc-cricket.com/news/new-zealand-skipper-regains-top-ranking-for-t20i-all-rounders",
+      "source": "ICC"
+    },
+    {
       "title": "Maddy Green, bowlers give New Zealand series win",
       "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-2nd-t20i-1539522/match-report",
       "source": "Cricinfo"
@@ -62,8 +78,13 @@
     "credit_url": ""
   },
   "published": "2026-12-15T03:03:56+00:00",
-  "modified": "2026-12-15T03:03:56+00:00",
+  "modified": "2026-12-15T11:04:58+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-15T11:04:58+00:00",
+      "html": "<p>The White Ferns have officially put the finishing touches on a dominant series sweep against Bangladesh. Following earlier standout performances, standout batting and a strong bowling unit sealed the final victory to cap off the tour.</p><p>In individual milestones, New Zealand captain Amelia Kerr has officially reclaimed the top spot in the ICC women's T20I all-rounder rankings. Kerr displaced Hayley Matthews to sit comfortably back at the summit of the international leaderboards.</p>"
+    }
+  ]
 }
