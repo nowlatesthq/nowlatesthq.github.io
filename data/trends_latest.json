@@ -1,14 +1,29 @@
 {
-  "updated": "2026-12-15T15:01:32+00:00",
+  "updated": "2026-12-15T16:01:22+00:00",
   "items": [
+    {
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 7600,
+      "geos": [
+        "US",
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
     {
       "topic": "sydney sixers vs brisbane heat standings",
       "slug": "sydney-sixers-vs-brisbane-heat-standings",
-      "traffic": 42000,
+      "traffic": 20000,
       "geos": [
-        "AU",
-        "PK",
-        "AE"
+        "AU"
       ]
     },
     {
@@ -20,13 +35,11 @@
       ]
     },
     {
-      "topic": "kevin o'leary",
-      "slug": "kevin-o-leary",
-      "traffic": 5300,
+      "topic": "south carolina gamecocks football",
+      "slug": "south-carolina-gamecocks-football",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "GB",
-        "IE"
+        "US"
       ]
     },
     {
@@ -38,39 +51,10 @@
       ]
     },
     {
-      "topic": "bucky irving",
-      "slug": "bucky-irving",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "al-hazem vs al qadsiah",
-      "slug": "al-hazem-vs-al-qadsiah",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "IN",
-        "ZA",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "gratuity pay for government employees",
-      "slug": "gratuity-pay-for-government-employees",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "forex factory",
       "slug": "forex-factory",
-      "traffic": 3100,
+      "traffic": 3500,
       "geos": [
-        "CA",
         "MY",
         "KE",
         "PK",
@@ -88,11 +72,51 @@
       ]
     },
     {
-      "topic": "chanmari fc vs gokulam kerala fc standings",
-      "slug": "chanmari-fc-vs-gokulam-kerala-fc-standings",
+      "topic": "avión",
+      "slug": "avion",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "world chess",
+      "slug": "world-chess",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "san beda jru ncaa finals",
+      "slug": "san-beda-jru-ncaa-finals",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "6/58 lotto result today",
+      "slug": "6-58-lotto-result-today",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "leading candidate replace fred vasseur",
+      "slug": "leading-candidate-replace-fred-vasseur",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "recalled chicken nuggets canada",
+      "slug": "recalled-chicken-nuggets-canada",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -104,68 +128,68 @@
       ]
     },
     {
-      "topic": "chess",
-      "slug": "chess",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
+      "topic": "superdrag",
+      "slug": "superdrag",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "devin cochran",
-      "slug": "devin-cochran",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore bank stocks sell-off",
-      "slug": "singapore-bank-stocks-sell-off",
+      "topic": "rts link",
+      "slug": "rts-link",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "pub",
-      "slug": "pub",
+      "topic": "gang",
+      "slug": "gang",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "6/58 lotto result",
-      "slug": "6-58-lotto-result",
-      "traffic": 2000,
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "jru",
-      "slug": "jru",
-      "traffic": 2000,
+      "topic": "ella rutherford",
+      "slug": "ella-rutherford",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "south african social security agency",
-      "slug": "south-african-social-security-agency",
+      "topic": "ryan searle",
+      "slug": "ryan-searle",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mamelodi sundowns south american signing",
+      "slug": "mamelodi-sundowns-south-american-signing",
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "liam livingstone",
+      "slug": "liam-livingstone",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -177,15 +201,6 @@
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
       "topic": "marvel avengers doomsday premiere",
       "slug": "marvel-avengers-doomsday-premiere",
       "traffic": 2000,
@@ -194,11 +209,12 @@
       ]
     },
     {
-      "topic": "pastor bolaji",
-      "slug": "pastor-bolaji",
-      "traffic": 2000,
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
+      "traffic": 700,
       "geos": [
-        "GH"
+        "GB",
+        "IE"
       ]
     },
     {
@@ -210,16 +226,16 @@
       ]
     },
     {
-      "topic": "kodansha",
-      "slug": "kodansha",
+      "topic": "las vegas raiders football",
+      "slug": "las-vegas-raiders-football",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new zealand cyber attacks",
-      "slug": "new-zealand-cyber-attacks",
+      "topic": "pedestrian",
+      "slug": "pedestrian",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -234,27 +250,11 @@
       ]
     },
     {
-      "topic": "rts link",
-      "slug": "rts-link",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "china blizzard flight cancellations",
       "slug": "china-blizzard-flight-cancellations",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "christmas posting deadlines",
-      "slug": "christmas-posting-deadlines",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     }
   ]
