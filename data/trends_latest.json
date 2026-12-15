@@ -1,13 +1,16 @@
 {
-  "updated": "2026-12-15T19:01:22+00:00",
+  "updated": "2026-12-15T20:01:22+00:00",
   "items": [
     {
-      "topic": "zamora vs betis",
-      "slug": "zamora-vs-betis",
-      "traffic": 14700,
+      "topic": "real zaragoza vs barcelona",
+      "slug": "real-zaragoza-vs-barcelona",
+      "traffic": 94400,
       "geos": [
+        "IN",
         "CA",
-        "GB",
+        "AU",
+        "NZ",
+        "SG",
         "IE",
         "ZA",
         "MY",
@@ -19,69 +22,70 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
+      "topic": "man city vs bradford city",
+      "slug": "man-city-vs-bradford-city",
+      "traffic": 57000,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "zamora vs betis",
+      "slug": "zamora-vs-betis",
+      "traffic": 10100,
+      "geos": [
+        "AU",
+        "IE",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "cyber attacks australia",
+      "slug": "cyber-attacks-australia",
       "traffic": 20000,
       "geos": [
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "west indies vs pakistan",
-      "slug": "west-indies-vs-pakistan",
-      "traffic": 7900,
-      "geos": [
-        "US",
-        "CA",
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "galleri cancer test",
-      "slug": "galleri-cancer-test",
-      "traffic": 5000,
+      "topic": "thomas castellanos",
+      "slug": "thomas-castellanos",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
-      "traffic": 2900,
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 10500,
       "geos": [
-        "IN",
-        "ZA",
-        "MY",
+        "CA",
         "PK",
-        "GH"
+        "AE"
       ]
     },
     {
-      "topic": "marvel avengers doomsday review",
-      "slug": "marvel-avengers-doomsday-review",
-      "traffic": 5000,
+      "topic": "real saragosse – barcelone",
+      "slug": "real-saragosse-barcelone",
+      "traffic": 2700,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "australia points test",
-      "slug": "australia-points-test",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "al-hazem f.c. vs al-qadsiah fc standings",
-      "slug": "al-hazem-f-c-vs-al-qadsiah-fc-standings",
-      "traffic": 3500,
-      "geos": [
-        "KE",
-        "PK",
-        "AE",
+        "US",
+        "CA",
         "GH"
       ]
     },
@@ -94,15 +98,6 @@
       ]
     },
     {
-      "topic": "hayley matthews",
-      "slug": "hayley-matthews",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
       "topic": "san beda jru ncaa finals",
       "slug": "san-beda-jru-ncaa-finals",
       "traffic": 5000,
@@ -111,47 +106,19 @@
       ]
     },
     {
-      "topic": "jeffrey dean morgan",
-      "slug": "jeffrey-dean-morgan",
-      "traffic": 2000,
+      "topic": "bologna vs palermo",
+      "slug": "bologna-vs-palermo",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "europa vs málaga",
-      "slug": "europa-vs-malaga",
-      "traffic": 1400,
-      "geos": [
-        "IN",
+        "US",
         "GB",
         "NG",
-        "GH"
+        "KE"
       ]
     },
     {
-      "topic": "al-ahli vs al-ettifaq",
-      "slug": "al-ahli-vs-al-ettifaq",
-      "traffic": 1600,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "ipl",
-      "slug": "ipl",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "west indies women vs pakistan women's national cricket team match scorecard",
-      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team-match-scor",
+      "topic": "kolkata weather",
+      "slug": "kolkata-weather",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -166,51 +133,28 @@
       ]
     },
     {
-      "topic": "final cpp oas payments 2026",
-      "slug": "final-cpp-oas-payments-2026",
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "will hammond",
+      "slug": "will-hammond",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sydney storm",
-      "slug": "sydney-storm",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "oba femi",
-      "slug": "oba-femi",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snow squall",
-      "slug": "snow-squall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "denzel washington new netflix thriller",
-      "slug": "denzel-washington-new-netflix-thriller",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "europa - málaga",
-      "slug": "europa-malaga",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -222,16 +166,8 @@
       ]
     },
     {
-      "topic": "doomsday",
-      "slug": "doomsday",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dani dyer strictly come dancing",
-      "slug": "dani-dyer-strictly-come-dancing",
+      "topic": "denise eastenders",
+      "slug": "denise-eastenders",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -246,27 +182,101 @@
       ]
     },
     {
-      "topic": "psl",
-      "slug": "psl",
+      "topic": "kaizer chiefs game today",
+      "slug": "kaizer-chiefs-game-today",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "freezing rain",
-      "slug": "freezing-rain",
-      "traffic": 1000,
+      "topic": "chiefs",
+      "slug": "chiefs",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
-      "topic": "trump g20",
-      "slug": "trump-g20",
+      "topic": "betway premiership",
+      "slug": "betway-premiership",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "al-hazem f.c. vs al-qadsiah fc standings",
+      "slug": "al-hazem-f-c-vs-al-qadsiah-fc-standings",
+      "traffic": 1500,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "hbl psl 2027 auction date",
+      "slug": "hbl-psl-2027-auction-date",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "esquire",
+      "slug": "esquire",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "alex pretti",
+      "slug": "alex-pretti",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christopher laneve",
+      "slug": "christopher-laneve",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "skyy clark",
+      "slug": "skyy-clark",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oscars shortlist",
+      "slug": "oscars-shortlist",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "auckland weather",
+      "slug": "auckland-weather",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "playstation plus games",
+      "slug": "playstation-plus-games",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
