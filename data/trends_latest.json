@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-15T05:01:25+00:00",
+  "updated": "2026-12-15T06:01:25+00:00",
   "items": [
-    {
-      "topic": "steelers nfl standings",
-      "slug": "steelers-nfl-standings",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lakers",
-      "slug": "lakers",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
     {
       "topic": "hull vs spurs",
       "slug": "hull-vs-spurs",
@@ -28,24 +11,18 @@
       ]
     },
     {
-      "topic": "timberwolves",
-      "slug": "timberwolves",
-      "traffic": 10000,
+      "topic": "lakers vs pelicans",
+      "slug": "lakers-vs-pelicans",
+      "traffic": 3500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new zealand vs bangladesh",
-      "slug": "new-zealand-vs-bangladesh",
-      "traffic": 5700,
-      "geos": [
+        "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
-        "PK",
-        "AE"
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -57,47 +34,33 @@
       ]
     },
     {
-      "topic": "grizzlies vs warriors",
-      "slug": "grizzlies-vs-warriors",
-      "traffic": 2200,
+      "topic": "cna",
+      "slug": "cna",
+      "traffic": 5300,
       "geos": [
-        "GB",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "SG",
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "uae vs kuwait",
-      "slug": "uae-vs-kuwait",
-      "traffic": 4500,
+      "topic": "new zealand vs bangladesh",
+      "slug": "new-zealand-vs-bangladesh",
+      "traffic": 4300,
       "geos": [
-        "MY",
+        "SG",
+        "ZA",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 1600,
+      "topic": "uae vs kuwait",
+      "slug": "uae-vs-kuwait",
+      "traffic": 4000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "knicks vs houston rockets",
-      "slug": "knicks-vs-houston-rockets",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -111,34 +74,69 @@
       ]
     },
     {
-      "topic": "severe weather",
-      "slug": "severe-weather",
+      "topic": "pastor bolaji idowu",
+      "slug": "pastor-bolaji-idowu",
+      "traffic": 5000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "harry brook psl offer",
+      "slug": "harry-brook-psl-offer",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ivar stenberg",
-      "slug": "ivar-stenberg",
-      "traffic": 1200,
+      "topic": "espanyol vs celta",
+      "slug": "espanyol-vs-celta",
+      "traffic": 3000,
       "geos": [
-        "US",
-        "CA"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "jaguars vs steelers",
-      "slug": "jaguars-vs-steelers",
+      "topic": "grizzlies vs warriors",
+      "slug": "grizzlies-vs-warriors",
       "traffic": 1200,
       "geos": [
-        "GB",
-        "NZ"
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "woolworths group",
-      "slug": "woolworths-group",
+      "topic": "dune 2",
+      "slug": "dune-2",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nz-w vs banw",
+      "slug": "nz-w-vs-banw",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -153,96 +151,62 @@
       ]
     },
     {
-      "topic": "cna",
-      "slug": "cna",
+      "topic": "changi airport group stolen data",
+      "slug": "changi-airport-group-stolen-data",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "ruth langsford",
-      "slug": "ruth-langsford",
+      "topic": "dubai air taxi pricing",
+      "slug": "dubai-air-taxi-pricing",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "AE"
       ]
     },
     {
-      "topic": "nse share price",
-      "slug": "nse-share-price",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dollar",
-      "slug": "dollar",
+      "topic": "sydney metro",
+      "slug": "sydney-metro",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bulls vs heat",
-      "slug": "bulls-vs-heat",
+      "topic": "jazz vs timberwolves",
+      "slug": "jazz-vs-timberwolves",
       "traffic": 500,
       "geos": [
         "GB",
         "NZ",
-        "SG",
+        "ZA",
         "MY"
       ]
     },
     {
-      "topic": "pastor bolaji idowu",
-      "slug": "pastor-bolaji-idowu",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "ig",
-      "slug": "ig",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "espanyol vs rc celta de vigo standings",
-      "slug": "espanyol-vs-rc-celta-de-vigo-standings",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "rockets vs knicks",
-      "slug": "rockets-vs-knicks",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
+      "topic": "dwayne johnson",
+      "slug": "dwayne-johnson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "changi airport group stolen data",
-      "slug": "changi-airport-group-stolen-data",
+      "topic": "ruth langsford eamonn holmes funeral",
+      "slug": "ruth-langsford-eamonn-holmes-funeral",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
+      ]
+    },
+    {
+      "topic": "richard corrigan business losses",
+      "slug": "richard-corrigan-business-losses",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -254,11 +218,13 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 1000,
+      "topic": "bulls vs heat",
+      "slug": "bulls-vs-heat",
+      "traffic": 400,
       "geos": [
-        "AE"
+        "GB",
+        "NZ",
+        "SG"
       ]
     },
     {
@@ -267,6 +233,39 @@
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "uk military",
+      "slug": "uk-military",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jj scheepers",
+      "slug": "jj-scheepers",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "hotel",
+      "slug": "hotel",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "quentin grimes",
+      "slug": "quentin-grimes",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "PH"
       ]
     }
   ]
