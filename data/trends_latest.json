@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-14T23:01:27+00:00",
+  "updated": "2026-12-15T00:01:25+00:00",
   "items": [
     {
       "topic": "hull vs spurs",
       "slug": "hull-vs-spurs",
-      "traffic": 37100,
+      "traffic": 57200,
       "geos": [
         "NZ",
         "SG",
         "PH",
+        "ZA",
         "MY",
         "KE",
         "PK",
         "AE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "el nino winter snow states",
-      "slug": "el-nino-winter-snow-states",
-      "traffic": 10000,
+      "topic": "jaguars",
+      "slug": "jaguars",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
@@ -33,9 +35,27 @@
       ]
     },
     {
+      "topic": "wizards vs celtics",
+      "slug": "wizards-vs-celtics",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "oilers vs canadiens",
+      "slug": "oilers-vs-canadiens",
+      "traffic": 6000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
       "topic": "espanyol vs celta",
       "slug": "espanyol-vs-celta",
-      "traffic": 4900,
+      "traffic": 5900,
       "geos": [
         "ZA",
         "MY",
@@ -46,14 +66,21 @@
       ]
     },
     {
-      "topic": "benfica vs braga",
-      "slug": "benfica-vs-braga",
-      "traffic": 3400,
+      "topic": "dionne warwick",
+      "slug": "dionne-warwick",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "ZA",
+        "US"
+      ]
+    },
+    {
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
+      "traffic": 3700,
+      "geos": [
+        "IE",
         "MY",
-        "KE",
+        "PK",
         "AE",
         "GH"
       ]
@@ -73,12 +100,21 @@
       ]
     },
     {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 3000,
+      "topic": "mtg commander banned cards",
+      "slug": "mtg-commander-banned-cards",
+      "traffic": 5000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "benfica vs braga",
+      "slug": "benfica-vs-braga",
+      "traffic": 3200,
+      "geos": [
+        "ZA",
         "MY",
-        "PK",
+        "KE",
         "AE",
         "GH"
       ]
@@ -86,40 +122,12 @@
     {
       "topic": "juventus",
       "slug": "juventus",
-      "traffic": 2900,
+      "traffic": 2800,
       "geos": [
         "ZA",
         "MY",
         "NG",
-        "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "paulo avelino",
-      "slug": "paulo-avelino",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "chatgpt skydive",
-      "slug": "chatgpt-skydive",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "dubai capitals vs abu dhabi knight riders standings",
-      "slug": "dubai-capitals-vs-abu-dhabi-knight-riders-standings",
-      "traffic": 3000,
-      "geos": [
-        "PK",
-        "AE"
       ]
     },
     {
@@ -131,19 +139,19 @@
       ]
     },
     {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 2000,
+      "topic": "rico dowdle",
+      "slug": "rico-dowdle",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "kim campbell",
-      "slug": "kim-campbell",
-      "traffic": 2000,
+      "topic": "the rookie",
+      "slug": "the-rookie",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -155,11 +163,12 @@
       ]
     },
     {
-      "topic": "ruth langsford",
-      "slug": "ruth-langsford",
-      "traffic": 2000,
+      "topic": "chatgpt skydive",
+      "slug": "chatgpt-skydive",
+      "traffic": 1000,
       "geos": [
-        "IE"
+        "IN",
+        "AU"
       ]
     },
     {
@@ -172,81 +181,42 @@
       ]
     },
     {
-      "topic": "matthew wright",
-      "slug": "matthew-wright",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fred vasseur ferrari",
-      "slug": "fred-vasseur-ferrari",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "ss rajamouli varanasi",
-      "slug": "ss-rajamouli-varanasi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cruz hewitt",
-      "slug": "cruz-hewitt",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "juventus fc",
       "slug": "juventus-fc",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "ZA",
         "KE"
       ]
     },
     {
-      "topic": "nicolás maduro",
-      "slug": "nicolas-maduro",
+      "topic": "magic vs 76ers",
+      "slug": "magic-vs-76ers",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "snow forecast ontario",
+      "slug": "snow-forecast-ontario",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hailey bieber",
+      "slug": "hailey-bieber",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cate blanchett",
-      "slug": "cate-blanchett",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ree drummond",
-      "slug": "ree-drummond",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blake baker",
-      "slug": "blake-baker",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sauce gardner",
-      "slug": "sauce-gardner",
+      "topic": "chris rodriguez",
+      "slug": "chris-rodriguez",
       "traffic": 500,
       "geos": [
         "US"
@@ -261,19 +231,51 @@
       ]
     },
     {
-      "topic": "meteor shower nz",
-      "slug": "meteor-shower-nz",
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
-      "topic": "waikato times",
-      "slug": "waikato-times",
+      "topic": "youlin chen",
+      "slug": "youlin-chen",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
+      ]
+    },
+    {
+      "topic": "danny o'carroll",
+      "slug": "danny-o-carroll",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dubai capitals vs abu dhabi knight riders standings",
+      "slug": "dubai-capitals-vs-abu-dhabi-knight-riders-standings",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "women's national cricket league",
+      "slug": "women-s-national-cricket-league",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "oilers game tonight",
+      "slug": "oilers-game-tonight",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
