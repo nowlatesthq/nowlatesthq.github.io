@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T12:01:27+00:00",
+  "updated": "2026-12-15T13:01:21+00:00",
   "items": [
+    {
+      "topic": "sydney sixers vs brisbane heat standings",
+      "slug": "sydney-sixers-vs-brisbane-heat-standings",
+      "traffic": 42000,
+      "geos": [
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -12,7 +22,7 @@
     {
       "topic": "marvel avengers doomsday",
       "slug": "marvel-avengers-doomsday",
-      "traffic": 8000,
+      "traffic": 9000,
       "geos": [
         "IE",
         "ZA",
@@ -22,44 +32,19 @@
       ]
     },
     {
-      "topic": "bse sensex",
-      "slug": "bse-sensex",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "donald trump g20 summit",
-      "slug": "donald-trump-g20-summit",
+      "topic": "iv wellness infusions hospitalisations australia",
+      "slug": "iv-wellness-infusions-hospitalisations-australia",
       "traffic": 5000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "sydney sixers vs brisbane heat",
-      "slug": "sydney-sixers-vs-brisbane-heat",
-      "traffic": 11000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "météo",
-      "slug": "meteo",
+      "topic": "cybercrime",
+      "slug": "cybercrime",
       "traffic": 5000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jacky liang suspects",
-      "slug": "jacky-liang-suspects",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -71,44 +56,36 @@
       ]
     },
     {
-      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team",
-      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
-      "traffic": 2500,
+      "topic": "theweathernetwork",
+      "slug": "theweathernetwork",
+      "traffic": 2000,
       "geos": [
-        "MY",
-        "AE"
+        "CA"
       ]
     },
     {
-      "topic": "johnson wallace burnham russia dispute",
-      "slug": "johnson-wallace-burnham-russia-dispute",
+      "topic": "bbl scores",
+      "slug": "bbl-scores",
       "traffic": 2000,
       "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "christa pike",
+      "slug": "christa-pike",
+      "traffic": 1000,
+      "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "presenter exits bbc weather after decades",
-      "slug": "presenter-exits-bbc-weather-after-decades",
-      "traffic": 2000,
+      "topic": "christian horner",
+      "slug": "christian-horner",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "steven pressley",
-      "slug": "steven-pressley",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 2000,
-      "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -120,12 +97,46 @@
       ]
     },
     {
+      "topic": "katie price",
+      "slug": "katie-price",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "slug": "avengers-doomsday",
+      "traffic": 1500,
+      "geos": [
+        "NZ",
+        "HK"
+      ]
+    },
+    {
+      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team",
+      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
+      "traffic": 1500,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
       "topic": "donald trump",
       "slug": "donald-trump",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "vehicle",
+      "slug": "vehicle",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -137,8 +148,8 @@
       ]
     },
     {
-      "topic": "district",
-      "slug": "district",
+      "topic": "india vs thailand u19 asia cup",
+      "slug": "india-vs-thailand-u19-asia-cup",
       "traffic": 1000,
       "geos": [
         "IN"
@@ -153,11 +164,22 @@
       ]
     },
     {
-      "topic": "tszyu lara rematch clause",
-      "slug": "tszyu-lara-rematch-clause",
+      "topic": "jfk airport",
+      "slug": "jfk-airport",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "zendaya",
+      "slug": "zendaya",
+      "traffic": 800,
+      "geos": [
+        "CA",
+        "IE",
+        "NG"
       ]
     },
     {
@@ -169,19 +191,36 @@
       ]
     },
     {
-      "topic": "samira de stefano",
-      "slug": "samira-de-stefano",
+      "topic": "police",
+      "slug": "police",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "jumanji open world",
+      "slug": "jumanji-open-world",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "avengers doomsday",
-      "slug": "avengers-doomsday",
+      "topic": "el nino",
+      "slug": "el-nino",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "slug": "doomsday",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -201,53 +240,20 @@
       ]
     },
     {
-      "topic": "katie price",
-      "slug": "katie-price",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "bbl",
-      "slug": "bbl",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "strictly come dancing final absence",
-      "slug": "strictly-come-dancing-final-absence",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "andy burnham ai warning",
-      "slug": "andy-burnham-ai-warning",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "south africa left out g20",
-      "slug": "south-africa-left-out-g20",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "icloud 送apple tv",
-      "slug": "icloud-apple-tv",
+      "topic": "dune 3",
+      "slug": "dune-3",
       "traffic": 700,
       "geos": [
-        "HK",
-        "HK"
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "racing post",
+      "slug": "racing-post",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
