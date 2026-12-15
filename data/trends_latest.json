@@ -1,66 +1,58 @@
 {
-  "updated": "2026-12-15T08:01:22+00:00",
+  "updated": "2026-12-15T09:01:30+00:00",
   "items": [
     {
-      "topic": "woolworths group",
-      "slug": "woolworths-group",
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 20000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "sri lanka vs australia",
-      "slug": "sri-lanka-vs-australia",
-      "traffic": 7900,
+      "topic": "mar a lago",
+      "slug": "mar-a-lago",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "ZA",
-        "MY",
-        "PK",
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "sydney sixers vs brisbane heat match scorecard",
-      "slug": "sydney-sixers-vs-brisbane-heat-match-scorecard",
-      "traffic": 7000,
+      "topic": "adelaide united vs brisbane roar",
+      "slug": "adelaide-united-vs-brisbane-roar",
+      "traffic": 2600,
       "geos": [
         "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "cpf basic healthcare sum 2027",
-      "slug": "cpf-basic-healthcare-sum-2027",
-      "traffic": 10000,
-      "geos": [
+        "AU",
+        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 4000,
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 5000,
       "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "azure",
+      "slug": "azure",
+      "traffic": 1600,
+      "geos": [
+        "US",
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "hull vs spurs",
-      "slug": "hull-vs-spurs",
-      "traffic": 10000,
+      "topic": "sydney sixers vs brisbane heat",
+      "slug": "sydney-sixers-vs-brisbane-heat",
+      "traffic": 5200,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -72,79 +64,61 @@
       ]
     },
     {
-      "topic": "gta 6 march 2027",
-      "slug": "gta-6-march-2027",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "zendaya tom holland costume battle",
-      "slug": "zendaya-tom-holland-costume-battle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "government employee incentive marcos",
-      "slug": "government-employee-incentive-marcos",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "hea vs six",
-      "slug": "hea-vs-six",
+      "topic": "child care",
+      "slug": "child-care",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "hugh jackman sutton foster rumours",
-      "slug": "hugh-jackman-sutton-foster-rumours",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 2200,
+      "geos": [
+        "PH",
+        "PK"
+      ]
+    },
+    {
+      "topic": "chicago weather snowfall",
+      "slug": "chicago-weather-snowfall",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cybercrime",
+      "slug": "cybercrime",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "espanyol vs celta",
-      "slug": "espanyol-vs-celta",
-      "traffic": 3000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2100,
       "geos": [
-        "KE",
-        "GH"
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 1400,
+      "topic": "waterfall estate municipal debt",
+      "slug": "waterfall-estate-municipal-debt",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "ZA"
       ]
     },
     {
-      "topic": "snow weather forecast",
-      "slug": "snow-weather-forecast",
+      "topic": "jack edwards",
+      "slug": "jack-edwards",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rotten tomatoes",
-      "slug": "rotten-tomatoes",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -156,35 +130,61 @@
       ]
     },
     {
-      "topic": "canberra fire",
-      "slug": "canberra-fire",
+      "topic": "susan boyle red carpet",
+      "slug": "susan-boyle-red-carpet",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "callum vidler",
+      "slug": "callum-vidler",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "restaurant",
-      "slug": "restaurant",
+      "topic": "electricity",
+      "slug": "electricity",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "juventus fc vs ac monza standings",
+      "slug": "juventus-fc-vs-ac-monza-standings",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "lakers vs pelicans",
+      "slug": "lakers-vs-pelicans",
+      "traffic": 900,
+      "geos": [
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "spectrum outage",
+      "slug": "spectrum-outage",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jfk airport",
-      "slug": "jfk-airport",
+      "topic": "what is the mystery virus going around",
+      "slug": "what-is-the-mystery-virus-going-around",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -196,8 +196,8 @@
       ]
     },
     {
-      "topic": "ruth langsford eamonn holmes funeral",
-      "slug": "ruth-langsford-eamonn-holmes-funeral",
+      "topic": "new euro notes",
+      "slug": "new-euro-notes",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -212,18 +212,8 @@
       ]
     },
     {
-      "topic": "grizzlies vs warriors",
-      "slug": "grizzlies-vs-warriors",
-      "traffic": 800,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "baroness casey",
-      "slug": "baroness-casey",
+      "topic": "katie price",
+      "slug": "katie-price",
       "traffic": 500,
       "geos": [
         "GB"
@@ -238,16 +228,24 @@
       ]
     },
     {
-      "topic": "udhayanidhi stalin",
-      "slug": "udhayanidhi-stalin",
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bbl live",
+      "slug": "bbl-live",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "king cast",
-      "slug": "king-cast",
+      "topic": "bar association",
+      "slug": "bar-association",
       "traffic": 500,
       "geos": [
         "IN"
