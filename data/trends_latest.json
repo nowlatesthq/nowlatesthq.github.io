@@ -1,32 +1,15 @@
 {
-  "updated": "2026-12-15T22:01:21+00:00",
+  "updated": "2026-12-15T23:01:25+00:00",
   "items": [
     {
       "topic": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 82500,
+      "traffic": 74100,
       "geos": [
         "NZ",
         "SG",
         "PH",
-        "IE",
-        "MY",
         "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "man city vs bradford city",
-      "slug": "man-city-vs-bradford-city",
-      "traffic": 69300,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "IE",
-        "MY",
         "PK",
         "AE",
         "HK",
@@ -34,52 +17,37 @@
       ]
     },
     {
-      "topic": "woolworths data breach recovery challenges",
-      "slug": "woolworths-data-breach-recovery-challenges",
+      "topic": "man city vs bradford city",
+      "slug": "man-city-vs-bradford-city",
+      "traffic": 45700,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "PK",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "chippa united f.c. vs amazulu f.c. standings",
+      "slug": "chippa-united-f-c-vs-amazulu-f-c-standings",
       "traffic": 20000,
       "geos": [
-        "AU"
+        "ZA"
       ]
     },
     {
       "topic": "antequera vs villarreal",
       "slug": "antequera-vs-villarreal",
-      "traffic": 9200,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "west indies vs pakistan",
-      "slug": "west-indies-vs-pakistan",
-      "traffic": 10300,
+      "traffic": 4900,
       "geos": [
         "AU",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "real zaragoza vs fc barcelona lineups",
-      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
-      "traffic": 7500,
-      "geos": [
+        "IE",
         "ZA",
-        "NG",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "zamora vs betis",
-      "slug": "zamora-vs-betis",
-      "traffic": 4500,
-      "geos": [
-        "PK",
+        "MY",
+        "KE",
         "AE",
         "GH"
       ]
@@ -87,20 +55,71 @@
     {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 5000,
+      "traffic": 7000,
       "geos": [
-        "NZ"
+        "NZ",
+        "SG"
       ]
     },
     {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 2900,
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 10200,
       "geos": [
-        "IN",
-        "ZA",
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "australian central bank gold sale",
+      "slug": "australian-central-bank-gold-sale",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "barcelona match today",
+      "slug": "barcelona-match-today",
+      "traffic": 6000,
+      "geos": [
         "NG",
         "GH"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "AE"
+      ]
+    },
+    {
+      "topic": "zamora vs betis",
+      "slug": "zamora-vs-betis",
+      "traffic": 2600,
+      "geos": [
+        "SG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "servicio de control de inmigración y aduanas",
+      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new york knicks",
+      "slug": "new-york-knicks",
+      "traffic": 5000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -112,99 +131,115 @@
       ]
     },
     {
-      "topic": "orian goren",
-      "slug": "orian-goren",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "GB",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "bbc licence fee council tax",
-      "slug": "bbc-licence-fee-council-tax",
+      "topic": "labour mp adam jogee",
+      "slug": "labour-mp-adam-jogee",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "david reynolds supercars",
-      "slug": "david-reynolds-supercars",
+      "topic": "strike",
+      "slug": "strike",
       "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fcb",
-      "slug": "fcb",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "CA"
+        "GB"
       ]
     },
     {
       "topic": "sevilla",
       "slug": "sevilla",
-      "traffic": 1700,
+      "traffic": 1800,
       "geos": [
+        "GB",
         "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "mary moriarty",
-      "slug": "mary-moriarty",
+      "topic": "orian goren",
+      "slug": "orian-goren",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "crimea",
+      "slug": "crimea",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "television co-anchors announce retirement together",
-      "slug": "television-co-anchors-announce-retirement-together",
+      "topic": "shedeur sanders cleveland browns win",
+      "slug": "shedeur-sanders-cleveland-browns-win",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "corruption",
-      "slug": "corruption",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "manchester united football",
-      "slug": "manchester-united-football",
+      "topic": "adam lockwood climber",
+      "slug": "adam-lockwood-climber",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bologna vs palermo",
-      "slug": "bologna-vs-palermo",
-      "traffic": 700,
+      "topic": "david sullivan",
+      "slug": "david-sullivan",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "AU",
-        "MY",
-        "KE"
+        "GB"
       ]
     },
     {
-      "topic": "barcelona match today",
-      "slug": "barcelona-match-today",
-      "traffic": 2000,
+      "topic": "fc cartagena vs sevilla",
+      "slug": "fc-cartagena-vs-sevilla",
+      "traffic": 1500,
       "geos": [
-        "NG"
+        "ZA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "fcb",
+      "slug": "fcb",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "noah dobson",
+      "slug": "noah-dobson",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bologna vs palermo",
+      "slug": "bologna-vs-palermo",
+      "traffic": 1100,
+      "geos": [
+        "MY",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -216,70 +251,28 @@
       ]
     },
     {
-      "topic": "real saragosse – barcelone",
-      "slug": "real-saragosse-barcelone",
-      "traffic": 900,
+      "topic": "real zaragoza vs fc barcelona lineups",
+      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
+      "traffic": 1000,
       "geos": [
-        "NG",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "rj luis",
-      "slug": "rj-luis",
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "galileo broadway",
-      "slug": "galileo-broadway",
+      "topic": "unitedhealth outlook for 2027",
+      "slug": "unitedhealth-outlook-for-2027",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "auckland weather",
-      "slug": "auckland-weather",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "zamora cf vs real betis",
-      "slug": "zamora-cf-vs-real-betis",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "joão cancelo",
-      "slug": "joao-cancelo",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027 oscars shortlists",
-      "slug": "2027-oscars-shortlists",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "strike the running grave cast",
-      "slug": "strike-the-running-grave-cast",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
