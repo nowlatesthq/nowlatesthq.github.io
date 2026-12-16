@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-16T11:01:24+00:00",
+  "updated": "2026-12-16T12:01:23+00:00",
   "items": [
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 32500,
+      "geos": [
+        "SG",
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 23900,
+      "traffic": 7000,
       "geos": [
         "NZ",
-        "SG",
         "PH",
-        "ZA",
-        "MY",
         "NG",
         "KE",
         "HK",
@@ -18,75 +26,61 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 41500,
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
+      "traffic": 10000,
       "geos": [
-        "CA",
-        "SG",
-        "PK",
-        "AE"
+        "CA"
       ]
     },
     {
-      "topic": "shubman gill",
-      "slug": "shubman-gill",
-      "traffic": 11000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "météo",
+      "slug": "meteo",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "grand theft auto vi",
+      "slug": "grand-theft-auto-vi",
+      "traffic": 6000,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "kl rahul",
+      "slug": "kl-rahul",
+      "traffic": 5500,
       "geos": [
         "IN",
         "PK"
       ]
     },
     {
-      "topic": "housing market",
-      "slug": "housing-market",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dan lawrence",
-      "slug": "dan-lawrence",
-      "traffic": 10200,
-      "geos": [
-        "IN",
-        "AE"
-      ]
-    },
-    {
-      "topic": "rohit sharma",
-      "slug": "rohit-sharma",
-      "traffic": 8000,
-      "geos": [
-        "GB",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "school closings",
-      "slug": "school-closings",
+      "topic": "world",
+      "slug": "world",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ub football",
-      "slug": "ub-football",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "travel",
-      "slug": "travel",
+      "topic": "grade 10 placement portal",
+      "slug": "grade-10-placement-portal",
       "traffic": 10000,
       "geos": [
-        "IE"
+        "KE"
       ]
     },
     {
@@ -94,180 +88,175 @@
       "slug": "mtn-group",
       "traffic": 10000,
       "geos": [
-        "NG",
         "GH"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
+      "topic": "tnt katropa vs road warriors",
+      "slug": "tnt-katropa-vs-road-warriors",
       "traffic": 5000,
       "geos": [
-        "NZ",
-        "IE",
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "driving",
-      "slug": "driving",
-      "traffic": 10000,
+      "topic": "ofgem rate rise ev drivers",
+      "slug": "ofgem-rate-rise-ev-drivers",
+      "traffic": 2000,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 2400,
+      "topic": "lawyer",
+      "slug": "lawyer",
+      "traffic": 2200,
       "geos": [
-        "AU",
         "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "bailapudi yeswanth",
-      "slug": "bailapudi-yeswanth",
-      "traffic": 1600,
-      "geos": [
-        "US",
-        "AU",
-        "GB",
-        "AE"
-      ]
-    },
-    {
-      "topic": "siddharth joon",
-      "slug": "siddharth-joon",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 1700,
-      "geos": [
-        "CA",
-        "NZ",
         "MY"
       ]
     },
     {
-      "topic": "grade 10 placement portal",
-      "slug": "grade-10-placement-portal",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "l manvanth kumar",
-      "slug": "l-manvanth-kumar",
+      "topic": "vaibhav suryavanshi",
+      "slug": "vaibhav-suryavanshi",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "weather forecast christmas day",
-      "slug": "weather-forecast-christmas-day",
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "out",
-      "slug": "out",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "donald trump g20 summit",
+      "slug": "donald-trump-g20-summit",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "woolworths cyberattack stock shortages",
-      "slug": "woolworths-cyberattack-stock-shortages",
+      "topic": "who won love island australia 2026",
+      "slug": "who-won-love-island-australia-2026",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "lawyer",
-      "slug": "lawyer",
+      "topic": "chan brothers data breach",
+      "slug": "chan-brothers-data-breach",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
+      "topic": "nbl",
+      "slug": "nbl",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "weather forecast christmas day",
+      "slug": "weather-forecast-christmas-day",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "icc",
+      "slug": "icc",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "PK"
+      ]
+    },
+    {
+      "topic": "ogunlesi on dangote refinery success",
+      "slug": "ogunlesi-on-dangote-refinery-success",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "ishan kishan",
+      "slug": "ishan-kishan",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "dan lawrence",
+      "slug": "dan-lawrence",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "AE"
+      ]
+    },
+    {
       "topic": "trump closing press conference g20",
       "slug": "trump-closing-press-conference-g20",
-      "traffic": 2000,
+      "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "tnt katropa vs road warriors",
-      "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 2000,
+      "topic": "up vs feu game 2",
+      "slug": "up-vs-feu-game-2",
+      "traffic": 1000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "bpi app down",
-      "slug": "bpi-app-down",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "montreal weather",
-      "slug": "montreal-weather",
+      "topic": "south african police service",
+      "slug": "south-african-police-service",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
+      "topic": "klasemen persija jakarta vs madura united",
+      "slug": "klasemen-persija-jakarta-vs-madura-united",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kenya meteorological department",
-      "slug": "kenya-meteorological-department",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "wanindu hasaranga",
-      "slug": "wanindu-hasaranga",
-      "traffic": 1200,
-      "geos": [
-        "PK",
-        "AE"
+        "MY"
       ]
     }
   ]
