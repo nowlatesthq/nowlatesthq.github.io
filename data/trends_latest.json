@@ -1,27 +1,18 @@
 {
-  "updated": "2026-12-16T06:01:22+00:00",
+  "updated": "2026-12-16T07:01:19+00:00",
   "items": [
     {
-      "topic": "real zaragoza vs barcelona",
-      "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 40000,
+      "topic": "harry and meghan christmas card",
+      "slug": "harry-and-meghan-christmas-card",
+      "traffic": 20000,
       "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "jiohotstar",
-      "slug": "jiohotstar",
-      "traffic": 10000,
-      "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
       "topic": "jensen huang",
       "slug": "jensen-huang",
-      "traffic": 6400,
+      "traffic": 6700,
       "geos": [
         "SG",
         "MY",
@@ -30,16 +21,16 @@
       ]
     },
     {
-      "topic": "man city vs bradford city",
-      "slug": "man-city-vs-bradford-city",
+      "topic": "real zaragoza vs barcelona",
+      "slug": "real-zaragoza-vs-barcelona",
       "traffic": 20000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "nvidia jensen huang",
-      "slug": "nvidia-jensen-huang",
+      "topic": "amber alert",
+      "slug": "amber-alert",
       "traffic": 5000,
       "geos": [
         "US"
@@ -54,19 +45,17 @@
       ]
     },
     {
-      "topic": "robert scott",
-      "slug": "robert-scott",
-      "traffic": 10000,
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 2100,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "darts results",
-      "slug": "darts-results",
-      "traffic": 5000,
-      "geos": [
-        "GB"
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
@@ -78,45 +67,11 @@
       ]
     },
     {
-      "topic": "trail blazers vs nuggets",
-      "slug": "trail-blazers-vs-nuggets",
-      "traffic": 1400,
+      "topic": "insurance",
+      "slug": "insurance",
+      "traffic": 2000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "cavaliers vs spurs",
-      "slug": "cavaliers-vs-spurs",
-      "traffic": 1600,
-      "geos": [
-        "GB",
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "selebriti",
-      "slug": "selebriti",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "esquire",
-      "slug": "esquire",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
@@ -130,8 +85,8 @@
       ]
     },
     {
-      "topic": "jio hotstar",
-      "slug": "jio-hotstar",
+      "topic": "nethan smith",
+      "slug": "nethan-smith",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -146,11 +101,19 @@
       ]
     },
     {
-      "topic": "fitness",
-      "slug": "fitness",
-      "traffic": 1000,
+      "topic": "bom",
+      "slug": "bom",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
+      ]
+    },
+    {
+      "topic": "woolworths cyberattack stock shortages",
+      "slug": "woolworths-cyberattack-stock-shortages",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -162,19 +125,19 @@
       ]
     },
     {
-      "topic": "cormoran strike",
-      "slug": "cormoran-strike",
-      "traffic": 1000,
+      "topic": "ipl auction",
+      "slug": "ipl-auction",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "AE"
       ]
     },
     {
-      "topic": "powerball",
-      "slug": "powerball",
-      "traffic": 2000,
+      "topic": "gta 6 dlc",
+      "slug": "gta-6-dlc",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
@@ -188,19 +151,34 @@
     {
       "topic": "demar derozan",
       "slug": "demar-derozan",
-      "traffic": 800,
+      "traffic": 1200,
       "geos": [
         "CA",
-        "AU",
         "PH"
       ]
     },
     {
-      "topic": "jio",
-      "slug": "jio",
+      "topic": "pathirana",
+      "slug": "pathirana",
       "traffic": 1000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "srh",
+      "slug": "srh",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "brisbane weather",
+      "slug": "brisbane-weather",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -212,11 +190,28 @@
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
+      "topic": "fuel price",
+      "slug": "fuel-price",
       "traffic": 2000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "ipl auction live",
+      "slug": "ipl-auction-live",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "nathan smith",
+      "slug": "nathan-smith",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AE"
       ]
     },
     {
@@ -229,35 +224,35 @@
       ]
     },
     {
-      "topic": "cole hutson",
-      "slug": "cole-hutson",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jarred shaw",
-      "slug": "jarred-shaw",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "disney hulu hallmark streaming deal",
-      "slug": "disney-hulu-hallmark-streaming-deal",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "driving",
       "slug": "driving",
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "swee lee data breach",
+      "slug": "swee-lee-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "abolishing paper motor tax disc",
+      "slug": "abolishing-paper-motor-tax-disc",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "ozempic breasts",
+      "slug": "ozempic-breasts",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
