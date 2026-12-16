@@ -1,23 +1,26 @@
 {
-  "updated": "2026-12-16T07:01:19+00:00",
+  "updated": "2026-12-16T08:01:22+00:00",
   "items": [
     {
-      "topic": "harry and meghan christmas card",
-      "slug": "harry-and-meghan-christmas-card",
-      "traffic": 20000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 55400,
       "geos": [
-        "GB"
+        "IN",
+        "SG",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 6700,
+      "topic": "nvidia ceo jensen huang",
+      "slug": "nvidia-ceo-jensen-huang",
+      "traffic": 7000,
       "geos": [
-        "SG",
-        "MY",
-        "AE",
-        "HK"
+        "US",
+        "CA"
       ]
     },
     {
@@ -29,83 +32,78 @@
       ]
     },
     {
-      "topic": "amber alert",
-      "slug": "amber-alert",
+      "topic": "india national cricket team vs sri lanka national cricket team players",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
+      "traffic": 5200,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ipl auction live",
+      "slug": "ipl-auction-live",
       "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "heavy rain watches north island",
-      "slug": "heavy-rain-watches-north-island",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "trail blazers vs nuggets",
-      "slug": "trail-blazers-vs-nuggets",
-      "traffic": 2100,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
+        "CA",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "citizenship",
-      "slug": "citizenship",
-      "traffic": 5000,
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 1400,
       "geos": [
-        "SG"
+        "US",
+        "AU",
+        "GB",
+        "AE"
       ]
     },
     {
-      "topic": "insurance",
-      "slug": "insurance",
-      "traffic": 2000,
+      "topic": "sassa",
+      "slug": "sassa",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "ZA"
       ]
     },
     {
       "topic": "antequera vs villarreal",
       "slug": "antequera-vs-villarreal",
-      "traffic": 3100,
+      "traffic": 4000,
       "geos": [
-        "IE",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "nethan smith",
-      "slug": "nethan-smith",
+      "topic": "vasseur leaves ferrari hamilton response",
+      "slug": "vasseur-leaves-ferrari-hamilton-response",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "jensen huang nvidia",
-      "slug": "jensen-huang-nvidia",
-      "traffic": 2000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 1300,
       "geos": [
-        "CA"
+        "NZ",
+        "SG",
+        "IE",
+        "MY"
       ]
     },
     {
-      "topic": "bom",
-      "slug": "bom",
-      "traffic": 2000,
+      "topic": "esquire",
+      "slug": "esquire",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "CA",
+        "ZA"
       ]
     },
     {
@@ -117,27 +115,46 @@
       ]
     },
     {
-      "topic": "waitemata harbour vessel taking water",
-      "slug": "waitemata-harbour-vessel-taking-water",
+      "topic": "driving",
+      "slug": "driving",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
-      "topic": "ipl auction",
-      "slug": "ipl-auction",
+      "topic": "travel",
+      "slug": "travel",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "IE"
       ]
     },
     {
-      "topic": "gta 6 dlc",
-      "slug": "gta-6-dlc",
-      "traffic": 1000,
+      "topic": "mtn group",
+      "slug": "mtn-group",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "south africa covid news pj.2.1",
+      "slug": "south-africa-covid-news-pj-2-1",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -158,32 +175,24 @@
       ]
     },
     {
-      "topic": "pathirana",
-      "slug": "pathirana",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "srh",
-      "slug": "srh",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "brisbane weather",
-      "slug": "brisbane-weather",
+      "topic": "thu vs str",
+      "slug": "thu-vs-str",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "philip waki kra tax dispute",
-      "slug": "philip-waki-kra-tax-dispute",
+      "topic": "kenya meteorological department",
+      "slug": "kenya-meteorological-department",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "selection placement kemis go ke",
+      "slug": "selection-placement-kemis-go-ke",
       "traffic": 2000,
       "geos": [
         "KE"
@@ -198,20 +207,12 @@
       ]
     },
     {
-      "topic": "ipl auction live",
-      "slug": "ipl-auction-live",
-      "traffic": 2000,
+      "topic": "fc cartagena vs sevilla",
+      "slug": "fc-cartagena-vs-sevilla",
+      "traffic": 1200,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "nathan smith",
-      "slug": "nathan-smith",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "AE"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -224,11 +225,11 @@
       ]
     },
     {
-      "topic": "driving",
-      "slug": "driving",
-      "traffic": 1000,
+      "topic": "nba trade rumors",
+      "slug": "nba-trade-rumors",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -240,19 +241,29 @@
       ]
     },
     {
-      "topic": "abolishing paper motor tax disc",
-      "slug": "abolishing-paper-motor-tax-disc",
-      "traffic": 1000,
+      "topic": "cavaliers vs spurs",
+      "slug": "cavaliers-vs-spurs",
+      "traffic": 800,
       "geos": [
-        "IE"
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "ozempic breasts",
-      "slug": "ozempic-breasts",
+      "topic": "sundowns vs psg date and time",
+      "slug": "sundowns-vs-psg-date-and-time",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "mayat",
+      "slug": "mayat",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
