@@ -1,26 +1,74 @@
 {
-  "updated": "2026-12-16T14:01:24+00:00",
+  "updated": "2026-12-16T15:01:30+00:00",
   "items": [
     {
-      "topic": "richards bay vs orlando pirates",
-      "slug": "richards-bay-vs-orlando-pirates",
-      "traffic": 50000,
+      "topic": "ndaa bill",
+      "slug": "ndaa-bill",
+      "traffic": 10000,
       "geos": [
-        "ZA"
+        "US"
       ]
     },
     {
-      "topic": "adelaide strikers vs sydney thunder standings",
-      "slug": "adelaide-strikers-vs-sydney-thunder-standings",
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
       "traffic": 10000,
       "geos": [
         "AU"
       ]
     },
     {
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 3700,
+      "geos": [
+        "CA",
+        "GB",
+        "SG",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "malaysians renouncing citizenship for singapore",
+      "slug": "malaysians-renouncing-citizenship-for-singapore",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jammu and kashmir cricket team vs mumbai cricket team",
+      "slug": "jammu-and-kashmir-cricket-team-vs-mumbai-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dasun shanaka",
+      "slug": "dasun-shanaka",
+      "traffic": 10000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "pathum nissanka",
+      "slug": "pathum-nissanka",
+      "traffic": 3200,
+      "geos": [
+        "CA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 5600,
+      "traffic": 2600,
       "geos": [
         "NZ",
         "KE",
@@ -28,9 +76,17 @@
       ]
     },
     {
-      "topic": "odisha vs sc delhi",
-      "slug": "odisha-vs-sc-delhi",
+      "topic": "uaap basketball finals",
+      "slug": "uaap-basketball-finals",
       "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "vande bharat express",
+      "slug": "vande-bharat-express",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
@@ -38,75 +94,6 @@
     {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 2600,
-      "geos": [
-        "IN",
-        "AU",
-        "AE"
-      ]
-    },
-    {
-      "topic": "lawyer",
-      "slug": "lawyer",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "lindsey vonn",
-      "slug": "lindsey-vonn",
-      "traffic": 1300,
-      "geos": [
-        "CA",
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "glazers delay manchester united sale",
-      "slug": "glazers-delay-manchester-united-sale",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pathum nissanka",
-      "slug": "pathum-nissanka",
-      "traffic": 3000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ogunlesi on dangote refinery success",
-      "slug": "ogunlesi-on-dangote-refinery-success",
-      "traffic": 5000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "avishka fernando",
-      "slug": "avishka-fernando",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "kraken",
-      "slug": "kraken",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "christmas day weather forecast",
-      "slug": "christmas-day-weather-forecast",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -121,25 +108,100 @@
       ]
     },
     {
-      "topic": "willem dafoe",
-      "slug": "willem-dafoe",
+      "topic": "edible arrangements",
+      "slug": "edible-arrangements",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
       "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "god emperor doom",
+      "slug": "god-emperor-doom",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "adkr vs gg",
+      "slug": "adkr-vs-gg",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "kusal mendis",
+      "slug": "kusal-mendis",
+      "traffic": 1000,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "snow weather forecast",
+      "slug": "snow-weather-forecast",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "micron stock",
+      "slug": "micron-stock",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore police meta joint operation",
+      "slug": "singapore-police-meta-joint-operation",
+      "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "pub",
-      "slug": "pub",
-      "traffic": 2000,
+      "topic": "bts",
+      "slug": "bts",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "flogas energy cost increase",
+      "slug": "flogas-energy-cost-increase",
+      "traffic": 1000,
       "geos": [
         "IE"
       ]
@@ -147,108 +209,50 @@
     {
       "topic": "ryan gravenberch",
       "slug": "ryan-gravenberch",
-      "traffic": 2200,
+      "traffic": 1000,
       "geos": [
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "new covid variant",
-      "slug": "new-covid-variant",
-      "traffic": 1000,
+      "topic": "retirement age",
+      "slug": "retirement-age",
+      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "banksy",
-      "slug": "banksy",
-      "traffic": 1000,
+      "topic": "wielka brytania",
+      "slug": "wielka-brytania",
+      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "citizenship",
-      "slug": "citizenship",
-      "traffic": 1100,
-      "geos": [
-        "IE",
-        "MY"
-      ]
-    },
-    {
-      "topic": "tanya lapointe",
-      "slug": "tanya-lapointe",
+      "topic": "online banking outage december 15",
+      "slug": "online-banking-outage-december-15",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "PH"
       ]
     },
     {
-      "topic": "porter airlines strike update",
-      "slug": "porter-airlines-strike-update",
+      "topic": "tony stark",
+      "slug": "tony-stark",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "PH"
       ]
     },
     {
-      "topic": "apple iphone settlement claim",
-      "slug": "apple-iphone-settlement-claim",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "israel iran war",
-      "slug": "israel-iran-war",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ipl auction 2027",
-      "slug": "ipl-auction-2027",
+      "topic": "vp impeachment exhibits admitted escudero",
+      "slug": "vp-impeachment-exhibits-admitted-escudero",
       "traffic": 1000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cna news updates singapore breaches",
-      "slug": "cna-news-updates-singapore-breaches",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bbc licence fee",
-      "slug": "bbc-licence-fee",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
+        "PH"
       ]
     }
   ]
