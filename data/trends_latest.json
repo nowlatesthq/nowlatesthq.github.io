@@ -1,102 +1,115 @@
 {
-  "updated": "2026-12-16T13:01:27+00:00",
+  "updated": "2026-12-16T14:01:24+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 100000,
+      "topic": "richards bay vs orlando pirates",
+      "slug": "richards-bay-vs-orlando-pirates",
+      "traffic": 50000,
       "geos": [
-        "US"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "adelaide strikers vs sydney thunder standings",
+      "slug": "adelaide-strikers-vs-sydney-thunder-standings",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 5600,
+      "geos": [
+        "NZ",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "odisha vs sc delhi",
+      "slug": "odisha-vs-sc-delhi",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 11100,
+      "traffic": 2600,
       "geos": [
+        "IN",
         "AU",
-        "GB",
         "AE"
       ]
     },
     {
-      "topic": "nitish kumar reddy",
-      "slug": "nitish-kumar-reddy",
-      "traffic": 15000,
+      "topic": "lawyer",
+      "slug": "lawyer",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lindsey vonn",
+      "slug": "lindsey-vonn",
+      "traffic": 1300,
+      "geos": [
+        "CA",
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "glazers delay manchester united sale",
+      "slug": "glazers-delay-manchester-united-sale",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pathum nissanka",
+      "slug": "pathum-nissanka",
+      "traffic": 3000,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "kevin o'leary",
-      "slug": "kevin-o-leary",
-      "traffic": 10000,
+      "topic": "ogunlesi on dangote refinery success",
+      "slug": "ogunlesi-on-dangote-refinery-success",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "NG"
       ]
     },
     {
-      "topic": "tnt katropa vs road warriors",
-      "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 10100,
+      "topic": "avishka fernando",
+      "slug": "avishka-fernando",
+      "traffic": 5000,
       "geos": [
-        "PH",
-        "AE"
+        "PK"
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 3500,
-      "geos": [
-        "NZ",
-        "PH",
-        "NG",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "richards bay vs orlando pirates",
-      "slug": "richards-bay-vs-orlando-pirates",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lawyer",
-      "slug": "lawyer",
-      "traffic": 5200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "james coles",
-      "slug": "james-coles",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "apple ios 27.3",
-      "slug": "apple-ios-27-3",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "us travel restrictions 2027",
-      "slug": "us-travel-restrictions-2027",
+      "topic": "kraken",
+      "slug": "kraken",
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -108,11 +121,11 @@
       ]
     },
     {
-      "topic": "weather forecast christmas day",
-      "slug": "weather-forecast-christmas-day",
-      "traffic": 2000,
+      "topic": "willem dafoe",
+      "slug": "willem-dafoe",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
@@ -120,110 +133,110 @@
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
-      "topic": "who won love island australia 2026",
-      "slug": "who-won-love-island-australia-2026",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "trump closing press conference g20",
-      "slug": "trump-closing-press-conference-g20",
+      "topic": "pub",
+      "slug": "pub",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "st james park",
-      "slug": "st-james-park",
+      "topic": "ryan gravenberch",
+      "slug": "ryan-gravenberch",
+      "traffic": 2200,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "new covid variant",
+      "slug": "new-covid-variant",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "louise haigh",
-      "slug": "louise-haigh",
+      "topic": "banksy",
+      "slug": "banksy",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sky news live",
-      "slug": "sky-news-live",
-      "traffic": 1000,
+      "topic": "citizenship",
+      "slug": "citizenship",
+      "traffic": 1100,
       "geos": [
-        "GB"
+        "IE",
+        "MY"
       ]
     },
     {
-      "topic": "ravindra jadeja",
-      "slug": "ravindra-jadeja",
-      "traffic": 1500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "clima",
-      "slug": "clima",
+      "topic": "tanya lapointe",
+      "slug": "tanya-lapointe",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "porter airlines strike update",
+      "slug": "porter-airlines-strike-update",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "ogunlesi on dangote refinery success",
-      "slug": "ogunlesi-on-dangote-refinery-success",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "west indies women's cricket team",
-      "slug": "west-indies-women-s-cricket-team",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "new covid variant symptoms",
-      "slug": "new-covid-variant-symptoms",
+      "topic": "apple iphone settlement claim",
+      "slug": "apple-iphone-settlement-claim",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "citizenship",
-      "slug": "citizenship",
+      "topic": "israel iran war",
+      "slug": "israel-iran-war",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ipl auction 2027",
+      "slug": "ipl-auction-2027",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cna news updates singapore breaches",
+      "slug": "cna-news-updates-singapore-breaches",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bbc licence fee",
+      "slug": "bbc-licence-fee",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -235,22 +248,6 @@
       "traffic": 600,
       "geos": [
         "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "icc",
-      "slug": "icc",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "klasemen persija jakarta vs madura united",
-      "slug": "klasemen-persija-jakarta-vs-madura-united",
-      "traffic": 1000,
-      "geos": [
         "MY"
       ]
     }
