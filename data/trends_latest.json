@@ -1,16 +1,58 @@
 {
-  "updated": "2026-12-16T08:01:22+00:00",
+  "updated": "2026-12-16T09:01:27+00:00",
   "items": [
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 55400,
+      "traffic": 23300,
       "geos": [
-        "IN",
+        "US",
+        "AU",
+        "NZ",
         "SG",
         "ZA",
         "MY",
         "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 29200,
+      "geos": [
+        "CA",
+        "SG",
+        "ZA",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "west indies women vs pakistan women's national cricket team",
+      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 7700,
+      "geos": [
+        "US",
+        "NZ",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "icc",
+      "slug": "icc",
+      "traffic": 10200,
+      "geos": [
+        "IN",
         "AE"
       ]
     },
@@ -24,86 +66,98 @@
       ]
     },
     {
-      "topic": "real zaragoza vs barcelona",
-      "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 20000,
+      "topic": "sassa",
+      "slug": "sassa",
+      "traffic": 10000,
       "geos": [
-        "GH"
+        "ZA"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
+      "topic": "india national cricket team",
+      "slug": "india-national-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "princess",
+      "slug": "princess",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "bbl live",
+      "slug": "bbl-live",
       "traffic": 5200,
       "geos": [
         "IN",
-        "GB"
+        "PK"
       ]
     },
     {
-      "topic": "ipl auction live",
-      "slug": "ipl-auction-live",
-      "traffic": 5000,
+      "topic": "shafali verma",
+      "slug": "shafali-verma",
+      "traffic": 2200,
       "geos": [
-        "CA",
-        "PK",
+        "IN",
         "AE"
       ]
     },
     {
-      "topic": "sa-w vs indw",
-      "slug": "sa-w-vs-indw",
-      "traffic": 1400,
+      "topic": "bpi app down",
+      "slug": "bpi-app-down",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "uday saharan",
+      "slug": "uday-saharan",
+      "traffic": 1100,
       "geos": [
         "US",
+        "CA",
         "AU",
-        "GB",
         "AE"
       ]
     },
     {
-      "topic": "sassa",
-      "slug": "sassa",
-      "traffic": 5000,
+      "topic": "adelaide strikers vs sydney thunder",
+      "slug": "adelaide-strikers-vs-sydney-thunder",
+      "traffic": 3000,
       "geos": [
-        "ZA"
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "antequera vs villarreal",
-      "slug": "antequera-vs-villarreal",
+      "topic": "mtn group",
+      "slug": "mtn-group",
       "traffic": 4000,
       "geos": [
-        "KE",
+        "NG",
         "GH"
       ]
     },
     {
-      "topic": "vasseur leaves ferrari hamilton response",
-      "slug": "vasseur-leaves-ferrari-hamilton-response",
+      "topic": "sports",
+      "slug": "sports",
       "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 1300,
-      "geos": [
-        "NZ",
-        "SG",
-        "IE",
-        "MY"
-      ]
-    },
-    {
-      "topic": "esquire",
-      "slug": "esquire",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "ZA"
+        "IN"
       ]
     },
     {
@@ -131,11 +185,11 @@
       ]
     },
     {
-      "topic": "mtn group",
-      "slug": "mtn-group",
+      "topic": "barcelona",
+      "slug": "barcelona",
       "traffic": 2000,
       "geos": [
-        "NG",
+        "KE",
         "GH"
       ]
     },
@@ -150,19 +204,12 @@
       ]
     },
     {
-      "topic": "south africa covid news pj.2.1",
-      "slug": "south-africa-covid-news-pj-2-1",
-      "traffic": 2000,
+      "topic": "indw vs sa-w",
+      "slug": "indw-vs-sa-w",
+      "traffic": 1200,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "saman",
-      "slug": "saman",
-      "traffic": 2000,
-      "geos": [
-        "MY"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -175,11 +222,45 @@
       ]
     },
     {
-      "topic": "thu vs str",
-      "slug": "thu-vs-str",
+      "topic": "bali",
+      "slug": "bali",
       "traffic": 1000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "ipl auction 2027",
+      "slug": "ipl-auction-2027",
+      "traffic": 1000,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 1100,
+      "geos": [
+        "IE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "tinubu virtual assets council expansion",
+      "slug": "tinubu-virtual-assets-council-expansion",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "grade 10 placement portal",
+      "slug": "grade-10-placement-portal",
+      "traffic": 2000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -188,82 +269,6 @@
       "traffic": 2000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "selection placement kemis go ke",
-      "slug": "selection-placement-kemis-go-ke",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "fuel price",
-      "slug": "fuel-price",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "bologna vs palermo",
-      "slug": "bologna-vs-palermo",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nba trade rumors",
-      "slug": "nba-trade-rumors",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "swee lee data breach",
-      "slug": "swee-lee-data-breach",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cavaliers vs spurs",
-      "slug": "cavaliers-vs-spurs",
-      "traffic": 800,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sundowns vs psg date and time",
-      "slug": "sundowns-vs-psg-date-and-time",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "mayat",
-      "slug": "mayat",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     }
   ]
