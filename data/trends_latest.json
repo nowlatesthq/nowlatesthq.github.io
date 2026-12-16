@@ -1,17 +1,66 @@
 {
-  "updated": "2026-12-16T18:01:34+00:00",
+  "updated": "2026-12-16T19:01:21+00:00",
   "items": [
     {
-      "topic": "al-fayha vs al-nassr",
-      "slug": "al-fayha-vs-al-nassr",
-      "traffic": 42300,
+      "topic": "weather forecast snow storm",
+      "slug": "weather-forecast-snow-storm",
+      "traffic": 200000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-fayha vs al-nassr standings",
+      "slug": "al-fayha-vs-al-nassr-standings",
+      "traffic": 36000,
+      "geos": [
+        "US",
+        "CA",
         "AU",
-        "NZ",
-        "SG",
-        "PH",
         "IE",
+        "ZA",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "palace vs sunderland",
+      "slug": "palace-vs-sunderland",
+      "traffic": 13600,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "IE",
+        "ZA",
         "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "reus fcr - real sociedad",
+      "slug": "reus-fcr-real-sociedad",
+      "traffic": 20500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "reus fcr vs real sociedad",
+      "slug": "reus-fcr-vs-real-sociedad",
+      "traffic": 7700,
+      "geos": [
+        "US",
+        "GB",
+        "ZA",
+        "NG",
         "KE",
         "PK",
         "AE",
@@ -21,25 +70,33 @@
     {
       "topic": "psg vs mamelodi sundowns",
       "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 42400,
+      "traffic": 12500,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "PH",
-        "MY",
-        "KE",
-        "PK",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "al-fayha vs al-nassr",
+      "slug": "al-fayha-vs-al-nassr",
+      "traffic": 12400,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG",
+        "PH",
         "GH"
       ]
     },
     {
       "topic": "psg",
       "slug": "psg",
-      "traffic": 8700,
+      "traffic": 7100,
       "geos": [
-        "IN",
-        "CA",
         "AU",
         "SG",
         "IE",
@@ -52,26 +109,34 @@
       ]
     },
     {
-      "topic": "reus fcr - real sociedad",
-      "slug": "reus-fcr-real-sociedad",
-      "traffic": 20000,
+      "topic": "girona vs alavés",
+      "slug": "girona-vs-alaves",
+      "traffic": 6900,
       "geos": [
-        "US"
+        "CA",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "girona vs alavés",
-      "slug": "girona-vs-alaves",
-      "traffic": 3600,
+      "topic": "star wars knights of the old republic remake",
+      "slug": "star-wars-knights-of-the-old-republic-remake",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "IN",
-        "GB",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "GB"
+      ]
+    },
+    {
+      "topic": "dunith wellalage",
+      "slug": "dunith-wellalage",
+      "traffic": 10000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -91,45 +156,55 @@
       ]
     },
     {
-      "topic": "al-nassr",
-      "slug": "al-nassr",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "SG",
-        "IE",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
+      "topic": "saudi pro league",
+      "slug": "saudi-pro-league",
       "traffic": 1700,
       "geos": [
-        "IN",
-        "GB",
-        "ZA",
-        "PK",
+        "CA",
+        "MY",
         "AE"
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 5000,
+      "topic": "ramayana movie",
+      "slug": "ramayana-movie",
+      "traffic": 2000,
       "geos": [
-        "NZ"
+        "IN"
       ]
     },
     {
-      "topic": "girona - alavés",
-      "slug": "girona-alaves",
-      "traffic": 1000,
+      "topic": "international league t20",
+      "slug": "international-league-t20",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "kashmir temperature",
+      "slug": "kashmir-temperature",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jim hiller toronto maple leafs",
+      "slug": "jim-hiller-toronto-maple-leafs",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "al nassr",
+      "slug": "al-nassr",
+      "traffic": 1400,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -141,63 +216,59 @@
       ]
     },
     {
-      "topic": "reus fcr vs real sociedad",
-      "slug": "reus-fcr-vs-real-sociedad",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "ZA",
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "jim hiller toronto maple leafs",
-      "slug": "jim-hiller-toronto-maple-leafs",
+      "topic": "harry meghan refused palace rooms",
+      "slug": "harry-meghan-refused-palace-rooms",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "samuel montembeault",
-      "slug": "samuel-montembeault",
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "l'ia pour tous",
-      "slug": "l-ia-pour-tous",
-      "traffic": 1000,
+      "topic": "paul mashatile",
+      "slug": "paul-mashatile",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
-      "topic": "saudi pro league",
-      "slug": "saudi-pro-league",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "lyondellbasell",
-      "slug": "lyondellbasell",
+      "topic": "carson hocevar",
+      "slug": "carson-hocevar",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "2027 stock market outlook",
-      "slug": "2027-stock-market-outlook",
+      "topic": "owen wilson",
+      "slug": "owen-wilson",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "riley green on ella langley",
+      "slug": "riley-green-on-ella-langley",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nz herald",
+      "slug": "nz-herald",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -217,80 +288,11 @@
       ]
     },
     {
-      "topic": "aek athens",
-      "slug": "aek-athens",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
       "topic": "online banking outage december 15",
       "slug": "online-banking-outage-december-15",
       "traffic": 1000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "vp impeachment exhibits admitted escudero",
-      "slug": "vp-impeachment-exhibits-admitted-escudero",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "al fateh sc vs al kholood standings",
-      "slug": "al-fateh-sc-vs-al-kholood-standings",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "al-fayha fc lwn al-nassr",
-      "slug": "al-fayha-fc-lwn-al-nassr",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "ferran torres",
-      "slug": "ferran-torres",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "secret wars movie",
-      "slug": "secret-wars-movie",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jason holder",
-      "slug": "jason-holder",
-      "traffic": 700,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "avengers secret wars",
-      "slug": "avengers-secret-wars",
-      "traffic": 400,
-      "geos": [
-        "NZ",
-        "MY",
-        "HK"
       ]
     }
   ]
