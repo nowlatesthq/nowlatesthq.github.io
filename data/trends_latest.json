@@ -1,33 +1,53 @@
 {
-  "updated": "2026-12-16T15:01:30+00:00",
+  "updated": "2026-12-16T16:01:28+00:00",
   "items": [
     {
-      "topic": "ndaa bill",
-      "slug": "ndaa-bill",
-      "traffic": 10000,
+      "topic": "psg vs mamelodi sundowns",
+      "slug": "psg-vs-mamelodi-sundowns",
+      "traffic": 69000,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "SG",
+        "IE",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "christmas day weather forecast",
-      "slug": "christmas-day-weather-forecast",
-      "traffic": 10000,
+      "topic": "al-fayha vs al-nassr",
+      "slug": "al-fayha-vs-al-nassr",
+      "traffic": 37700,
       "geos": [
-        "AU"
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 3700,
+      "topic": "dunith wellalage",
+      "slug": "dunith-wellalage",
+      "traffic": 45000,
       "geos": [
         "CA",
         "GB",
         "SG",
-        "MY",
-        "PK",
-        "AE"
+        "MY"
       ]
     },
     {
@@ -39,56 +59,11 @@
       ]
     },
     {
-      "topic": "jammu and kashmir cricket team vs mumbai cricket team",
-      "slug": "jammu-and-kashmir-cricket-team-vs-mumbai-cricket-team",
+      "topic": "psl",
+      "slug": "psl",
       "traffic": 5000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dasun shanaka",
-      "slug": "dasun-shanaka",
-      "traffic": 10000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "pathum nissanka",
-      "slug": "pathum-nissanka",
-      "traffic": 3200,
-      "geos": [
-        "CA",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 2600,
-      "geos": [
-        "NZ",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "uaap basketball finals",
-      "slug": "uaap-basketball-finals",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "vande bharat express",
-      "slug": "vande-bharat-express",
-      "traffic": 2000,
-      "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
@@ -100,19 +75,24 @@
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
-      "traffic": 2000,
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 2300,
       "geos": [
-        "AU"
+        "SG",
+        "MY",
+        "PK"
       ]
     },
     {
-      "topic": "edible arrangements",
-      "slug": "edible-arrangements",
-      "traffic": 1000,
+      "topic": "al fateh vs al kholood",
+      "slug": "al-fateh-vs-al-kholood",
+      "traffic": 1700,
       "geos": [
-        "US"
+        "ZA",
+        "MY",
+        "NG",
+        "AE"
       ]
     },
     {
@@ -124,59 +104,125 @@
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "NZ"
       ]
     },
     {
-      "topic": "god emperor doom",
-      "slug": "god-emperor-doom",
+      "topic": "avengers doomsday negative reviews",
+      "slug": "avengers-doomsday-negative-reviews",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "flogas energy cost increase",
+      "slug": "flogas-energy-cost-increase",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "pathum nissanka",
+      "slug": "pathum-nissanka",
+      "traffic": 2100,
+      "geos": [
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "vp impeachment exhibits admitted escudero",
+      "slug": "vp-impeachment-exhibits-admitted-escudero",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "pcso nbi lotto outlet raid",
+      "slug": "pcso-nbi-lotto-outlet-raid",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "psg",
+      "slug": "psg",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "games",
+      "slug": "games",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "adkr vs gg",
-      "slug": "adkr-vs-gg",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
+      "topic": "secret wars release date",
+      "slug": "secret-wars-release-date",
       "traffic": 1000,
       "geos": [
-        "PK",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "snow weather forecast",
-      "slug": "snow-weather-forecast",
+      "topic": "kathryn newton",
+      "slug": "kathryn-newton",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "micron stock",
-      "slug": "micron-stock",
+      "topic": "turtleboy",
+      "slug": "turtleboy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "e jean carroll",
+      "slug": "e-jean-carroll",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris jansing",
+      "slug": "chris-jansing",
       "traffic": 500,
       "geos": [
         "US"
@@ -199,33 +245,8 @@
       ]
     },
     {
-      "topic": "flogas energy cost increase",
-      "slug": "flogas-energy-cost-increase",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "ryan gravenberch",
-      "slug": "ryan-gravenberch",
-      "traffic": 1000,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "retirement age",
-      "slug": "retirement-age",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wielka brytania",
-      "slug": "wielka-brytania",
+      "topic": "uk coastguard chief steps down",
+      "slug": "uk-coastguard-chief-steps-down",
       "traffic": 500,
       "geos": [
         "GB"
@@ -240,19 +261,19 @@
       ]
     },
     {
-      "topic": "tony stark",
-      "slug": "tony-stark",
+      "topic": "faiz abrahams awol kaizer chiefs",
+      "slug": "faiz-abrahams-awol-kaizer-chiefs",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "vp impeachment exhibits admitted escudero",
-      "slug": "vp-impeachment-exhibits-admitted-escudero",
+      "topic": "lemas",
+      "slug": "lemas",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "MY"
       ]
     }
   ]
