@@ -1,28 +1,27 @@
 {
-  "updated": "2026-12-16T03:01:31+00:00",
+  "updated": "2026-12-16T04:01:16+00:00",
   "items": [
     {
       "topic": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 40200,
+      "traffic": 40000,
       "geos": [
         "KE",
-        "HK",
         "GH"
       ]
     },
     {
-      "topic": "antequera vs villarreal",
-      "slug": "antequera-vs-villarreal",
-      "traffic": 4900,
+      "topic": "cavaliers vs spurs",
+      "slug": "cavaliers-vs-spurs",
+      "traffic": 3100,
       "geos": [
+        "GB",
+        "NZ",
         "SG",
-        "IE",
         "ZA",
-        "KE",
-        "PK",
+        "NG",
         "AE",
-        "GH"
+        "HK"
       ]
     },
     {
@@ -34,20 +33,8 @@
       ]
     },
     {
-      "topic": "cavaliers vs spurs",
-      "slug": "cavaliers-vs-spurs",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
+      "topic": "vijay hazare trophy",
+      "slug": "vijay-hazare-trophy",
       "traffic": 5000,
       "geos": [
         "IN"
@@ -63,47 +50,66 @@
       ]
     },
     {
-      "topic": "sabres",
-      "slug": "sabres",
-      "traffic": 2000,
+      "topic": "heavy rain watches north island",
+      "slug": "heavy-rain-watches-north-island",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "jonbenet ramsey parents",
-      "slug": "jonbenet-ramsey-parents",
-      "traffic": 2000,
+      "topic": "robert scott",
+      "slug": "robert-scott",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 1800,
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 2700,
       "geos": [
-        "ZA",
+        "IN",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 1700,
+      "geos": [
+        "IN",
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "trump",
+      "slug": "trump",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "antequera vs villarreal",
+      "slug": "antequera-vs-villarreal",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "IE",
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "girl",
-      "slug": "girl",
+      "topic": "police",
+      "slug": "police",
       "traffic": 2000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "IE"
       ]
     },
     {
@@ -117,27 +123,19 @@
       ]
     },
     {
-      "topic": "américa - once caldas",
-      "slug": "america-once-caldas",
+      "topic": "nikola jokic",
+      "slug": "nikola-jokic",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sylvester stallone",
-      "slug": "sylvester-stallone",
+      "topic": "julian champagnie",
+      "slug": "julian-champagnie",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "robert scott",
-      "slug": "robert-scott",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -182,87 +180,90 @@
       ]
     },
     {
-      "topic": "real saragosse – barcelone",
-      "slug": "real-saragosse-barcelone",
-      "traffic": 1000,
+      "topic": "selebriti",
+      "slug": "selebriti",
+      "traffic": 2000,
       "geos": [
-        "AE",
-        "GH"
+        "MY"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 600,
+      "topic": "victor wembanyama",
+      "slug": "victor-wembanyama",
+      "traffic": 1000,
       "geos": [
         "CA",
-        "ZA"
+        "PH"
       ]
     },
     {
       "topic": "bologna vs palermo",
       "slug": "bologna-vs-palermo",
-      "traffic": 1200,
+      "traffic": 1300,
       "geos": [
         "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "bobby flay",
-      "slug": "bobby-flay",
+      "topic": "baroda cricket team vs bihar cricket team match scorecard",
+      "slug": "baroda-cricket-team-vs-bihar-cricket-team-match-scorecard",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bahrain national cricket team vs maldives national cricket team match scorecard",
+      "slug": "bahrain-national-cricket-team-vs-maldives-national-cricket-team-match",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "carter bryant",
+      "slug": "carter-bryant",
+      "traffic": 1100,
+      "geos": [
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "real zaragoza vs fc barcelona lineups",
+      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "fc cartagena vs sevilla",
+      "slug": "fc-cartagena-vs-sevilla",
+      "traffic": 900,
+      "geos": [
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "utah mammoth",
+      "slug": "utah-mammoth",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "frisco bowl",
-      "slug": "frisco-bowl",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kathmandu retail cyber breach",
-      "slug": "kathmandu-retail-cyber-breach",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "sera cruickshank",
-      "slug": "sera-cruickshank",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ozempic breasts",
-      "slug": "ozempic-breasts",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sergey lavrov",
-      "slug": "sergey-lavrov",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "IE"
       ]
     }
   ]
