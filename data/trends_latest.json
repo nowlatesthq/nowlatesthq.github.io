@@ -1,42 +1,72 @@
 {
-  "updated": "2026-12-16T19:01:21+00:00",
+  "updated": "2026-12-16T20:01:23+00:00",
   "items": [
     {
-      "topic": "weather forecast snow storm",
-      "slug": "weather-forecast-snow-storm",
-      "traffic": 200000,
+      "topic": "palace vs sunderland",
+      "slug": "palace-vs-sunderland",
+      "traffic": 22900,
       "geos": [
-        "US"
+        "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "liverpool vs bournemouth",
+      "slug": "liverpool-vs-bournemouth",
+      "traffic": 18000,
+      "geos": [
+        "IN",
+        "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "al-fayha vs al-nassr standings",
       "slug": "al-fayha-vs-al-nassr-standings",
-      "traffic": 36000,
+      "traffic": 29500,
       "geos": [
-        "US",
-        "CA",
         "AU",
+        "SG",
         "IE",
-        "ZA",
         "KE",
-        "PK",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "palace vs sunderland",
-      "slug": "palace-vs-sunderland",
-      "traffic": 13600,
+      "topic": "napoli vs fiorentina",
+      "slug": "napoli-vs-fiorentina",
+      "traffic": 4200,
       "geos": [
         "US",
         "IN",
         "CA",
-        "AU",
         "GB",
+        "NG"
+      ]
+    },
+    {
+      "topic": "inter vs arsenal",
+      "slug": "inter-vs-arsenal",
+      "traffic": 5800,
+      "geos": [
+        "IN",
+        "CA",
         "IE",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
@@ -44,20 +74,12 @@
       ]
     },
     {
-      "topic": "reus fcr - real sociedad",
-      "slug": "reus-fcr-real-sociedad",
-      "traffic": 20500,
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 3200,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "reus fcr vs real sociedad",
-      "slug": "reus-fcr-vs-real-sociedad",
-      "traffic": 7700,
-      "geos": [
-        "US",
+        "IN",
+        "CA",
         "GB",
         "ZA",
         "NG",
@@ -70,53 +92,57 @@
     {
       "topic": "psg vs mamelodi sundowns",
       "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 12500,
+      "traffic": 3800,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "PH",
-        "HK",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "al-fayha vs al-nassr",
-      "slug": "al-fayha-vs-al-nassr",
-      "traffic": 12400,
+      "topic": "oh leuven vs chelsea",
+      "slug": "oh-leuven-vs-chelsea",
+      "traffic": 3900,
       "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH",
+        "US",
+        "ZA",
+        "NG",
+        "KE",
         "GH"
       ]
     },
     {
       "topic": "psg",
       "slug": "psg",
-      "traffic": 7100,
+      "traffic": 2900,
       "geos": [
         "AU",
         "SG",
-        "IE",
+        "MY",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "reus fcr vs real sociedad",
+      "slug": "reus-fcr-vs-real-sociedad",
+      "traffic": 3100,
+      "geos": [
         "MY",
         "KE",
         "PK",
         "AE",
-        "HK",
         "GH"
       ]
     },
     {
       "topic": "girona vs alavés",
       "slug": "girona-vs-alaves",
-      "traffic": 6900,
+      "traffic": 2900,
       "geos": [
-        "CA",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -124,141 +150,45 @@
       ]
     },
     {
-      "topic": "star wars knights of the old republic remake",
-      "slug": "star-wars-knights-of-the-old-republic-remake",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dunith wellalage",
-      "slug": "dunith-wellalage",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "malaysians renouncing citizenship for singapore",
-      "slug": "malaysians-renouncing-citizenship-for-singapore",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "saudi pro league",
-      "slug": "saudi-pro-league",
-      "traffic": 1700,
-      "geos": [
-        "CA",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ramayana movie",
-      "slug": "ramayana-movie",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "international league t20",
-      "slug": "international-league-t20",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kashmir temperature",
-      "slug": "kashmir-temperature",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jim hiller toronto maple leafs",
-      "slug": "jim-hiller-toronto-maple-leafs",
+      "topic": "justin trudeau",
+      "slug": "justin-trudeau",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "al nassr",
-      "slug": "al-nassr",
-      "traffic": 1400,
+      "topic": "psv vs vitesse",
+      "slug": "psv-vs-vitesse",
+      "traffic": 900,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
+        "US",
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "who won love island australia 2026",
-      "slug": "who-won-love-island-australia-2026",
-      "traffic": 2000,
+      "topic": "roma vs real madrid",
+      "slug": "roma-vs-real-madrid",
+      "traffic": 1200,
       "geos": [
-        "NZ"
+        "IN",
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "harry meghan refused palace rooms",
-      "slug": "harry-meghan-refused-palace-rooms",
+      "topic": "uga football schedule 2027",
+      "slug": "uga-football-schedule-2027",
       "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "paul mashatile",
-      "slug": "paul-mashatile",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "carson hocevar",
-      "slug": "carson-hocevar",
-      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "owen wilson",
-      "slug": "owen-wilson",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "riley green on ella langley",
-      "slug": "riley-green-on-ella-langley",
-      "traffic": 500,
+      "topic": "apple tv owen wilson show",
+      "slug": "apple-tv-owen-wilson-show",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -266,6 +196,62 @@
     {
       "topic": "nz herald",
       "slug": "nz-herald",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "european union trade deal",
+      "slug": "european-union-trade-deal",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pete hoekstra",
+      "slug": "pete-hoekstra",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "psv - vitesse",
+      "slug": "psv-vitesse",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "landman season 3 release date",
+      "slug": "landman-season-3-release-date",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "aqib talib",
+      "slug": "aqib-talib",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "auburn football schedule 2027",
+      "slug": "auburn-football-schedule-2027",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "remuera",
+      "slug": "remuera",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -280,11 +266,19 @@
       ]
     },
     {
-      "topic": "bts",
-      "slug": "bts",
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -293,6 +287,24 @@
       "traffic": 1000,
       "geos": [
         "PH"
+      ]
+    },
+    {
+      "topic": "man city vs austria wien",
+      "slug": "man-city-vs-austria-wien",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "psl cricket",
+      "slug": "psl-cricket",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
