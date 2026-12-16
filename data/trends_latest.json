@@ -1,28 +1,31 @@
 {
-  "updated": "2026-12-16T12:01:23+00:00",
+  "updated": "2026-12-16T13:01:27+00:00",
   "items": [
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 32500,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 100000,
       "geos": [
-        "SG",
-        "ZA",
-        "PK",
+        "US"
+      ]
+    },
+    {
+      "topic": "grand theft auto vi",
+      "slug": "grand-theft-auto-vi",
+      "traffic": 11100,
+      "geos": [
+        "AU",
+        "GB",
         "AE"
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 7000,
+      "topic": "nitish kumar reddy",
+      "slug": "nitish-kumar-reddy",
+      "traffic": 15000,
       "geos": [
-        "NZ",
-        "PH",
-        "NG",
-        "KE",
-        "HK",
-        "GH"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -34,131 +37,90 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "tnt katropa vs road warriors",
+      "slug": "tnt-katropa-vs-road-warriors",
+      "traffic": 10100,
       "geos": [
-        "CA"
+        "PH",
+        "AE"
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 10000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 3500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 6000,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kl rahul",
-      "slug": "kl-rahul",
-      "traffic": 5500,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "world",
-      "slug": "world",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "grade 10 placement portal",
-      "slug": "grade-10-placement-portal",
-      "traffic": 10000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "mtn group",
-      "slug": "mtn-group",
-      "traffic": 10000,
-      "geos": [
+        "NZ",
+        "PH",
+        "NG",
+        "KE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "tnt katropa vs road warriors",
-      "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 5000,
+      "topic": "richards bay vs orlando pirates",
+      "slug": "richards-bay-vs-orlando-pirates",
+      "traffic": 10000,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "ofgem rate rise ev drivers",
-      "slug": "ofgem-rate-rise-ev-drivers",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
       "topic": "lawyer",
       "slug": "lawyer",
-      "traffic": 2200,
+      "traffic": 5200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
+      "topic": "james coles",
+      "slug": "james-coles",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
+      "topic": "apple ios 27.3",
+      "slug": "apple-ios-27-3",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "us travel restrictions 2027",
+      "slug": "us-travel-restrictions-2027",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nbl",
+      "slug": "nbl",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 1000,
+      "topic": "weather forecast christmas day",
+      "slug": "weather-forecast-christmas-day",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB",
-        "PK",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 1100,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "donald trump g20 summit",
-      "slug": "donald-trump-g20-summit",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -170,36 +132,60 @@
       ]
     },
     {
-      "topic": "chan brothers data breach",
-      "slug": "chan-brothers-data-breach",
+      "topic": "trump closing press conference g20",
+      "slug": "trump-closing-press-conference-g20",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
+      "topic": "st james park",
+      "slug": "st-james-park",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "louise haigh",
+      "slug": "louise-haigh",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sky news live",
+      "slug": "sky-news-live",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ravindra jadeja",
+      "slug": "ravindra-jadeja",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "clima",
+      "slug": "clima",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "big bash league",
+      "slug": "big-bash-league",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "weather forecast christmas day",
-      "slug": "weather-forecast-christmas-day",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "icc",
-      "slug": "icc",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "PK"
       ]
     },
     {
@@ -211,44 +197,53 @@
       ]
     },
     {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
+      "topic": "west indies women's cricket team",
+      "slug": "west-indies-women-s-cricket-team",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "dan lawrence",
-      "slug": "dan-lawrence",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
       "traffic": 700,
       "geos": [
-        "GB",
-        "AE"
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "trump closing press conference g20",
-      "slug": "trump-closing-press-conference-g20",
+      "topic": "new covid variant symptoms",
+      "slug": "new-covid-variant-symptoms",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "citizenship",
+      "slug": "citizenship",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "up vs feu game 2",
-      "slug": "up-vs-feu-game-2",
-      "traffic": 1000,
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 600,
       "geos": [
-        "PH"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "south african police service",
-      "slug": "south-african-police-service",
-      "traffic": 1000,
+      "topic": "icc",
+      "slug": "icc",
+      "traffic": 500,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
