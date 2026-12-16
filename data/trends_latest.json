@@ -1,35 +1,15 @@
 {
-  "updated": "2026-12-16T16:01:28+00:00",
+  "updated": "2026-12-16T17:01:29+00:00",
   "items": [
-    {
-      "topic": "psg vs mamelodi sundowns",
-      "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 69000,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "GB",
-        "SG",
-        "IE",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
     {
       "topic": "al-fayha vs al-nassr",
       "slug": "al-fayha-vs-al-nassr",
-      "traffic": 37700,
+      "traffic": 58800,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
+        "AU",
         "SG",
+        "PH",
+        "IE",
         "ZA",
         "MY",
         "NG",
@@ -40,12 +20,54 @@
       ]
     },
     {
+      "topic": "psg vs mamelodi sundowns",
+      "slug": "psg-vs-mamelodi-sundowns",
+      "traffic": 30600,
+      "geos": [
+        "AU",
+        "SG",
+        "PH",
+        "IE",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "psg",
+      "slug": "psg",
+      "traffic": 7200,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "GB",
+        "SG",
+        "IE",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sundowns",
+      "slug": "sundowns",
+      "traffic": 50000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "dunith wellalage",
       "slug": "dunith-wellalage",
-      "traffic": 45000,
+      "traffic": 20000,
       "geos": [
-        "CA",
-        "GB",
         "SG",
         "MY"
       ]
@@ -59,111 +81,33 @@
       ]
     },
     {
-      "topic": "psl",
-      "slug": "psl",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 2300,
-      "geos": [
-        "SG",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "al fateh vs al kholood",
-      "slug": "al-fateh-vs-al-kholood",
-      "traffic": 1700,
-      "geos": [
-        "ZA",
-        "MY",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "avengers doomsday negative reviews",
-      "slug": "avengers-doomsday-negative-reviews",
+      "topic": "cheesebert",
+      "slug": "cheesebert",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "flogas energy cost increase",
-      "slug": "flogas-energy-cost-increase",
+      "topic": "jim hiller responds mckenna usage",
+      "slug": "jim-hiller-responds-mckenna-usage",
       "traffic": 2000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "pathum nissanka",
-      "slug": "pathum-nissanka",
-      "traffic": 2100,
-      "geos": [
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "vp impeachment exhibits admitted escudero",
-      "slug": "vp-impeachment-exhibits-admitted-escudero",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "pcso nbi lotto outlet raid",
-      "slug": "pcso-nbi-lotto-outlet-raid",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "psg",
-      "slug": "psg",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
+        "CA"
       ]
     },
     {
       "topic": "iran",
       "slug": "iran",
-      "traffic": 800,
+      "traffic": 1200,
       "geos": [
         "IE",
         "ZA",
@@ -173,8 +117,68 @@
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
+      "topic": "jordan rodgers",
+      "slug": "jordan-rodgers",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "luke fahey responds announcement",
+      "slug": "luke-fahey-responds-announcement",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "PK"
+      ]
+    },
+    {
+      "topic": "gemini titanium",
+      "slug": "gemini-titanium",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "josh rock",
+      "slug": "josh-rock",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "al fateh vs al kholood",
+      "slug": "al-fateh-vs-al-kholood",
+      "traffic": 1300,
+      "geos": [
+        "MY",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "samuel montembeault",
+      "slug": "samuel-montembeault",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "l'ia pour tous",
+      "slug": "l-ia-pour-tous",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -189,40 +193,32 @@
       ]
     },
     {
-      "topic": "secret wars release date",
-      "slug": "secret-wars-release-date",
-      "traffic": 1000,
+      "topic": "nnpc chinese consortium refinery stake",
+      "slug": "nnpc-chinese-consortium-refinery-stake",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "NG"
       ]
     },
     {
-      "topic": "kathryn newton",
-      "slug": "kathryn-newton",
+      "topic": "mann elementary",
+      "slug": "mann-elementary",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "turtleboy",
-      "slug": "turtleboy",
+      "topic": "jeanine pirro",
+      "slug": "jeanine-pirro",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "e jean carroll",
-      "slug": "e-jean-carroll",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chris jansing",
-      "slug": "chris-jansing",
+      "topic": "saber interactive game awards leak",
+      "slug": "saber-interactive-game-awards-leak",
       "traffic": 500,
       "geos": [
         "US"
@@ -245,8 +241,17 @@
       ]
     },
     {
-      "topic": "uk coastguard chief steps down",
-      "slug": "uk-coastguard-chief-steps-down",
+      "topic": "adebayo ogunlesi",
+      "slug": "adebayo-ogunlesi",
+      "traffic": 1000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "cinema",
+      "slug": "cinema",
       "traffic": 500,
       "geos": [
         "GB"
@@ -261,19 +266,19 @@
       ]
     },
     {
-      "topic": "faiz abrahams awol kaizer chiefs",
-      "slug": "faiz-abrahams-awol-kaizer-chiefs",
+      "topic": "vp impeachment exhibits admitted escudero",
+      "slug": "vp-impeachment-exhibits-admitted-escudero",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "lemas",
-      "slug": "lemas",
-      "traffic": 1000,
+      "topic": "heinrich klaasen",
+      "slug": "heinrich-klaasen",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "IN"
       ]
     }
   ]
