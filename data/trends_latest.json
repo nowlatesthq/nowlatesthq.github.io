@@ -1,29 +1,11 @@
 {
-  "updated": "2026-12-16T22:01:41+00:00",
+  "updated": "2026-12-16T23:01:24+00:00",
   "items": [
-    {
-      "topic": "arosa vs atlético",
-      "slug": "arosa-vs-atletico",
-      "traffic": 18700,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
     {
       "topic": "liverpool vs bournemouth",
       "slug": "liverpool-vs-bournemouth",
-      "traffic": 21300,
+      "traffic": 22700,
       "geos": [
-        "NZ",
         "SG",
         "PH",
         "PK",
@@ -33,35 +15,15 @@
       ]
     },
     {
-      "topic": "napoli vs fiorentina",
-      "slug": "napoli-vs-fiorentina",
-      "traffic": 3800,
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 7800,
       "geos": [
-        "IN",
-        "AU",
+        "NZ",
+        "SG",
         "IE",
-        "MY",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "robert downey jr indio appearance",
-      "slug": "robert-downey-jr-indio-appearance",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "inter vs arsenal",
-      "slug": "inter-vs-arsenal",
-      "traffic": 4100,
-      "geos": [
-        "IN",
-        "IE",
-        "MY",
         "KE",
+        "PK",
         "AE",
         "GH"
       ]
@@ -77,13 +39,24 @@
       ]
     },
     {
-      "topic": "psg vs mamelodi sundowns",
-      "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 2300,
+      "topic": "napoli vs fiorentina",
+      "slug": "napoli-vs-fiorentina",
+      "traffic": 2400,
       "geos": [
         "SG",
-        "PH",
-        "HK"
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -91,10 +64,21 @@
       "slug": "sporting-vs-atletico-cp",
       "traffic": 2000,
       "geos": [
+        "IN",
         "AU",
         "ZA",
-        "NG",
         "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "inter vs arsenal",
+      "slug": "inter-vs-arsenal",
+      "traffic": 3100,
+      "geos": [
+        "MY",
+        "KE",
+        "AE",
         "GH"
       ]
     },
@@ -110,28 +94,12 @@
       ]
     },
     {
-      "topic": "luke humphries",
-      "slug": "luke-humphries",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "al-fayha vs al-nassr standings",
       "slug": "al-fayha-vs-al-nassr-standings",
-      "traffic": 2200,
+      "traffic": 2500,
       "geos": [
         "SG",
         "PH"
-      ]
-    },
-    {
-      "topic": "adelaide test",
-      "slug": "adelaide-test",
-      "traffic": 2000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -139,15 +107,15 @@
       "slug": "rayo-majadahonda-vs-osasuna",
       "traffic": 1400,
       "geos": [
-        "IN",
+        "CA",
         "ZA",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "landman season 3",
-      "slug": "landman-season-3",
+      "topic": "nasdaq composite",
+      "slug": "nasdaq-composite",
       "traffic": 1000,
       "geos": [
         "US"
@@ -166,44 +134,9 @@
       "slug": "psv-vs-vitesse",
       "traffic": 1300,
       "geos": [
-        "CA",
+        "IN",
         "ZA",
         "GH"
-      ]
-    },
-    {
-      "topic": "oh leuven vs chelsea",
-      "slug": "oh-leuven-vs-chelsea",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "KE"
-      ]
-    },
-    {
-      "topic": "rayan",
-      "slug": "rayan",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
-      "traffic": 800,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mark carney trump trade dispute",
-      "slug": "mark-carney-trump-trade-dispute",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -211,83 +144,149 @@
       "slug": "shiloh-jolie",
       "traffic": 700,
       "geos": [
-        "CA",
-        "AU"
+        "AU",
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "roma vs real madrid",
-      "slug": "roma-vs-real-madrid",
-      "traffic": 1200,
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
+      "traffic": 700,
       "geos": [
-        "ZA",
-        "GH"
+        "IN",
+        "SG",
+        "IE"
       ]
     },
     {
-      "topic": "is steph curry playing tonight",
-      "slug": "is-steph-curry-playing-tonight",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael jackson estate response paris",
-      "slug": "michael-jackson-estate-response-paris",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael fassbender",
-      "slug": "michael-fassbender",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "henry cuellar house ethics",
-      "slug": "henry-cuellar-house-ethics",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "missouri valley conference",
-      "slug": "missouri-valley-conference",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "erin andrews",
-      "slug": "erin-andrews",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "scams involving bts tickets",
-      "slug": "scams-involving-bts-tickets",
+      "topic": "lotto max jackpot",
+      "slug": "lotto-max-jackpot",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
-      "topic": "efl",
-      "slug": "efl",
+      "topic": "napoli fc",
+      "slug": "napoli-fc",
+      "traffic": 800,
+      "geos": [
+        "CA",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "víctor muñoz",
+      "slug": "victor-munoz",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "laney choboy",
+      "slug": "laney-choboy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mark labbett",
+      "slug": "mark-labbett",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "national lottery lotto results",
+      "slug": "national-lottery-lotto-results",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "quinten timber",
+      "slug": "quinten-timber",
       "traffic": 500,
       "geos": [
         "IN",
         "ZA",
-        "MY"
+        "KE"
+      ]
+    },
+    {
+      "topic": "accident super c buckingham",
+      "slug": "accident-super-c-buckingham",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "az alkmaar",
+      "slug": "az-alkmaar",
+      "traffic": 500,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
+      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "avengers secret wars",
+      "slug": "avengers-secret-wars",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "IE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "pedro moreira auckland fc sacked",
+      "slug": "pedro-moreira-auckland-fc-sacked",
+      "traffic": 500,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "bribery",
+      "slug": "bribery",
+      "traffic": 500,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cyber attack ireland",
+      "slug": "cyber-attack-ireland",
+      "traffic": 500,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "raymond van barneveld",
+      "slug": "raymond-van-barneveld",
+      "traffic": 500,
+      "geos": [
+        "IE"
       ]
     }
   ]
