@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:01:16+00:00",
+  "updated": "2026-12-16T05:01:20+00:00",
   "items": [
     {
       "topic": "real zaragoza vs barcelona",
@@ -11,15 +11,12 @@
       ]
     },
     {
-      "topic": "cavaliers vs spurs",
-      "slug": "cavaliers-vs-spurs",
-      "traffic": 3100,
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 6300,
       "geos": [
-        "GB",
-        "NZ",
         "SG",
-        "ZA",
-        "NG",
+        "MY",
         "AE",
         "HK"
       ]
@@ -33,28 +30,26 @@
       ]
     },
     {
-      "topic": "vijay hazare trophy",
-      "slug": "vijay-hazare-trophy",
-      "traffic": 5000,
+      "topic": "cavaliers vs spurs",
+      "slug": "cavaliers-vs-spurs",
+      "traffic": 2900,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "barcelona match today",
-      "slug": "barcelona-match-today",
-      "traffic": 6000,
-      "geos": [
+        "GB",
+        "NZ",
+        "ZA",
         "NG",
-        "GH"
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "heavy rain watches north island",
-      "slug": "heavy-rain-watches-north-island",
-      "traffic": 5000,
+      "topic": "deni avdija",
+      "slug": "deni-avdija",
+      "traffic": 2200,
       "geos": [
-        "NZ"
+        "US",
+        "PH"
       ]
     },
     {
@@ -66,84 +61,64 @@
       ]
     },
     {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 2700,
+      "topic": "eamonn holmes",
+      "slug": "eamonn-holmes",
+      "traffic": 2500,
       "geos": [
-        "IN",
-        "SG",
-        "MY"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "trail blazers vs nuggets",
-      "slug": "trail-blazers-vs-nuggets",
-      "traffic": 1700,
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
+      "traffic": 1300,
       "geos": [
-        "IN",
         "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "trump",
-      "slug": "trump",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "IE",
+        "ZA"
       ]
     },
     {
       "topic": "antequera vs villarreal",
       "slug": "antequera-vs-villarreal",
-      "traffic": 2200,
+      "traffic": 2100,
       "geos": [
-        "SG",
         "IE",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sevilla",
-      "slug": "sevilla",
-      "traffic": 1700,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "nikola jokic",
-      "slug": "nikola-jokic",
+      "topic": "thunderbolts",
+      "slug": "thunderbolts",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "julian champagnie",
-      "slug": "julian-champagnie",
+      "topic": "waiver wire week 15",
+      "slug": "waiver-wire-week-15",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pike river",
-      "slug": "pike-river",
+      "topic": "kathmandu retail cyber breach",
+      "slug": "kathmandu-retail-cyber-breach",
       "traffic": 2000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "citizenship",
+      "slug": "citizenship",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -153,6 +128,15 @@
       "geos": [
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "PH"
       ]
     },
     {
@@ -172,14 +156,6 @@
       ]
     },
     {
-      "topic": "cleveland cavaliers vs san antonio spurs match player stats",
-      "slug": "cleveland-cavaliers-vs-san-antonio-spurs-match-player-stats",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "selebriti",
       "slug": "selebriti",
       "traffic": 2000,
@@ -188,12 +164,11 @@
       ]
     },
     {
-      "topic": "victor wembanyama",
-      "slug": "victor-wembanyama",
-      "traffic": 1000,
+      "topic": "epf and asb returns outlook",
+      "slug": "epf-and-asb-returns-outlook",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "PH"
+        "MY"
       ]
     },
     {
@@ -207,37 +182,20 @@
       ]
     },
     {
-      "topic": "baroda cricket team vs bihar cricket team match scorecard",
-      "slug": "baroda-cricket-team-vs-bihar-cricket-team-match-scorecard",
+      "topic": "jesinta franklin",
+      "slug": "jesinta-franklin",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "bahrain national cricket team vs maldives national cricket team match scorecard",
-      "slug": "bahrain-national-cricket-team-vs-maldives-national-cricket-team-match",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "carter bryant",
-      "slug": "carter-bryant",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "real zaragoza vs fc barcelona lineups",
-      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
+      "topic": "hk actors open kl restaurant",
+      "slug": "hk-actors-open-kl-restaurant",
       "traffic": 1200,
       "geos": [
-        "ZA",
-        "KE"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -249,21 +207,62 @@
       ]
     },
     {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 900,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "utah mammoth",
-      "slug": "utah-mammoth",
+      "topic": "whitney thore pregnancy",
+      "slug": "whitney-thore-pregnancy",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "alex ovechkin",
+      "slug": "alex-ovechkin",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ozempic breasts",
+      "slug": "ozempic-breasts",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "doomsday review",
+      "slug": "doomsday-review",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "ipl auction 2027",
+      "slug": "ipl-auction-2027",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 500,
+      "geos": [
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "perijove covid symptoms",
+      "slug": "perijove-covid-symptoms",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
