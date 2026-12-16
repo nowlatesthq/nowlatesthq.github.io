@@ -1,74 +1,29 @@
 {
-  "updated": "2026-12-16T20:01:23+00:00",
+  "updated": "2026-12-16T21:01:24+00:00",
   "items": [
-    {
-      "topic": "palace vs sunderland",
-      "slug": "palace-vs-sunderland",
-      "traffic": 22900,
-      "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
     {
       "topic": "liverpool vs bournemouth",
       "slug": "liverpool-vs-bournemouth",
-      "traffic": 18000,
+      "traffic": 25000,
       "geos": [
         "IN",
-        "AU",
         "NZ",
         "SG",
-        "IE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "al-fayha vs al-nassr standings",
-      "slug": "al-fayha-vs-al-nassr-standings",
-      "traffic": 29500,
+      "topic": "palace vs sunderland",
+      "slug": "palace-vs-sunderland",
+      "traffic": 17500,
       "geos": [
-        "AU",
+        "NZ",
         "SG",
-        "IE",
+        "MY",
         "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "napoli vs fiorentina",
-      "slug": "napoli-vs-fiorentina",
-      "traffic": 4200,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "inter vs arsenal",
-      "slug": "inter-vs-arsenal",
-      "traffic": 5800,
-      "geos": [
-        "IN",
-        "CA",
-        "IE",
-        "ZA",
-        "NG",
-        "KE",
+        "PK",
         "AE",
         "GH"
       ]
@@ -76,15 +31,35 @@
     {
       "topic": "arosa vs atlético",
       "slug": "arosa-vs-atletico",
-      "traffic": 3200,
+      "traffic": 8100,
       "geos": [
         "IN",
-        "CA",
-        "GB",
+        "AU",
+        "IE",
         "ZA",
-        "NG",
+        "MY",
         "KE",
         "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jensen huang nvidia stock",
+      "slug": "jensen-huang-nvidia-stock",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "inter vs arsenal",
+      "slug": "inter-vs-arsenal",
+      "traffic": 3400,
+      "geos": [
+        "IN",
+        "IE",
+        "KE",
         "AE",
         "GH"
       ]
@@ -92,9 +67,8 @@
     {
       "topic": "psg vs mamelodi sundowns",
       "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 3800,
+      "traffic": 2800,
       "geos": [
-        "AU",
         "NZ",
         "SG",
         "PH",
@@ -102,11 +76,104 @@
       ]
     },
     {
-      "topic": "oh leuven vs chelsea",
-      "slug": "oh-leuven-vs-chelsea",
-      "traffic": 3900,
+      "topic": "al-fayha vs al-nassr standings",
+      "slug": "al-fayha-vs-al-nassr-standings",
+      "traffic": 10000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "napoli vs fiorentina",
+      "slug": "napoli-vs-fiorentina",
+      "traffic": 1800,
+      "geos": [
+        "IN",
+        "AU",
+        "MY",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "al-fayha vs al-nassr",
+      "slug": "al-fayha-vs-al-nassr",
+      "traffic": 2400,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "ben sauls",
+      "slug": "ben-sauls",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sporting vs atletico cp",
+      "slug": "sporting-vs-atletico-cp",
+      "traffic": 1400,
       "geos": [
         "US",
+        "CA",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bayern vs barcelona",
+      "slug": "bayern-vs-barcelona",
+      "traffic": 1800,
+      "geos": [
+        "CA",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "world darts championship tonight",
+      "slug": "world-darts-championship-tonight",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vincent iorio",
+      "slug": "vincent-iorio",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "montreal weather forecast",
+      "slug": "montreal-weather-forecast",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ethan klein",
+      "slug": "ethan-klein",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rayo majadahonda vs osasuna",
+      "slug": "rayo-majadahonda-vs-osasuna",
+      "traffic": 1300,
+      "geos": [
+        "IN",
         "ZA",
         "NG",
         "KE",
@@ -114,80 +181,17 @@
       ]
     },
     {
-      "topic": "psg",
-      "slug": "psg",
-      "traffic": 2900,
+      "topic": "oh leuven vs chelsea",
+      "slug": "oh-leuven-vs-chelsea",
+      "traffic": 3000,
       "geos": [
-        "AU",
-        "SG",
-        "MY",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "reus fcr vs real sociedad",
-      "slug": "reus-fcr-vs-real-sociedad",
-      "traffic": 3100,
-      "geos": [
-        "MY",
         "KE",
-        "PK",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "girona vs alavés",
-      "slug": "girona-vs-alaves",
-      "traffic": 2900,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "justin trudeau",
-      "slug": "justin-trudeau",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "psv vs vitesse",
-      "slug": "psv-vs-vitesse",
-      "traffic": 900,
-      "geos": [
-        "US",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "roma vs real madrid",
-      "slug": "roma-vs-real-madrid",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "uga football schedule 2027",
-      "slug": "uga-football-schedule-2027",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "apple tv owen wilson show",
-      "slug": "apple-tv-owen-wilson-show",
+      "topic": "quinn hughes",
+      "slug": "quinn-hughes",
       "traffic": 1000,
       "geos": [
         "US"
@@ -202,48 +206,16 @@
       ]
     },
     {
-      "topic": "european union trade deal",
-      "slug": "european-union-trade-deal",
+      "topic": "adelaide test",
+      "slug": "adelaide-test",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "pete hoekstra",
-      "slug": "pete-hoekstra",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "psv - vitesse",
-      "slug": "psv-vitesse",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "landman season 3 release date",
-      "slug": "landman-season-3-release-date",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "aqib talib",
-      "slug": "aqib-talib",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "auburn football schedule 2027",
-      "slug": "auburn-football-schedule-2027",
+      "topic": "justin reid",
+      "slug": "justin-reid",
       "traffic": 500,
       "geos": [
         "US"
@@ -274,11 +246,28 @@
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
+      "topic": "man city vs austria wien",
+      "slug": "man-city-vs-austria-wien",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "rio ngumoha",
+      "slug": "rio-ngumoha",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "napoli",
+      "slug": "napoli",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -290,21 +279,13 @@
       ]
     },
     {
-      "topic": "man city vs austria wien",
-      "slug": "man-city-vs-austria-wien",
-      "traffic": 600,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "psl cricket",
-      "slug": "psl-cricket",
+      "topic": "uefa women's champions league",
+      "slug": "uefa-women-s-champions-league",
       "traffic": 500,
       "geos": [
-        "AU"
+        "IN",
+        "ZA",
+        "NG"
       ]
     }
   ]
