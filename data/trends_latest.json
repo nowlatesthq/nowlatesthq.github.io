@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-16T17:01:29+00:00",
+  "updated": "2026-12-16T18:01:34+00:00",
   "items": [
     {
       "topic": "al-fayha vs al-nassr",
       "slug": "al-fayha-vs-al-nassr",
-      "traffic": 58800,
+      "traffic": 42300,
       "geos": [
         "AU",
+        "NZ",
         "SG",
         "PH",
         "IE",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -22,32 +21,29 @@
     {
       "topic": "psg vs mamelodi sundowns",
       "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 30600,
+      "traffic": 42400,
       "geos": [
         "AU",
+        "NZ",
         "SG",
         "PH",
-        "IE",
         "MY",
         "KE",
         "PK",
-        "AE",
         "GH"
       ]
     },
     {
       "topic": "psg",
       "slug": "psg",
-      "traffic": 7200,
+      "traffic": 8700,
       "geos": [
-        "US",
+        "IN",
         "CA",
         "AU",
-        "GB",
         "SG",
         "IE",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -56,20 +52,26 @@
       ]
     },
     {
-      "topic": "sundowns",
-      "slug": "sundowns",
-      "traffic": 50000,
+      "topic": "reus fcr - real sociedad",
+      "slug": "reus-fcr-real-sociedad",
+      "traffic": 20000,
       "geos": [
-        "ZA"
+        "US"
       ]
     },
     {
-      "topic": "dunith wellalage",
-      "slug": "dunith-wellalage",
-      "traffic": 20000,
+      "topic": "girona vs alavés",
+      "slug": "girona-vs-alaves",
+      "traffic": 3600,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -81,6 +83,40 @@
       ]
     },
     {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "al-nassr",
+      "slug": "al-nassr",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "IE",
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
+      "traffic": 1700,
+      "geos": [
+        "IN",
+        "GB",
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
       "traffic": 5000,
@@ -89,83 +125,38 @@
       ]
     },
     {
-      "topic": "cheesebert",
-      "slug": "cheesebert",
-      "traffic": 2000,
+      "topic": "girona - alavés",
+      "slug": "girona-alaves",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "jim hiller responds mckenna usage",
-      "slug": "jim-hiller-responds-mckenna-usage",
+      "topic": "who won love island australia 2026",
+      "slug": "who-won-love-island-australia-2026",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 1200,
+      "topic": "reus fcr vs real sociedad",
+      "slug": "reus-fcr-vs-real-sociedad",
+      "traffic": 1100,
       "geos": [
-        "IE",
+        "IN",
         "ZA",
         "NG",
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "jordan rodgers",
-      "slug": "jordan-rodgers",
+      "topic": "jim hiller toronto maple leafs",
+      "slug": "jim-hiller-toronto-maple-leafs",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luke fahey responds announcement",
-      "slug": "luke-fahey-responds-announcement",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 2100,
-      "geos": [
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "gemini titanium",
-      "slug": "gemini-titanium",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "josh rock",
-      "slug": "josh-rock",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al fateh vs al kholood",
-      "slug": "al-fateh-vs-al-kholood",
-      "traffic": 1300,
-      "geos": [
-        "MY",
-        "NG",
-        "AE"
+        "CA"
       ]
     },
     {
@@ -185,40 +176,25 @@
       ]
     },
     {
-      "topic": "christmas day weather forecast",
-      "slug": "christmas-day-weather-forecast",
-      "traffic": 1000,
+      "topic": "saudi pro league",
+      "slug": "saudi-pro-league",
+      "traffic": 1200,
       "geos": [
-        "AU"
+        "KE",
+        "PK"
       ]
     },
     {
-      "topic": "nnpc chinese consortium refinery stake",
-      "slug": "nnpc-chinese-consortium-refinery-stake",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "mann elementary",
-      "slug": "mann-elementary",
+      "topic": "lyondellbasell",
+      "slug": "lyondellbasell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jeanine pirro",
-      "slug": "jeanine-pirro",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "saber interactive game awards leak",
-      "slug": "saber-interactive-game-awards-leak",
+      "topic": "2027 stock market outlook",
+      "slug": "2027-stock-market-outlook",
       "traffic": 500,
       "geos": [
         "US"
@@ -241,20 +217,13 @@
       ]
     },
     {
-      "topic": "adebayo ogunlesi",
-      "slug": "adebayo-ogunlesi",
-      "traffic": 1000,
+      "topic": "aek athens",
+      "slug": "aek-athens",
+      "traffic": 400,
       "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "cinema",
-      "slug": "cinema",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "US",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -274,11 +243,54 @@
       ]
     },
     {
-      "topic": "heinrich klaasen",
-      "slug": "heinrich-klaasen",
+      "topic": "al fateh sc vs al kholood standings",
+      "slug": "al-fateh-sc-vs-al-kholood-standings",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "al-fayha fc lwn al-nassr",
+      "slug": "al-fayha-fc-lwn-al-nassr",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ferran torres",
+      "slug": "ferran-torres",
       "traffic": 500,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "secret wars movie",
+      "slug": "secret-wars-movie",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jason holder",
+      "slug": "jason-holder",
+      "traffic": 700,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "avengers secret wars",
+      "slug": "avengers-secret-wars",
+      "traffic": 400,
+      "geos": [
+        "NZ",
+        "MY",
+        "HK"
       ]
     }
   ]
