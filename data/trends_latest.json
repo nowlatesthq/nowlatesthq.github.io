@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-16T00:01:22+00:00",
+  "updated": "2026-12-16T01:01:20+00:00",
   "items": [
     {
       "topic": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 72200,
+      "traffic": 71200,
       "geos": [
         "NZ",
-        "PH",
         "KE",
         "PK",
         "AE",
@@ -29,20 +28,11 @@
       ]
     },
     {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
-      "traffic": 20000,
+      "topic": "brad marchand",
+      "slug": "brad-marchand",
+      "traffic": 10000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 15000,
-      "geos": [
-        "NZ",
-        "SG"
+        "US"
       ]
     },
     {
@@ -56,9 +46,8 @@
     {
       "topic": "antequera vs villarreal",
       "slug": "antequera-vs-villarreal",
-      "traffic": 5400,
+      "traffic": 5200,
       "geos": [
-        "AU",
         "SG",
         "IE",
         "ZA",
@@ -66,6 +55,15 @@
         "KE",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "barcelona",
+      "slug": "barcelona",
+      "traffic": 11000,
+      "geos": [
+        "NG",
+        "KE"
       ]
     },
     {
@@ -80,29 +78,34 @@
       ]
     },
     {
-      "topic": "west indies vs pakistan",
-      "slug": "west-indies-vs-pakistan",
-      "traffic": 10000,
+      "topic": "cavaliers vs spurs",
+      "slug": "cavaliers-vs-spurs",
+      "traffic": 3400,
       "geos": [
-        "PK"
+        "AU",
+        "GB",
+        "NZ",
+        "PH"
       ]
     },
     {
-      "topic": "dune 3 rotten tomatoes",
-      "slug": "dune-3-rotten-tomatoes",
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "fc cartagena vs sevilla",
+      "slug": "fc-cartagena-vs-sevilla",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "orian goren",
-      "slug": "orian-goren",
-      "traffic": 1400,
-      "geos": [
-        "IN",
         "ZA",
-        "NG"
+        "MY",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -114,32 +117,27 @@
       ]
     },
     {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 1800,
-      "geos": [
-        "ZA",
-        "MY",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "team canada jersey",
-      "slug": "team-canada-jersey",
+      "topic": "maple leafs vs wild",
+      "slug": "maple-leafs-vs-wild",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "real zaragoza vs fc barcelona lineups",
-      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
-      "traffic": 2200,
+      "topic": "spurs vs cavaliers",
+      "slug": "spurs-vs-cavaliers",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "australian property market",
+      "slug": "australian-property-market",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -153,92 +151,101 @@
       ]
     },
     {
-      "topic": "kings vs red wings",
-      "slug": "kings-vs-red-wings",
+      "topic": "carolina hurricanes",
+      "slug": "carolina-hurricanes",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chipotle cooking method policy update",
-      "slug": "chipotle-cooking-method-policy-update",
+      "topic": "dayton basketball",
+      "slug": "dayton-basketball",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
-      "traffic": 2100,
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 1000,
       "geos": [
-        "PH",
+        "US"
+      ]
+    },
+    {
+      "topic": "eamonn holmes",
+      "slug": "eamonn-holmes",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "red wings",
+      "slug": "red-wings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "thunderball results euromillions",
+      "slug": "thunderball-results-euromillions",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jets vs blues",
+      "slug": "jets-vs-blues",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "slug": "avengers-doomsday",
+      "traffic": 2000,
+      "geos": [
         "PK"
       ]
     },
     {
-      "topic": "prince harry meghan markle",
-      "slug": "prince-harry-meghan-markle",
-      "traffic": 1000,
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 600,
       "geos": [
-        "CA"
+        "IN",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "lightning vs penguins",
-      "slug": "lightning-vs-penguins",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "panthers vs bruins",
-      "slug": "panthers-vs-bruins",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "avengers infinity war",
-      "slug": "avengers-infinity-war",
+      "topic": "ai bot earns college degree",
+      "slug": "ai-bot-earns-college-degree",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "delcy rodríguez",
-      "slug": "delcy-rodriguez",
+      "topic": "drexel vs pittsburgh",
+      "slug": "drexel-vs-pittsburgh",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sunshine protection act blocked",
-      "slug": "sunshine-protection-act-blocked",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "esquire",
-      "slug": "esquire",
+      "topic": "pike river",
+      "slug": "pike-river",
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "irish fans flights split cancelled",
-      "slug": "irish-fans-flights-split-cancelled",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -251,28 +258,19 @@
       ]
     },
     {
-      "topic": "hurricanes vs blue jackets",
-      "slug": "hurricanes-vs-blue-jackets",
+      "topic": "esquire",
+      "slug": "esquire",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "money laundering",
+      "slug": "money-laundering",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "jesus ochoa",
-      "slug": "jesus-ochoa",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "real saragosse – barcelone",
-      "slug": "real-saragosse-barcelone",
-      "traffic": 700,
-      "geos": [
-        "AE",
-        "GH"
       ]
     }
   ]
