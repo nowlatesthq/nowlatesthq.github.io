@@ -1,59 +1,20 @@
 {
-  "updated": "2026-12-16T02:01:23+00:00",
+  "updated": "2026-12-16T03:01:31+00:00",
   "items": [
     {
       "topic": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 71200,
+      "traffic": 40200,
       "geos": [
-        "NZ",
         "KE",
-        "PK",
-        "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "man city vs bradford city",
-      "slug": "man-city-vs-bradford-city",
-      "traffic": 40000,
-      "geos": [
-        "NZ",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "IE"
-      ]
-    },
-    {
-      "topic": "chippa united f.c. vs amazulu f.c. standings",
-      "slug": "chippa-united-f-c-vs-amazulu-f-c-standings",
-      "traffic": 20000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "météo pour demain",
-      "slug": "meteo-pour-demain",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "antequera vs villarreal",
       "slug": "antequera-vs-villarreal",
-      "traffic": 4800,
+      "traffic": 4900,
       "geos": [
         "SG",
         "IE",
@@ -65,15 +26,31 @@
       ]
     },
     {
+      "topic": "man city vs bradford city",
+      "slug": "man-city-vs-bradford-city",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "cavaliers vs spurs",
       "slug": "cavaliers-vs-spurs",
-      "traffic": 3400,
+      "traffic": 2600,
       "geos": [
-        "AU",
         "GB",
         "NZ",
         "SG",
-        "MY"
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -86,8 +63,16 @@
       ]
     },
     {
-      "topic": "only murders in london",
-      "slug": "only-murders-in-london",
+      "topic": "sabres",
+      "slug": "sabres",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jonbenet ramsey parents",
+      "slug": "jonbenet-ramsey-parents",
       "traffic": 2000,
       "geos": [
         "US"
@@ -105,11 +90,20 @@
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
+      "topic": "girl",
+      "slug": "girl",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "IE"
       ]
     },
     {
@@ -123,27 +117,27 @@
       ]
     },
     {
-      "topic": "capitals vs stars",
-      "slug": "capitals-vs-stars",
+      "topic": "américa - once caldas",
+      "slug": "america-once-caldas",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "sylvester stallone",
+      "slug": "sylvester-stallone",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonathan majors",
-      "slug": "jonathan-majors",
-      "traffic": 1000,
+      "topic": "robert scott",
+      "slug": "robert-scott",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -155,6 +149,15 @@
       ]
     },
     {
+      "topic": "al-ahli saudi fc vs al-ettifaq standings",
+      "slug": "al-ahli-saudi-fc-vs-al-ettifaq-standings",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "thunderball results euromillions",
       "slug": "thunderball-results-euromillions",
       "traffic": 1000,
@@ -163,19 +166,19 @@
       ]
     },
     {
-      "topic": "hacked australian businesses data loss",
-      "slug": "hacked-australian-businesses-data-loss",
+      "topic": "esquire",
+      "slug": "esquire",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "dune part 3",
-      "slug": "dune-part-3",
-      "traffic": 1000,
+      "topic": "cleveland cavaliers vs san antonio spurs match player stats",
+      "slug": "cleveland-cavaliers-vs-san-antonio-spurs-match-player-stats",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "PH"
       ]
     },
     {
@@ -188,24 +191,66 @@
       ]
     },
     {
-      "topic": "is dylan harper playing tonight",
-      "slug": "is-dylan-harper-playing-tonight",
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bologna vs palermo",
+      "slug": "bologna-vs-palermo",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "bobby flay",
+      "slug": "bobby-flay",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "open government products data leak",
-      "slug": "open-government-products-data-leak",
+      "topic": "frisco bowl",
+      "slug": "frisco-bowl",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kathmandu retail cyber breach",
+      "slug": "kathmandu-retail-cyber-breach",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "sera cruickshank",
+      "slug": "sera-cruickshank",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "real zaragoza vs fc barcelona",
-      "slug": "real-zaragoza-vs-fc-barcelona",
+      "topic": "ozempic breasts",
+      "slug": "ozempic-breasts",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -218,55 +263,6 @@
       "geos": [
         "NZ",
         "IE"
-      ]
-    },
-    {
-      "topic": "chatgpt skydiver",
-      "slug": "chatgpt-skydiver",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "esquire",
-      "slug": "esquire",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "easton cowan",
-      "slug": "easton-cowan",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "economists tip rba rate cuts",
-      "slug": "economists-tip-rba-rate-cuts",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "rba interest rate forecasts 2027",
-      "slug": "rba-interest-rate-forecasts-2027",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 1000,
-      "geos": [
-        "PK"
       ]
     }
   ]
