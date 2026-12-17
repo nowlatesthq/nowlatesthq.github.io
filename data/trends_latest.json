@@ -1,11 +1,13 @@
 {
-  "updated": "2026-12-17T09:01:24+00:00",
+  "updated": "2026-12-17T10:01:18+00:00",
   "items": [
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 52200,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 59000,
       "geos": [
+        "US",
+        "CA",
         "SG",
         "ZA",
         "MY",
@@ -14,88 +16,96 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 21000,
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 13100,
       "geos": [
-        "US",
-        "CA",
-        "AU",
         "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "airplane crash florida",
-      "slug": "airplane-crash-florida",
-      "traffic": 20000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 2600,
-      "geos": [
-        "AU",
-        "ZA",
-        "PK",
+        "IE",
+        "MY",
         "AE"
       ]
     },
     {
-      "topic": "prince",
-      "slug": "prince",
-      "traffic": 2000,
+      "topic": "ipl auction 2027 auction players",
+      "slug": "ipl-auction-2027-auction-players",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "camille villar",
-      "slug": "camille-villar",
+      "topic": "yishun",
+      "slug": "yishun",
       "traffic": 5000,
       "geos": [
-        "PH"
+        "SG"
       ]
     },
     {
-      "topic": "planet f1",
-      "slug": "planet-f1",
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 3000,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "trump",
+      "slug": "trump",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "IE"
+      ]
+    },
+    {
+      "topic": "nestle malaysia ice cream divestment",
+      "slug": "nestle-malaysia-ice-cream-divestment",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "emilio gay",
+      "slug": "emilio-gay",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "affinity water baldock",
+      "slug": "affinity-water-baldock",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arosa vs atlético",
-      "slug": "arosa-vs-atletico",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "trump veto",
-      "slug": "trump-veto",
+      "topic": "gurinder sandhu",
+      "slug": "gurinder-sandhu",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "donald trump epstein",
-      "slug": "donald-trump-epstein",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "KE"
+      ]
+    },
+    {
+      "topic": "trump vetoes epstein files",
+      "slug": "trump-vetoes-epstein-files",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -110,45 +120,6 @@
         "KE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "david beckham",
-      "slug": "david-beckham",
-      "traffic": 1300,
-      "geos": [
-        "SG",
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "emilio gay",
-      "slug": "emilio-gay",
-      "traffic": 1700,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "marco jansen",
-      "slug": "marco-jansen",
-      "traffic": 1600,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -168,22 +139,6 @@
       ]
     },
     {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "yishun",
-      "slug": "yishun",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "youtrip",
       "slug": "youtrip",
       "traffic": 2000,
@@ -192,41 +147,81 @@
       ]
     },
     {
-      "topic": "central provident fund",
-      "slug": "central-provident-fund",
-      "traffic": 1500,
+      "topic": "dbs stock falls below s $60",
+      "slug": "dbs-stock-falls-below-s-60",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "poundland exits administration sale",
+      "slug": "poundland-exits-administration-sale",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "jim o'callaghan",
+      "slug": "jim-o-callaghan",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "jill scott",
+      "slug": "jill-scott",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "hobart hurricanes vs brisbane heat",
+      "slug": "hobart-hurricanes-vs-brisbane-heat",
+      "traffic": 2100,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "darts",
-      "slug": "darts",
+      "topic": "games",
+      "slug": "games",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mark villar",
-      "slug": "mark-villar",
+      "topic": "win gatchalian",
+      "slug": "win-gatchalian",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "jpmorgan 8th pay commission estimate",
-      "slug": "jpmorgan-8th-pay-commission-estimate",
+      "topic": "south africa airport expansion plans",
+      "slug": "south-africa-airport-expansion-plans",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "arosa sc vs atlético madrid",
+      "slug": "arosa-sc-vs-atletico-madrid",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "wpl",
-      "slug": "wpl",
+      "topic": "anrich nortje",
+      "slug": "anrich-nortje",
       "traffic": 1000,
       "geos": [
         "IN"
@@ -241,28 +236,28 @@
       ]
     },
     {
-      "topic": "ssc napoli vs acf fiorentina",
-      "slug": "ssc-napoli-vs-acf-fiorentina",
-      "traffic": 1500,
+      "topic": "muse",
+      "slug": "muse",
+      "traffic": 500,
       "geos": [
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "national grid collapses",
-      "slug": "national-grid-collapses",
-      "traffic": 2000,
+      "topic": "dan ewing",
+      "slug": "dan-ewing",
+      "traffic": 700,
       "geos": [
-        "NG"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "liverpool fc afc bournemouth",
-      "slug": "liverpool-fc-afc-bournemouth",
-      "traffic": 2000,
+      "topic": "arne engels",
+      "slug": "arne-engels",
+      "traffic": 500,
       "geos": [
-        "NG"
+        "GB"
       ]
     }
   ]
