@@ -1,100 +1,127 @@
 {
-  "updated": "2026-12-17T13:01:26+00:00",
+  "updated": "2026-12-17T14:01:23+00:00",
   "items": [
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
-      "traffic": 7000,
+      "topic": "disney plus",
+      "slug": "disney-plus",
+      "traffic": 10000,
       "geos": [
-        "CA",
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
+      "topic": "who will replace sara duterte",
+      "slug": "who-will-replace-sara-duterte",
+      "traffic": 10000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "poundland exits administration sale",
-      "slug": "poundland-exits-administration-sale",
-      "traffic": 5000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 1800,
-      "geos": [
-        "SG",
-        "PH",
-        "IE",
-        "MY",
-        "NG",
-        "KE"
+        "PH"
       ]
     },
     {
       "topic": "sassa payment dates january 2027",
       "slug": "sassa-payment-dates-january-2027",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "unemployment",
-      "slug": "unemployment",
+      "topic": "ipl 2027 auction 2027",
+      "slug": "ipl-2027-auction-2027",
       "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "filmy filmy",
-      "slug": "filmy-filmy",
-      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "dan ewing",
-      "slug": "dan-ewing",
+      "topic": "bengaluru vs east bengal",
+      "slug": "bengaluru-vs-east-bengal",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "world chess",
+      "slug": "world-chess",
       "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eng vs sa",
+      "slug": "eng-vs-sa",
+      "traffic": 2200,
       "geos": [
         "NZ",
         "IE"
       ]
     },
     {
-      "topic": "house of lords",
-      "slug": "house-of-lords",
+      "topic": "pizza salvatore faillite",
+      "slug": "pizza-salvatore-faillite",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "vice president sara duterte impeachment",
+      "slug": "vice-president-sara-duterte-impeachment",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
+      "traffic": 1300,
+      "geos": [
+        "CA",
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
+      "topic": "monica barbaro",
+      "slug": "monica-barbaro",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christmas music",
+      "slug": "christmas-music",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "passenger punches sbs transit driver",
+      "slug": "passenger-punches-sbs-transit-driver",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
+      ]
+    },
+    {
+      "topic": "donovan liaw wei heng",
+      "slug": "donovan-liaw-wei-heng",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -106,68 +133,79 @@
       ]
     },
     {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "bojie dy",
-      "slug": "bojie-dy",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "mtn",
-      "slug": "mtn",
+      "topic": "khalil ben youssef youth program",
+      "slug": "khalil-ben-youssef-youth-program",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "roxanne lapointe sherbrooke",
-      "slug": "roxanne-lapointe-sherbrooke",
-      "traffic": 1000,
+      "topic": "harry brook",
+      "slug": "harry-brook",
+      "traffic": 1200,
       "geos": [
-        "CA"
+        "GB",
+        "ZA"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "airbus a350-1000 air india debut",
+      "slug": "airbus-a350-1000-air-india-debut",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "passenger punches sbs transit driver",
-      "slug": "passenger-punches-sbs-transit-driver",
-      "traffic": 1000,
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 700,
       "geos": [
-        "SG"
+        "SG",
+        "PH",
+        "KE"
       ]
     },
     {
-      "topic": "donovan liaw wei heng",
-      "slug": "donovan-liaw-wei-heng",
-      "traffic": 1000,
+      "topic": "diesel fuel",
+      "slug": "diesel-fuel",
+      "traffic": 1200,
       "geos": [
-        "SG"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "gold",
-      "slug": "gold",
+      "topic": "disney+",
+      "slug": "disney",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dan ewing",
+      "slug": "dan-ewing",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "new hampshire",
+      "slug": "new-hampshire",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dubai road speed limit changes",
+      "slug": "dubai-road-speed-limit-changes",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -179,77 +217,36 @@
       ]
     },
     {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 1000,
+      "topic": "central provident fund",
+      "slug": "central-provident-fund",
+      "traffic": 1100,
       "geos": [
-        "KE",
-        "HK"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "2027 formula one world championship",
-      "slug": "2027-formula-one-world-championship",
+      "topic": "mark nicholas",
+      "slug": "mark-nicholas",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
+      "topic": "joel embiid",
+      "slug": "joel-embiid",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "khalil ben youssef youth program",
-      "slug": "khalil-ben-youssef-youth-program",
+      "topic": "recom echiverri",
+      "slug": "recom-echiverri",
       "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ouaddou praises orlando pirates player",
-      "slug": "ouaddou-praises-orlando-pirates-player",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "intelligence agency",
-      "slug": "intelligence-agency",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 300,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "vijay mallya",
-      "slug": "vijay-mallya",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "PH"
       ]
     }
   ]
