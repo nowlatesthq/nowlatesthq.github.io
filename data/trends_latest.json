@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:01:46+00:00",
+  "updated": "2026-12-17T18:01:25+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -13,14 +13,11 @@
     {
       "topic": "al-hilal vs abha",
       "slug": "al-hilal-vs-abha",
-      "traffic": 10600,
+      "traffic": 5700,
       "geos": [
-        "US",
-        "IN",
         "CA",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -28,20 +25,11 @@
       ]
     },
     {
-      "topic": "tammy bruce",
-      "slug": "tammy-bruce",
+      "topic": "cyber attacks",
+      "slug": "cyber-attacks",
       "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "supreme",
-      "slug": "supreme",
-      "traffic": 5500,
-      "geos": [
-        "US",
-        "GB"
+        "AU"
       ]
     },
     {
@@ -53,61 +41,32 @@
       ]
     },
     {
-      "topic": "estados unidos",
-      "slug": "estados-unidos",
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "vice president sara duterte impeachment",
+      "slug": "vice-president-sara-duterte-impeachment",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "clay higgins",
-      "slug": "clay-higgins",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-ittihad",
-      "slug": "al-riyadh-vs-al-ittihad",
-      "traffic": 1200,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "shopee cup",
-      "slug": "shopee-cup",
-      "traffic": 2100,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "senator kim",
-      "slug": "senator-kim",
+      "topic": "senator moreno",
+      "slug": "senator-moreno",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "senator britt",
-      "slug": "senator-britt",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lil uzi vans",
-      "slug": "lil-uzi-vans",
+      "topic": "south park",
+      "slug": "south-park",
       "traffic": 1000,
       "geos": [
         "US"
@@ -138,19 +97,14 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 2000,
+      "topic": "mohamed simakan",
+      "slug": "mohamed-simakan",
+      "traffic": 1100,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "the chase mark labbett",
-      "slug": "the-chase-mark-labbett",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "IE",
+        "ZA",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -162,28 +116,38 @@
       ]
     },
     {
-      "topic": "anthropic",
-      "slug": "anthropic",
+      "topic": "fernando da cruz",
+      "slug": "fernando-da-cruz",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "503",
+      "slug": "503",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "steve jones",
+      "slug": "steve-jones",
       "traffic": 1100,
       "geos": [
-        "SG",
-        "PH"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "fabrizio romano",
-      "slug": "fabrizio-romano",
-      "traffic": 1000,
+      "topic": "al-riyadh vs al-ittihad club standings",
+      "slug": "al-riyadh-vs-al-ittihad-club-standings",
+      "traffic": 900,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bigg boss 20 voting",
-      "slug": "bigg-boss-20-voting",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "IN",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -195,21 +159,10 @@
       ]
     },
     {
-      "topic": "qarabag vs kapaz",
-      "slug": "qarabag-vs-kapaz",
-      "traffic": 1500,
+      "topic": "gor mahia vs ulinzi",
+      "slug": "gor-mahia-vs-ulinzi",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "mohamed simakan",
-      "slug": "mohamed-simakan",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "ZA",
         "KE"
       ]
     },
@@ -222,19 +175,36 @@
       ]
     },
     {
-      "topic": "megaman dual override deluxe edition",
-      "slug": "megaman-dual-override-deluxe-edition",
+      "topic": "rashid khan",
+      "slug": "rashid-khan",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "wsl",
+      "slug": "wsl",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nz cyber attacks",
-      "slug": "nz-cyber-attacks",
-      "traffic": 1000,
+      "topic": "connected vehicle security act 2026",
+      "slug": "connected-vehicle-security-act-2026",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "blunt rochester",
+      "slug": "blunt-rochester",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -259,6 +229,30 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "darts",
+      "slug": "darts",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "bengaluru fc vs east bengal fc standings",
+      "slug": "bengaluru-fc-vs-east-bengal-fc-standings",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     }
   ]
