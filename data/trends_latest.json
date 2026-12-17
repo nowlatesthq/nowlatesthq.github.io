@@ -1,58 +1,63 @@
 {
-  "updated": "2026-12-17T15:01:34+00:00",
+  "updated": "2026-12-17T16:02:11+00:00",
   "items": [
     {
-      "topic": "al-riyadh vs al-ittihad",
-      "slug": "al-riyadh-vs-al-ittihad",
-      "traffic": 1900,
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
+      "traffic": 2800,
       "geos": [
         "US",
         "IN",
+        "GB",
         "ZA",
+        "MY",
         "NG",
         "AE"
       ]
     },
     {
-      "topic": "dubai 20kmph buffer ending 2027",
-      "slug": "dubai-20kmph-buffer-ending-2027",
+      "topic": "noor ahmad",
+      "slug": "noor-ahmad",
       "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "stratospheric warming forecast january 2027",
-      "slug": "stratospheric-warming-forecast-january-2027",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 2200,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "mie vs dc",
-      "slug": "mie-vs-dc",
-      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
+      "topic": "al-riyadh vs al-ittihad",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "passenger punches sbs transit driver",
+      "slug": "passenger-punches-sbs-transit-driver",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lsu tigers football",
+      "slug": "lsu-tigers-football",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "talksport mark nicholas apology",
+      "slug": "talksport-mark-nicholas-apology",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -65,42 +70,24 @@
       ]
     },
     {
-      "topic": "new hampshire",
-      "slug": "new-hampshire",
-      "traffic": 1300,
-      "geos": [
-        "IE",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "troy aikman joe buck feud",
-      "slug": "troy-aikman-joe-buck-feud",
+      "topic": "taylor swift announcement after birthday",
+      "slug": "taylor-swift-announcement-after-birthday",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jessika ponchet",
-      "slug": "jessika-ponchet",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "eng vs sa",
-      "slug": "eng-vs-sa",
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "passenger punches sbs transit driver",
-      "slug": "passenger-punches-sbs-transit-driver",
+      "topic": "immigration",
+      "slug": "immigration",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -115,36 +102,51 @@
       ]
     },
     {
-      "topic": "joe root",
-      "slug": "joe-root",
-      "traffic": 2000,
+      "topic": "tom curran rcb",
+      "slug": "tom-curran-rcb",
+      "traffic": 1000,
       "geos": [
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lutnick",
-      "slug": "lutnick",
+      "topic": "games",
+      "slug": "games",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "diesel fuel",
-      "slug": "diesel-fuel",
-      "traffic": 1500,
+      "topic": "stratospheric warming forecast january 2027",
+      "slug": "stratospheric-warming-forecast-january-2027",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "climbing",
+      "slug": "climbing",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bevon jacobs",
+      "slug": "bevon-jacobs",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "abc bank kdic moratorium",
+      "slug": "abc-bank-kdic-moratorium",
+      "traffic": 2000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -158,28 +160,43 @@
       ]
     },
     {
-      "topic": "dc vs mie",
-      "slug": "dc-vs-mie",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "ree drummond",
-      "slug": "ree-drummond",
+      "topic": "tammy bruce",
+      "slug": "tammy-bruce",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "willem dafoe",
-      "slug": "willem-dafoe",
+      "topic": "cortez masto",
+      "slug": "cortez-masto",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "thom tillis",
+      "slug": "thom-tillis",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mark warner",
+      "slug": "mark-warner",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -191,68 +208,54 @@
       ]
     },
     {
-      "topic": "immigration",
-      "slug": "immigration",
+      "topic": "immigration & checkpoints authority",
+      "slug": "immigration-checkpoints-authority",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mumbai city fc vs mohun bagan super giant standings",
-      "slug": "mumbai-city-fc-vs-mohun-bagan-super-giant-standings",
+      "topic": "rip.ie",
+      "slug": "rip-ie",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "mumbai city vs mohun bagan",
+      "slug": "mumbai-city-vs-mohun-bagan",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "ukraine",
-      "slug": "ukraine",
+      "topic": "new hampshire",
+      "slug": "new-hampshire",
       "traffic": 600,
       "geos": [
-        "IE",
-        "MY"
+        "PH",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "dermot gallagher",
-      "slug": "dermot-gallagher",
+      "topic": "stephen bunting",
+      "slug": "stephen-bunting",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "harvey goldsmith",
-      "slug": "harvey-goldsmith",
+      "topic": "2027 state pension rise error",
+      "slug": "2027-state-pension-rise-error",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "joel embiid",
-      "slug": "joel-embiid",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "recom echiverri",
-      "slug": "recom-echiverri",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "bojie dy",
-      "slug": "bojie-dy",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
