@@ -1,52 +1,75 @@
 {
-  "updated": "2026-12-17T22:01:17+00:00",
+  "updated": "2026-12-17T23:01:24+00:00",
   "items": [
     {
       "topic": "real ávila vs real madrid",
       "slug": "real-avila-vs-real-madrid",
-      "traffic": 57500,
+      "traffic": 34100,
       "geos": [
         "NZ",
         "SG",
         "PH",
-        "MY",
-        "KE",
         "PK",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "mu stock",
-      "slug": "mu-stock",
-      "traffic": 25100,
+      "topic": "carabao cup draw semi final",
+      "slug": "carabao-cup-draw-semi-final",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA",
-        "HK"
+        "GB"
       ]
     },
     {
-      "topic": "panathinaikos vs brighton",
-      "slug": "panathinaikos-vs-brighton",
-      "traffic": 8400,
+      "topic": "bangladesh vs new zealand",
+      "slug": "bangladesh-vs-new-zealand",
+      "traffic": 3700,
+      "geos": [
+        "IN",
+        "AU",
+        "NZ",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "fleetwood vs everton",
+      "slug": "fleetwood-vs-everton",
+      "traffic": 4100,
       "geos": [
         "NZ",
         "SG",
-        "MY",
-        "KE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "death",
-      "slug": "death",
-      "traffic": 6000,
+      "topic": "panathinaikos vs brighton",
+      "slug": "panathinaikos-vs-brighton",
+      "traffic": 3600,
       "geos": [
-        "AU",
         "NZ",
-        "IE"
+        "SG",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "oscar naasei",
+      "slug": "oscar-naasei",
+      "traffic": 1900,
+      "geos": [
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "GH"
       ]
     },
     {
@@ -58,41 +81,13 @@
       ]
     },
     {
-      "topic": "fleetwood vs everton",
-      "slug": "fleetwood-vs-everton",
-      "traffic": 2100,
+      "topic": "crvena zvezda vs trabzonspor",
+      "slug": "crvena-zvezda-vs-trabzonspor",
+      "traffic": 1900,
       "geos": [
-        "NZ",
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "oscar naasei",
-      "slug": "oscar-naasei",
-      "traffic": 1300,
-      "geos": [
-        "US",
         "IN",
-        "ZA",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nke stock",
-      "slug": "nke-stock",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dubai capitals vs mi emirates standings",
-      "slug": "dubai-capitals-vs-mi-emirates-standings",
-      "traffic": 3000,
-      "geos": [
-        "PK",
+        "MY",
+        "KE",
         "AE"
       ]
     },
@@ -105,87 +100,17 @@
       ]
     },
     {
-      "topic": "benfica vs tondela",
-      "slug": "benfica-vs-tondela",
-      "traffic": 1600,
-      "geos": [
-        "CA",
-        "ZA",
-        "GH"
-      ]
-    },
-    {
-      "topic": "the chase mark labbett",
-      "slug": "the-chase-mark-labbett",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "IE"
-      ]
-    },
-    {
-      "topic": "david letterman",
-      "slug": "david-letterman",
+      "topic": "nasdaq composite",
+      "slug": "nasdaq-composite",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "is there a post credit scene in doomsday",
-      "slug": "is-there-a-post-credit-scene-in-doomsday",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "winter weather holiday travel forecast",
-      "slug": "winter-weather-holiday-travel-forecast",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "immigration",
-      "slug": "immigration",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "raymond smith darts",
-      "slug": "raymond-smith-darts",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "midtjylland",
-      "slug": "midtjylland",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "real ávila cf – real madrid",
-      "slug": "real-avila-cf-real-madrid",
-      "traffic": 1000,
-      "geos": [
-        "AE",
-        "GH"
       ]
     },
     {
       "topic": "ajax vs getafe",
       "slug": "ajax-vs-getafe",
-      "traffic": 800,
+      "traffic": 1300,
       "geos": [
         "MY",
         "AE",
@@ -193,82 +118,162 @@
       ]
     },
     {
-      "topic": "guns n' roses",
-      "slug": "guns-n-roses",
+      "topic": "journaliste",
+      "slug": "journaliste",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "is doomsday out",
+      "slug": "is-doomsday-out",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "midtjylland",
+      "slug": "midtjylland",
+      "traffic": 1100,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "dubai capitals vs mi emirates standings",
+      "slug": "dubai-capitals-vs-mi-emirates-standings",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "real ávila cf – real madrid",
+      "slug": "real-avila-cf-real-madrid",
+      "traffic": 1200,
+      "geos": [
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "carabao cup draw",
+      "slug": "carabao-cup-draw",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "IE"
+      ]
+    },
+    {
+      "topic": "brock purdy stats",
+      "slug": "brock-purdy-stats",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chargers schedule",
+      "slug": "chargers-schedule",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "crime",
+      "slug": "crime",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "immigration & checkpoints authority",
-      "slug": "immigration-checkpoints-authority",
+      "topic": "death",
+      "slug": "death",
       "traffic": 1000,
       "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "is there a post credit scene in doomsday",
+      "slug": "is-there-a-post-credit-scene-in-doomsday",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "darryl pilgrim",
+      "slug": "darryl-pilgrim",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "europa conference league",
+      "slug": "europa-conference-league",
+      "traffic": 500,
+      "geos": [
+        "IE",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "in",
+      "slug": "in",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bonds cyberattack live updates",
+      "slug": "bonds-cyberattack-live-updates",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "micron share price",
+      "slug": "micron-share-price",
+      "traffic": 400,
+      "geos": [
+        "IN",
         "SG"
       ]
     },
     {
-      "topic": "revenue",
-      "slug": "revenue",
+      "topic": "nigeria electricity grid collapse",
+      "slug": "nigeria-electricity-grid-collapse",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "NG"
       ]
     },
     {
-      "topic": "archewell",
-      "slug": "archewell",
-      "traffic": 500,
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 300,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "arlene phillips fears for strictly",
-      "slug": "arlene-phillips-fears-for-strictly",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "real ávila lwn real madrid cf",
-      "slug": "real-avila-lwn-real-madrid-cf",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bangladesh vs new zealand",
-      "slug": "bangladesh-vs-new-zealand",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "wi w vs pak w live score",
-      "slug": "wi-w-vs-pak-w-live-score",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "real madrid match",
-      "slug": "real-madrid-match",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "league cup",
-      "slug": "league-cup",
-      "traffic": 500,
-      "geos": [
+        "IN",
         "AU"
       ]
     }
