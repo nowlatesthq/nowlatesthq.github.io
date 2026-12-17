@@ -1,32 +1,24 @@
 {
-  "updated": "2026-12-17T01:01:20+00:00",
+  "updated": "2026-12-17T02:01:17+00:00",
   "items": [
     {
       "topic": "new zealand vs australia",
       "slug": "new-zealand-vs-australia",
-      "traffic": 23200,
+      "traffic": 10700,
       "geos": [
-        "IN",
+        "GB",
+        "SG",
+        "ZA",
         "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "cavaliers",
-      "slug": "cavaliers",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "arosa vs atlético",
       "slug": "arosa-vs-atletico",
-      "traffic": 8100,
+      "traffic": 7500,
       "geos": [
-        "NZ",
-        "SG",
         "IE",
         "KE",
         "PK",
@@ -35,12 +27,11 @@
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 7000,
+      "topic": "nz बनाम aus",
+      "slug": "nz-aus",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "NZ"
+        "IN"
       ]
     },
     {
@@ -55,22 +46,64 @@
     {
       "topic": "pacers vs warriors",
       "slug": "pacers-vs-warriors",
-      "traffic": 1300,
+      "traffic": 2000,
       "geos": [
-        "IN",
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY"
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "savannah guthrie",
+      "slug": "savannah-guthrie",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lovb nebraska roster",
+      "slug": "lovb-nebraska-roster",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "um actually canceled",
+      "slug": "um-actually-canceled",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bayern vs barcelona",
+      "slug": "bayern-vs-barcelona",
+      "traffic": 2600,
+      "geos": [
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "napoli vs fiorentina",
       "slug": "napoli-vs-fiorentina",
-      "traffic": 2000,
+      "traffic": 1800,
       "geos": [
-        "SG",
         "IE",
         "PK",
         "AE",
@@ -78,127 +111,72 @@
       ]
     },
     {
-      "topic": "bucks vs rockets",
-      "slug": "bucks-vs-rockets",
-      "traffic": 2000,
+      "topic": "sporting vs atletico cp",
+      "slug": "sporting-vs-atletico-cp",
+      "traffic": 1800,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "inter vs arsenal",
-      "slug": "inter-vs-arsenal",
-      "traffic": 3000,
-      "geos": [
+        "ZA",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "sporting vs atletico cp",
-      "slug": "sporting-vs-atletico-cp",
-      "traffic": 1900,
+      "topic": "inter vs arsenal",
+      "slug": "inter-vs-arsenal",
+      "traffic": 2500,
       "geos": [
-        "ZA",
-        "MY",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
-      "traffic": 2100,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "justin brazeau",
-      "slug": "justin-brazeau",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ryan seacrest",
-      "slug": "ryan-seacrest",
+      "topic": "clima para amanhã",
+      "slug": "clima-para-amanha",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "amen thompson",
-      "slug": "amen-thompson",
+      "topic": "terence crawford",
+      "slug": "terence-crawford",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "duke vs ucla",
-      "slug": "duke-vs-ucla",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woolworths breach larger than thought",
-      "slug": "woolworths-breach-larger-than-thought",
+      "topic": "woolworths",
+      "slug": "woolworths",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
+      "topic": "whale",
+      "slug": "whale",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "mitchell marsh",
+      "slug": "mitchell-marsh",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "ssc napoli vs acf fiorentina",
       "slug": "ssc-napoli-vs-acf-fiorentina",
-      "traffic": 1400,
+      "traffic": 1500,
       "geos": [
-        "IN",
         "MY",
         "NG"
-      ]
-    },
-    {
-      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
-      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
-      "traffic": 2200,
-      "geos": [
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team vs australia national cricket team match scorecard",
-      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team-m",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mitchell swepson",
-      "slug": "mitchell-swepson",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rayo majadahonda vs osasuna",
-      "slug": "rayo-majadahonda-vs-osasuna",
-      "traffic": 900,
-      "geos": [
-        "MY",
-        "KE",
-        "AE",
-        "GH"
       ]
     },
     {
@@ -210,38 +188,81 @@
       ]
     },
     {
-      "topic": "cowboy state daily",
-      "slug": "cowboy-state-daily",
+      "topic": "oh leuven vs chelsea",
+      "slug": "oh-leuven-vs-chelsea",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "windthorst football",
+      "slug": "windthorst-football",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "novena de aguinaldos colombia",
-      "slug": "novena-de-aguinaldos-colombia",
+      "topic": "final jeopardy",
+      "slug": "final-jeopardy",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "teacher",
-      "slug": "teacher",
-      "traffic": 600,
+      "topic": "quentin tarantino",
+      "slug": "quentin-tarantino",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 700,
       "geos": [
         "AU",
-        "IE"
+        "PH"
       ]
     },
     {
-      "topic": "shiloh jolie",
-      "slug": "shiloh-jolie",
+      "topic": "rockets vs bucks",
+      "slug": "rockets-vs-bucks",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "rayo majadahonda vs osasuna",
+      "slug": "rayo-majadahonda-vs-osasuna",
+      "traffic": 800,
+      "geos": [
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "raptors vs spurs",
+      "slug": "raptors-vs-spurs",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chris hemsworth",
+      "slug": "chris-hemsworth",
       "traffic": 500,
       "geos": [
-        "NZ",
-        "PH",
-        "IE"
+        "GB"
       ]
     },
     {
@@ -250,34 +271,6 @@
       "traffic": 1000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "bayern vs barcelona",
-      "slug": "bayern-vs-barcelona",
-      "traffic": 600,
-      "geos": [
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "nets vs mavericks",
-      "slug": "nets-vs-mavericks",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "napoli fc",
-      "slug": "napoli-fc",
-      "traffic": 700,
-      "geos": [
-        "ZA",
-        "KE"
       ]
     }
   ]
