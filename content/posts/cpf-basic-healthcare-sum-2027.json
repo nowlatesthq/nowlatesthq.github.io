@@ -11,6 +11,7 @@
     "retirement"
   ],
   "key_points": [
+    "CPF Basic Healthcare Sum confirmed at S$83,000 for members under 65 starting January 2027.",
     "The CPF Basic Healthcare Sum will rise to S$83,000 starting January 1, 2027.",
     "This upcoming adjustment specifically applies to individuals who are under 65 years old.",
     "The Ministry of Health has announced the figures alongside standard quarterly interest rate updates."
@@ -37,6 +38,16 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "CPF Basic Healthcare Sum to rise to S$83,000 for those under 65 from Jan 1, 2027",
+      "url": "https://www.businesstimes.com.sg/singapore/cpf-basic-healthcare-sum-rise-s83000-those-under-65-jan-1-2027",
+      "source": "The Business Times"
+    },
+    {
+      "title": "CPF interest rates unchanged for first quarter next year; Basic Healthcare Sum to rise to $83,000",
+      "url": "https://www.zaobao.com.sg/en/news/singapore/cpf-interest-rates-unchanged-first-quarter-next-year-basic-healthcare-sum-rise-83000",
+      "source": "联合早报"
+    },
+    {
       "title": "CNA Now: CPF Basic Healthcare Sum to rise to S$83,000 in 2027, plus other news as it happens",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-15-live-blog-6714816",
       "source": "CNA"
@@ -59,8 +70,13 @@
     "credit_url": ""
   },
   "published": "2026-12-15T07:01:28+00:00",
-  "modified": "2026-12-15T07:01:28+00:00",
+  "modified": "2026-12-17T12:01:42+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-17T12:01:42+00:00",
+      "html": "<p>Recent announcements from the Ministry of Health and financial reports from The Business Times have highlighted upcoming shifts for Central Provident Fund members. Official schedules confirm that the Basic Healthcare Sum will adjust to S$83,000 beginning January 1, 2027, impacting individuals who are under the age of 65.</p><p>Alongside this upcoming healthcare threshold revision, authorities have outlined the standard interest rate updates for the initial quarter. While broader financial metrics and quarterly interest conditions remain steady, details are still emerging regarding how these adjustments will integrate with broader member portfolios.</p>"
+    }
+  ]
 }

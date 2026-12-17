@@ -1,34 +1,36 @@
 {
-  "updated": "2026-12-17T11:01:18+00:00",
+  "updated": "2026-12-17T12:01:25+00:00",
   "items": [
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 40000,
+      "geos": [
+        "CA",
+        "KE"
+      ]
+    },
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 20000,
+      "traffic": 11000,
       "geos": [
-        "CA",
         "SG",
-        "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 23000,
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1600,
       "geos": [
+        "CA",
         "SG",
+        "PH",
+        "IE",
         "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "joel embiid mavericks 76ers trade",
-      "slug": "joel-embiid-mavericks-76ers-trade",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "NG"
       ]
     },
     {
@@ -40,126 +42,59 @@
       ]
     },
     {
-      "topic": "yishun",
-      "slug": "yishun",
+      "topic": "poundland exits administration sale",
+      "slug": "poundland-exits-administration-sale",
       "traffic": 5000,
       "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 3000,
+      "geos": [
+        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 3000,
-      "geos": [
-        "CA",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "nba scores",
-      "slug": "nba-scores",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ny islanders",
-      "slug": "ny-islanders",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mark villar",
-      "slug": "mark-villar",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "south africa airport expansion plans",
-      "slug": "south-africa-airport-expansion-plans",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
+      "topic": "penmaenmawr station train line closed",
+      "slug": "penmaenmawr-station-train-line-closed",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "national grid collapses",
-      "slug": "national-grid-collapses",
-      "traffic": 5000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "mumbai city vs mohun bagan",
-      "slug": "mumbai-city-vs-mohun-bagan",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "porter airlines pilots strike update",
-      "slug": "porter-airlines-pilots-strike-update",
+      "topic": "porter airlines",
+      "slug": "porter-airlines",
       "traffic": 2000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "trump veto",
-      "slug": "trump-veto",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 1700,
-      "geos": [
-        "NG",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "KE"
       ]
     },
     {
       "topic": "dan ewing",
       "slug": "dan-ewing",
-      "traffic": 1500,
+      "traffic": 2000,
       "geos": [
         "NZ",
         "IE"
       ]
     },
     {
-      "topic": "thursday night football this week",
-      "slug": "thursday-night-football-this-week",
+      "topic": "sara duterte",
+      "slug": "sara-duterte",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "natures own bread recall",
+      "slug": "natures-own-bread-recall",
       "traffic": 1000,
       "geos": [
         "US"
@@ -174,84 +109,151 @@
       ]
     },
     {
-      "topic": "poundland exits administration sale",
-      "slug": "poundland-exits-administration-sale",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "jim o'callaghan",
-      "slug": "jim-o-callaghan",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sara duterte",
-      "slug": "sara-duterte",
+      "topic": "news",
+      "slug": "news",
       "traffic": 1200,
       "geos": [
-        "SG",
-        "AE"
+        "NZ",
+        "PH"
       ]
     },
     {
-      "topic": "traffic police",
-      "slug": "traffic-police",
+      "topic": "sassa payment dates january 2027",
+      "slug": "sassa-payment-dates-january-2027",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "icici senior citizen fd rates",
-      "slug": "icici-senior-citizen-fd-rates",
+      "topic": "unemployment",
+      "slug": "unemployment",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "asa tribe",
+      "slug": "asa-tribe",
+      "traffic": 1100,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
       "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mtn",
+      "slug": "mtn",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bengaluru",
+      "slug": "bengaluru",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
+      "topic": "roxanne lapointe sherbrooke",
+      "slug": "roxanne-lapointe-sherbrooke",
       "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "school closings ky",
-      "slug": "school-closings-ky",
+      "topic": "patrice roy radio canada",
+      "slug": "patrice-roy-radio-canada",
       "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "news",
-      "slug": "news",
+      "topic": "funding",
+      "slug": "funding",
       "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "kylian mbappé",
+      "slug": "kylian-mbappe",
+      "traffic": 1000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "person overboard near hawke's bay",
+      "slug": "person-overboard-near-hawke-s-bay",
+      "traffic": 500,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "noor nabila",
-      "slug": "noor-nabila",
-      "traffic": 1000,
+      "topic": "yotpo",
+      "slug": "yotpo",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "NZ"
       ]
     },
     {
-      "topic": "nestle malaysia ice cream divestment",
-      "slug": "nestle-malaysia-ice-cream-divestment",
-      "traffic": 1000,
+      "topic": "gold",
+      "slug": "gold",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     }
   ]
