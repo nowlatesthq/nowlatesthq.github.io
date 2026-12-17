@@ -1,23 +1,12 @@
 {
-  "updated": "2026-12-17T08:01:20+00:00",
+  "updated": "2026-12-17T09:01:24+00:00",
   "items": [
-    {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 19200,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "GB",
-        "NZ"
-      ]
-    },
     {
       "topic": "england vs south africa",
       "slug": "england-vs-south-africa",
-      "traffic": 17200,
+      "traffic": 52200,
       "geos": [
+        "SG",
         "ZA",
         "MY",
         "PK",
@@ -25,42 +14,43 @@
       ]
     },
     {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 4500,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 21000,
       "geos": [
-        "IN",
-        "GB",
-        "PK"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 3700,
-      "geos": [
+        "US",
+        "CA",
+        "AU",
         "SG",
-        "NG",
-        "KE",
-        "HK",
-        "GH"
+        "ZA",
+        "MY"
       ]
     },
     {
-      "topic": "marvel avengers doomsday reviews",
-      "slug": "marvel-avengers-doomsday-reviews",
+      "topic": "airplane crash florida",
+      "slug": "airplane-crash-florida",
+      "traffic": 20000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "NZ"
       ]
     },
     {
-      "topic": "hobart hurricanes vs brisbane heat",
-      "slug": "hobart-hurricanes-vs-brisbane-heat",
-      "traffic": 3000,
+      "topic": "asa tribe",
+      "slug": "asa-tribe",
+      "traffic": 2600,
       "geos": [
-        "IN",
-        "PK"
+        "AU",
+        "ZA",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -72,11 +62,27 @@
       ]
     },
     {
-      "topic": "ivar stenberg",
-      "slug": "ivar-stenberg",
+      "topic": "camille villar",
+      "slug": "camille-villar",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "planet f1",
+      "slug": "planet-f1",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 5000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -85,6 +91,80 @@
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "donald trump epstein",
+      "slug": "donald-trump-epstein",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1700,
+      "geos": [
+        "NG",
+        "KE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "david beckham",
+      "slug": "david-beckham",
+      "traffic": 1300,
+      "geos": [
+        "SG",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "emilio gay",
+      "slug": "emilio-gay",
+      "traffic": 1700,
+      "geos": [
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "marco jansen",
+      "slug": "marco-jansen",
+      "traffic": 1600,
+      "geos": [
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "chipotle",
+      "slug": "chipotle",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cpf basic healthcare sum 2027",
+      "slug": "cpf-basic-healthcare-sum-2027",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -112,77 +192,52 @@
       ]
     },
     {
-      "topic": "banking disruption",
-      "slug": "banking-disruption",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "imee marcos",
-      "slug": "imee-marcos",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "lito lapid",
-      "slug": "lito-lapid",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "bong go",
-      "slug": "bong-go",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "robert sobukwe",
-      "slug": "robert-sobukwe",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "central provident fund",
       "slug": "central-provident-fund",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "david beckham",
-      "slug": "david-beckham",
-      "traffic": 1100,
+      "topic": "darts",
+      "slug": "darts",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "hur vs hea",
-      "slug": "hur-vs-hea",
-      "traffic": 1000,
+      "topic": "mark villar",
+      "slug": "mark-villar",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "PH"
       ]
     },
     {
-      "topic": "airport",
-      "slug": "airport",
+      "topic": "jpmorgan 8th pay commission estimate",
+      "slug": "jpmorgan-8th-pay-commission-estimate",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "wpl",
+      "slug": "wpl",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sara duterte impeachment update",
+      "slug": "sara-duterte-impeachment-update",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -195,70 +250,19 @@
       ]
     },
     {
-      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
-      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
+      "topic": "national grid collapses",
+      "slug": "national-grid-collapses",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "NG"
       ]
     },
     {
-      "topic": "arosa vs atlético",
-      "slug": "arosa-vs-atletico",
+      "topic": "liverpool fc afc bournemouth",
+      "slug": "liverpool-fc-afc-bournemouth",
       "traffic": 2000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "dan ewing",
-      "slug": "dan-ewing",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "ollie robinson",
-      "slug": "ollie-robinson",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sporting vs atletico cp",
-      "slug": "sporting-vs-atletico-cp",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nz cyber attacks",
-      "slug": "nz-cyber-attacks",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "hollywoodbets horse racing bets",
-      "slug": "hollywoodbets-horse-racing-bets",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
+        "NG"
       ]
     }
   ]

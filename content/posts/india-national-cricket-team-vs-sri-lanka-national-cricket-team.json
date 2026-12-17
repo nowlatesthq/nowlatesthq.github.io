@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "India beat Sri Lanka by 96 runs in Bengaluru to level the ODI series 1-1, powered by Rohit Sharma's 179.",
     "Rohit Sharma hit his 37th ODI century during the match.",
     "Sri Lanka won the toss and elected to bowl first.",
     "Washington Sundar and Mohammed Siraj entered the playing XI."
@@ -33,6 +34,21 @@
   ],
   "traffic": 41500,
   "sources": [
+    {
+      "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "First team ever in international cricket! India create history with 96-run win over Sri Lanka",
+      "url": "https://sports.yahoo.com/cricket/articles/first-team-ever-international-cricket-070100126.html",
+      "source": "Yahoo Sports"
+    },
+    {
+      "title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight",
+      "url": "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight",
+      "source": "Cricbuzz"
+    },
     {
       "title": "Ind vs SL 2nd ODI LIVE - Gill, Kohli fall but Rohit gets 37th ODI ton",
       "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog",
@@ -71,8 +87,13 @@
     "credit_url": ""
   },
   "published": "2026-12-16T11:08:05+00:00",
-  "modified": "2026-12-16T11:08:05+00:00",
+  "modified": "2026-12-17T09:01:25+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-17T09:01:25+00:00",
+      "html": "<p>Rohit Sharma powered India to a 96-run victory over Sri Lanka in Bengaluru, evening the series at one game apiece. Playing without the burden of the captaincy, Sharma delivered a stellar 179-run performance to secure the crucial win. Despite a late battle and a tough scare from Dunith Wellalage, the visitors ultimately fell short. The dominant triumph marks a historic milestone, making India the first team ever in international cricket to achieve this specific feat. With this sparkling knock, Sharma continues to make his case for one final run at World Cup glory. Details are still emerging regarding the remainder of the series schedule.</p>"
+    }
+  ]
 }
