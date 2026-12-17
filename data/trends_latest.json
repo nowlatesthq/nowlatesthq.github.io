@@ -1,69 +1,50 @@
 {
-  "updated": "2026-12-17T14:01:23+00:00",
+  "updated": "2026-12-17T15:01:34+00:00",
   "items": [
     {
-      "topic": "disney plus",
-      "slug": "disney-plus",
-      "traffic": 10000,
+      "topic": "al-riyadh vs al-ittihad",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "traffic": 1900,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "ZA",
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "who will replace sara duterte",
-      "slug": "who-will-replace-sara-duterte",
-      "traffic": 10000,
+      "topic": "dubai 20kmph buffer ending 2027",
+      "slug": "dubai-20kmph-buffer-ending-2027",
+      "traffic": 5000,
       "geos": [
-        "PH"
+        "AE"
       ]
     },
     {
-      "topic": "sassa payment dates january 2027",
-      "slug": "sassa-payment-dates-january-2027",
-      "traffic": 10000,
+      "topic": "stratospheric warming forecast january 2027",
+      "slug": "stratospheric-warming-forecast-january-2027",
+      "traffic": 1500,
       "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
+      "traffic": 2200,
+      "geos": [
+        "IE",
         "ZA"
       ]
     },
     {
-      "topic": "ipl 2027 auction 2027",
-      "slug": "ipl-2027-auction-2027",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bengaluru vs east bengal",
-      "slug": "bengaluru-vs-east-bengal",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
+      "topic": "mie vs dc",
+      "slug": "mie-vs-dc",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "eng vs sa",
-      "slug": "eng-vs-sa",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "pizza salvatore faillite",
-      "slug": "pizza-salvatore-faillite",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -75,37 +56,46 @@
       ]
     },
     {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
+      "topic": "shopee cup",
+      "slug": "shopee-cup",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "new hampshire",
+      "slug": "new-hampshire",
       "traffic": 1300,
       "geos": [
-        "CA",
         "IE",
-        "ZA"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "anthony mackie",
-      "slug": "anthony-mackie",
+      "topic": "troy aikman joe buck feud",
+      "slug": "troy-aikman-joe-buck-feud",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "monica barbaro",
-      "slug": "monica-barbaro",
+      "topic": "jessika ponchet",
+      "slug": "jessika-ponchet",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "christmas music",
-      "slug": "christmas-music",
-      "traffic": 1000,
+      "topic": "eng vs sa",
+      "slug": "eng-vs-sa",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -125,36 +115,36 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "topic": "joe root",
+      "slug": "joe-root",
       "traffic": 2000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "khalil ben youssef youth program",
-      "slug": "khalil-ben-youssef-youth-program",
+      "topic": "fraud",
+      "slug": "fraud",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "harry brook",
-      "slug": "harry-brook",
-      "traffic": 1200,
+      "topic": "lutnick",
+      "slug": "lutnick",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "ZA"
+        "CA"
       ]
     },
     {
-      "topic": "airbus a350-1000 air india debut",
-      "slug": "airbus-a350-1000-air-india-debut",
-      "traffic": 1000,
+      "topic": "diesel fuel",
+      "slug": "diesel-fuel",
+      "traffic": 1500,
       "geos": [
-        "IN"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -168,17 +158,25 @@
       ]
     },
     {
-      "topic": "diesel fuel",
-      "slug": "diesel-fuel",
-      "traffic": 1200,
+      "topic": "dc vs mie",
+      "slug": "dc-vs-mie",
+      "traffic": 700,
       "geos": [
-        "KE",
-        "GH"
+        "IN",
+        "PK"
       ]
     },
     {
-      "topic": "disney+",
-      "slug": "disney",
+      "topic": "ree drummond",
+      "slug": "ree-drummond",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "willem dafoe",
+      "slug": "willem-dafoe",
       "traffic": 500,
       "geos": [
         "US"
@@ -193,41 +191,41 @@
       ]
     },
     {
-      "topic": "new hampshire",
-      "slug": "new-hampshire",
+      "topic": "immigration",
+      "slug": "immigration",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "dubai road speed limit changes",
-      "slug": "dubai-road-speed-limit-changes",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "sara duterte",
-      "slug": "sara-duterte",
+      "topic": "mumbai city fc vs mohun bagan super giant standings",
+      "slug": "mumbai-city-fc-vs-mohun-bagan-super-giant-standings",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "central provident fund",
-      "slug": "central-provident-fund",
-      "traffic": 1100,
+      "topic": "ukraine",
+      "slug": "ukraine",
+      "traffic": 600,
       "geos": [
-        "NG",
-        "GH"
+        "IE",
+        "MY"
       ]
     },
     {
-      "topic": "mark nicholas",
-      "slug": "mark-nicholas",
+      "topic": "dermot gallagher",
+      "slug": "dermot-gallagher",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "harvey goldsmith",
+      "slug": "harvey-goldsmith",
       "traffic": 500,
       "geos": [
         "GB"
@@ -244,6 +242,14 @@
     {
       "topic": "recom echiverri",
       "slug": "recom-echiverri",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bojie dy",
+      "slug": "bojie-dy",
       "traffic": 1000,
       "geos": [
         "PH"
