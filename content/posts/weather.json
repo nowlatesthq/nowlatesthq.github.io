@@ -12,6 +12,7 @@
     "forecast"
   ],
   "key_points": [
+    "Met Office foresees 2026 and 2027 breaking global and regional temperature records amidst intensifying climate anomalies.",
     "Heavy rain watches and severe thunderstorms are targeting large parts of the North Island.",
     "East coast temperatures have soared to an intense 32 degrees Celsius.",
     "Warmer winter conditions are currently threatening stored grain with increased insect damage.",
@@ -51,6 +52,21 @@
   "traffic": 15000,
   "sources": [
     {
+      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record | Climate crisis",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+      "source": "The Guardian"
+    },
+    {
+      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+      "source": "BBC"
+    },
+    {
+      "title": "November was so hot, scientists added new shades of red to the map",
+      "url": "https://grist.org/science/november-heat-record-map-ugly-red/",
+      "source": "Grist"
+    },
+    {
       "title": "Heavy rain watches and thunderstorm risk hit North Island as east coast climbs to 32C",
       "url": "https://www.stuff.co.nz/nz-news/361071495/heavy-rain-watches-and-thunderstorm-risk-hit-north-island-east-coast-climbs-32c",
       "source": "Stuff"
@@ -88,8 +104,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Weather"
   },
   "published": "2026-12-16T00:09:04+00:00",
-  "modified": "2026-12-16T00:09:04+00:00",
+  "modified": "2026-12-17T04:03:03+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-17T04:03:03+00:00",
+      "html": "<p>While regional regions grapple with immediate downpours and soaring thirty-two-degree heatwaves, broader meteorological forecasts point to an escalating global temperature crisis. Official long-range predictions from the Met Office indicate that upcoming years are poised to shatter historical warmth milestones. Specifically, experts project that 2026 will rank as the warmest year on record for the United Kingdom, followed closely by 2027, which forecasters describe as a truly alarming candidate for the hottest year globally.</p><p>This relentless planetary warming trend is already manifesting in extreme ways across historical records. Recent temperature anomalies during November proved so severe that climatologists were forced to introduce entirely new shades of red onto standard tracking maps to adequately represent the unprecedented heat. Details are still emerging on how these shifting climate baselines will influence upcoming seasonal weather patterns.</p>"
+    }
+  ]
 }

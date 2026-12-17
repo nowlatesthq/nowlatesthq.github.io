@@ -11,6 +11,7 @@
     "los angeles lakers"
   ],
   "key_points": [
+    "Luka Dončić returned from a calf injury against the Timberwolves, scoring 31 points in the first quarter to break Kobe Bryant's franchise record.",
     "Spectrum SportsNet plans to shut down and sever its contract with the Lakers.",
     "The legendary franchise faces a massive $200 million television headache.",
     "Details are still emerging regarding how fans will watch games moving forward.",
@@ -41,6 +42,21 @@
   ],
   "traffic": 10200,
   "sources": [
+    {
+      "title": "Lakers upgrade Luka Doncic to available vs. Timberwolves",
+      "url": "https://www.espn.com.au/nba/story/_/id/50804058/lakers-upgrade-luka-doncic-available-2-game-absence",
+      "source": "ESPN"
+    },
+    {
+      "title": "Luka Dončić returns from injury with 31 first-quarter points, breaking Kobe Bryant's Lakers record",
+      "url": "https://sports.yahoo.com/nba/article/luka-doncic-returns-from-injury-with-31-first-quarter-points-breaking-kobe-bryants-lakers-record-032149858.html",
+      "source": "Yahoo Sports"
+    },
+    {
+      "title": "NBA Fantasy: Injury notes on all 30 teams",
+      "url": "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams",
+      "source": "NBA.com"
+    },
     {
       "title": "The Lakers’ $200M TV Headache & World Cup–Netflix Fallout",
       "url": "https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout",
@@ -79,10 +95,15 @@
     "credit_url": "https://www.flickr.com/photos/24293932@N00/3634436696"
   },
   "published": "2026-12-15T05:01:55+00:00",
-  "modified": "2026-12-15T05:01:55+00:00",
+  "modified": "2026-12-17T04:02:11+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17T04:02:11+00:00",
+      "html": "<p>Amid broader financial and broadcasting uncertainties, on-court action brought a historic milestone to the franchise. Luka Dončić made his triumphant return from a calf injury for a matchup against the Timberwolves. The star guard wasted no time making history after getting upgraded to available. During the opening frame alone, Dončić poured in an astonishing 31 points. That offensive explosion shattered the previous franchise record held by Kobe Bryant for points in a single first quarter.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "What is Lakers game on? TV deal crisis explained",

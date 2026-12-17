@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:01:23+00:00",
+  "updated": "2026-12-17T04:01:30+00:00",
   "items": [
     {
       "topic": "new zealand vs australia",
@@ -9,39 +9,61 @@
         "GB",
         "SG",
         "ZA",
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 10100,
+      "topic": "virat kohli rohit sharma handshake",
+      "slug": "virat-kohli-rohit-sharma-handshake",
+      "traffic": 10000,
       "geos": [
-        "NZ",
-        "ZA"
+        "IN"
       ]
     },
     {
-      "topic": "pacers vs warriors",
-      "slug": "pacers-vs-warriors",
-      "traffic": 2500,
+      "topic": "nba",
+      "slug": "nba",
+      "traffic": 5100,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 2900,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "NG",
-        "AE",
-        "HK"
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "hsc 2026 99.95 students",
-      "slug": "hsc-2026-99-95-students",
-      "traffic": 5000,
+      "topic": "lakers",
+      "slug": "lakers",
+      "traffic": 3400,
       "geos": [
-        "AU"
+        "AU",
+        "GB",
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "pacers vs warriors",
+      "slug": "pacers-vs-warriors",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "SG",
+        "ZA",
+        "NG",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -53,99 +75,73 @@
       ]
     },
     {
-      "topic": "scottie barnes injury",
-      "slug": "scottie-barnes-injury",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "arosa vs atlético",
-      "slug": "arosa-vs-atletico",
-      "traffic": 4500,
-      "geos": [
-        "IE",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "napoli vs fiorentina",
-      "slug": "napoli-vs-fiorentina",
-      "traffic": 1900,
-      "geos": [
-        "IE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "kyrie irving",
-      "slug": "kyrie-irving",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "sporting vs atletico cp",
-      "slug": "sporting-vs-atletico-cp",
-      "traffic": 1800,
-      "geos": [
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "inter vs arsenal",
-      "slug": "inter-vs-arsenal",
-      "traffic": 2500,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "raptors vs spurs",
-      "slug": "raptors-vs-spurs",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "colorado",
-      "slug": "colorado",
-      "traffic": 1000,
+      "topic": "san antonio spurs vs toronto raptors",
+      "slug": "san-antonio-spurs-vs-toronto-raptors",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "woolworths",
-      "slug": "woolworths",
+      "topic": "pelicans",
+      "slug": "pelicans",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "argent liquide",
+      "slug": "argent-liquide",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "raptors vs spurs",
+      "slug": "raptors-vs-spurs",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 2500,
+      "geos": [
+        "IE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs acf fiorentina",
+      "slug": "ssc-napoli-vs-acf-fiorentina",
+      "traffic": 1700,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "nba trades",
+      "slug": "nba-trades",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -158,19 +154,46 @@
       ]
     },
     {
-      "topic": "accident super c buckingham gatineau",
-      "slug": "accident-super-c-buckingham-gatineau",
-      "traffic": 1000,
+      "topic": "mitchell swepson",
+      "slug": "mitchell-swepson",
+      "traffic": 2100,
       "geos": [
-        "CA"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "airbag",
-      "slug": "airbag",
+      "topic": "timberwolves vs lakers match player stats",
+      "slug": "timberwolves-vs-lakers-match-player-stats",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "aaron gordon",
+      "slug": "aaron-gordon",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "sheikh hasina",
+      "slug": "sheikh-hasina",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "european union india trade deal",
+      "slug": "european-union-india-trade-deal",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -182,32 +205,59 @@
       ]
     },
     {
-      "topic": "phoenix suns vs detroit pistons",
-      "slug": "phoenix-suns-vs-detroit-pistons",
+      "topic": "mitchell starc",
+      "slug": "mitchell-starc",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "napoli vs fiorentina",
+      "slug": "napoli-vs-fiorentina",
+      "traffic": 1200,
+      "geos": [
+        "IE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "giannis antetokounmpo",
+      "slug": "giannis-antetokounmpo",
+      "traffic": 500,
+      "geos": [
+        "CA",
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "ayo dosunmu",
+      "slug": "ayo-dosunmu",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "celtics score",
-      "slug": "celtics-score",
+      "topic": "austin reaves",
+      "slug": "austin-reaves",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anthony edwards",
-      "slug": "anthony-edwards",
+      "topic": "club deportivo guadalajara",
+      "slug": "club-deportivo-guadalajara",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tim allen",
-      "slug": "tim-allen",
+      "topic": "shams",
+      "slug": "shams",
       "traffic": 500,
       "geos": [
         "US"
@@ -219,58 +269,6 @@
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "civil aviation authority footwear screening",
-      "slug": "civil-aviation-authority-footwear-screening",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "celtics vs wizards",
-      "slug": "celtics-vs-wizards",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "rayo majadahonda vs osasuna",
-      "slug": "rayo-majadahonda-vs-osasuna",
-      "traffic": 800,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "betmgm",
-      "slug": "betmgm",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team vs australia national cricket team match scorecard",
-      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team-m",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chris hemsworth",
-      "slug": "chris-hemsworth",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
