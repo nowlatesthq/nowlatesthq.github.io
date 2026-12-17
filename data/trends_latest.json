@@ -1,39 +1,47 @@
 {
-  "updated": "2026-12-17T16:02:11+00:00",
+  "updated": "2026-12-17T17:01:46+00:00",
   "items": [
     {
-      "topic": "al-hilal vs abha",
-      "slug": "al-hilal-vs-abha",
-      "traffic": 2800,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 120000,
       "geos": [
-        "US",
-        "IN",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "noor ahmad",
-      "slug": "noor-ahmad",
-      "traffic": 5000,
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
+      "traffic": 10600,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-ittihad",
-      "slug": "al-riyadh-vs-al-ittihad",
-      "traffic": 2100,
-      "geos": [
-        "GB",
+        "US",
+        "IN",
+        "CA",
+        "ZA",
         "MY",
         "NG",
         "KE",
         "PK",
-        "AE"
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "tammy bruce",
+      "slug": "tammy-bruce",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "supreme",
+      "slug": "supreme",
+      "traffic": 5500,
+      "geos": [
+        "US",
+        "GB"
       ]
     },
     {
@@ -45,19 +53,31 @@
       ]
     },
     {
-      "topic": "lsu tigers football",
-      "slug": "lsu-tigers-football",
+      "topic": "estados unidos",
+      "slug": "estados-unidos",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "talksport mark nicholas apology",
-      "slug": "talksport-mark-nicholas-apology",
+      "topic": "clay higgins",
+      "slug": "clay-higgins",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al-ittihad",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "traffic": 1200,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -70,8 +90,24 @@
       ]
     },
     {
-      "topic": "taylor swift announcement after birthday",
-      "slug": "taylor-swift-announcement-after-birthday",
+      "topic": "senator kim",
+      "slug": "senator-kim",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "senator britt",
+      "slug": "senator-britt",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lil uzi vans",
+      "slug": "lil-uzi-vans",
       "traffic": 1000,
       "geos": [
         "US"
@@ -102,27 +138,52 @@
       ]
     },
     {
-      "topic": "tom curran rcb",
-      "slug": "tom-curran-rcb",
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "the chase mark labbett",
+      "slug": "the-chase-mark-labbett",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cooper flagg stats",
+      "slug": "cooper-flagg-stats",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1100,
+      "geos": [
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "fabrizio romano",
+      "slug": "fabrizio-romano",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
+      "topic": "bigg boss 20 voting",
+      "slug": "bigg-boss-20-voting",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "stratospheric warming forecast january 2027",
-      "slug": "stratospheric-warming-forecast-january-2027",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -134,11 +195,22 @@
       ]
     },
     {
-      "topic": "bevon jacobs",
-      "slug": "bevon-jacobs",
-      "traffic": 1000,
+      "topic": "qarabag vs kapaz",
+      "slug": "qarabag-vs-kapaz",
+      "traffic": 1500,
       "geos": [
-        "AU"
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "mohamed simakan",
+      "slug": "mohamed-simakan",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "ZA",
+        "KE"
       ]
     },
     {
@@ -150,45 +222,19 @@
       ]
     },
     {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "PH",
-        "KE"
-      ]
-    },
-    {
-      "topic": "tammy bruce",
-      "slug": "tammy-bruce",
+      "topic": "megaman dual override deluxe edition",
+      "slug": "megaman-dual-override-deluxe-edition",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cortez masto",
-      "slug": "cortez-masto",
-      "traffic": 500,
+      "topic": "nz cyber attacks",
+      "slug": "nz-cyber-attacks",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thom tillis",
-      "slug": "thom-tillis",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mark warner",
-      "slug": "mark-warner",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -213,49 +259,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "rip.ie",
-      "slug": "rip-ie",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "mumbai city vs mohun bagan",
-      "slug": "mumbai-city-vs-mohun-bagan",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "new hampshire",
-      "slug": "new-hampshire",
-      "traffic": 600,
-      "geos": [
-        "PH",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027 state pension rise error",
-      "slug": "2027-state-pension-rise-error",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
