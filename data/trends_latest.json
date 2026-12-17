@@ -1,99 +1,98 @@
 {
-  "updated": "2026-12-17T05:01:31+00:00",
+  "updated": "2026-12-17T06:01:24+00:00",
   "items": [
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 4400,
+      "traffic": 5500,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
         "NG",
         "KE",
-        "AE"
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "woolworths cyber attack",
-      "slug": "woolworths-cyber-attack",
-      "traffic": 10000,
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 2100,
       "geos": [
-        "AU"
+        "US",
+        "GB"
       ]
     },
     {
       "topic": "lakers",
       "slug": "lakers",
-      "traffic": 5900,
+      "traffic": 1700,
       "geos": [
         "GB",
+        "NZ",
         "SG",
-        "PH",
         "HK"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 5000,
-      "geos": [
-        "GB",
-        "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "liverpool vs bournemouth",
-      "slug": "liverpool-vs-bournemouth",
-      "traffic": 10000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "ayo dosunmu",
-      "slug": "ayo-dosunmu",
-      "traffic": 1600,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
+      "topic": "julia roberts",
+      "slug": "julia-roberts",
       "traffic": 2000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jersey vs canada",
+      "slug": "jersey-vs-canada",
+      "traffic": 2100,
+      "geos": [
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "vanessa kirby",
+      "slug": "vanessa-kirby",
+      "traffic": 1100,
+      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
-      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
-      "traffic": 3000,
+      "topic": "south australia parking fine changes",
+      "slug": "south-australia-parking-fine-changes",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "GH"
+        "AU"
       ]
     },
     {
-      "topic": "arosa vs atlético",
-      "slug": "arosa-vs-atletico",
-      "traffic": 2500,
+      "topic": "yotpo breach australian retailers",
+      "slug": "yotpo-breach-australian-retailers",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "GH"
+        "AU"
+      ]
+    },
+    {
+      "topic": "trump veto",
+      "slug": "trump-veto",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU"
       ]
     },
     {
       "topic": "ssc napoli vs acf fiorentina",
       "slug": "ssc-napoli-vs-acf-fiorentina",
-      "traffic": 1700,
+      "traffic": 2000,
       "geos": [
         "ZA",
         "NG",
@@ -101,64 +100,69 @@
       ]
     },
     {
-      "topic": "dune 2",
-      "slug": "dune-2",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jonbenet",
-      "slug": "jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lakers vs timberwolves box score",
-      "slug": "lakers-vs-timberwolves-box-score",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wayne brown behaviour complaints crusaders",
-      "slug": "wayne-brown-behaviour-complaints-crusaders",
+      "topic": "dbs stock falls below s $60",
+      "slug": "dbs-stock-falls-below-s-60",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "raptors vs spurs",
-      "slug": "raptors-vs-spurs",
-      "traffic": 800,
-      "geos": [
-        "GB",
-        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "mitchell swepson",
-      "slug": "mitchell-swepson",
-      "traffic": 2200,
+      "topic": "avengers doomsday movie",
+      "slug": "avengers-doomsday-movie",
+      "traffic": 2000,
       "geos": [
-        "PK",
-        "AE"
+        "NG",
+        "PK"
       ]
     },
     {
-      "topic": "jersey vs canada",
-      "slug": "jersey-vs-canada",
-      "traffic": 1200,
+      "topic": "nicolas roy",
+      "slug": "nicolas-roy",
+      "traffic": 1000,
       "geos": [
-        "MY",
-        "PK",
-        "AE"
+        "CA"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "stolen woolworths records phishing cost",
+      "slug": "stolen-woolworths-records-phishing-cost",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "david beckham",
+      "slug": "david-beckham",
+      "traffic": 1000,
+      "geos": [
+        "SG",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
+      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 2000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -181,96 +185,84 @@
       ]
     },
     {
-      "topic": "ndaa",
-      "slug": "ndaa",
+      "topic": "thunderbolts",
+      "slug": "thunderbolts",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dbs share price",
-      "slug": "dbs-share-price",
+      "topic": "t mobile outage",
+      "slug": "t-mobile-outage",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mrt outfit confrontation police probe",
+      "slug": "mrt-outfit-confrontation-police-probe",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nicolas roy",
-      "slug": "nicolas-roy",
-      "traffic": 400,
+      "topic": "rain",
+      "slug": "rain",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "IE"
       ]
     },
     {
-      "topic": "pacers vs warriors",
-      "slug": "pacers-vs-warriors",
-      "traffic": 600,
+      "topic": "dh30 million uae lottery jackpot",
+      "slug": "dh30-million-uae-lottery-jackpot",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "NG",
         "AE"
       ]
     },
     {
       "topic": "shiloh jolie",
       "slug": "shiloh-jolie",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "IE",
         "ZA"
       ]
     },
     {
-      "topic": "betmgm",
-      "slug": "betmgm",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "erra fazira",
-      "slug": "erra-fazira",
+      "topic": "mistrial",
+      "slug": "mistrial",
       "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sindiket",
-      "slug": "sindiket",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 600,
-      "geos": [
-        "AU",
         "PH"
       ]
     },
     {
-      "topic": "cancer horoscope today",
-      "slug": "cancer-horoscope-today",
-      "traffic": 500,
+      "topic": "malaysia citizenship",
+      "slug": "malaysia-citizenship",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "mcx share price",
-      "slug": "mcx-share-price",
+      "topic": "lakers vs timberwolves match player stats",
+      "slug": "lakers-vs-timberwolves-match-player-stats",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
+      ]
+    },
+    {
+      "topic": "australian football league",
+      "slug": "australian-football-league",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
