@@ -1,88 +1,98 @@
 {
-  "updated": "2026-12-17T07:01:19+00:00",
+  "updated": "2026-12-17T08:01:20+00:00",
   "items": [
+    {
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 19200,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 17200,
+      "geos": [
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "asa tribe",
+      "slug": "asa-tribe",
+      "traffic": 4500,
+      "geos": [
+        "IN",
+        "GB",
+        "PK"
+      ]
+    },
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 4100,
+      "traffic": 3700,
       "geos": [
         "SG",
-        "ZA",
         "NG",
         "KE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "michael clarke",
-      "slug": "michael-clarke",
+      "topic": "marvel avengers doomsday reviews",
+      "slug": "marvel-avengers-doomsday-reviews",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "trump veto",
-      "slug": "trump-veto",
+      "topic": "hobart hurricanes vs brisbane heat",
+      "slug": "hobart-hurricanes-vs-brisbane-heat",
       "traffic": 3000,
       "geos": [
-        "CA",
-        "AU"
+        "IN",
+        "PK"
       ]
     },
     {
-      "topic": "insurance",
-      "slug": "insurance",
+      "topic": "prince",
+      "slug": "prince",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ssc napoli vs acf fiorentina",
-      "slug": "ssc-napoli-vs-acf-fiorentina",
-      "traffic": 2500,
+      "topic": "ivar stenberg",
+      "slug": "ivar-stenberg",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "lakers",
-      "slug": "lakers",
-      "traffic": 1500,
-      "geos": [
-        "GB",
-        "HK"
-      ]
-    },
-    {
-      "topic": "david beckham",
-      "slug": "david-beckham",
-      "traffic": 1600,
-      "geos": [
-        "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sara duterte impeachment update",
-      "slug": "sara-duterte-impeachment-update",
-      "traffic": 1000,
-      "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "avengers doomsday movie",
-      "slug": "avengers-doomsday-movie",
-      "traffic": 2500,
+      "topic": "trump veto",
+      "slug": "trump-veto",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "PK"
+        "CA"
+      ]
+    },
+    {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -94,30 +104,94 @@
       ]
     },
     {
-      "topic": "dbs stock falls below s $60",
-      "slug": "dbs-stock-falls-below-s-60",
+      "topic": "youtrip",
+      "slug": "youtrip",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
+      "topic": "banking disruption",
+      "slug": "banking-disruption",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "imee marcos",
+      "slug": "imee-marcos",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "lito lapid",
+      "slug": "lito-lapid",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bong go",
+      "slug": "bong-go",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "robert sobukwe",
+      "slug": "robert-sobukwe",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "central provident fund",
       "slug": "central-provident-fund",
-      "traffic": 900,
+      "traffic": 1200,
       "geos": [
-        "PH",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
+      "topic": "david beckham",
+      "slug": "david-beckham",
       "traffic": 1100,
       "geos": [
         "SG",
-        "ZA"
+        "MY"
+      ]
+    },
+    {
+      "topic": "hur vs hea",
+      "slug": "hur-vs-hea",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "airport",
+      "slug": "airport",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs acf fiorentina",
+      "slug": "ssc-napoli-vs-acf-fiorentina",
+      "traffic": 1500,
+      "geos": [
+        "NG",
+        "KE"
       ]
     },
     {
@@ -137,29 +211,20 @@
       ]
     },
     {
-      "topic": "napoli vs fiorentina",
-      "slug": "napoli-vs-fiorentina",
-      "traffic": 1200,
+      "topic": "dan ewing",
+      "slug": "dan-ewing",
+      "traffic": 700,
       "geos": [
-        "IE",
-        "GH"
+        "GB",
+        "NZ"
       ]
     },
     {
-      "topic": "sheikh hasina",
-      "slug": "sheikh-hasina",
-      "traffic": 1000,
+      "topic": "ollie robinson",
+      "slug": "ollie-robinson",
+      "traffic": 600,
       "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "jersey vs canada",
-      "slug": "jersey-vs-canada",
-      "traffic": 1200,
-      "geos": [
-        "ZA",
+        "IN",
         "PK"
       ]
     },
@@ -173,93 +238,27 @@
       ]
     },
     {
-      "topic": "spacex launch",
-      "slug": "spacex-launch",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "youtrip",
-      "slug": "youtrip",
+      "topic": "nz cyber attacks",
+      "slug": "nz-cyber-attacks",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
-      "topic": "shiloh jolie",
-      "slug": "shiloh-jolie",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "energy",
-      "slug": "energy",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "trump",
-      "slug": "trump",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bong go",
-      "slug": "bong-go",
+      "topic": "news",
+      "slug": "news",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "NZ"
       ]
     },
     {
-      "topic": "guilty",
-      "slug": "guilty",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "robert sobukwe",
-      "slug": "robert-sobukwe",
+      "topic": "hollywoodbets horse racing bets",
+      "slug": "hollywoodbets-horse-racing-bets",
       "traffic": 1000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "malaysians",
-      "slug": "malaysians",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mitch marner",
-      "slug": "mitch-marner",
-      "traffic": 300,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "qwen 4",
-      "slug": "qwen-4",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]
