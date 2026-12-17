@@ -1,44 +1,30 @@
 {
-  "updated": "2026-12-17T12:01:25+00:00",
+  "updated": "2026-12-17T13:01:26+00:00",
   "items": [
+    {
+      "topic": "vice president sara duterte impeachment",
+      "slug": "vice-president-sara-duterte-impeachment",
+      "traffic": 7000,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
     {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 40000,
+      "traffic": 20000,
       "geos": [
-        "CA",
         "KE"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 11000,
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
+      "traffic": 2500,
       "geos": [
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 1600,
-      "geos": [
-        "CA",
-        "SG",
-        "PH",
-        "IE",
-        "MY",
-        "NG"
-      ]
-    },
-    {
-      "topic": "cpf basic healthcare sum 2027",
-      "slug": "cpf-basic-healthcare-sum-2027",
-      "traffic": 5000,
-      "geos": [
-        "SG"
+        "GB",
+        "IE"
       ]
     },
     {
@@ -50,28 +36,40 @@
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 3000,
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1800,
       "geos": [
-        "NZ",
-        "SG"
+        "SG",
+        "PH",
+        "IE",
+        "MY",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "penmaenmawr station train line closed",
-      "slug": "penmaenmawr-station-train-line-closed",
-      "traffic": 2000,
+      "topic": "sassa payment dates january 2027",
+      "slug": "sassa-payment-dates-january-2027",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
-      "topic": "porter airlines",
-      "slug": "porter-airlines",
+      "topic": "unemployment",
+      "slug": "unemployment",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "filmy filmy",
+      "slug": "filmy-filmy",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -84,28 +82,27 @@
       ]
     },
     {
-      "topic": "sara duterte",
-      "slug": "sara-duterte",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "natures own bread recall",
-      "slug": "natures-own-bread-recall",
+      "topic": "house of lords",
+      "slug": "house-of-lords",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -118,38 +115,27 @@
       ]
     },
     {
-      "topic": "sassa payment dates january 2027",
-      "slug": "sassa-payment-dates-january-2027",
+      "topic": "bojie dy",
+      "slug": "bojie-dy",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "mtn",
+      "slug": "mtn",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "unemployment",
-      "slug": "unemployment",
-      "traffic": 2000,
+      "topic": "roxanne lapointe sherbrooke",
+      "slug": "roxanne-lapointe-sherbrooke",
+      "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 1100,
-      "geos": [
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "HK",
-        "GH"
+        "CA"
       ]
     },
     {
@@ -161,16 +147,81 @@
       ]
     },
     {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
+      "topic": "passenger punches sbs transit driver",
+      "slug": "passenger-punches-sbs-transit-driver",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "donovan liaw wei heng",
+      "slug": "donovan-liaw-wei-heng",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "gold",
+      "slug": "gold",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sara duterte",
+      "slug": "sara-duterte",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1000,
+      "geos": [
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "2027 formula one world championship",
+      "slug": "2027-formula-one-world-championship",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mtn",
-      "slug": "mtn",
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "khalil ben youssef youth program",
+      "slug": "khalil-ben-youssef-youth-program",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ouaddou praises orlando pirates player",
+      "slug": "ouaddou-praises-orlando-pirates-player",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "intelligence agency",
+      "slug": "intelligence-agency",
       "traffic": 1000,
       "geos": [
         "ZA"
@@ -185,75 +236,20 @@
       ]
     },
     {
-      "topic": "bengaluru",
-      "slug": "bengaluru",
+      "topic": "asa tribe",
+      "slug": "asa-tribe",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "vijay mallya",
+      "slug": "vijay-mallya",
       "traffic": 500,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "roxanne lapointe sherbrooke",
-      "slug": "roxanne-lapointe-sherbrooke",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "patrice roy radio canada",
-      "slug": "patrice-roy-radio-canada",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "funding",
-      "slug": "funding",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "kylian mbappé",
-      "slug": "kylian-mbappe",
-      "traffic": 1000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "person overboard near hawke's bay",
-      "slug": "person-overboard-near-hawke-s-bay",
-      "traffic": 500,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "yotpo",
-      "slug": "yotpo",
-      "traffic": 500,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "gold",
-      "slug": "gold",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     }
   ]
