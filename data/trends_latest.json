@@ -1,35 +1,41 @@
 {
-  "updated": "2026-12-17T18:01:25+00:00",
+  "updated": "2026-12-17T19:01:19+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 120000,
+      "traffic": 150000,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "al-hilal vs abha",
-      "slug": "al-hilal-vs-abha",
-      "traffic": 5700,
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 8400,
       "geos": [
+        "US",
         "CA",
+        "GB",
         "ZA",
-        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "al hilal sfc vs abha club standings",
+      "slug": "al-hilal-sfc-vs-abha-club-standings",
+      "traffic": 5600,
+      "geos": [
+        "US",
+        "IN",
+        "ZA",
+        "NG",
         "KE",
         "PK",
         "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "cyber attacks",
-      "slug": "cyber-attacks",
-      "traffic": 10000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -49,24 +55,62 @@
       ]
     },
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
-      "traffic": 2000,
+      "topic": "drug",
+      "slug": "drug",
+      "traffic": 1700,
       "geos": [
-        "AU"
+        "CA",
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "senator moreno",
-      "slug": "senator-moreno",
-      "traffic": 1000,
+      "topic": "savannah chrisley comments chase baby",
+      "slug": "savannah-chrisley-comments-chase-baby",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south park",
-      "slug": "south-park",
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
+      "traffic": 2500,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "michelle yeoh",
+      "slug": "michelle-yeoh",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wsl",
+      "slug": "wsl",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "wi w vs pak w",
+      "slug": "wi-w-vs-pak-w",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "tommy tuberville",
+      "slug": "tommy-tuberville",
       "traffic": 1000,
       "geos": [
         "US"
@@ -97,25 +141,6 @@
       ]
     },
     {
-      "topic": "mohamed simakan",
-      "slug": "mohamed-simakan",
-      "traffic": 1100,
-      "geos": [
-        "IE",
-        "ZA",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "cooper flagg stats",
-      "slug": "cooper-flagg-stats",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "fernando da cruz",
       "slug": "fernando-da-cruz",
       "traffic": 2000,
@@ -132,22 +157,28 @@
       ]
     },
     {
-      "topic": "steve jones",
-      "slug": "steve-jones",
-      "traffic": 1100,
+      "topic": "jdt",
+      "slug": "jdt",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "IE"
+        "MY"
       ]
     },
     {
-      "topic": "al-riyadh vs al-ittihad club standings",
-      "slug": "al-riyadh-vs-al-ittihad-club-standings",
-      "traffic": 900,
+      "topic": "wi-w vs pakw",
+      "slug": "wi-w-vs-pakw",
+      "traffic": 1500,
       "geos": [
-        "IN",
-        "ZA",
-        "NG"
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "asansol coal mine blast",
+      "slug": "asansol-coal-mine-blast",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -159,6 +190,14 @@
       ]
     },
     {
+      "topic": "dangote refinery lowers fuel cost",
+      "slug": "dangote-refinery-lowers-fuel-cost",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
       "topic": "gor mahia vs ulinzi",
       "slug": "gor-mahia-vs-ulinzi",
       "traffic": 2000,
@@ -167,41 +206,41 @@
       ]
     },
     {
-      "topic": "abc bank kdic moratorium",
-      "slug": "abc-bank-kdic-moratorium",
-      "traffic": 2000,
+      "topic": "secret wars cast",
+      "slug": "secret-wars-cast",
+      "traffic": 600,
       "geos": [
-        "KE"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "rashid khan",
-      "slug": "rashid-khan",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "wsl",
-      "slug": "wsl",
+      "topic": "oliver stark",
+      "slug": "oliver-stark",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "connected vehicle security act 2026",
-      "slug": "connected-vehicle-security-act-2026",
+      "topic": "tuberville",
+      "slug": "tuberville",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "blunt rochester",
-      "slug": "blunt-rochester",
+      "topic": "michael durrell",
+      "slug": "michael-durrell",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new braunfels high school",
+      "slug": "new-braunfels-high-school",
       "traffic": 500,
       "geos": [
         "US"
@@ -216,43 +255,11 @@
       ]
     },
     {
-      "topic": "dan ewing",
-      "slug": "dan-ewing",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
       "topic": "immigration & checkpoints authority",
       "slug": "immigration-checkpoints-authority",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "darts",
-      "slug": "darts",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "bengaluru fc vs east bengal fc standings",
-      "slug": "bengaluru-fc-vs-east-bengal-fc-standings",
-      "traffic": 1000,
-      "geos": [
-        "AE"
       ]
     }
   ]
