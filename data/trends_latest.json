@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-17T10:01:18+00:00",
+  "updated": "2026-12-17T11:01:18+00:00",
   "items": [
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 59000,
+      "traffic": 20000,
       "geos": [
-        "US",
         "CA",
         "SG",
-        "ZA",
         "MY",
         "PK",
         "AE"
@@ -18,20 +16,27 @@
     {
       "topic": "england vs south africa",
       "slug": "england-vs-south-africa",
-      "traffic": 13100,
+      "traffic": 23000,
       "geos": [
         "SG",
-        "IE",
         "MY",
         "AE"
       ]
     },
     {
-      "topic": "ipl auction 2027 auction players",
-      "slug": "ipl-auction-2027-auction-players",
-      "traffic": 10000,
+      "topic": "joel embiid mavericks 76ers trade",
+      "slug": "joel-embiid-mavericks-76ers-trade",
+      "traffic": 5000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "cpf basic healthcare sum 2027",
+      "slug": "cpf-basic-healthcare-sum-2027",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -52,63 +57,75 @@
       ]
     },
     {
-      "topic": "trump",
-      "slug": "trump",
-      "traffic": 2200,
+      "topic": "nba scores",
+      "slug": "nba-scores",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "IE"
+        "US"
       ]
     },
     {
-      "topic": "nestle malaysia ice cream divestment",
-      "slug": "nestle-malaysia-ice-cream-divestment",
+      "topic": "ny islanders",
+      "slug": "ny-islanders",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mark villar",
+      "slug": "mark-villar",
       "traffic": 5000,
       "geos": [
-        "MY"
+        "PH"
       ]
     },
     {
-      "topic": "emilio gay",
-      "slug": "emilio-gay",
-      "traffic": 2200,
+      "topic": "south africa airport expansion plans",
+      "slug": "south-africa-airport-expansion-plans",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "ZA",
-        "AE"
+        "ZA"
       ]
     },
     {
-      "topic": "affinity water baldock",
-      "slug": "affinity-water-baldock",
+      "topic": "ukraine",
+      "slug": "ukraine",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "gurinder sandhu",
-      "slug": "gurinder-sandhu",
+      "topic": "national grid collapses",
+      "slug": "national-grid-collapses",
+      "traffic": 5000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "mumbai city vs mohun bagan",
+      "slug": "mumbai-city-vs-mohun-bagan",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "porter airlines pilots strike update",
+      "slug": "porter-airlines-pilots-strike-update",
       "traffic": 2000,
       "geos": [
-        "AU",
-        "KE"
+        "CA"
       ]
     },
     {
-      "topic": "trump vetoes epstein files",
-      "slug": "trump-vetoes-epstein-files",
+      "topic": "trump veto",
+      "slug": "trump-veto",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -123,32 +140,34 @@
       ]
     },
     {
-      "topic": "chipotle",
-      "slug": "chipotle",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "KE"
+      ]
+    },
+    {
+      "topic": "dan ewing",
+      "slug": "dan-ewing",
+      "traffic": 1500,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "thursday night football this week",
+      "slug": "thursday-night-football-this-week",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cpf basic healthcare sum 2027",
-      "slug": "cpf-basic-healthcare-sum-2027",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "youtrip",
-      "slug": "youtrip",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dbs stock falls below s $60",
-      "slug": "dbs-stock-falls-below-s-60",
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -171,93 +190,68 @@
       ]
     },
     {
-      "topic": "jill scott",
-      "slug": "jill-scott",
-      "traffic": 2000,
+      "topic": "sara duterte",
+      "slug": "sara-duterte",
+      "traffic": 1200,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "hobart hurricanes vs brisbane heat",
-      "slug": "hobart-hurricanes-vs-brisbane-heat",
-      "traffic": 2100,
-      "geos": [
-        "PK",
+        "SG",
         "AE"
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "win gatchalian",
-      "slug": "win-gatchalian",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "south africa airport expansion plans",
-      "slug": "south-africa-airport-expansion-plans",
+      "topic": "traffic police",
+      "slug": "traffic-police",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "arosa sc vs atlético madrid",
-      "slug": "arosa-sc-vs-atletico-madrid",
+      "topic": "icici senior citizen fd rates",
+      "slug": "icici-senior-citizen-fd-rates",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "anrich nortje",
-      "slug": "anrich-nortje",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sara duterte impeachment update",
-      "slug": "sara-duterte-impeachment-update",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "muse",
-      "slug": "muse",
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dan ewing",
-      "slug": "dan-ewing",
-      "traffic": 700,
+      "topic": "school closings ky",
+      "slug": "school-closings-ky",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "IE"
+        "US"
       ]
     },
     {
-      "topic": "arne engels",
-      "slug": "arne-engels",
-      "traffic": 500,
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "noor nabila",
+      "slug": "noor-nabila",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "nestle malaysia ice cream divestment",
+      "slug": "nestle-malaysia-ice-cream-divestment",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
