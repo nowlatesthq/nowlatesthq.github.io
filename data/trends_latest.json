@@ -1,69 +1,48 @@
 {
-  "updated": "2026-12-17T04:01:30+00:00",
+  "updated": "2026-12-17T05:01:31+00:00",
   "items": [
-    {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 28000,
-      "geos": [
-        "GB",
-        "SG",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "virat kohli rohit sharma handshake",
-      "slug": "virat-kohli-rohit-sharma-handshake",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nba",
-      "slug": "nba",
-      "traffic": 5100,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 2900,
+      "traffic": 4400,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
         "MY",
+        "NG",
+        "KE",
         "AE"
+      ]
+    },
+    {
+      "topic": "woolworths cyber attack",
+      "slug": "woolworths-cyber-attack",
+      "traffic": 10000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "lakers",
       "slug": "lakers",
-      "traffic": 3400,
+      "traffic": 5900,
       "geos": [
-        "AU",
         "GB",
         "SG",
-        "PH"
+        "PH",
+        "HK"
       ]
     },
     {
-      "topic": "pacers vs warriors",
-      "slug": "pacers-vs-warriors",
-      "traffic": 2100,
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 5000,
       "geos": [
         "GB",
         "SG",
-        "ZA",
-        "NG",
-        "AE",
-        "HK"
+        "ZA"
       ]
     },
     {
@@ -75,46 +54,31 @@
       ]
     },
     {
-      "topic": "san antonio spurs vs toronto raptors",
-      "slug": "san-antonio-spurs-vs-toronto-raptors",
-      "traffic": 2000,
+      "topic": "ayo dosunmu",
+      "slug": "ayo-dosunmu",
+      "traffic": 1600,
       "geos": [
-        "US"
+        "IN",
+        "CA",
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "pelicans",
-      "slug": "pelicans",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "argent liquide",
-      "slug": "argent-liquide",
+      "topic": "vancouver canucks",
+      "slug": "vancouver-canucks",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "raptors vs spurs",
-      "slug": "raptors-vs-spurs",
-      "traffic": 1000,
+      "topic": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
+      "slug": "oud-heverlee-leuven-women-vs-chelsea-f-c-women-standings",
+      "traffic": 3000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
+        "ZA",
+        "GH"
       ]
     },
     {
@@ -137,79 +101,64 @@
       ]
     },
     {
-      "topic": "nba trades",
-      "slug": "nba-trades",
+      "topic": "dune 2",
+      "slug": "dune-2",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bayern vs barcelona",
-      "slug": "bayern-vs-barcelona",
-      "traffic": 2200,
+      "topic": "jonbenet",
+      "slug": "jonbenet",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "US"
+      ]
+    },
+    {
+      "topic": "lakers vs timberwolves box score",
+      "slug": "lakers-vs-timberwolves-box-score",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wayne brown behaviour complaints crusaders",
+      "slug": "wayne-brown-behaviour-complaints-crusaders",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "raptors vs spurs",
+      "slug": "raptors-vs-spurs",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG"
       ]
     },
     {
       "topic": "mitchell swepson",
       "slug": "mitchell-swepson",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "timberwolves vs lakers match player stats",
-      "slug": "timberwolves-vs-lakers-match-player-stats",
+      "topic": "jersey vs canada",
+      "slug": "jersey-vs-canada",
       "traffic": 1200,
       "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "aaron gordon",
-      "slug": "aaron-gordon",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "sheikh hasina",
-      "slug": "sheikh-hasina",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "european union india trade deal",
-      "slug": "european-union-india-trade-deal",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nigeria national grid collapse",
-      "slug": "nigeria-national-grid-collapse",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "mitchell starc",
-      "slug": "mitchell-starc",
-      "traffic": 2000,
-      "geos": [
-        "PK"
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -222,53 +171,106 @@
       ]
     },
     {
-      "topic": "giannis antetokounmpo",
-      "slug": "giannis-antetokounmpo",
+      "topic": "pelicans vs knicks",
+      "slug": "pelicans-vs-knicks",
       "traffic": 500,
       "geos": [
-        "CA",
+        "GB",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ndaa",
+      "slug": "ndaa",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dbs share price",
+      "slug": "dbs-share-price",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nicolas roy",
+      "slug": "nicolas-roy",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "pacers vs warriors",
+      "slug": "pacers-vs-warriors",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "shiloh jolie",
+      "slug": "shiloh-jolie",
+      "traffic": 600,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "betmgm",
+      "slug": "betmgm",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "erra fazira",
+      "slug": "erra-fazira",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sindiket",
+      "slug": "sindiket",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "lamelo ball",
+      "slug": "lamelo-ball",
+      "traffic": 600,
+      "geos": [
         "AU",
         "PH"
       ]
     },
     {
-      "topic": "ayo dosunmu",
-      "slug": "ayo-dosunmu",
+      "topic": "cancer horoscope today",
+      "slug": "cancer-horoscope-today",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "austin reaves",
-      "slug": "austin-reaves",
+      "topic": "mcx share price",
+      "slug": "mcx-share-price",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "club deportivo guadalajara",
-      "slug": "club-deportivo-guadalajara",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shams",
-      "slug": "shams",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wayne brown behaviour complaints crusaders",
-      "slug": "wayne-brown-behaviour-complaints-crusaders",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
+        "IN"
       ]
     }
   ]
