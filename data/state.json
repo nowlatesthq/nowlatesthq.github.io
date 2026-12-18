@@ -1,11 +1,13 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/travis-head/",
-    "https://nowlatesthq.github.io/marvel-avengers-doomsday/",
-    "https://nowlatesthq.github.io/chargers-vs-49ers/"
+    "https://nowlatesthq.github.io/weather/",
+    "https://nowlatesthq.github.io/water-storage/",
+    "https://nowlatesthq.github.io/what-is-water-storage/",
+    "https://nowlatesthq.github.io/when-water-tank/",
+    "https://nowlatesthq.github.io/denver-nuggets-vs-atlanta-hawks/"
   ],
   "daily": {
-    "2026-12-18": 22
+    "2026-12-18": 27
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

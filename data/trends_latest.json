@@ -1,68 +1,32 @@
 {
-  "updated": "2026-12-18T06:01:28+00:00",
+  "updated": "2026-12-18T07:01:20+00:00",
   "items": [
     {
-      "topic": "football carabao cup draw",
-      "slug": "football-carabao-cup-draw",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 6100,
-      "geos": [
-        "AU",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "nepal vs namibia",
-      "slug": "nepal-vs-namibia",
-      "traffic": 10000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 6200,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 22000,
       "geos": [
         "GB",
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "viola davis",
-      "slug": "viola-davis",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
+        "IE"
       ]
     },
     {
       "topic": "water storage",
       "slug": "water-storage",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 4300,
+      "geos": [
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -74,6 +38,14 @@
       ]
     },
     {
+      "topic": "tax",
+      "slug": "tax",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "bom",
       "slug": "bom",
       "traffic": 2000,
@@ -82,76 +54,97 @@
       ]
     },
     {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
-      "traffic": 800,
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 1400,
       "geos": [
         "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG"
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "man overboard",
-      "slug": "man-overboard",
+      "topic": "jacob duffy",
+      "slug": "jacob-duffy",
+      "traffic": 1600,
+      "geos": [
+        "NZ",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "woolworths data breach new zealand",
+      "slug": "woolworths-data-breach-new-zealand",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 1500,
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK"
+        "SG"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 900,
+      "geos": [
+        "SG",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "ZA",
+        "NG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "loki",
-      "slug": "loki",
-      "traffic": 600,
-      "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "chargers vs 49ers",
-      "slug": "chargers-vs-49ers",
-      "traffic": 800,
+      "topic": "breakers vs jackjumpers",
+      "slug": "breakers-vs-jackjumpers",
+      "traffic": 700,
       "geos": [
-        "NZ",
-        "IE",
-        "ZA"
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "nrl takeover embattled tigers club",
-      "slug": "nrl-takeover-embattled-tigers-club",
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "roblox replay",
-      "slug": "roblox-replay",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "PH"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -163,73 +156,44 @@
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
+      "topic": "travis head",
+      "slug": "travis-head",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "PK"
       ]
     },
     {
-      "topic": "green card social media requirement",
-      "slug": "green-card-social-media-requirement",
+      "topic": "nuggets vs hawks",
+      "slug": "nuggets-vs-hawks",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vanessa kirby",
-      "slug": "vanessa-kirby",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new zealand digital photo id",
-      "slug": "new-zealand-digital-photo-id",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "fleetwood town f.c. vs everton",
-      "slug": "fleetwood-town-f-c-vs-everton",
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "carabao cup draw",
-      "slug": "carabao-cup-draw",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "jacob duffy",
-      "slug": "jacob-duffy",
-      "traffic": 1100,
+      "topic": "shoaib akhtar",
+      "slug": "shoaib-akhtar",
+      "traffic": 700,
       "geos": [
         "PK",
         "AE"
@@ -245,19 +209,59 @@
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 1000,
+      "topic": "artex ai",
+      "slug": "artex-ai",
+      "traffic": 500,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "abby abadi",
-      "slug": "abby-abadi",
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "2027 petrol cuts south africa",
+      "slug": "2027-petrol-cuts-south-africa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "mark zuckerberg wife",
+      "slug": "mark-zuckerberg-wife",
       "traffic": 1000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "jepun",
+      "slug": "jepun",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "amritsar",
+      "slug": "amritsar",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
