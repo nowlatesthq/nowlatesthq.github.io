@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T03:01:45+00:00",
+  "updated": "2026-12-18T04:01:21+00:00",
   "items": [
-    {
-      "topic": "sixers",
-      "slug": "sixers",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "football carabao cup draw",
       "slug": "football-carabao-cup-draw",
@@ -18,11 +10,21 @@
       ]
     },
     {
-      "topic": "canada cyberattacks checklist",
-      "slug": "canada-cyberattacks-checklist",
+      "topic": "nepal vs namibia",
+      "slug": "nepal-vs-namibia",
+      "traffic": 6000,
+      "geos": [
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "sl-w vs au-w",
+      "slug": "sl-w-vs-au-w",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -30,47 +32,33 @@
       "slug": "chargers-vs-49ers",
       "traffic": 2600,
       "geos": [
-        "IN",
         "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "bangladesh vs new zealand",
-      "slug": "bangladesh-vs-new-zealand",
-      "traffic": 4200,
-      "geos": [
-        "SG",
-        "PK",
-        "AE"
+        "NZ",
+        "IE"
       ]
     },
     {
       "topic": "nz vs aus",
       "slug": "nz-vs-aus",
-      "traffic": 3200,
+      "traffic": 3100,
       "geos": [
         "NZ",
+        "ZA",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "76ers vs mavericks",
-      "slug": "76ers-vs-mavericks",
-      "traffic": 1800,
+      "topic": "blue velvet",
+      "slug": "blue-velvet",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "mike shanahan",
-      "slug": "mike-shanahan",
+      "topic": "black panther",
+      "slug": "black-panther",
       "traffic": 2000,
       "geos": [
         "US"
@@ -85,39 +73,62 @@
       ]
     },
     {
-      "topic": "justin langer",
-      "slug": "justin-langer",
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday rotten tomatoes",
+      "slug": "marvel-avengers-doomsday-rotten-tomatoes",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "man overboard",
-      "slug": "man-overboard",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
-      "traffic": 1200,
+      "topic": "76ers vs mavericks",
+      "slug": "76ers-vs-mavericks",
+      "traffic": 1100,
       "geos": [
         "SG",
-        "IE",
-        "MY",
-        "NG"
+        "ZA",
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "kyle juszczyk",
-      "slug": "kyle-juszczyk",
+      "topic": "jude law",
+      "slug": "jude-law",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "epstein mystery solved by ai",
+      "slug": "epstein-mystery-solved-by-ai",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al michaels",
+      "slug": "al-michaels",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "reservoir",
+      "slug": "reservoir",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -129,63 +140,30 @@
       ]
     },
     {
-      "topic": "gerwyn price",
-      "slug": "gerwyn-price",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "fantastic four",
-      "slug": "fantastic-four",
+      "topic": "oscar naasei",
+      "slug": "oscar-naasei",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "ZA",
+        "NG",
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "isteri",
-      "slug": "isteri",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "court",
-      "slug": "court",
-      "traffic": 1100,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "steam games on sale",
-      "slug": "steam-games-on-sale",
+      "topic": "denver nuggets",
+      "slug": "denver-nuggets",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "midtjylland",
-      "slug": "midtjylland",
-      "traffic": 1100,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
+      "topic": "chargers vs 49ers match player stats",
+      "slug": "chargers-vs-49ers-match-player-stats",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -197,58 +175,53 @@
       ]
     },
     {
-      "topic": "oscar naasei",
-      "slug": "oscar-naasei",
-      "traffic": 900,
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 700,
       "geos": [
-        "ZA",
-        "NG",
-        "GH"
+        "SG",
+        "IE",
+        "NG"
       ]
     },
     {
-      "topic": "amy poehler",
-      "slug": "amy-poehler",
+      "topic": "nuggets vs hawks",
+      "slug": "nuggets-vs-hawks",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "the last of us",
+      "slug": "the-last-of-us",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "paige bueckers",
-      "slug": "paige-bueckers",
+      "topic": "grambling state tigers men's basketball vs duke blue devils men's basketball",
+      "slug": "grambling-state-tigers-men-s-basketball-vs-duke-blue-devils-men-s-bask",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "osa odighizuwa",
-      "slug": "osa-odighizuwa",
+      "topic": "neuromancer apple tv",
+      "slug": "neuromancer-apple-tv",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "oronde gadsden ii",
-      "slug": "oronde-gadsden-ii",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "reservoir",
-      "slug": "reservoir",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "data",
-      "slug": "data",
+      "topic": "man overboard",
+      "slug": "man-overboard",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -260,6 +233,32 @@
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "pacers vs trail blazers",
+      "slug": "pacers-vs-trail-blazers",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "abby abadi",
+      "slug": "abby-abadi",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
