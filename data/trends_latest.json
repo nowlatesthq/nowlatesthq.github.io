@@ -1,33 +1,16 @@
 {
-  "updated": "2026-12-18T19:01:28+00:00",
+  "updated": "2026-12-18T21:01:16+00:00",
   "items": [
-    {
-      "topic": "cincinnati vs alabama",
-      "slug": "cincinnati-vs-alabama",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 30000,
-      "geos": [
-        "NZ",
-        "KE"
-      ]
-    },
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 7100,
+      "traffic": 42400,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
+        "NZ",
+        "SG",
+        "IE",
         "ZA",
+        "MY",
         "NG",
         "KE",
         "PK",
@@ -36,70 +19,93 @@
       ]
     },
     {
-      "topic": "prince william",
-      "slug": "prince-william",
-      "traffic": 5000,
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 16700,
       "geos": [
-        "US"
+        "CA",
+        "AU",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "cork beo",
-      "slug": "cork-beo",
+      "topic": "cfb playoffs",
+      "slug": "cfb-playoffs",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lotto results",
+      "slug": "lotto-results",
       "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bayern munich",
+      "slug": "bayern-munich",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "NG"
+      ]
+    },
+    {
+      "topic": "munster vs scarlets",
+      "slug": "munster-vs-scarlets",
+      "traffic": 5000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "ibps rrb po prelims score card 2026",
-      "slug": "ibps-rrb-po-prelims-score-card-2026",
-      "traffic": 5000,
+      "topic": "japan earthquakes",
+      "slug": "japan-earthquakes",
+      "traffic": 2500,
       "geos": [
-        "IN"
+        "AU",
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "lazio",
-      "slug": "lazio",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "CA",
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "dar e nijaat episode 39",
-      "slug": "dar-e-nijaat-episode-39",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "snow squall",
-      "slug": "snow-squall",
+      "topic": "jay hill",
+      "slug": "jay-hill",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "genevieve bujold",
+      "slug": "genevieve-bujold",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "frosinone vs lazio",
       "slug": "frosinone-vs-lazio",
-      "traffic": 1400,
+      "traffic": 1700,
       "geos": [
         "MY",
         "PK",
@@ -108,88 +114,51 @@
       ]
     },
     {
-      "topic": "syrup breakfast restaurant",
-      "slug": "syrup-breakfast-restaurant",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anthropic jack clark",
-      "slug": "anthropic-jack-clark",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lotto results",
-      "slug": "lotto-results",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "wsl",
-      "slug": "wsl",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 1000,
-      "geos": [
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "marvel movies",
-      "slug": "marvel-movies",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 1200,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
       "topic": "kasımpaşa vs fenerbahçe",
       "slug": "kasmpasa-vs-fenerbahce",
-      "traffic": 900,
+      "traffic": 1800,
       "geos": [
+        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 700,
+      "topic": "serie a",
+      "slug": "serie-a",
+      "traffic": 2300,
       "geos": [
-        "ZA",
         "MY",
-        "HK"
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "raising the cannons",
-      "slug": "raising-the-cannons",
-      "traffic": 500,
+      "topic": "west brom vs sheffield united",
+      "slug": "west-brom-vs-sheffield-united",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "IE",
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "meghan lilibet coordinated christmas look",
+      "slug": "meghan-lilibet-coordinated-christmas-look",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "jon scheyer",
+      "slug": "jon-scheyer",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -197,14 +166,54 @@
     {
       "topic": "near record el nino pacific",
       "slug": "near-record-el-nino-pacific",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "6/58 lotto result",
+      "slug": "6-58-lotto-result",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "orlando pirates f.c.",
+      "slug": "orlando-pirates-f-c",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "trump news",
+      "slug": "trump-news",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "keelon russell",
+      "slug": "keelon-russell",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nz rescue liquidation bid",
+      "slug": "nz-rescue-liquidation-bid",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "hokkaido earthquake",
-      "slug": "hokkaido-earthquake",
+      "topic": "instarem amaze",
+      "slug": "instarem-amaze",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -219,42 +228,40 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim vs sabah",
-      "slug": "johor-darul-ta-zim-vs-sabah",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "munster rugby",
-      "slug": "munster-rugby",
+      "topic": "keane barry",
+      "slug": "keane-barry",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 500,
+      "topic": "mickey mansell",
+      "slug": "mickey-mansell",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "SG",
-        "HK"
+        "IE"
       ]
     },
     {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
+      "topic": "fine",
+      "slug": "fine",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "tom cleverley",
+      "slug": "tom-cleverley",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fallon sherrock partner",
+      "slug": "fallon-sherrock-partner",
       "traffic": 500,
       "geos": [
         "GB"
