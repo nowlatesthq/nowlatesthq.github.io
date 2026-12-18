@@ -11,6 +11,7 @@
     "adelaide test"
   ],
   "key_points": [
+    "Starc fights back after Latham and Conway fifties while Smith takes a remarkable one-handed catch on day one.",
     "New Zealand chose to bat first in the second cricket test in Adelaide.",
     "Will O'Rourke is out of the Australia tour due to a hamstring injury.",
     "Josh Hazlewood was ruled out of the Adelaide Test because of back pain.",
@@ -47,6 +48,21 @@
   "traffic": 23200,
   "sources": [
     {
+      "title": "Australia v New Zealand: second men’s cricket Test, day one – as it happened",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Starc brings Australia back after Latham and Conway hit fifties",
+      "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "Live: Steve Smith takes ridiculous one-handed screamer to get early breakthrough",
+      "url": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
       "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
       "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-preview",
       "source": "Cricinfo"
@@ -79,8 +95,13 @@
     "credit_url": "https://commons.wikimedia.org/w/index.php?curid=133881377"
   },
   "published": "2026-12-17T01:01:45+00:00",
-  "modified": "2026-12-17T01:01:45+00:00",
+  "modified": "2026-12-18T03:11:09+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-18T03:11:09+00:00",
+      "html": "<p>The second men's Test match between Australia and New Zealand is well underway in Adelaide, bringing plenty of action on the opening days. After the visitors opted to bat first, openers Tom Latham and Devon Conway each posted solid half-centuries to steady the innings. However, Mitchell Starc struck back for the home side, shifting momentum with crucial wickets.</p><p>Fielding brilliance also highlighted the early stages, notably when Steve Smith secured a stunning, one-handed catch to claim an early breakthrough. Play has since moved into day two, with Daryl Mitchell and Tom Blundell preparing to resume their batting partnership. Meanwhile, details are still emerging as the live coverage continues to track developments from the pitch.</p>"
+    }
+  ]
 }
