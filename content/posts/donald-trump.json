@@ -11,6 +11,7 @@
     "coal"
   ],
   "key_points": [
+    "Congress successfully overrides presidential veto on Epstein files bill in a rare display of Republican defiance.",
     "Donald Trump announced a massive $500 billion trade claim involving coal imports.",
     "Indian officials argue the emerging trade arrangement will ultimately benefit local farmers.",
     "Analysts are scrambling to calculate potential economic losses and gains.",
@@ -41,6 +42,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+      "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+      "source": "BBC"
+    },
+    {
+      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+      "url": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+      "source": "Financial Times"
+    },
+    {
+      "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto",
+      "url": "https://www.channelnewsasia.com/world/in-extraordinary-act-defiance-republican-congress-moves-quickly-override-trump-epstein-veto-6723771",
+      "source": "CNA"
+    },
+    {
       "title": "'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim",
       "url": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218",
       "source": "NDTV"
@@ -68,10 +84,15 @@
     "credit_url": "https://en.wikipedia.org/wiki/Donald_Trump"
   },
   "published": "2026-12-16T03:02:05+00:00",
-  "modified": "2026-12-16T03:02:05+00:00",
+  "modified": "2026-12-18T08:02:20+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18T08:02:20+00:00",
+      "html": "<p>Political friction in Washington has reached a new peak as Republican lawmakers break ranks. In a rare act of defiance, Congress moved swiftly to override a presidential veto, successfully turning the Epstein files legislation into law.</p><p>This decisive legislative maneuver signals a fracturing of authority within the party. Observers note that internal alliances are unraveling as mounting scandals increasingly consume the administration, leaving the president's traditional grip on Capitol Hill visibly weakened.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "What Is Donald Trump and His $500B India Trade Deal?",

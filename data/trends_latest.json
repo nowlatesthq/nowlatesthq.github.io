@@ -1,32 +1,49 @@
 {
-  "updated": "2026-12-18T07:01:20+00:00",
+  "updated": "2026-12-18T08:01:24+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 22000,
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 12500,
       "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "water storage",
-      "slug": "water-storage",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
+        "IN",
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "australia vs sri lanka",
       "slug": "australia-vs-sri-lanka",
-      "traffic": 4300,
+      "traffic": 4200,
       "geos": [
-        "ZA",
         "MY",
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "adelaide strikers vs melbourne stars",
+      "slug": "adelaide-strikers-vs-melbourne-stars",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "PK"
       ]
     },
     {
@@ -38,39 +55,40 @@
       ]
     },
     {
-      "topic": "tax",
-      "slug": "tax",
-      "traffic": 2000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 1200,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bom",
-      "slug": "bom",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "roblox replay",
-      "slug": "roblox-replay",
-      "traffic": 1400,
-      "geos": [
-        "GB",
+        "SG",
         "PH",
-        "MY"
+        "IE",
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "jacob duffy",
-      "slug": "jacob-duffy",
-      "traffic": 1600,
+      "topic": "uganda national cricket team vs united arab emirates national cricket team standings",
+      "slug": "uganda-national-cricket-team-vs-united-arab-emirates-national-cricket",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "PK",
-        "AE"
+        "IN"
+      ]
+    },
+    {
+      "topic": "theranos elizabeth holmes",
+      "slug": "theranos-elizabeth-holmes",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -82,6 +100,14 @@
       ]
     },
     {
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "smuggling",
       "slug": "smuggling",
       "traffic": 2000,
@@ -90,35 +116,70 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 900,
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 700,
       "geos": [
-        "SG",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 1200,
-      "geos": [
-        "GB",
+        "CA",
+        "AU",
         "PH"
       ]
     },
     {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
-      "traffic": 800,
+      "topic": "jades law",
+      "slug": "jades-law",
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA",
-        "NG",
-        "PK",
-        "AE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "king charles christmas lunch guests",
+      "slug": "king-charles-christmas-lunch-guests",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "itv",
+      "slug": "itv",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gayton mckenzie",
+      "slug": "gayton-mckenzie",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "2027 petrol cuts south africa",
+      "slug": "2027-petrol-cuts-south-africa",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "madras high court",
+      "slug": "madras-high-court",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -130,73 +191,47 @@
       ]
     },
     {
-      "topic": "breakers vs jackjumpers",
-      "slug": "breakers-vs-jackjumpers",
+      "topic": "sta vs str",
+      "slug": "sta-vs-str",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
       "traffic": 700,
       "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nigeria electricity grid collapse",
-      "slug": "nigeria-electricity-grid-collapse",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "tom hiddleston",
-      "slug": "tom-hiddleston",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "IE",
+        "NG",
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "shoaib akhtar",
       "slug": "shoaib-akhtar",
-      "traffic": 700,
+      "traffic": 1000,
       "geos": [
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "trump approval rating",
+      "slug": "trump-approval-rating",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -209,59 +244,19 @@
       ]
     },
     {
-      "topic": "artex ai",
-      "slug": "artex-ai",
-      "traffic": 500,
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027 petrol cuts south africa",
-      "slug": "2027-petrol-cuts-south-africa",
+      "topic": "bursary",
+      "slug": "bursary",
       "traffic": 1000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg wife",
-      "slug": "mark-zuckerberg-wife",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jepun",
-      "slug": "jepun",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "amritsar",
-      "slug": "amritsar",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
