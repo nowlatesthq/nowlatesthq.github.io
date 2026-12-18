@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-18T21:01:16+00:00",
+  "updated": "2026-12-18T22:01:19+00:00",
   "items": [
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 42400,
+      "traffic": 35700,
       "geos": [
         "NZ",
         "SG",
-        "IE",
-        "ZA",
         "MY",
         "NG",
         "KE",
@@ -21,14 +19,12 @@
     {
       "topic": "lecce vs inter",
       "slug": "lecce-vs-inter",
-      "traffic": 16700,
+      "traffic": 12800,
       "geos": [
-        "CA",
-        "AU",
+        "SG",
         "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -44,11 +40,12 @@
       ]
     },
     {
-      "topic": "cfb playoffs",
-      "slug": "cfb-playoffs",
-      "traffic": 5000,
+      "topic": "munster vs scarlets",
+      "slug": "munster-vs-scarlets",
+      "traffic": 10100,
       "geos": [
-        "US"
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -60,52 +57,38 @@
       ]
     },
     {
-      "topic": "bayern munich",
-      "slug": "bayern-munich",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "NG"
-      ]
-    },
-    {
-      "topic": "munster vs scarlets",
-      "slug": "munster-vs-scarlets",
+      "topic": "kmart yotpo data breach",
+      "slug": "kmart-yotpo-data-breach",
       "traffic": 5000,
       "geos": [
-        "IE"
+        "AU"
       ]
     },
     {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 2500,
+      "topic": "tennis",
+      "slug": "tennis",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "west brom vs sheffield united",
+      "slug": "west-brom-vs-sheffield-united",
+      "traffic": 2400,
       "geos": [
         "AU",
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "jay hill",
-      "slug": "jay-hill",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "genevieve bujold",
-      "slug": "genevieve-bujold",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
       "topic": "frosinone vs lazio",
       "slug": "frosinone-vs-lazio",
-      "traffic": 1700,
+      "traffic": 2200,
       "geos": [
         "MY",
         "PK",
@@ -114,53 +97,49 @@
       ]
     },
     {
-      "topic": "kasımpaşa vs fenerbahçe",
-      "slug": "kasmpasa-vs-fenerbahce",
-      "traffic": 1800,
+      "topic": "bayern munich",
+      "slug": "bayern-munich",
+      "traffic": 2500,
       "geos": [
-        "MY",
+        "AU",
+        "NG",
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
       "topic": "serie a",
       "slug": "serie-a",
-      "traffic": 2300,
+      "traffic": 1300,
       "geos": [
+        "ZA",
         "MY",
         "NG",
         "AE"
       ]
     },
     {
-      "topic": "west brom vs sheffield united",
-      "slug": "west-brom-vs-sheffield-united",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "meghan lilibet coordinated christmas look",
-      "slug": "meghan-lilibet-coordinated-christmas-look",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "jon scheyer",
-      "slug": "jon-scheyer",
+      "topic": "palworld removed epic games store",
+      "slug": "palworld-removed-epic-games-store",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "military draft",
+      "slug": "military-draft",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nz rescue liquidation bid",
+      "slug": "nz-rescue-liquidation-bid",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -172,14 +151,6 @@
       ]
     },
     {
-      "topic": "6/58 lotto result",
-      "slug": "6-58-lotto-result",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "orlando pirates f.c.",
       "slug": "orlando-pirates-f-c",
       "traffic": 2000,
@@ -188,40 +159,73 @@
       ]
     },
     {
-      "topic": "trump news",
-      "slug": "trump-news",
+      "topic": "eternals",
+      "slug": "eternals",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "keelon russell",
-      "slug": "keelon-russell",
+      "topic": "pin",
+      "slug": "pin",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "calgary weather",
+      "slug": "calgary-weather",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "chris hemsworth",
+      "slug": "chris-hemsworth",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "nevada basketball",
+      "slug": "nevada-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nz rescue liquidation bid",
-      "slug": "nz-rescue-liquidation-bid",
-      "traffic": 1000,
+      "topic": "mls cup final",
+      "slug": "mls-cup-final",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "instarem amaze",
-      "slug": "instarem-amaze",
+      "topic": "beyonce",
+      "slug": "beyonce",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the straits times",
+      "slug": "the-straits-times",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "speed limit",
-      "slug": "speed-limit",
+      "topic": "hokkaido earthquake",
+      "slug": "hokkaido-earthquake",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -244,35 +248,28 @@
       ]
     },
     {
-      "topic": "fine",
-      "slug": "fine",
-      "traffic": 1000,
+      "topic": "kasımpaşa vs fenerbahçe",
+      "slug": "kasmpasa-vs-fenerbahce",
+      "traffic": 1100,
       "geos": [
-        "AE"
+        "MY",
+        "KE"
       ]
     },
     {
-      "topic": "tom cleverley",
-      "slug": "tom-cleverley",
+      "topic": "bath rugby",
+      "slug": "bath-rugby",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "fallon sherrock partner",
-      "slug": "fallon-sherrock-partner",
+      "topic": "tulsa king season 4",
+      "slug": "tulsa-king-season-4",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "supermoon",
-      "slug": "supermoon",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
