@@ -1,101 +1,87 @@
 {
-  "updated": "2026-12-18T09:01:26+00:00",
+  "updated": "2026-12-18T10:01:13+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "water storage",
-      "slug": "water-storage",
-      "traffic": 10000,
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "GB"
       ]
     },
     {
-      "topic": "lottery sangbad",
-      "slug": "lottery-sangbad",
+      "topic": "clat result 2027",
+      "slug": "clat-result-2027",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sydney fc vs perth glory",
-      "slug": "sydney-fc-vs-perth-glory",
-      "traffic": 2400,
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "AU",
-        "NZ"
+        "SG"
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 5500,
+      "topic": "south africa national cricket team vs england cricket team match scorecard",
+      "slug": "south-africa-national-cricket-team-vs-england-cricket-team-match-score",
+      "traffic": 5000,
       "geos": [
-        "PK",
-        "AE"
+        "ZA"
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
-      "traffic": 2500,
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "denver nuggets vs atlanta hawks",
-      "slug": "denver-nuggets-vs-atlanta-hawks",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "hang seng index",
-      "slug": "hang-seng-index",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "theranos elizabeth holmes",
-      "slug": "theranos-elizabeth-holmes",
-      "traffic": 2000,
-      "geos": [
-        "CA"
       ]
     },
     {
       "topic": "donald trump",
       "slug": "donald-trump",
-      "traffic": 1000,
+      "traffic": 1700,
       "geos": [
         "SG",
         "PH",
-        "MY",
-        "AE"
+        "MY"
+      ]
+    },
+    {
+      "topic": "kerala jackpot",
+      "slug": "kerala-jackpot",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "4",
+      "slug": "4",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -107,67 +93,19 @@
       ]
     },
     {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "kevin hart",
-      "slug": "kevin-hart",
+      "topic": "kerch bridge attack",
+      "slug": "kerch-bridge-attack",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bbc iplayer",
-      "slug": "bbc-iplayer",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "charlie stayt",
-      "slug": "charlie-stayt",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "naga munchetty",
-      "slug": "naga-munchetty",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "diesel price next week",
-      "slug": "diesel-price-next-week",
+      "topic": "fuel",
+      "slug": "fuel",
       "traffic": 2000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "gayton mckenzie",
-      "slug": "gayton-mckenzie",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "brn vs mdv",
-      "slug": "brn-vs-mdv",
-      "traffic": 1000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -176,6 +114,14 @@
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "armaguard",
+      "slug": "armaguard",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -196,61 +142,113 @@
       ]
     },
     {
-      "topic": "adelaide strikers vs melbourne stars",
-      "slug": "adelaide-strikers-vs-melbourne-stars",
+      "topic": "real madrid",
+      "slug": "real-madrid",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "matt short",
-      "slug": "matt-short",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "aer lingus strike",
-      "slug": "aer-lingus-strike",
+      "topic": "instarem",
+      "slug": "instarem",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
+      ]
+    },
+    {
+      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
+      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "computer security",
+      "slug": "computer-security",
+      "traffic": 500,
+      "geos": [
+        "SG",
+        "IE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "blood test",
+      "slug": "blood-test",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "yabatech kadpoly university upgrade",
+      "slug": "yabatech-kadpoly-university-upgrade",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "rick ross",
+      "slug": "rick-ross",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "temba bavuma",
+      "slug": "temba-bavuma",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "ajax amsterdam vs getafe standings",
+      "slug": "ajax-amsterdam-vs-getafe-standings",
+      "traffic": 1000,
+      "geos": [
+        "GH"
       ]
     },
     {
       "topic": "benfica vs tondela",
       "slug": "benfica-vs-tondela",
-      "traffic": 1000,
+      "traffic": 700,
       "geos": [
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "kerch bridge",
-      "slug": "kerch-bridge",
-      "traffic": 500,
+      "topic": "sydney fc vs perth glory",
+      "slug": "sydney-fc-vs-perth-glory",
+      "traffic": 400,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "iplayer",
-      "slug": "iplayer",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "NZ",
+        "SG"
       ]
     }
   ]
