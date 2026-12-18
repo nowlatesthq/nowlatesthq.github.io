@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:01:20+00:00",
+  "updated": "2026-12-18T17:01:24+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -7,6 +7,20 @@
       "traffic": 20000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "kasımpaşa vs fenerbahçe",
+      "slug": "kasmpasa-vs-fenerbahce",
+      "traffic": 3600,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -19,90 +33,24 @@
       ]
     },
     {
-      "topic": "ruth langsford tribute mother",
-      "slug": "ruth-langsford-tribute-mother",
-      "traffic": 5500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "donnie wahlberg blue bloods",
-      "slug": "donnie-wahlberg-blue-bloods",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "roberto martinez",
-      "slug": "roberto-martinez",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uconn vs fl atlantic",
-      "slug": "uconn-vs-fl-atlantic",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "msawawa",
-      "slug": "msawawa",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "birth",
-      "slug": "birth",
-      "traffic": 5000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "cruz blocks schiff valkyries resolution",
-      "slug": "cruz-blocks-schiff-valkyries-resolution",
+      "topic": "tormenta",
+      "slug": "tormenta",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
-      "traffic": 2500,
+      "topic": "dar e nijaat episode 39",
+      "slug": "dar-e-nijaat-episode-39",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "PH"
+        "PK"
       ]
     },
     {
-      "topic": "osiris",
-      "slug": "osiris",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "games",
-      "slug": "games",
+      "topic": "ukraine kerch bridge",
+      "slug": "ukraine-kerch-bridge",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -117,30 +65,11 @@
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 1800,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "quinn ewers",
-      "slug": "quinn-ewers",
+      "topic": "iphone settlement",
+      "slug": "iphone-settlement",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "woolworths data breach new zealand",
-      "slug": "woolworths-data-breach-new-zealand",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -152,70 +81,47 @@
       ]
     },
     {
-      "topic": "roblox replay",
-      "slug": "roblox-replay",
+      "topic": "nice vs toulouse",
+      "slug": "nice-vs-toulouse",
       "traffic": 800,
       "geos": [
-        "IN",
-        "SG",
+        "US",
+        "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "house of lords of the united kingdom",
-      "slug": "house-of-lords-of-the-united-kingdom",
-      "traffic": 1000,
+      "topic": "lotto results",
+      "slug": "lotto-results",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "adrian sutil",
-      "slug": "adrian-sutil",
-      "traffic": 1000,
+      "topic": "cook islands",
+      "slug": "cook-islands",
+      "traffic": 600,
       "geos": [
-        "GB"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "sri lanka national cricket team",
-      "slug": "sri-lanka-national-cricket-team",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ukraine kerch bridge",
-      "slug": "ukraine-kerch-bridge",
+      "topic": "fortnite",
+      "slug": "fortnite",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "blackberry stock",
-      "slug": "blackberry-stock",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "yabatech",
-      "slug": "yabatech",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "nema crackdown murang'a market traders",
-      "slug": "nema-crackdown-murang-a-market-traders",
-      "traffic": 2000,
-      "geos": [
-        "KE"
+        "AU"
       ]
     },
     {
@@ -224,6 +130,49 @@
       "traffic": 2000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "fc barcelona femení",
+      "slug": "fc-barcelona-femeni",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "fy 2026 ndaa draft registration",
+      "slug": "fy-2026-ndaa-draft-registration",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nvidia share price outlook 2031",
+      "slug": "nvidia-share-price-outlook-2031",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hokkaido earthquake",
+      "slug": "hokkaido-earthquake",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -243,11 +192,70 @@
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
+      "topic": "ranulph fiennes",
+      "slug": "ranulph-fiennes",
       "traffic": 1000,
       "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "sydney fc vs perth glory",
+      "slug": "sydney-fc-vs-perth-glory",
+      "traffic": 700,
+      "geos": [
+        "NZ",
         "SG"
+      ]
+    },
+    {
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 700,
+      "geos": [
+        "MY",
+        "NG",
+        "HK"
+      ]
+    },
+    {
+      "topic": "supermoon",
+      "slug": "supermoon",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "heat wave",
+      "slug": "heat-wave",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "data center",
+      "slug": "data-center",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "dune movie",
+      "slug": "dune-movie",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "qazi touqeer",
+      "slug": "qazi-touqeer",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
