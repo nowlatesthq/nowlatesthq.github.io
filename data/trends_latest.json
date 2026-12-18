@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T15:01:23+00:00",
+  "updated": "2026-12-18T16:01:20+00:00",
   "items": [
-    {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -18,62 +10,102 @@
       ]
     },
     {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 10100,
+      "topic": "west indies women vs pakistan women's national cricket team",
+      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team",
+      "traffic": 15000,
       "geos": [
-        "PH",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
-      "traffic": 5000,
+      "topic": "ruth langsford tribute mother",
+      "slug": "ruth-langsford-tribute-mother",
+      "traffic": 5500,
       "geos": [
-        "SG"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
-      "traffic": 2700,
+      "topic": "donnie wahlberg blue bloods",
+      "slug": "donnie-wahlberg-blue-bloods",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "SG",
+        "US"
+      ]
+    },
+    {
+      "topic": "roberto martinez",
+      "slug": "roberto-martinez",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uconn vs fl atlantic",
+      "slug": "uconn-vs-fl-atlantic",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 10000,
+      "geos": [
         "PH"
       ]
     },
     {
-      "topic": "japan earthquake",
-      "slug": "japan-earthquake",
+      "topic": "msawawa",
+      "slug": "msawawa",
+      "traffic": 10000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "birth",
+      "slug": "birth",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "cruz blocks schiff valkyries resolution",
+      "slug": "cruz-blocks-schiff-valkyries-resolution",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "msawawa",
-      "slug": "msawawa",
-      "traffic": 5000,
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2500,
       "geos": [
-        "ZA"
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
+      "topic": "osiris",
+      "slug": "osiris",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "john leguizamo interview",
-      "slug": "john-leguizamo-interview",
+      "topic": "games",
+      "slug": "games",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -87,66 +119,84 @@
     {
       "topic": "china",
       "slug": "china",
-      "traffic": 1700,
+      "traffic": 1800,
       "geos": [
         "ZA",
         "NG",
-        "KE"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "richard allen",
-      "slug": "richard-allen",
+      "topic": "quinn ewers",
+      "slug": "quinn-ewers",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nick cannon",
-      "slug": "nick-cannon",
-      "traffic": 700,
+      "topic": "woolworths data breach new zealand",
+      "slug": "woolworths-data-breach-new-zealand",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "man city premier league appeal",
-      "slug": "man-city-premier-league-appeal",
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "SG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "house of lords of the united kingdom",
+      "slug": "house-of-lords-of-the-united-kingdom",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "thabo moloisane",
-      "slug": "thabo-moloisane",
-      "traffic": 2000,
+      "topic": "adrian sutil",
+      "slug": "adrian-sutil",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
       "topic": "sri lanka national cricket team",
       "slug": "sri-lanka-national-cricket-team",
-      "traffic": 1500,
+      "traffic": 1100,
       "geos": [
-        "PK",
+        "CA",
         "AE"
       ]
     },
     {
-      "topic": "gulf giants vs dubai capitals match scorecard",
-      "slug": "gulf-giants-vs-dubai-capitals-match-scorecard",
+      "topic": "ukraine kerch bridge",
+      "slug": "ukraine-kerch-bridge",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
+      "topic": "blackberry stock",
+      "slug": "blackberry-stock",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -169,65 +219,16 @@
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "mining",
+      "slug": "mining",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "marlo thomas moves after phil donahue",
-      "slug": "marlo-thomas-moves-after-phil-donahue",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "apple settlement claim",
-      "slug": "apple-settlement-claim",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the handmaid's tale",
-      "slug": "the-handmaid-s-tale",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woolworths data breach new zealand",
-      "slug": "woolworths-data-breach-new-zealand",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
       "traffic": 1000,
       "geos": [
         "SG"
