@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:01:13+00:00",
+  "updated": "2026-12-18T11:01:24+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -10,19 +10,27 @@
       ]
     },
     {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
-      "traffic": 5000,
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "clat result 2027",
-      "slug": "clat-result-2027",
+      "topic": "gst",
+      "slug": "gst",
       "traffic": 5000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -34,6 +42,17 @@
       ]
     },
     {
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 1400,
+      "geos": [
+        "US",
+        "IN",
+        "AU",
+        "GB"
+      ]
+    },
+    {
       "topic": "south africa national cricket team vs england cricket team match scorecard",
       "slug": "south-africa-national-cricket-team-vs-england-cricket-team-match-score",
       "traffic": 5000,
@@ -42,11 +61,11 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim vs sabah",
-      "slug": "johor-darul-ta-zim-vs-sabah",
-      "traffic": 5000,
+      "topic": "tv licence prosecution plea",
+      "slug": "tv-licence-prosecution-plea",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
@@ -60,11 +79,12 @@
       ]
     },
     {
-      "topic": "kerala jackpot",
-      "slug": "kerala-jackpot",
-      "traffic": 2000,
+      "topic": "paul walter",
+      "slug": "paul-walter",
+      "traffic": 1200,
       "geos": [
-        "IN"
+        "IN",
+        "PK"
       ]
     },
     {
@@ -72,40 +92,15 @@
       "slug": "hau-hoang",
       "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "4",
-      "slug": "4",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
-      "traffic": 2000,
-      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "kerch bridge attack",
-      "slug": "kerch-bridge-attack",
+      "topic": "marvel avengers secret wars",
+      "slug": "marvel-avengers-secret-wars",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 2000,
-      "geos": [
-        "PH"
+        "IN"
       ]
     },
     {
@@ -117,20 +112,20 @@
       ]
     },
     {
-      "topic": "armaguard",
-      "slug": "armaguard",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 700,
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
+      "traffic": 600,
       "geos": [
-        "CA",
-        "PH"
+        "US",
+        "AU"
       ]
     },
     {
@@ -142,11 +137,27 @@
       ]
     },
     {
+      "topic": "temba bavuma",
+      "slug": "temba-bavuma",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
       "topic": "real madrid",
       "slug": "real-madrid",
       "traffic": 2000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "woolworths data breach new zealand",
+      "slug": "woolworths-data-breach-new-zealand",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -158,6 +169,14 @@
       ]
     },
     {
+      "topic": "des cahill retires morning ireland",
+      "slug": "des-cahill-retires-morning-ireland",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
       "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
       "traffic": 1000,
@@ -166,23 +185,55 @@
       ]
     },
     {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
-      "traffic": 500,
+      "topic": "sydney fc vs perth glory",
+      "slug": "sydney-fc-vs-perth-glory",
+      "traffic": 700,
       "geos": [
-        "GB",
-        "ZA",
-        "PK"
+        "NZ",
+        "SG"
       ]
     },
     {
-      "topic": "computer security",
-      "slug": "computer-security",
+      "topic": "sydney fc",
+      "slug": "sydney-fc",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "benfica vs tondela",
+      "slug": "benfica-vs-tondela",
+      "traffic": 1000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "neet",
+      "slug": "neet",
       "traffic": 500,
       "geos": [
-        "SG",
-        "IE",
-        "AE"
+        "IN"
+      ]
+    },
+    {
+      "topic": "canada pension plan",
+      "slug": "canada-pension-plan",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -194,61 +245,11 @@
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "yabatech kadpoly university upgrade",
-      "slug": "yabatech-kadpoly-university-upgrade",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "rick ross",
-      "slug": "rick-ross",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "temba bavuma",
-      "slug": "temba-bavuma",
-      "traffic": 1000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "ajax amsterdam vs getafe standings",
-      "slug": "ajax-amsterdam-vs-getafe-standings",
-      "traffic": 1000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "benfica vs tondela",
-      "slug": "benfica-vs-tondela",
-      "traffic": 700,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sydney fc vs perth glory",
-      "slug": "sydney-fc-vs-perth-glory",
-      "traffic": 400,
-      "geos": [
-        "NZ",
-        "SG"
       ]
     }
   ]
