@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-18T05:01:19+00:00",
+  "updated": "2026-12-18T06:01:28+00:00",
   "items": [
-    {
-      "topic": "chargers nfl standings",
-      "slug": "chargers-nfl-standings",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nepal vs namibia",
-      "slug": "nepal-vs-namibia",
-      "traffic": 9100,
-      "geos": [
-        "CA",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
     {
       "topic": "football carabao cup draw",
       "slug": "football-carabao-cup-draw",
@@ -29,111 +10,121 @@
       ]
     },
     {
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 6100,
+      "geos": [
+        "AU",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "nepal vs namibia",
+      "slug": "nepal-vs-namibia",
+      "traffic": 10000,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "nz vs aus",
       "slug": "nz-vs-aus",
       "traffic": 6200,
       "geos": [
         "GB",
         "NZ",
-        "ZA",
-        "PK",
-        "AE"
+        "ZA"
       ]
     },
     {
-      "topic": "jacob duffy",
-      "slug": "jacob-duffy",
+      "topic": "viola davis",
+      "slug": "viola-davis",
       "traffic": 2200,
       "geos": [
-        "IN",
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "water storage",
+      "slug": "water-storage",
+      "traffic": 5000,
+      "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "denver nuggets vs atlanta hawks",
+      "slug": "denver-nuggets-vs-atlanta-hawks",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bom",
+      "slug": "bom",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "nuggets vs hawks",
       "slug": "nuggets-vs-hawks",
-      "traffic": 1200,
+      "traffic": 800,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY"
+        "NG"
       ]
     },
     {
-      "topic": "ipo gmp",
-      "slug": "ipo-gmp",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "asansol mine blast",
-      "slug": "asansol-mine-blast",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "76ers vs mavericks",
-      "slug": "76ers-vs-mavericks",
-      "traffic": 1100,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "super bowl 2027",
-      "slug": "super-bowl-2027",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "reservoir",
-      "slug": "reservoir",
+      "topic": "man overboard",
+      "slug": "man-overboard",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 2000,
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 1500,
       "geos": [
-        "SG"
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "motorcycle",
-      "slug": "motorcycle",
-      "traffic": 2000,
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "denver nuggets vs atlanta hawks match player stats",
-      "slug": "denver-nuggets-vs-atlanta-hawks-match-player-stats",
-      "traffic": 2000,
+      "topic": "loki",
+      "slug": "loki",
+      "traffic": 600,
       "geos": [
-        "PH"
+        "US",
+        "CA"
       ]
     },
     {
@@ -147,77 +138,84 @@
       ]
     },
     {
-      "topic": "au-w vs sl-w",
-      "slug": "au-w-vs-sl-w",
+      "topic": "nrl takeover embattled tigers club",
+      "slug": "nrl-takeover-embattled-tigers-club",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "luke favaloro london",
-      "slug": "luke-favaloro-london",
-      "traffic": 1000,
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "GB",
+        "PH"
       ]
     },
     {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
-      "traffic": 700,
+      "topic": "nigeria electricity grid collapse",
+      "slug": "nigeria-electricity-grid-collapse",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "IE",
         "NG"
       ]
     },
     {
-      "topic": "adele de los santos",
-      "slug": "adele-de-los-santos",
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "green card social media requirement",
+      "slug": "green-card-social-media-requirement",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hurricanes",
-      "slug": "hurricanes",
+      "topic": "vanessa kirby",
+      "slug": "vanessa-kirby",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "justin bieber",
-      "slug": "justin-bieber",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bethune-cookman wildcats men's basketball vs iowa hawkeyes men's basketball",
-      "slug": "bethune-cookman-wildcats-men-s-basketball-vs-iowa-hawkeyes-men-s-baske",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jensen ackles",
-      "slug": "jensen-ackles",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man overboard",
-      "slug": "man-overboard",
+      "topic": "new zealand digital photo id",
+      "slug": "new-zealand-digital-photo-id",
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "fleetwood town f.c. vs everton",
+      "slug": "fleetwood-town-f-c-vs-everton",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -229,21 +227,21 @@
       ]
     },
     {
-      "topic": "oscar naasei",
-      "slug": "oscar-naasei",
-      "traffic": 800,
+      "topic": "jacob duffy",
+      "slug": "jacob-duffy",
+      "traffic": 1100,
       "geos": [
-        "NG",
         "PK",
-        "GH"
+        "AE"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 500,
+      "topic": "benfica vs tondela",
+      "slug": "benfica-vs-tondela",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "KE",
+        "GH"
       ]
     },
     {

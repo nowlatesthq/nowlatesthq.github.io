@@ -11,6 +11,7 @@
     "movies"
   ],
   "key_points": [
+    "Avengers: Doomsday faces harsh critical reviews from major outlets, contrasting sharply with much higher audience scores on Rotten Tomatoes.",
     "Marvel avengers doomsday world premiere brings out stars like Robert Downey Jr. and Chris Evans.",
     "Early reactions to the 2026 film are deeply mixed, ranging from a nostalgia-fueled spectacle to harsh criticisms.",
     "The story brings together the Avengers, X-Men, Fantastic Four, and New Avengers against Doctor Doom.",
@@ -53,6 +54,21 @@
   "traffic": 8000,
   "sources": [
     {
+      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+      "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+      "source": "IndieWire"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Rotten Tomatoes Audience Score Comes In Much Higher Than Critics’ Score",
+      "url": "https://www.forbes.com/sites/timlammers/2026/12/17/avengers-doomsday-rotten-tomatoes-audience-score-comes-in-much-higher-than-critics-score/",
+      "source": "Forbes"
+    },
+    {
+      "title": "What's behind Marvel's Avengers: Doomsday's bad reviews?",
+      "url": "https://www.bbc.co.uk/news/videos/crwy4d49p4gvo",
+      "source": "BBC"
+    },
+    {
       "title": "‘Avengers: Doomsday’ First Reactions After Premiere Are Mixed",
       "url": "https://www.forbes.com/sites/timlammers/2026/12/15/avengers-doomsday-first-social-media-reactions-are-mixed/",
       "source": "Forbes"
@@ -90,10 +106,15 @@
     "credit_url": ""
   },
   "published": "2026-12-15T12:01:51+00:00",
-  "modified": "2026-12-15T12:01:51+00:00",
+  "modified": "2026-12-18T06:04:09+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18T06:04:09+00:00",
+      "html": "<p>Critical reception for the newly premiered <em>Avengers: Doomsday</em> has taken a decidedly harsh turn as official reviews roll in. Critics from major outlets like IndieWire delivered scathing assessments, with reviewers lamenting the film's poor quality and questioning the creative direction. The BBC has begun investigating the underlying factors driving the overwhelmingly negative critical response.</p><p>Despite the heavy backlash from professional reviewers, the picture paints a different story among general audiences. Public sentiment on Rotten Tomatoes reflects a stark contrast, with viewer scores landing significantly higher than the critical ratings. Meanwhile, specific details are still emerging as the industry analyzes the widening gap between fan approval and critical condemnation.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "Who is the Avengers Doomsday villain? Meet Doctor Doom",
