@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T22:01:19+00:00",
+  "updated": "2026-12-18T23:01:26+00:00",
   "items": [
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 35700,
+      "traffic": 41700,
       "geos": [
         "NZ",
         "SG",
@@ -17,9 +17,27 @@
       ]
     },
     {
+      "topic": "bayern munich vs sv werder bremen standings",
+      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
+      "traffic": 13100,
+      "geos": [
+        "IN",
+        "CA",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
       "topic": "lecce vs inter",
       "slug": "lecce-vs-inter",
-      "traffic": 12800,
+      "traffic": 13200,
       "geos": [
         "SG",
         "IE",
@@ -32,76 +50,36 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "munster vs scarlets",
-      "slug": "munster-vs-scarlets",
-      "traffic": 10100,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lotto results",
-      "slug": "lotto-results",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "kmart yotpo data breach",
-      "slug": "kmart-yotpo-data-breach",
+      "topic": "lawsuit",
+      "slug": "lawsuit",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "tennis",
-      "slug": "tennis",
+      "topic": "missouri vs indiana",
+      "slug": "missouri-vs-indiana",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "chi mcbride hawaii five-0 actor",
+      "slug": "chi-mcbride-hawaii-five-0-actor",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "west brom vs sheffield united",
       "slug": "west-brom-vs-sheffield-united",
-      "traffic": 2400,
+      "traffic": 2600,
       "geos": [
-        "AU",
         "IE",
         "ZA",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 2200,
-      "geos": [
-        "MY",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "bayern munich",
-      "slug": "bayern-munich",
-      "traffic": 2500,
-      "geos": [
-        "AU",
         "NG",
         "KE",
         "GH"
@@ -110,25 +88,37 @@
     {
       "topic": "serie a",
       "slug": "serie-a",
-      "traffic": 1300,
+      "traffic": 1800,
       "geos": [
         "ZA",
         "MY",
-        "NG",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "palworld removed epic games store",
-      "slug": "palworld-removed-epic-games-store",
-      "traffic": 1000,
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "AU",
+        "NZ",
+        "SG"
       ]
     },
     {
-      "topic": "military draft",
-      "slug": "military-draft",
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 1700,
+      "geos": [
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "cfp playoff schedule",
+      "slug": "cfp-playoff-schedule",
       "traffic": 1000,
       "geos": [
         "US"
@@ -143,76 +133,27 @@
       ]
     },
     {
-      "topic": "near record el nino pacific",
-      "slug": "near-record-el-nino-pacific",
+      "topic": "queen's park f.c. vs raith rovers standings",
+      "slug": "queen-s-park-f-c-vs-raith-rovers-standings",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "6/58 lotto result",
+      "slug": "6-58-lotto-result",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "orlando pirates f.c.",
-      "slug": "orlando-pirates-f-c",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "eternals",
-      "slug": "eternals",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pin",
-      "slug": "pin",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "calgary weather",
-      "slug": "calgary-weather",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chris hemsworth",
-      "slug": "chris-hemsworth",
-      "traffic": 600,
-      "geos": [
-        "GB",
         "PH"
       ]
     },
     {
-      "topic": "nevada basketball",
-      "slug": "nevada-basketball",
-      "traffic": 500,
+      "topic": "tiff macklem digital payment disruptions",
+      "slug": "tiff-macklem-digital-payment-disruptions",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mls cup final",
-      "slug": "mls-cup-final",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "beyonce",
-      "slug": "beyonce",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -224,24 +165,8 @@
       ]
     },
     {
-      "topic": "hokkaido earthquake",
-      "slug": "hokkaido-earthquake",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "keane barry",
-      "slug": "keane-barry",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "mickey mansell",
-      "slug": "mickey-mansell",
+      "topic": "william o connor",
+      "slug": "william-o-connor",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -257,19 +182,99 @@
       ]
     },
     {
-      "topic": "bath rugby",
-      "slug": "bath-rugby",
+      "topic": "james marsden",
+      "slug": "james-marsden",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tulsa king season 4",
-      "slug": "tulsa-king-season-4",
+      "topic": "december full moon",
+      "slug": "december-full-moon",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "japan earthquakes",
+      "slug": "japan-earthquakes",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "eternals",
+      "slug": "eternals",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
+      ]
+    },
+    {
+      "topic": "ekyc",
+      "slug": "ekyc",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "chi mcbride",
+      "slug": "chi-mcbride",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "venezuela",
+      "slug": "venezuela",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "asiana airlines",
+      "slug": "asiana-airlines",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "national rugby league",
+      "slug": "national-rugby-league",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "national t20 cup live",
+      "slug": "national-t20-cup-live",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "elizabeth holmes theranos",
+      "slug": "elizabeth-holmes-theranos",
+      "traffic": 1000,
+      "geos": [
+        "PK"
       ]
     }
   ]
