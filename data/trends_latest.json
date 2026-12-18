@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T13:01:25+00:00",
+  "updated": "2026-12-18T14:01:36+00:00",
   "items": [
-    {
-      "topic": "rangers f.c.",
-      "slug": "rangers-f-c",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -18,36 +10,29 @@
       ]
     },
     {
-      "topic": "josie gibson",
-      "slug": "josie-gibson",
-      "traffic": 5200,
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 10100,
       "geos": [
-        "GB",
-        "IE"
+        "PH",
+        "AE"
       ]
     },
     {
-      "topic": "cfp games",
-      "slug": "cfp-games",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather warning",
-      "slug": "weather-warning",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sk 82 lottery",
-      "slug": "sk-82-lottery",
+      "topic": "ibps rrb po prelims",
+      "slug": "ibps-rrb-po-prelims",
       "traffic": 5000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "netflix",
+      "slug": "netflix",
+      "traffic": 2500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -59,24 +44,8 @@
       ]
     },
     {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "hujan",
-      "slug": "hujan",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "f1 news",
-      "slug": "f1-news",
+      "topic": "henry coates",
+      "slug": "henry-coates",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -85,85 +54,93 @@
     {
       "topic": "hau hoang",
       "slug": "hau-hoang",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "SG",
         "PH"
       ]
     },
     {
-      "topic": "marco jansen",
-      "slug": "marco-jansen",
-      "traffic": 1100,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "elissa slotkin",
-      "slug": "elissa-slotkin",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joanna garland",
-      "slug": "joanna-garland",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion f.c.",
-      "slug": "brighton-hove-albion-f-c",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "money laundering",
-      "slug": "money-laundering",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "import",
       "slug": "import",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "mahira khan",
-      "slug": "mahira-khan",
+      "topic": "christmas music",
+      "slug": "christmas-music",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "louise millington",
+      "slug": "louise-millington",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vera",
+      "slug": "vera",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "luke smith",
+      "slug": "luke-smith",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "thabo moloisane",
+      "slug": "thabo-moloisane",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "india sri lanka odi decider",
+      "slug": "india-sri-lanka-odi-decider",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "formula 1",
       "slug": "formula-1",
-      "traffic": 700,
+      "traffic": 1200,
       "geos": [
-        "CA",
         "IE",
         "ZA"
+      ]
+    },
+    {
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jeremiah smith reacts teammate exit",
+      "slug": "jeremiah-smith-reacts-teammate-exit",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -175,6 +152,14 @@
       ]
     },
     {
+      "topic": "instarem amaze",
+      "slug": "instarem-amaze",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "car chase",
       "slug": "car-chase",
       "traffic": 1000,
@@ -183,19 +168,11 @@
       ]
     },
     {
-      "topic": "instarem",
-      "slug": "instarem",
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
-      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
-      "traffic": 1000,
-      "geos": [
-        "AE"
       ]
     },
     {
@@ -217,35 +194,60 @@
       ]
     },
     {
-      "topic": "fazakerley",
-      "slug": "fazakerley",
+      "topic": "sky",
+      "slug": "sky",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cancer vaccines",
-      "slug": "cancer-vaccines",
-      "traffic": 500,
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
-      "traffic": 500,
+      "topic": "vinod sekhar",
+      "slug": "vinod-sekhar",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
+      "topic": "india cricket match",
+      "slug": "india-cricket-match",
       "traffic": 500,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "swimming australia olympic swimmers feud",
+      "slug": "swimming-australia-olympic-swimmers-feud",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team",
+      "slug": "sri-lanka-national-cricket-team",
+      "traffic": 700,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "iru ekun",
+      "slug": "iru-ekun",
+      "traffic": 1000,
+      "geos": [
+        "NG"
       ]
     }
   ]
