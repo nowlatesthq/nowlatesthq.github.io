@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T12:01:22+00:00",
+  "updated": "2026-12-18T13:01:25+00:00",
   "items": [
+    {
+      "topic": "rangers f.c.",
+      "slug": "rangers-f-c",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -10,24 +18,41 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim vs sabah",
-      "slug": "johor-darul-ta-zim-vs-sabah",
+      "topic": "josie gibson",
+      "slug": "josie-gibson",
+      "traffic": 5200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "cfp games",
+      "slug": "cfp-games",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather warning",
+      "slug": "weather-warning",
       "traffic": 10000,
       "geos": [
-        "MY"
+        "IE"
+      ]
+    },
+    {
+      "topic": "sk 82 lottery",
+      "slug": "sk-82-lottery",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "japan restaurant bans singaporean diners",
       "slug": "japan-restaurant-bans-singaporean-diners",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "smuggling",
-      "slug": "smuggling",
       "traffic": 5000,
       "geos": [
         "SG"
@@ -42,11 +67,53 @@
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
+      "topic": "hujan",
+      "slug": "hujan",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "f1 news",
+      "slug": "f1-news",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "marco jansen",
+      "slug": "marco-jansen",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "elissa slotkin",
+      "slug": "elissa-slotkin",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joanna garland",
+      "slug": "joanna-garland",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -58,104 +125,45 @@
       ]
     },
     {
-      "topic": "des cahill retires morning ireland",
-      "slug": "des-cahill-retires-morning-ireland",
+      "topic": "money laundering",
+      "slug": "money-laundering",
       "traffic": 2000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "speed limit",
-      "slug": "speed-limit",
-      "traffic": 1200,
-      "geos": [
-        "SG",
         "AE"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "south africa national cricket team vs england cricket team match scorecard",
-      "slug": "south-africa-national-cricket-team-vs-england-cricket-team-match-score",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "one championship",
-      "slug": "one-championship",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "canada pension plan",
-      "slug": "canada-pension-plan",
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 700,
-      "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "temba bavuma",
-      "slug": "temba-bavuma",
+      "topic": "import",
+      "slug": "import",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "mahira khan",
+      "slug": "mahira-khan",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
+      "topic": "formula 1",
+      "slug": "formula-1",
       "traffic": 700,
       "geos": [
         "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "mining",
-      "slug": "mining",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "GH"
-      ]
-    },
-    {
-      "topic": "pick 4",
-      "slug": "pick-4",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -164,6 +172,14 @@
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -192,62 +208,44 @@
       ]
     },
     {
-      "topic": "benfica vs tondela",
-      "slug": "benfica-vs-tondela",
-      "traffic": 1000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "jack clark anthropic",
-      "slug": "jack-clark-anthropic",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "talktalk group",
-      "slug": "talktalk-group",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kempton park",
-      "slug": "kempton-park",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
+      "topic": "speed limit",
+      "slug": "speed-limit",
       "traffic": 700,
       "geos": [
-        "ZA",
-        "PK"
+        "SG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "fazakerley",
+      "slug": "fazakerley",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cancer vaccines",
+      "slug": "cancer-vaccines",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "winter storm warning",
+      "slug": "winter-storm-warning",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
