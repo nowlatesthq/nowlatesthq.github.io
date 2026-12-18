@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T18:01:43+00:00",
+  "updated": "2026-12-18T19:01:28+00:00",
   "items": [
     {
-      "topic": "security clearance scheme",
-      "slug": "security-clearance-scheme",
-      "traffic": 50000,
+      "topic": "cincinnati vs alabama",
+      "slug": "cincinnati-vs-alabama",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
@@ -12,9 +12,27 @@
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 30000,
       "geos": [
-        "NZ"
+        "NZ",
+        "KE"
+      ]
+    },
+    {
+      "topic": "bayern vs werder",
+      "slug": "bayern-vs-werder",
+      "traffic": 7100,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -26,45 +44,40 @@
       ]
     },
     {
-      "topic": "blackhawks vs senators",
-      "slug": "blackhawks-vs-senators",
-      "traffic": 4000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "kasımpaşa vs fenerbahçe",
-      "slug": "kasmpasa-vs-fenerbahce",
-      "traffic": 3800,
+      "topic": "cork beo",
+      "slug": "cork-beo",
+      "traffic": 10000,
       "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "IE"
       ]
     },
     {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 2800,
+      "topic": "ibps rrb po prelims score card 2026",
+      "slug": "ibps-rrb-po-prelims-score-card-2026",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "MY",
-        "NG",
-        "AE",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "hassan khan",
-      "slug": "hassan-khan",
-      "traffic": 2200,
+      "topic": "lazio",
+      "slug": "lazio",
+      "traffic": 1200,
       "geos": [
         "IN",
-        "AE"
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -84,51 +97,27 @@
       ]
     },
     {
-      "topic": "nice vs toulouse",
-      "slug": "nice-vs-toulouse",
-      "traffic": 2000,
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 1400,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "playstation plus",
-      "slug": "playstation-plus",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "frosinone - lazio",
-      "slug": "frosinone-lazio",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "fc barcelona femení",
-      "slug": "fc-barcelona-femeni",
-      "traffic": 2200,
-      "geos": [
-        "KE",
+        "MY",
+        "PK",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "ftse 100 index",
-      "slug": "ftse-100-index",
+      "topic": "syrup breakfast restaurant",
+      "slug": "syrup-breakfast-restaurant",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anthropic jack clark",
+      "slug": "anthropic-jack-clark",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -143,53 +132,74 @@
       ]
     },
     {
-      "topic": "aliff vs abdallah ondash",
-      "slug": "aliff-vs-abdallah-ondash",
-      "traffic": 2000,
+      "topic": "wsl",
+      "slug": "wsl",
+      "traffic": 600,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mandeep lali",
-      "slug": "mandeep-lali",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 1000,
-      "geos": [
+        "US",
         "AU"
       ]
     },
     {
-      "topic": "mining",
-      "slug": "mining",
-      "traffic": 2000,
+      "topic": "japan earthquakes",
+      "slug": "japan-earthquakes",
+      "traffic": 1000,
       "geos": [
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "marvel movies",
+      "slug": "marvel-movies",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "kasımpaşa vs fenerbahçe",
+      "slug": "kasmpasa-vs-fenerbahce",
+      "traffic": 900,
+      "geos": [
+        "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 800,
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 700,
       "geos": [
-        "SG",
+        "ZA",
         "MY",
         "HK"
       ]
     },
     {
-      "topic": "cártel de jalisco nueva generación",
-      "slug": "cartel-de-jalisco-nueva-generacion",
+      "topic": "raising the cannons",
+      "slug": "raising-the-cannons",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "near record el nino pacific",
+      "slug": "near-record-el-nino-pacific",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -217,35 +227,34 @@
       ]
     },
     {
-      "topic": "luke wood",
-      "slug": "luke-wood",
+      "topic": "car chase",
+      "slug": "car-chase",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 700,
+      "topic": "munster rugby",
+      "slug": "munster-rugby",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "PH"
+        "IE"
       ]
     },
     {
-      "topic": "gemini helium",
-      "slug": "gemini-helium",
-      "traffic": 400,
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "GB",
+        "IN",
+        "SG",
         "HK"
       ]
     },
     {
-      "topic": "ann summers",
-      "slug": "ann-summers",
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
       "traffic": 500,
       "geos": [
         "GB"
