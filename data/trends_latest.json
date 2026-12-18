@@ -1,40 +1,31 @@
 {
-  "updated": "2026-12-18T00:01:17+00:00",
+  "updated": "2026-12-18T01:01:16+00:00",
   "items": [
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "real ávila vs real madrid",
       "slug": "real-avila-vs-real-madrid",
-      "traffic": 35200,
+      "traffic": 20200,
       "geos": [
-        "NZ",
-        "SG",
-        "PH",
         "PK",
-        "HK",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "bangladesh vs new zealand",
-      "slug": "bangladesh-vs-new-zealand",
-      "traffic": 8400,
+      "topic": "tyrese maxey",
+      "slug": "tyrese-maxey",
+      "traffic": 2400,
       "geos": [
-        "IN",
-        "CA",
+        "US",
         "AU",
-        "NZ",
-        "SG",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "mavericks - 76ers",
-      "slug": "mavericks-76ers",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "PH"
       ]
     },
     {
@@ -50,63 +41,86 @@
       ]
     },
     {
-      "topic": "maple leafs vs devils",
-      "slug": "maple-leafs-vs-devils",
-      "traffic": 3000,
+      "topic": "bangladesh vs new zealand",
+      "slug": "bangladesh-vs-new-zealand",
+      "traffic": 3700,
       "geos": [
-        "US",
-        "CA"
+        "NZ",
+        "SG",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "veterans act",
-      "slug": "veterans-act",
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 5200,
+      "geos": [
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "pacers vs trail blazers",
+      "slug": "pacers-vs-trail-blazers",
+      "traffic": 2500,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "1p veg",
+      "slug": "1p-veg",
       "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "doomsday cast",
-      "slug": "doomsday-cast",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "west indies women vs pakistan women's national cricket team match scorecard",
-      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team-match-scor",
+      "topic": "dubai capitals vs mi emirates standings",
+      "slug": "dubai-capitals-vs-mi-emirates-standings",
       "traffic": 5000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "fleetwood vs everton",
-      "slug": "fleetwood-vs-everton",
-      "traffic": 1600,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday reviews",
-      "slug": "marvel-avengers-doomsday-reviews",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "76ers vs mavericks",
       "slug": "76ers-vs-mavericks",
-      "traffic": 1500,
+      "traffic": 900,
+      "geos": [
+        "IN",
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "court",
+      "slug": "court",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chargers vs 49ers",
+      "slug": "chargers-vs-49ers",
+      "traffic": 1000,
       "geos": [
         "AU",
-        "PH"
+        "GB"
+      ]
+    },
+    {
+      "topic": "se cupp",
+      "slug": "se-cupp",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -118,11 +132,19 @@
       ]
     },
     {
+      "topic": "death",
+      "slug": "death",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "crvena zvezda vs trabzonspor",
       "slug": "crvena-zvezda-vs-trabzonspor",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
-        "IN",
+        "KE",
         "AE"
       ]
     },
@@ -132,15 +154,6 @@
       "traffic": 2000,
       "geos": [
         "HK"
-      ]
-    },
-    {
-      "topic": "pacers vs trail blazers",
-      "slug": "pacers-vs-trail-blazers",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "PH"
       ]
     },
     {
@@ -154,63 +167,47 @@
       ]
     },
     {
-      "topic": "dubai capitals vs mi emirates standings",
-      "slug": "dubai-capitals-vs-mi-emirates-standings",
+      "topic": "nigeria electricity grid collapse",
+      "slug": "nigeria-electricity-grid-collapse",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "NG"
       ]
     },
     {
-      "topic": "micron share price",
-      "slug": "micron-share-price",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "benfica vs tondela",
-      "slug": "benfica-vs-tondela",
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
       "traffic": 600,
       "geos": [
-        "IN",
+        "SG",
+        "IE",
         "MY",
-        "KE",
+        "NG"
+      ]
+    },
+    {
+      "topic": "real ávila cf – real madrid",
+      "slug": "real-avila-cf-real-madrid",
+      "traffic": 1000,
+      "geos": [
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "fda new weight loss medication",
-      "slug": "fda-new-weight-loss-medication",
+      "topic": "richard sherman",
+      "slug": "richard-sherman",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "philip rivers 2.3 million house",
-      "slug": "philip-rivers-2-3-million-house",
+      "topic": "nintendo holiday sale",
+      "slug": "nintendo-holiday-sale",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "avengers movies in order",
-      "slug": "avengers-movies-in-order",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "death",
-      "slug": "death",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -247,11 +244,11 @@
       ]
     },
     {
-      "topic": "john simpson",
-      "slug": "john-simpson",
-      "traffic": 500,
+      "topic": "kejadian",
+      "slug": "kejadian",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
