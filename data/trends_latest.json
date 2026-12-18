@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:01:24+00:00",
+  "updated": "2026-12-18T12:01:22+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -15,14 +15,6 @@
       "traffic": 10000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "gst",
-      "slug": "gst",
-      "traffic": 5000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -42,49 +34,11 @@
       ]
     },
     {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "IN",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "south africa national cricket team vs england cricket team match scorecard",
-      "slug": "south-africa-national-cricket-team-vs-england-cricket-team-match-score",
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
       "traffic": 5000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "tv licence prosecution plea",
-      "slug": "tv-licence-prosecution-plea",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 1700,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "paul walter",
-      "slug": "paul-walter",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "PK"
+        "PH"
       ]
     },
     {
@@ -96,44 +50,70 @@
       ]
     },
     {
-      "topic": "marvel avengers secret wars",
-      "slug": "marvel-avengers-secret-wars",
-      "traffic": 1000,
+      "topic": "brighton & hove albion f.c.",
+      "slug": "brighton-hove-albion-f-c",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "IE"
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
+      "topic": "des cahill retires morning ireland",
+      "slug": "des-cahill-retires-morning-ireland",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "speed limit",
+      "slug": "speed-limit",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "south africa national cricket team vs england cricket team match scorecard",
+      "slug": "south-africa-national-cricket-team-vs-england-cricket-team-match-score",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "one championship",
+      "slug": "one-championship",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "canada pension plan",
+      "slug": "canada-pension-plan",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 1000,
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 700,
       "geos": [
+        "CA",
         "AU"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "air peace",
-      "slug": "air-peace",
-      "traffic": 2000,
-      "geos": [
-        "NG"
       ]
     },
     {
@@ -153,6 +133,32 @@
       ]
     },
     {
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "mining",
+      "slug": "mining",
+      "traffic": 1100,
+      "geos": [
+        "GB",
+        "GH"
+      ]
+    },
+    {
+      "topic": "pick 4",
+      "slug": "pick-4",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "woolworths data breach new zealand",
       "slug": "woolworths-data-breach-new-zealand",
       "traffic": 1000,
@@ -166,14 +172,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "des cahill retires morning ireland",
-      "slug": "des-cahill-retires-morning-ireland",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -194,16 +192,6 @@
       ]
     },
     {
-      "topic": "sydney fc",
-      "slug": "sydney-fc",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "GB",
-        "ZA"
-      ]
-    },
-    {
       "topic": "benfica vs tondela",
       "slug": "benfica-vs-tondela",
       "traffic": 1000,
@@ -213,43 +201,53 @@
       ]
     },
     {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
+      "topic": "jack clark anthropic",
+      "slug": "jack-clark-anthropic",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "talktalk group",
+      "slug": "talktalk-group",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kempton park",
+      "slug": "kempton-park",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "neet",
-      "slug": "neet",
-      "traffic": 500,
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
+      "traffic": 600,
       "geos": [
-        "IN"
+        "AU",
+        "ZA"
       ]
     },
     {
-      "topic": "canada pension plan",
-      "slug": "canada-pension-plan",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "blood test",
-      "slug": "blood-test",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
+      "traffic": 700,
+      "geos": [
+        "ZA",
+        "PK"
       ]
     }
   ]
