@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-18T04:01:21+00:00",
+  "updated": "2026-12-18T05:01:19+00:00",
   "items": [
+    {
+      "topic": "chargers nfl standings",
+      "slug": "chargers-nfl-standings",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nepal vs namibia",
+      "slug": "nepal-vs-namibia",
+      "traffic": 9100,
+      "geos": [
+        "CA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "football carabao cup draw",
       "slug": "football-carabao-cup-draw",
@@ -10,38 +29,11 @@
       ]
     },
     {
-      "topic": "nepal vs namibia",
-      "slug": "nepal-vs-namibia",
-      "traffic": 6000,
-      "geos": [
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sl-w vs au-w",
-      "slug": "sl-w-vs-au-w",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "chargers vs 49ers",
-      "slug": "chargers-vs-49ers",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "NZ",
-        "IE"
-      ]
-    },
-    {
       "topic": "nz vs aus",
       "slug": "nz-vs-aus",
-      "traffic": 3100,
+      "traffic": 6200,
       "geos": [
+        "GB",
         "NZ",
         "ZA",
         "PK",
@@ -49,43 +41,40 @@
       ]
     },
     {
-      "topic": "blue velvet",
-      "slug": "blue-velvet",
-      "traffic": 2000,
+      "topic": "jacob duffy",
+      "slug": "jacob-duffy",
+      "traffic": 2200,
       "geos": [
-        "US"
+        "IN",
+        "NZ"
       ]
     },
     {
-      "topic": "black panther",
-      "slug": "black-panther",
-      "traffic": 2000,
+      "topic": "nuggets vs hawks",
+      "slug": "nuggets-vs-hawks",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY"
       ]
     },
     {
-      "topic": "1p veg",
-      "slug": "1p-veg",
+      "topic": "ipo gmp",
+      "slug": "ipo-gmp",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday rotten tomatoes",
-      "slug": "marvel-avengers-doomsday-rotten-tomatoes",
+      "topic": "asansol mine blast",
+      "slug": "asansol-mine-blast",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -100,24 +89,16 @@
       ]
     },
     {
-      "topic": "jude law",
-      "slug": "jude-law",
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "epstein mystery solved by ai",
-      "slug": "epstein-mystery-solved-by-ai",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "al michaels",
-      "slug": "al-michaels",
+      "topic": "super bowl 2027",
+      "slug": "super-bowl-2027",
       "traffic": 1000,
       "geos": [
         "US"
@@ -132,6 +113,14 @@
       ]
     },
     {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "motorcycle",
       "slug": "motorcycle",
       "traffic": 2000,
@@ -140,38 +129,37 @@
       ]
     },
     {
-      "topic": "oscar naasei",
-      "slug": "oscar-naasei",
-      "traffic": 1000,
+      "topic": "denver nuggets vs atlanta hawks match player stats",
+      "slug": "denver-nuggets-vs-atlanta-hawks-match-player-stats",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "NG",
-        "PK",
-        "GH"
+        "PH"
       ]
     },
     {
-      "topic": "denver nuggets",
-      "slug": "denver-nuggets",
-      "traffic": 1000,
+      "topic": "chargers vs 49ers",
+      "slug": "chargers-vs-49ers",
+      "traffic": 800,
       "geos": [
-        "CA"
+        "NZ",
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "chargers vs 49ers match player stats",
-      "slug": "chargers-vs-49ers-match-player-stats",
+      "topic": "au-w vs sl-w",
+      "slug": "au-w-vs-sl-w",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "nigeria electricity grid collapse",
-      "slug": "nigeria-electricity-grid-collapse",
-      "traffic": 2000,
+      "topic": "luke favaloro london",
+      "slug": "luke-favaloro-london",
+      "traffic": 1000,
       "geos": [
-        "NG"
+        "AU"
       ]
     },
     {
@@ -185,35 +173,40 @@
       ]
     },
     {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "the last of us",
-      "slug": "the-last-of-us",
+      "topic": "adele de los santos",
+      "slug": "adele-de-los-santos",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "grambling state tigers men's basketball vs duke blue devils men's basketball",
-      "slug": "grambling-state-tigers-men-s-basketball-vs-duke-blue-devils-men-s-bask",
+      "topic": "hurricanes",
+      "slug": "hurricanes",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "neuromancer apple tv",
-      "slug": "neuromancer-apple-tv",
+      "topic": "justin bieber",
+      "slug": "justin-bieber",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bethune-cookman wildcats men's basketball vs iowa hawkeyes men's basketball",
+      "slug": "bethune-cookman-wildcats-men-s-basketball-vs-iowa-hawkeyes-men-s-baske",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jensen ackles",
+      "slug": "jensen-ackles",
       "traffic": 500,
       "geos": [
         "US"
@@ -236,13 +229,21 @@
       ]
     },
     {
-      "topic": "pacers vs trail blazers",
-      "slug": "pacers-vs-trail-blazers",
-      "traffic": 400,
+      "topic": "oscar naasei",
+      "slug": "oscar-naasei",
+      "traffic": 800,
       "geos": [
-        "GB",
-        "NZ",
-        "MY"
+        "NG",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {

@@ -12,6 +12,7 @@
     "business news"
   ],
   "key_points": [
+    "SEBI has cracked down on the IPO grey market, instructing intermediaries to stop publishing unofficial premium figures.",
     "Hospitality giant Marriott has invested in OYO parent Prism ahead of its public debut, according to sources.",
     "The transition into Prism marks an end to a long chapter of operational hardships for Ritesh Agarwal's On Your Own (OYO).",
     "Market attention is intensifying around what prospective issuers like Oyo, Razorpay, and Phonepe disclose to investors before going public."
@@ -58,6 +59,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "SEBI cracks down on grey market: What is the IPO grey market and why does it matter? | Explained",
+      "url": "https://www.thehindu.com/business/markets/sebi-cracks-down-on-grey-market-what-is-the-ipo-grey-market-and-why-does-it-matter-explained/article71827415.ece",
+      "source": "The Hindu"
+    },
+    {
+      "title": "SEBI's GMP clampdown: Will retail IPO participation take a hit?",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html",
+      "source": "Business Standard"
+    },
+    {
+      "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
+      "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+      "source": "The Indian Express"
+    },
+    {
       "title": "Marriott invests in OYO parent PRISM’s IPO according to sources",
       "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/marriott-invests-in-oyo-parent-prisms-ipo-according-to-sources/136694557",
       "source": "ETHospitalityWorld"
@@ -80,8 +96,13 @@
     "credit_url": ""
   },
   "published": "2026-12-14T05:09:10+00:00",
-  "modified": "2026-12-14T05:09:10+00:00",
+  "modified": "2026-12-18T05:02:13+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-18T05:02:13+00:00",
+      "html": "<p>Market watchers are shifting their focus from pre-debut investments to regulatory actions. Market regulators are moving aggressively against the unofficial trading sphere. Officials have formally instructed intermediaries to halt the publication of unofficial valuation figures.</p><p>These new directives have sparked widespread industry discussions. Observers are questioning whether everyday retail investors will pull back from upcoming public offerings as these unofficial metrics disappear from public view. Details regarding the full enforcement scope are still emerging.</p>"
+    }
+  ]
 }
