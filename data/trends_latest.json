@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-19T01:01:23+00:00",
+  "updated": "2026-12-19T02:01:23+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 12400,
+      "traffic": 18200,
       "geos": [
         "SG",
         "IE",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "PK",
@@ -20,9 +19,8 @@
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 19200,
+      "traffic": 19000,
       "geos": [
-        "NZ",
         "KE",
         "PK",
         "AE",
@@ -30,11 +28,16 @@
       ]
     },
     {
-      "topic": "cfp",
-      "slug": "cfp",
-      "traffic": 10000,
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 6100,
       "geos": [
-        "US"
+        "AU",
+        "GB",
+        "NZ",
+        "SG",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -43,6 +46,14 @@
       "traffic": 10000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 10000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -57,11 +68,44 @@
       ]
     },
     {
+      "topic": "youtube tv",
+      "slug": "youtube-tv",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 3500,
+      "geos": [
+        "NZ",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "flyers",
+      "slug": "flyers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lsu basketball",
+      "slug": "lsu-basketball",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "west brom vs sheffield united",
       "slug": "west-brom-vs-sheffield-united",
-      "traffic": 3100,
+      "traffic": 2600,
       "geos": [
-        "IE",
         "ZA",
         "NG",
         "KE",
@@ -69,76 +113,15 @@
       ]
     },
     {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 3000,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "isobella perrie sullivan",
-      "slug": "isobella-perrie-sullivan",
-      "traffic": 3000,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "steve young",
-      "slug": "steve-young",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charlie becker",
-      "slug": "charlie-becker",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "avengers doomsday post credits scene",
-      "slug": "avengers-doomsday-post-credits-scene",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 1700,
-      "geos": [
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "raptors vs warriors",
       "slug": "raptors-vs-warriors",
-      "traffic": 800,
+      "traffic": 900,
       "geos": [
-        "IN",
         "NZ",
         "SG",
         "ZA",
-        "MY"
+        "MY",
+        "NG"
       ]
     },
     {
@@ -150,56 +133,30 @@
       ]
     },
     {
-      "topic": "the straits times",
-      "slug": "the-straits-times",
-      "traffic": 2000,
+      "topic": "serie a",
+      "slug": "serie-a",
+      "traffic": 1300,
       "geos": [
-        "SG"
+        "ZA",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "luigi mangione",
-      "slug": "luigi-mangione",
-      "traffic": 700,
+      "topic": "tennis",
+      "slug": "tennis",
+      "traffic": 1200,
       "geos": [
-        "IN",
         "NZ",
-        "SG",
-        "ZA"
+        "IE"
       ]
     },
     {
-      "topic": "coronation street",
-      "slug": "coronation-street",
+      "topic": "harry meghan miss king charles",
+      "slug": "harry-meghan-miss-king-charles",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 2000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "chi mcbride",
-      "slug": "chi-mcbride",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "ekadashi kab ki hai",
-      "slug": "ekadashi-kab-ki-hai",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
@@ -211,45 +168,79 @@
       ]
     },
     {
-      "topic": "serie a",
-      "slug": "serie-a",
-      "traffic": 800,
+      "topic": "chi mcbride",
+      "slug": "chi-mcbride",
+      "traffic": 700,
       "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "made in america david muir tonight",
-      "slug": "made-in-america-david-muir-tonight",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "indiana football schedule",
-      "slug": "indiana-football-schedule",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mining",
-      "slug": "mining",
-      "traffic": 1000,
-      "geos": [
+        "GB",
         "NZ"
+      ]
+    },
+    {
+      "topic": "luigi mangione",
+      "slug": "luigi-mangione",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 1200,
+      "geos": [
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "detención",
+      "slug": "detencion",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl mock draft",
+      "slug": "nfl-mock-draft",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justice department comey indictment failure",
+      "slug": "justice-department-comey-indictment-failure",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brandon miller",
+      "slug": "brandon-miller",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "faletau satuala",
+      "slug": "faletau-satuala",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -261,21 +252,30 @@
       ]
     },
     {
-      "topic": "tennis",
-      "slug": "tennis",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
       "topic": "u.s. lecce vs inter milan standings",
       "slug": "u-s-lecce-vs-inter-milan-standings",
       "traffic": 700,
       "geos": [
         "SG",
         "AE"
+      ]
+    },
+    {
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 500,
+      "geos": [
+        "SG",
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "uber",
+      "slug": "uber",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
