@@ -1,115 +1,95 @@
 {
-  "updated": "2026-12-19T06:01:42+00:00",
+  "updated": "2026-12-19T07:01:20+00:00",
   "items": [
+    {
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "a-league",
+      "slug": "a-league",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 14200,
+      "traffic": 4500,
       "geos": [
         "IE",
-        "NG",
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "chris hemsworth",
+      "slug": "chris-hemsworth",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 15000,
+      "traffic": 5000,
       "geos": [
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "weather singapore",
-      "slug": "weather-singapore",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "wind warning",
-      "slug": "wind-warning",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "wellington phoenix vs auckland fc",
-      "slug": "wellington-phoenix-vs-auckland-fc",
-      "traffic": 6000,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 1700,
-      "geos": [
-        "GB",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 4000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 2200,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "spurs vs bulls",
-      "slug": "spurs-vs-bulls",
-      "traffic": 1000,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "india vs sri lanka (dec 19, 2026) international cricket council pre match breakdown and analysis",
-      "slug": "india-vs-sri-lanka-dec-19-2026-international-cricket-council-pre-match",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nba standings",
-      "slug": "nba-standings",
-      "traffic": 2200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "who won?",
-      "slug": "who-won",
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "avengers secret wars release date",
+      "slug": "avengers-secret-wars-release-date",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia",
+      "slug": "australia",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "puppy",
+      "slug": "puppy",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "alice huang",
+      "slug": "alice-huang",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "strictly come dancing the final",
+      "slug": "strictly-come-dancing-the-final",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -121,11 +101,11 @@
       ]
     },
     {
-      "topic": "state pension",
-      "slug": "state-pension",
-      "traffic": 1000,
+      "topic": "nba standings",
+      "slug": "nba-standings",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
@@ -145,96 +125,90 @@
       ]
     },
     {
-      "topic": "avengers",
-      "slug": "avengers",
+      "topic": "rinku singh",
+      "slug": "rinku-singh",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "ben roberts-smith",
-      "slug": "ben-roberts-smith",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bitcoin",
-      "slug": "bitcoin",
+      "topic": "australia christmas weather forecast",
+      "slug": "australia-christmas-weather-forecast",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "luka dončić",
-      "slug": "luka-doncic",
-      "traffic": 1000,
+      "topic": "mls",
+      "slug": "mls",
+      "traffic": 600,
       "geos": [
-        "AU"
+        "GB",
+        "NG"
       ]
     },
     {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
       "traffic": 700,
       "geos": [
         "NG",
         "KE",
         "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 800,
+      "geos": [
+        "NG",
+        "KE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 1200,
-      "geos": [
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "emma stone",
-      "slug": "emma-stone",
+      "topic": "stark solutions doomsday",
+      "slug": "stark-solutions-doomsday",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "simu liu",
-      "slug": "simu-liu",
+      "topic": "marvel movies coming out in 2027",
+      "slug": "marvel-movies-coming-out-in-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "marvel secret wars release date",
-      "slug": "marvel-secret-wars-release-date",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "puppy",
-      "slug": "puppy",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "long queues woodlands border crossing",
-      "slug": "long-queues-woodlands-border-crossing",
+      "topic": "united states forces japan",
+      "slug": "united-states-forces-japan",
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "wind warning",
+      "slug": "wind-warning",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -246,19 +220,38 @@
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
+      "topic": "labour law",
+      "slug": "labour-law",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "somaliland",
-      "slug": "somaliland",
-      "traffic": 1100,
+      "topic": "lionel messi",
+      "slug": "lionel-messi",
+      "traffic": 800,
       "geos": [
+        "ZA",
         "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "m-net",
+      "slug": "m-net",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "neel nanda",
+      "slug": "neel-nanda",
+      "traffic": 500,
+      "geos": [
+        "SG",
+        "MY",
         "PK"
       ]
     }
