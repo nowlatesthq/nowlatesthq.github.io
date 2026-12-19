@@ -1,37 +1,114 @@
 {
-  "updated": "2026-12-19T16:01:25+00:00",
+  "updated": "2026-12-19T17:01:41+00:00",
   "items": [
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 100000,
+      "topic": "liverpool vs spurs",
+      "slug": "liverpool-vs-spurs",
+      "traffic": 29700,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "man city vs hull",
-      "slug": "man-city-vs-hull",
-      "traffic": 19500,
-      "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
         "SG",
-        "PH",
         "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "bournemouth vs coventry",
-      "slug": "bournemouth-vs-coventry",
-      "traffic": 6400,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 200000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "milan vs como",
+      "slug": "milan-vs-como",
+      "traffic": 10600,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
+      "traffic": 7600,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "brentford f.c. vs newcastle united f.c. standings",
+      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
+      "traffic": 10000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "laura wolvaardt",
+      "slug": "laura-wolvaardt",
+      "traffic": 5300,
+      "geos": [
+        "IN",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "gokulam kerala fc vs shillong lajong standings",
+      "slug": "gokulam-kerala-fc-vs-shillong-lajong-standings",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "al qadsiah vs al-ahli",
+      "slug": "al-qadsiah-vs-al-ahli",
+      "traffic": 1800,
       "geos": [
         "CA",
-        "AU",
-        "SG",
-        "IE",
         "MY",
+        "KE",
         "PK",
         "AE",
         "GH"
@@ -40,98 +117,60 @@
     {
       "topic": "leeds vs fulham",
       "slug": "leeds-vs-fulham",
-      "traffic": 6200,
+      "traffic": 2500,
       "geos": [
-        "CA",
+        "AU",
         "SG",
-        "IE",
-        "MY",
-        "PK",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "galatasaray vs alanyaspor",
-      "slug": "galatasaray-vs-alanyaspor",
-      "traffic": 4200,
-      "geos": [
-        "IN",
-        "CA",
-        "GB",
-        "ZA",
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
-      "traffic": 7000,
-      "geos": [
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "al qadsiah vs al-ahli",
-      "slug": "al-qadsiah-vs-al-ahli",
-      "traffic": 1900,
-      "geos": [
-        "US",
-        "ZA",
-        "NG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "landman season 3 cast changes",
-      "slug": "landman-season-3-cast-changes",
+      "topic": "peyton manning",
+      "slug": "peyton-manning",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "us population",
-      "slug": "us-population",
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
       "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "lotto result december 19 2026",
-      "slug": "lotto-result-december-19-2026",
-      "traffic": 5000,
+      "topic": "cheese recall",
+      "slug": "cheese-recall",
+      "traffic": 2000,
       "geos": [
-        "PH"
+        "CA"
       ]
     },
     {
-      "topic": "kirk ferentz",
-      "slug": "kirk-ferentz",
+      "topic": "bruins vs devils",
+      "slug": "bruins-vs-devils",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bournemouth vs coventry",
+      "slug": "bournemouth-vs-coventry",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "milan - como",
+      "slug": "milan-como",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -143,31 +182,6 @@
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "galatasaray - alanyaspor",
-      "slug": "galatasaray-alanyaspor",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "gerwyn price",
-      "slug": "gerwyn-price",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "pbb collab 3.0 eviction night",
       "slug": "pbb-collab-3-0-eviction-night",
       "traffic": 2000,
@@ -176,43 +190,41 @@
       ]
     },
     {
-      "topic": "birmingham city f.c. vs west ham standings",
-      "slug": "birmingham-city-f-c-vs-west-ham-standings",
+      "topic": "virat kohli",
+      "slug": "virat-kohli",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "storm diane",
-      "slug": "storm-diane",
+      "topic": "bank of maharashtra cyber attack",
+      "slug": "bank-of-maharashtra-cyber-attack",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "virat kohli",
-      "slug": "virat-kohli",
-      "traffic": 700,
+      "topic": "galatasaray fc",
+      "slug": "galatasaray-fc",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "SG"
+        "NG"
       ]
     },
     {
-      "topic": "wrexham vs qpr",
-      "slug": "wrexham-vs-qpr",
-      "traffic": 500,
+      "topic": "bigg boss tamil season 10",
+      "slug": "bigg-boss-tamil-season-10",
+      "traffic": 600,
       "geos": [
-        "CA",
-        "AU",
-        "IE"
+        "IN",
+        "MY"
       ]
     },
     {
-      "topic": "leverkusen vs eintracht frankfurt",
-      "slug": "leverkusen-vs-eintracht-frankfurt",
+      "topic": "valencia vs espanyol",
+      "slug": "valencia-vs-espanyol",
       "traffic": 800,
       "geos": [
         "MY",
@@ -221,67 +233,52 @@
       ]
     },
     {
-      "topic": "norwich city vs wolves",
-      "slug": "norwich-city-vs-wolves",
-      "traffic": 900,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "ron howard",
-      "slug": "ron-howard",
+      "topic": "seton hall basketball",
+      "slug": "seton-hall-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "reading vs leicester city",
-      "slug": "reading-vs-leicester-city",
-      "traffic": 600,
+      "topic": "desean bishop",
+      "slug": "desean-bishop",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "linfield vs cliftonville",
-      "slug": "linfield-vs-cliftonville",
+      "topic": "leinster vs glasgow warriors",
+      "slug": "leinster-vs-glasgow-warriors",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "galatasaray",
+      "slug": "galatasaray",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "botoșani vs fcsb",
+      "slug": "botosani-vs-fcsb",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion wfc vs chelsea f.c. women standings",
-      "slug": "brighton-hove-albion-wfc-vs-chelsea-f-c-women-standings",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "fpl",
-      "slug": "fpl",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "southampton vs blackburn rovers",
-      "slug": "southampton-vs-blackburn-rovers",
-      "traffic": 500,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
       ]
     }
   ]
