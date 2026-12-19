@@ -1,68 +1,153 @@
 {
-  "updated": "2026-12-19T08:01:34+00:00",
+  "updated": "2026-12-19T09:01:36+00:00",
   "items": [
     {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
-      "traffic": 13200,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 45000,
       "geos": [
-        "IN",
-        "GB",
+        "SG",
+        "ZA",
+        "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "wellington phoenix vs auckland fc",
-      "slug": "wellington-phoenix-vs-auckland-fc",
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 23600,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 9200,
+      "geos": [
+        "US",
+        "CA",
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 12000,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "wellington phoenix fc vs auckland fc standings",
+      "slug": "wellington-phoenix-fc-vs-auckland-fc-standings",
       "traffic": 10000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "bayern munich vs sv werder bremen standings",
-      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 7500,
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 5000,
       "geos": [
-        "IE",
-        "KE",
+        "GB"
+      ]
+    },
+    {
+      "topic": "india national cricket team",
+      "slug": "india-national-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "snowfall",
+      "slug": "snowfall",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sports",
+      "slug": "sports",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "live score cricket",
+      "slug": "live-score-cricket",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "chi mcbride death",
+      "slug": "chi-mcbride-death",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "melbourne city fc vs melbourne victory",
+      "slug": "melbourne-city-fc-vs-melbourne-victory",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "lionel messi",
+      "slug": "lionel-messi",
+      "traffic": 2500,
+      "geos": [
+        "NG",
         "GH"
+      ]
+    },
+    {
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "sydney thunder vs sydney sixers",
       "slug": "sydney-thunder-vs-sydney-sixers",
-      "traffic": 3000,
+      "traffic": 2200,
       "geos": [
-        "IN",
-        "PK"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "bayern vs werder",
-      "slug": "bayern-vs-werder",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 1200,
+      "topic": "michigan",
+      "slug": "michigan",
+      "traffic": 1000,
       "geos": [
         "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "labour law",
-      "slug": "labour-law",
-      "traffic": 2000,
-      "geos": [
-        "AE"
+        "PH",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -75,8 +160,8 @@
       ]
     },
     {
-      "topic": "powerball results 2026",
-      "slug": "powerball-results-2026",
+      "topic": "sun city owner resignation",
+      "slug": "sun-city-owner-resignation",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -91,6 +176,14 @@
       ]
     },
     {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "azalina othman said",
       "slug": "azalina-othman-said",
       "traffic": 2000,
@@ -99,66 +192,11 @@
       ]
     },
     {
-      "topic": "avengers doomsday dune 3 box office",
-      "slug": "avengers-doomsday-dune-3-box-office",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "thu vs six",
-      "slug": "thu-vs-six",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
+      "topic": "bayern munich vs sv werder bremen standings",
+      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
       "traffic": 2000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "michigan",
-      "slug": "michigan",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "PH",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 800,
-      "geos": [
-        "NG",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "lionel messi",
-      "slug": "lionel-messi",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "mark waugh",
-      "slug": "mark-waugh",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -170,78 +208,51 @@
       ]
     },
     {
-      "topic": "long queues woodlands border crossing",
-      "slug": "long-queues-woodlands-border-crossing",
+      "topic": "live cricket score",
+      "slug": "live-cricket-score",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "AE"
       ]
     },
     {
-      "topic": "wind warning",
-      "slug": "wind-warning",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 800,
-      "geos": [
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "misfits boxing results",
-      "slug": "misfits-boxing-results",
+      "topic": "cfb",
+      "slug": "cfb",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jeffrey epstein",
-      "slug": "jeffrey-epstein",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sun city owner resignation",
-      "slug": "sun-city-owner-resignation",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bbc news हिन्दी",
-      "slug": "bbc-news",
+      "topic": "manav suthar",
+      "slug": "manav-suthar",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "neel nanda",
-      "slug": "neel-nanda",
-      "traffic": 600,
+      "topic": "big bash 2026",
+      "slug": "big-bash-2026",
+      "traffic": 500,
       "geos": [
-        "MY",
-        "PK"
+        "AU"
+      ]
+    },
+    {
+      "topic": "appeal",
+      "slug": "appeal",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "seedly",
+      "slug": "seedly",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -250,14 +261,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "russia",
-      "slug": "russia",
-      "traffic": 500,
-      "geos": [
-        "IE"
       ]
     }
   ]
