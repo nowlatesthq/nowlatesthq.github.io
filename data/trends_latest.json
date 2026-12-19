@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-19T18:01:23+00:00",
+  "updated": "2026-12-19T19:01:40+00:00",
   "items": [
     {
       "topic": "liverpool vs spurs",
       "slug": "liverpool-vs-spurs",
-      "traffic": 70400,
+      "traffic": 61500,
       "geos": [
         "AU",
         "NZ",
         "SG",
+        "PH",
         "IE",
         "MY",
-        "NG",
-        "KE",
         "PK",
         "HK",
         "GH"
@@ -21,10 +20,9 @@
     {
       "topic": "rb leipzig vs dortmund",
       "slug": "rb-leipzig-vs-dortmund",
-      "traffic": 9000,
+      "traffic": 14100,
       "geos": [
-        "IN",
-        "CA",
+        "IE",
         "ZA",
         "MY",
         "NG",
@@ -32,17 +30,6 @@
         "PK",
         "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "man city vs hull",
-      "slug": "man-city-vs-hull",
-      "traffic": 10700,
-      "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH"
       ]
     },
     {
@@ -54,15 +41,40 @@
       ]
     },
     {
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
+      "traffic": 10000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "leinster vs glasgow warriors",
+      "slug": "leinster-vs-glasgow-warriors",
+      "traffic": 10200,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "milan vs como",
       "slug": "milan-vs-como",
-      "traffic": 6400,
+      "traffic": 3500,
       "geos": [
+        "AU",
         "SG",
         "IE",
         "MY",
-        "NG",
-        "KE",
         "PK",
         "GH"
       ]
@@ -70,66 +82,93 @@
     {
       "topic": "osasuna vs villarreal",
       "slug": "osasuna-vs-villarreal",
-      "traffic": 4300,
+      "traffic": 2400,
       "geos": [
         "CA",
-        "ZA",
         "MY",
-        "NG",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "posiciones de manchester city contra hull city",
-      "slug": "posiciones-de-manchester-city-contra-hull-city",
+      "topic": "man city vs hull city standings",
+      "slug": "man-city-vs-hull-city-standings",
+      "traffic": 5500,
+      "geos": [
+        "NZ",
+        "PK"
+      ]
+    },
+    {
+      "topic": "ac milan",
+      "slug": "ac-milan",
+      "traffic": 3200,
+      "geos": [
+        "ZA",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "mr irrelevant",
+      "slug": "mr-irrelevant",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lotto result december 19 2026",
-      "slug": "lotto-result-december-19-2026",
-      "traffic": 5000,
+      "topic": "myron gardner",
+      "slug": "myron-gardner",
+      "traffic": 2000,
       "geos": [
-        "PH"
+        "US"
       ]
     },
     {
-      "topic": "galatasaray",
-      "slug": "galatasaray",
-      "traffic": 2300,
+      "topic": "leeds vs fulham",
+      "slug": "leeds-vs-fulham",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "timothee chalamet",
+      "slug": "timothee-chalamet",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "flames vs panthers",
       "slug": "flames-vs-panthers",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
-        "US",
         "CA"
+      ]
+    },
+    {
+      "topic": "galatasaray",
+      "slug": "galatasaray",
+      "traffic": 1500,
+      "geos": [
+        "ZA",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -142,143 +181,100 @@
       ]
     },
     {
-      "topic": "ac milan",
-      "slug": "ac-milan",
-      "traffic": 1600,
-      "geos": [
-        "ZA",
-        "MY",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "wsl",
-      "slug": "wsl",
+      "topic": "iowa coach",
+      "slug": "iowa-coach",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "very high covid wastewater states",
-      "slug": "very-high-covid-wastewater-states",
+      "topic": "south carolina vs maryland",
+      "slug": "south-carolina-vs-maryland",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "faizon brandon",
-      "slug": "faizon-brandon",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "leinster vs glasgow warriors",
-      "slug": "leinster-vs-glasgow-warriors",
+      "topic": "jp mcmanus ap mccoy darts",
+      "slug": "jp-mcmanus-ap-mccoy-darts",
       "traffic": 2000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "galatasaray fc",
-      "slug": "galatasaray-fc",
-      "traffic": 2200,
-      "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "best christmas movies of all time",
-      "slug": "best-christmas-movies-of-all-time",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pbb collab 3.0 eviction night",
-      "slug": "pbb-collab-3-0-eviction-night",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "dar e nijaat episode 40 ary digital",
-      "slug": "dar-e-nijaat-episode-40-ary-digital",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ibps clerk mains admit card 2026",
-      "slug": "ibps-clerk-mains-admit-card-2026",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "taylor sheridan new streaming show",
-      "slug": "taylor-sheridan-new-streaming-show",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iowa hawkeyes football vs tennessee volunteers football match player stats",
-      "slug": "iowa-hawkeyes-football-vs-tennessee-volunteers-football-match-player-s",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cortland football",
-      "slug": "cortland-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leeds vs fulham",
-      "slug": "leeds-vs-fulham",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
       "topic": "belarus balloons hit aircraft lithuania",
       "slug": "belarus-balloons-hit-aircraft-lithuania",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "leeds united f.c. vs fulham f.c. standings",
+      "slug": "leeds-united-f-c-vs-fulham-f-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "afc bournemouth vs coventry city fc standings",
+      "slug": "afc-bournemouth-vs-coventry-city-fc-standings",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "wrexham a.f.c. vs qpr standings",
+      "slug": "wrexham-a-f-c-vs-qpr-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "strait of hormuz",
+      "slug": "strait-of-hormuz",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "amber alert florida",
+      "slug": "amber-alert-florida",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "what time is strictly on tonight",
+      "slug": "what-time-is-strictly-on-tonight",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "galatasaray vs alanyaspor",
+      "slug": "galatasaray-vs-alanyaspor",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GH"
+      ]
+    },
+    {
+      "topic": "olly murs",
+      "slug": "olly-murs",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
