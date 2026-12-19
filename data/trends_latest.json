@@ -1,16 +1,14 @@
 {
-  "updated": "2026-12-19T05:01:19+00:00",
+  "updated": "2026-12-19T06:01:42+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 20200,
+      "traffic": 14200,
       "geos": [
         "IE",
-        "ZA",
         "NG",
         "KE",
-        "AE",
         "GH"
       ]
     },
@@ -24,38 +22,11 @@
       ]
     },
     {
-      "topic": "wellington phoenix vs auckland fc",
-      "slug": "wellington-phoenix-vs-auckland-fc",
-      "traffic": 6200,
+      "topic": "weather singapore",
+      "slug": "weather-singapore",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 6700,
-      "geos": [
-        "GB",
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "NZ",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "SG"
       ]
     },
     {
@@ -67,11 +38,24 @@
       ]
     },
     {
-      "topic": "tennessee vs iowa",
-      "slug": "tennessee-vs-iowa",
-      "traffic": 2000,
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "traffic": 6000,
       "geos": [
-        "US"
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1700,
+      "geos": [
+        "GB",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -84,35 +68,31 @@
       ]
     },
     {
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "NZ"
+      ]
+    },
+    {
       "topic": "spurs vs bulls",
       "slug": "spurs-vs-bulls",
-      "traffic": 1100,
+      "traffic": 1000,
       "geos": [
         "GB",
         "NZ",
         "SG",
-        "MY"
+        "ZA"
       ]
     },
     {
-      "topic": "qantas",
-      "slug": "qantas",
+      "topic": "india vs sri lanka (dec 19, 2026) international cricket council pre match breakdown and analysis",
+      "slug": "india-vs-sri-lanka-dec-19-2026-international-cricket-council-pre-match",
       "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 1200,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK",
-        "GH"
+        "IN"
       ]
     },
     {
@@ -125,19 +105,19 @@
       ]
     },
     {
-      "topic": "did sentry die in doomsday",
-      "slug": "did-sentry-die-in-doomsday",
+      "topic": "who won?",
+      "slug": "who-won",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anthony mackie",
-      "slug": "anthony-mackie",
+      "topic": "man city appeal",
+      "slug": "man-city-appeal",
       "traffic": 1000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
@@ -149,11 +129,43 @@
       ]
     },
     {
-      "topic": "powerball results friday",
-      "slug": "powerball-results-friday",
+      "topic": "powerball results powerball plus",
+      "slug": "powerball-results-powerball-plus",
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "azalina othman said",
+      "slug": "azalina-othman-said",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "avengers",
+      "slug": "avengers",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ben roberts-smith",
+      "slug": "ben-roberts-smith",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "slug": "bitcoin",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -165,12 +177,15 @@
       ]
     },
     {
-      "topic": "tennis",
-      "slug": "tennis",
-      "traffic": 1000,
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 700,
       "geos": [
-        "IE",
-        "ZA"
+        "NG",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
@@ -183,16 +198,24 @@
       ]
     },
     {
-      "topic": "scott van pelt",
-      "slug": "scott-van-pelt",
+      "topic": "emma stone",
+      "slug": "emma-stone",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "deadpool and wolverine",
-      "slug": "deadpool-and-wolverine",
+      "topic": "simu liu",
+      "slug": "simu-liu",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "marvel secret wars release date",
+      "slug": "marvel-secret-wars-release-date",
       "traffic": 500,
       "geos": [
         "US"
@@ -207,6 +230,14 @@
       ]
     },
     {
+      "topic": "long queues woodlands border crossing",
+      "slug": "long-queues-woodlands-border-crossing",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "william o connor",
       "slug": "william-o-connor",
       "traffic": 1000,
@@ -215,61 +246,20 @@
       ]
     },
     {
-      "topic": "sim binding",
-      "slug": "sim-binding",
+      "topic": "travis head",
+      "slug": "travis-head",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "lebuhraya utara-selatan",
-      "slug": "lebuhraya-utara-selatan",
-      "traffic": 1000,
+      "topic": "somaliland",
+      "slug": "somaliland",
+      "traffic": 1100,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jeevan badwal",
-      "slug": "jeevan-badwal",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bitcoin",
-      "slug": "bitcoin",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "mobile phone",
-      "slug": "mobile-phone",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "scott bessent",
-      "slug": "scott-bessent",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "enzo maresca",
-      "slug": "enzo-maresca",
-      "traffic": 600,
-      "geos": [
-        "KE",
-        "GH"
+        "NG",
+        "PK"
       ]
     }
   ]
