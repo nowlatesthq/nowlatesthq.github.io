@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-19T07:01:20+00:00",
+  "updated": "2026-12-19T08:01:34+00:00",
   "items": [
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team players",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
+      "traffic": 13200,
+      "geos": [
+        "IN",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "wellington phoenix vs auckland fc",
       "slug": "wellington-phoenix-vs-auckland-fc",
@@ -10,17 +21,9 @@
       ]
     },
     {
-      "topic": "a-league",
-      "slug": "a-league",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 4500,
+      "traffic": 7500,
       "geos": [
         "IE",
         "KE",
@@ -28,11 +31,12 @@
       ]
     },
     {
-      "topic": "chris hemsworth",
-      "slug": "chris-hemsworth",
-      "traffic": 2000,
+      "topic": "sydney thunder vs sydney sixers",
+      "slug": "sydney-thunder-vs-sydney-sixers",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "IN",
+        "PK"
       ]
     },
     {
@@ -44,35 +48,21 @@
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 1000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "avengers secret wars release date",
-      "slug": "avengers-secret-wars-release-date",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia",
-      "slug": "australia",
+      "topic": "labour law",
+      "slug": "labour-law",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "puppy",
-      "slug": "puppy",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
+        "AE"
       ]
     },
     {
@@ -85,32 +75,16 @@
       ]
     },
     {
-      "topic": "strictly come dancing the final",
-      "slug": "strictly-come-dancing-the-final",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "man city appeal",
-      "slug": "man-city-appeal",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nba standings",
-      "slug": "nba-standings",
+      "topic": "powerball results 2026",
+      "slug": "powerball-results-2026",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "powerball results powerball plus",
-      "slug": "powerball-results-powerball-plus",
+      "topic": "m-net",
+      "slug": "m-net",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -125,28 +99,19 @@
       ]
     },
     {
-      "topic": "rinku singh",
-      "slug": "rinku-singh",
+      "topic": "avengers doomsday dune 3 box office",
+      "slug": "avengers-doomsday-dune-3-box-office",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "australia christmas weather forecast",
-      "slug": "australia-christmas-weather-forecast",
+      "topic": "thu vs six",
+      "slug": "thu-vs-six",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "mls",
-      "slug": "mls",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NG"
       ]
     },
     {
@@ -158,14 +123,14 @@
       ]
     },
     {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 700,
+      "topic": "michigan",
+      "slug": "michigan",
+      "traffic": 600,
       "geos": [
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "NZ",
+        "PH",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -180,24 +145,33 @@
       ]
     },
     {
-      "topic": "stark solutions doomsday",
-      "slug": "stark-solutions-doomsday",
-      "traffic": 500,
+      "topic": "lionel messi",
+      "slug": "lionel-messi",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "marvel movies coming out in 2027",
-      "slug": "marvel-movies-coming-out-in-2027",
-      "traffic": 500,
+      "topic": "mark waugh",
+      "slug": "mark-waugh",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
       "topic": "united states forces japan",
       "slug": "united-states-forces-japan",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "long queues woodlands border crossing",
+      "slug": "long-queues-woodlands-border-crossing",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -212,47 +186,78 @@
       ]
     },
     {
-      "topic": "william o connor",
-      "slug": "william-o-connor",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "labour law",
-      "slug": "labour-law",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "lionel messi",
-      "slug": "lionel-messi",
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
       "traffic": 800,
       "geos": [
-        "ZA",
         "NG",
-        "GH"
+        "KE",
+        "HK"
       ]
     },
     {
-      "topic": "m-net",
-      "slug": "m-net",
+      "topic": "misfits boxing results",
+      "slug": "misfits-boxing-results",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jeffrey epstein",
+      "slug": "jeffrey-epstein",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sun city owner resignation",
+      "slug": "sun-city-owner-resignation",
       "traffic": 1000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "neel nanda",
-      "slug": "neel-nanda",
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bbc news हिन्दी",
+      "slug": "bbc-news",
       "traffic": 500,
       "geos": [
-        "SG",
+        "IN"
+      ]
+    },
+    {
+      "topic": "neel nanda",
+      "slug": "neel-nanda",
+      "traffic": 600,
+      "geos": [
         "MY",
         "PK"
+      ]
+    },
+    {
+      "topic": "weather singapore",
+      "slug": "weather-singapore",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "russia",
+      "slug": "russia",
+      "traffic": 500,
+      "geos": [
+        "IE"
       ]
     }
   ]
