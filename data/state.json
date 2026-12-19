@@ -1,7 +1,11 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/lecce-vs-inter/",
+    "https://nowlatesthq.github.io/bayern-vs-werder/",
+    "https://nowlatesthq.github.io/jensen-huang/"
+  ],
   "daily": {
-    "2026-12-18": 40
+    "2026-12-19": 3
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
