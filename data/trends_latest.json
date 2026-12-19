@@ -1,81 +1,120 @@
 {
-  "updated": "2026-12-19T12:01:23+00:00",
+  "updated": "2026-12-19T13:01:23+00:00",
   "items": [
     {
-      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
-      "traffic": 23000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 19400,
       "geos": [
-        "IN",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sa-w vs indw",
-      "slug": "sa-w-vs-indw",
-      "traffic": 11200,
-      "geos": [
-        "IN",
+        "US",
+        "CA",
+        "AU",
+        "SG",
         "ZA",
+        "MY",
+        "PK",
         "AE"
       ]
     },
     {
       "topic": "brentford vs newcastle",
       "slug": "brentford-vs-newcastle",
-      "traffic": 5000,
+      "traffic": 16500,
       "geos": [
-        "US",
-        "IN",
+        "CA",
         "AU",
         "SG",
         "IE",
         "MY",
+        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
-      "traffic": 10700,
+      "topic": "sydney thunder vs sydney sixers standings",
+      "slug": "sydney-thunder-vs-sydney-sixers-standings",
+      "traffic": 21000,
       "geos": [
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "birmingham vs west ham",
+      "slug": "birmingham-vs-west-ham",
+      "traffic": 4500,
+      "geos": [
+        "AU",
         "SG",
+        "IE",
+        "ZA",
+        "MY",
         "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "brighton vs chelsea",
+      "slug": "brighton-vs-chelsea",
+      "traffic": 4600,
+      "geos": [
+        "US",
+        "IN",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 5200,
+      "geos": [
+        "NZ",
         "KE"
       ]
     },
     {
-      "topic": "automatic military draft registration 2026",
-      "slug": "automatic-military-draft-registration-2026",
+      "topic": "saurav das",
+      "slug": "saurav-das",
       "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "william kate leaving christmas lunch",
-      "slug": "william-kate-leaving-christmas-lunch",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uday saharan",
-      "slug": "uday-saharan",
-      "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "sevilla vs racing santander",
+      "slug": "sevilla-vs-racing-santander",
+      "traffic": 1600,
+      "geos": [
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "england cricket team vs south africa national cricket team",
+      "slug": "england-cricket-team-vs-south-africa-national-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -87,102 +126,73 @@
       ]
     },
     {
-      "topic": "new hampshire",
-      "slug": "new-hampshire",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "marvel avengers doomsday movie",
-      "slug": "marvel-avengers-doomsday-movie",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "PH",
-        "GH"
-      ]
-    },
-    {
-      "topic": "wrong way driving",
-      "slug": "wrong-way-driving",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "lionel messi",
-      "slug": "lionel-messi",
-      "traffic": 2200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "farmer",
-      "slug": "farmer",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "SG"
-      ]
-    },
-    {
-      "topic": "tamil nadu vs madhya pradesh",
-      "slug": "tamil-nadu-vs-madhya-pradesh",
+      "topic": "sia survivor",
+      "slug": "sia-survivor",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "england cricket team vs south africa national cricket team",
-      "slug": "england-cricket-team-vs-south-africa-national-cricket-team",
+      "topic": "malaysian financial institutions transaction limit",
+      "slug": "malaysian-financial-institutions-transaction-limit",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "SG"
       ]
     },
     {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
+      "topic": "data breaches",
+      "slug": "data-breaches",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "miguel cardoso mamelodi sundowns legacy",
+      "slug": "miguel-cardoso-mamelodi-sundowns-legacy",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "ZA"
       ]
     },
     {
-      "topic": "trent boult",
-      "slug": "trent-boult",
-      "traffic": 600,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK"
+        "HK"
       ]
     },
     {
-      "topic": "venezuelan oil shipments to china",
-      "slug": "venezuelan-oil-shipments-to-china",
+      "topic": "indw vs sa-w",
+      "slug": "indw-vs-sa-w",
+      "traffic": 1200,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "motorists stranded nairobi nakuru road",
+      "slug": "motorists-stranded-nairobi-nakuru-road",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "william and mary basketball",
+      "slug": "william-and-mary-basketball",
       "traffic": 500,
       "geos": [
         "US"
@@ -197,68 +207,81 @@
       ]
     },
     {
-      "topic": "irish td allowance budget increase",
-      "slug": "irish-td-allowance-budget-increase",
+      "topic": "irish citizenship changes debate",
+      "slug": "irish-citizenship-changes-debate",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
+      "topic": "marvel avengers doomsday movie",
+      "slug": "marvel-avengers-doomsday-movie",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "PH",
+        "GH"
       ]
     },
     {
-      "topic": "pavan rathnayake",
-      "slug": "pavan-rathnayake",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "kamindu mendis",
-      "slug": "kamindu-mendis",
-      "traffic": 700,
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 600,
       "geos": [
         "SG",
-        "MY"
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "bristol city vs cardiff city",
-      "slug": "bristol-city-vs-cardiff-city",
+      "topic": "boston united vs yeovil town",
+      "slug": "boston-united-vs-yeovil-town",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "strictly final",
-      "slug": "strictly-final",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pbb collab 3.0",
-      "slug": "pbb-collab-3-0",
+      "topic": "kuwait airways",
+      "slug": "kuwait-airways",
       "traffic": 1000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "reece walsh",
-      "slug": "reece-walsh",
+      "topic": "services vs saurashtra",
+      "slug": "services-vs-saurashtra",
       "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "michigan",
+      "slug": "michigan",
+      "traffic": 400,
+      "geos": [
+        "NZ",
+        "GH"
+      ]
+    },
+    {
+      "topic": "nitish kumar reddy",
+      "slug": "nitish-kumar-reddy",
+      "traffic": 400,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "wanindu hasaranga",
+      "slug": "wanindu-hasaranga",
+      "traffic": 400,
+      "geos": [
+        "PK",
+        "AE"
       ]
     }
   ]

@@ -11,6 +11,7 @@
     "odi series"
   ],
   "key_points": [
+    "India won the toss and batted in the second ODI, with Harmanpreet Kaur scoring 110 runs.",
     "India and South Africa face off in an ODI series opener in Paarl today.",
     "This marks their first ODI clash since the 2025 World Cup final.",
     "Proteas coach Mandla Mashimbyi aims to build a winning culture.",
@@ -50,6 +51,21 @@
   "traffic": 55400,
   "sources": [
     {
+      "title": "India ask South Africa to field, hand Prema Rawat her ODI debut",
+      "url": "https://www.cricinfo.com/story/sa-vs-ind-1st-odi-india-bring-back-jemimah-rodrigues-and-hand-prema-rawat-her-odi-debut-1567204",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "Harmanpreet Kaur's 110 a lesson for youngsters, says Smriti Mandhana after India's win",
+      "url": "https://sports.yahoo.com/cricket/articles/harmanpreet-kaurs-110-lesson-youngsters-060000321.html",
+      "source": "Yahoo Sports"
+    },
+    {
+      "title": "We know we're much better than the performance we showed with the bat, says Kapp",
+      "url": "https://www.thehansindia.com/sports/we-know-were-much-better-than-the-performance-we-showed-with-the-bat-says-kapp-1153009",
+      "source": "The Hans India"
+    },
+    {
       "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
       "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
       "source": "Cricinfo"
@@ -87,8 +103,13 @@
     "credit_url": ""
   },
   "published": "2026-12-16T08:01:46+00:00",
-  "modified": "2026-12-16T08:01:46+00:00",
+  "modified": "2026-12-19T13:01:24+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T13:01:24+00:00",
+      "html": "<p>The action shifted as India won the toss and asked South Africa to field in Paarl, handing Prema Rawat her first ODI cap. Following the latest contest, Smriti Mandhana highlighted Harmanpreet Kaur's brilliant 110-run knock as a great example for the younger players in the squad.</p><p>Meanwhile, the hosts are looking to clean up their batting errors. Marizanne Kapp admitted that her side fell well short of their capabilities with the bat during the encounter. Details are still emerging as analysts review team strategies and look ahead to the remainder of the series.</p>"
+    }
+  ]
 }
