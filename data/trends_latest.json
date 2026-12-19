@@ -1,43 +1,30 @@
 {
-  "updated": "2026-12-19T17:01:41+00:00",
+  "updated": "2026-12-19T18:01:23+00:00",
   "items": [
     {
       "topic": "liverpool vs spurs",
       "slug": "liverpool-vs-spurs",
-      "traffic": 29700,
+      "traffic": 70400,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "AU",
+        "NZ",
         "SG",
         "IE",
-        "ZA",
         "MY",
         "NG",
         "KE",
         "PK",
-        "AE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 200000,
+      "topic": "rb leipzig vs dortmund",
+      "slug": "rb-leipzig-vs-dortmund",
+      "traffic": 9000,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "milan vs como",
-      "slug": "milan-vs-como",
-      "traffic": 10600,
-      "geos": [
-        "US",
         "IN",
         "CA",
-        "GB",
         "ZA",
         "MY",
         "NG",
@@ -50,7 +37,7 @@
     {
       "topic": "man city vs hull",
       "slug": "man-city-vs-hull",
-      "traffic": 7600,
+      "traffic": 10700,
       "geos": [
         "AU",
         "NZ",
@@ -59,35 +46,44 @@
       ]
     },
     {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
-      "traffic": 10000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
       "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "laura wolvaardt",
-      "slug": "laura-wolvaardt",
-      "traffic": 5300,
-      "geos": [
-        "IN",
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "gokulam kerala fc vs shillong lajong standings",
-      "slug": "gokulam-kerala-fc-vs-shillong-lajong-standings",
-      "traffic": 5000,
+      "topic": "milan vs como",
+      "slug": "milan-vs-como",
+      "traffic": 6400,
       "geos": [
-        "IN"
+        "SG",
+        "IE",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "william, prince of wales",
-      "slug": "william-prince-of-wales",
+      "topic": "osasuna vs villarreal",
+      "slug": "osasuna-vs-villarreal",
+      "traffic": 4300,
+      "geos": [
+        "CA",
+        "ZA",
+        "MY",
+        "NG",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "brentford f.c. vs newcastle united f.c. standings",
+      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -102,57 +98,37 @@
       ]
     },
     {
-      "topic": "al qadsiah vs al-ahli",
-      "slug": "al-qadsiah-vs-al-ahli",
-      "traffic": 1800,
-      "geos": [
-        "CA",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "leeds vs fulham",
-      "slug": "leeds-vs-fulham",
-      "traffic": 2500,
-      "geos": [
-        "AU",
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "peyton manning",
-      "slug": "peyton-manning",
+      "topic": "posiciones de manchester city contra hull city",
+      "slug": "posiciones-de-manchester-city-contra-hull-city",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 2000,
+      "topic": "lotto result december 19 2026",
+      "slug": "lotto-result-december-19-2026",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "cheese recall",
-      "slug": "cheese-recall",
-      "traffic": 2000,
+      "topic": "galatasaray",
+      "slug": "galatasaray",
+      "traffic": 2300,
       "geos": [
-        "CA"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "bruins vs devils",
-      "slug": "bruins-vs-devils",
-      "traffic": 2000,
+      "topic": "flames vs panthers",
+      "slug": "flames-vs-panthers",
+      "traffic": 1000,
       "geos": [
+        "US",
         "CA"
       ]
     },
@@ -166,11 +142,46 @@
       ]
     },
     {
-      "topic": "milan - como",
-      "slug": "milan-como",
+      "topic": "ac milan",
+      "slug": "ac-milan",
+      "traffic": 1600,
+      "geos": [
+        "ZA",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "wsl",
+      "slug": "wsl",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "very high covid wastewater states",
+      "slug": "very-high-covid-wastewater-states",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "faizon brandon",
+      "slug": "faizon-brandon",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -182,6 +193,31 @@
       ]
     },
     {
+      "topic": "leinster vs glasgow warriors",
+      "slug": "leinster-vs-glasgow-warriors",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "galatasaray fc",
+      "slug": "galatasaray-fc",
+      "traffic": 2200,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "best christmas movies of all time",
+      "slug": "best-christmas-movies-of-all-time",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "pbb collab 3.0 eviction night",
       "slug": "pbb-collab-3-0-eviction-night",
       "traffic": 2000,
@@ -190,95 +226,59 @@
       ]
     },
     {
-      "topic": "virat kohli",
-      "slug": "virat-kohli",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "bank of maharashtra cyber attack",
-      "slug": "bank-of-maharashtra-cyber-attack",
+      "topic": "dar e nijaat episode 40 ary digital",
+      "slug": "dar-e-nijaat-episode-40-ary-digital",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "galatasaray fc",
-      "slug": "galatasaray-fc",
-      "traffic": 2000,
+      "topic": "ibps clerk mains admit card 2026",
+      "slug": "ibps-clerk-mains-admit-card-2026",
+      "traffic": 1000,
       "geos": [
-        "NG"
+        "IN"
       ]
     },
     {
-      "topic": "bigg boss tamil season 10",
-      "slug": "bigg-boss-tamil-season-10",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "valencia vs espanyol",
-      "slug": "valencia-vs-espanyol",
-      "traffic": 800,
-      "geos": [
-        "MY",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "seton hall basketball",
-      "slug": "seton-hall-basketball",
+      "topic": "taylor sheridan new streaming show",
+      "slug": "taylor-sheridan-new-streaming-show",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "desean bishop",
-      "slug": "desean-bishop",
+      "topic": "iowa hawkeyes football vs tennessee volunteers football match player stats",
+      "slug": "iowa-hawkeyes-football-vs-tennessee-volunteers-football-match-player-s",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "leinster vs glasgow warriors",
-      "slug": "leinster-vs-glasgow-warriors",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "galatasaray",
-      "slug": "galatasaray",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "botoșani vs fcsb",
-      "slug": "botosani-vs-fcsb",
+      "topic": "cortland football",
+      "slug": "cortland-football",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "leeds vs fulham",
+      "slug": "leeds-vs-fulham",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "belarus balloons hit aircraft lithuania",
+      "slug": "belarus-balloons-hit-aircraft-lithuania",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
