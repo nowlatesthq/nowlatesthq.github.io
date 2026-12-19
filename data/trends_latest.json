@@ -1,78 +1,15 @@
 {
-  "updated": "2026-12-19T03:01:25+00:00",
+  "updated": "2026-12-19T04:01:21+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 21200,
+      "traffic": 20200,
       "geos": [
-        "SG",
         "IE",
         "ZA",
         "NG",
         "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "are there end credits in doomsday",
-      "slug": "are-there-end-credits-in-doomsday",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bayern vs werder",
-      "slug": "bayern-vs-werder",
-      "traffic": 17000,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "selangor f.c.",
-      "slug": "selangor-f-c",
-      "traffic": 20000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 8500,
-      "geos": [
-        "GB",
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 6000,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 2100,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
         "AE",
         "GH"
       ]
@@ -80,145 +17,170 @@
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 1500,
+      "traffic": 3500,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sylvester stallone",
-      "slug": "sylvester-stallone",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "west brom vs sheffield united",
-      "slug": "west-brom-vs-sheffield-united",
-      "traffic": 2600,
-      "geos": [
-        "ZA",
+        "MY",
         "NG",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "bayern vs werder",
+      "slug": "bayern-vs-werder",
+      "traffic": 15000,
+      "geos": [
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "kmart cyber attack",
-      "slug": "kmart-cyber-attack",
-      "traffic": 2000,
+      "topic": "timberwolves",
+      "slug": "timberwolves",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 4500,
+      "geos": [
+        "GB",
+        "NZ",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "austin reaves",
+      "slug": "austin-reaves",
+      "traffic": 1300,
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 1300,
+      "geos": [
+        "SG",
+        "ZA",
+        "NG",
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
       "topic": "spurs vs bulls",
       "slug": "spurs-vs-bulls",
-      "traffic": 600,
+      "traffic": 1300,
       "geos": [
-        "IN",
         "GB",
         "NZ",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "college football",
-      "slug": "college-football",
-      "traffic": 700,
+      "topic": "u.s. lecce vs inter milan standings",
+      "slug": "u-s-lecce-vs-inter-milan-standings",
+      "traffic": 2600,
+      "geos": [
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "scott bessent",
+      "slug": "scott-bessent",
+      "traffic": 2100,
       "geos": [
         "AU",
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 900,
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "traffic": 1500,
       "geos": [
-        "SG",
-        "IE",
-        "MY"
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "cfb",
-      "slug": "cfb",
+      "topic": "nba standings",
+      "slug": "nba-standings",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "powerball results friday",
+      "slug": "powerball-results-friday",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "lakers vs timberwolves",
+      "slug": "lakers-vs-timberwolves",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "qantas",
+      "slug": "qantas",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "u.s. lecce vs inter milan standings",
-      "slug": "u-s-lecce-vs-inter-milan-standings",
-      "traffic": 800,
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "PK",
-        "AE"
+        "KE"
       ]
     },
     {
-      "topic": "jordan rodgers",
-      "slug": "jordan-rodgers",
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "matt turner",
-      "slug": "matt-turner",
+      "topic": "boston blue",
+      "slug": "boston-blue",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "appletv",
-      "slug": "appletv",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "espn nba",
-      "slug": "espn-nba",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "knicks score",
-      "slug": "knicks-score",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "william o connor",
-      "slug": "william-o-connor",
+      "topic": "sim binding",
+      "slug": "sim-binding",
       "traffic": 1000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "bruno caicedo",
-      "slug": "bruno-caicedo",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "CA"
+        "AE"
       ]
     },
     {
@@ -231,6 +193,14 @@
       ]
     },
     {
+      "topic": "college football",
+      "slug": "college-football",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "state pension",
       "slug": "state-pension",
       "traffic": 500,
@@ -239,43 +209,73 @@
       ]
     },
     {
-      "topic": "uber",
-      "slug": "uber",
-      "traffic": 500,
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
+      "traffic": 400,
       "geos": [
-        "GB"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "josh inglis",
-      "slug": "josh-inglis",
+      "topic": "bhutan vs maldives",
+      "slug": "bhutan-vs-maldives",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "real madrid football",
-      "slug": "real-madrid-football",
-      "traffic": 500,
+      "topic": "josie ho",
+      "slug": "josie-ho",
+      "traffic": 600,
       "geos": [
-        "IN"
+        "PH",
+        "HK"
       ]
     },
     {
-      "topic": "singapore vs philippines",
-      "slug": "singapore-vs-philippines",
-      "traffic": 500,
+      "topic": "kasımpaşa vs fenerbahçe",
+      "slug": "kasmpasa-vs-fenerbahce",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "KE"
       ]
     },
     {
-      "topic": "islanders vs golden knights",
-      "slug": "islanders-vs-golden-knights",
-      "traffic": 500,
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 700,
       "geos": [
-        "CA"
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "asiana airlines",
+      "slug": "asiana-airlines",
+      "traffic": 400,
+      "geos": [
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "west brom vs sheffield united",
+      "slug": "west-brom-vs-sheffield-united",
+      "traffic": 600,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "enzo maresca",
+      "slug": "enzo-maresca",
+      "traffic": 600,
+      "geos": [
+        "KE",
+        "GH"
       ]
     }
   ]
