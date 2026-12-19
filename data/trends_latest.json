@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:01:21+00:00",
+  "updated": "2026-12-19T05:01:19+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
@@ -15,21 +15,6 @@
       ]
     },
     {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 3500,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "AE",
-        "HK"
-      ]
-    },
-    {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
       "traffic": 15000,
@@ -39,17 +24,19 @@
       ]
     },
     {
-      "topic": "timberwolves",
-      "slug": "timberwolves",
-      "traffic": 5000,
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "traffic": 6200,
       "geos": [
-        "US"
+        "IN",
+        "AU",
+        "NZ"
       ]
     },
     {
       "topic": "travis head",
       "slug": "travis-head",
-      "traffic": 4500,
+      "traffic": 6700,
       "geos": [
         "GB",
         "NZ",
@@ -58,32 +45,48 @@
       ]
     },
     {
-      "topic": "austin reaves",
-      "slug": "austin-reaves",
-      "traffic": 1300,
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 2600,
       "geos": [
-        "US",
-        "CA",
-        "AU"
+        "GB",
+        "NZ",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 1300,
+      "topic": "wind warning",
+      "slug": "wind-warning",
+      "traffic": 10000,
       "geos": [
-        "SG",
-        "ZA",
-        "NG",
-        "AE",
-        "HK",
+        "IE"
+      ]
+    },
+    {
+      "topic": "tennessee vs iowa",
+      "slug": "tennessee-vs-iowa",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 4000,
+      "geos": [
+        "KE",
         "GH"
       ]
     },
     {
       "topic": "spurs vs bulls",
       "slug": "spurs-vs-bulls",
-      "traffic": 1300,
+      "traffic": 1100,
       "geos": [
         "GB",
         "NZ",
@@ -92,39 +95,57 @@
       ]
     },
     {
-      "topic": "u.s. lecce vs inter milan standings",
-      "slug": "u-s-lecce-vs-inter-milan-standings",
-      "traffic": 2600,
+      "topic": "qantas",
+      "slug": "qantas",
+      "traffic": 2000,
       "geos": [
-        "PK",
+        "AU"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE",
         "AE",
+        "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "scott bessent",
-      "slug": "scott-bessent",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "wellington phoenix vs auckland fc",
-      "slug": "wellington-phoenix-vs-auckland-fc",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "NZ"
       ]
     },
     {
       "topic": "nba standings",
       "slug": "nba-standings",
-      "traffic": 2000,
+      "traffic": 2200,
       "geos": [
+        "AU",
         "PH"
+      ]
+    },
+    {
+      "topic": "did sentry die in doomsday",
+      "slug": "did-sentry-die-in-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "state pension",
+      "slug": "state-pension",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -136,43 +157,61 @@
       ]
     },
     {
-      "topic": "lakers vs timberwolves",
-      "slug": "lakers-vs-timberwolves",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "qantas",
-      "slug": "qantas",
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 2000,
+      "topic": "tennis",
+      "slug": "tennis",
+      "traffic": 1000,
       "geos": [
-        "KE"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "kevin durant",
-      "slug": "kevin-durant",
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 1200,
+      "geos": [
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "scott van pelt",
+      "slug": "scott-van-pelt",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "boston blue",
-      "slug": "boston-blue",
+      "topic": "deadpool and wolverine",
+      "slug": "deadpool-and-wolverine",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "puppy",
+      "slug": "puppy",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "william o connor",
+      "slug": "william-o-connor",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -184,89 +223,44 @@
       ]
     },
     {
-      "topic": "grant",
-      "slug": "grant",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "college football",
-      "slug": "college-football",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "state pension",
-      "slug": "state-pension",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "luka dončić",
-      "slug": "luka-doncic",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "bhutan vs maldives",
-      "slug": "bhutan-vs-maldives",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "josie ho",
-      "slug": "josie-ho",
-      "traffic": 600,
-      "geos": [
-        "PH",
-        "HK"
-      ]
-    },
-    {
-      "topic": "kasımpaşa vs fenerbahçe",
-      "slug": "kasmpasa-vs-fenerbahce",
+      "topic": "lebuhraya utara-selatan",
+      "slug": "lebuhraya-utara-selatan",
       "traffic": 1000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 700,
-      "geos": [
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "asiana airlines",
-      "slug": "asiana-airlines",
-      "traffic": 400,
-      "geos": [
-        "NZ",
         "MY"
       ]
     },
     {
-      "topic": "west brom vs sheffield united",
-      "slug": "west-brom-vs-sheffield-united",
-      "traffic": 600,
+      "topic": "jeevan badwal",
+      "slug": "jeevan-badwal",
+      "traffic": 500,
       "geos": [
-        "KE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "slug": "bitcoin",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mobile phone",
+      "slug": "mobile-phone",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "scott bessent",
+      "slug": "scott-bessent",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
       ]
     },
     {
