@@ -1,62 +1,90 @@
 {
-  "updated": "2026-12-19T10:01:39+00:00",
+  "updated": "2026-12-19T11:01:27+00:00",
   "items": [
     {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
-      "traffic": 114800,
+      "topic": "earthquake now",
+      "slug": "earthquake-now",
+      "traffic": 50000,
       "geos": [
-        "NZ",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "PK"
+        "US"
       ]
     },
     {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
-      "traffic": 21000,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 15600,
       "geos": [
-        "IN",
-        "PK",
-        "AE"
+        "NZ",
+        "SG",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "sl vs ind",
       "slug": "sl-vs-ind",
-      "traffic": 15000,
+      "traffic": 11000,
       "geos": [
-        "US",
-        "CA"
+        "CA",
+        "IE"
       ]
     },
     {
-      "topic": "mohammed siraj",
-      "slug": "mohammed-siraj",
-      "traffic": 5200,
+      "topic": "dasun shanaka",
+      "slug": "dasun-shanaka",
+      "traffic": 10000,
       "geos": [
-        "IN",
+        "IN"
+      ]
+    },
+    {
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
+      "traffic": 7400,
+      "geos": [
+        "SG",
+        "MY",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "jasprit bumrah",
-      "slug": "jasprit-bumrah",
-      "traffic": 5200,
+      "topic": "earthquake",
+      "slug": "earthquake",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "AE"
+        "US"
+      ]
+    },
+    {
+      "topic": "earthquake los angeles",
+      "slug": "earthquake-los-angeles",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lax airport ground stop",
+      "slug": "lax-airport-ground-stop",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
       "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
-      "traffic": 2400,
+      "traffic": 3400,
       "geos": [
         "CA",
         "NZ",
@@ -73,69 +101,52 @@
       ]
     },
     {
-      "topic": "rattle",
-      "slug": "rattle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lionel messi",
-      "slug": "lionel-messi",
-      "traffic": 3100,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs sydney sixers",
-      "slug": "sydney-thunder-vs-sydney-sixers",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "cricinfo",
-      "slug": "cricinfo",
+      "topic": "cricket",
+      "slug": "cricket",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "stranger things",
-      "slug": "stranger-things",
+      "topic": "dune 3 movies",
+      "slug": "dune-3-movies",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pathum nissanka",
+      "slug": "pathum-nissanka",
+      "traffic": 2100,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "restaurant",
+      "slug": "restaurant",
       "traffic": 1000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "a league",
-      "slug": "a-league",
-      "traffic": 2000,
+      "topic": "rangers f.c.",
+      "slug": "rangers-f-c",
+      "traffic": 1000,
       "geos": [
-        "NZ"
+        "GB"
       ]
     },
     {
-      "topic": "up vs feu game 3",
-      "slug": "up-vs-feu-game-3",
-      "traffic": 2000,
+      "topic": "the inbetweeners 3",
+      "slug": "the-inbetweeners-3",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -147,20 +158,19 @@
       ]
     },
     {
-      "topic": "avengers doomsday post credits scenes",
-      "slug": "avengers-doomsday-post-credits-scenes",
+      "topic": "uttar pradesh cricket team vs pondicherry cricket team",
+      "slug": "uttar-pradesh-cricket-team-vs-pondicherry-cricket-team",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "joe root",
-      "slug": "joe-root",
-      "traffic": 1100,
+      "topic": "mukul choudhary",
+      "slug": "mukul-choudhary",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "ZA"
+        "IN"
       ]
     },
     {
@@ -177,24 +187,65 @@
       "traffic": 800,
       "geos": [
         "NZ",
-        "PH",
-        "NG"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "rocket launch today",
-      "slug": "rocket-launch-today",
+      "topic": "lionel messi",
+      "slug": "lionel-messi",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "earthquake simi valley",
+      "slug": "earthquake-simi-valley",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wrong-way driving",
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "wrong way driving",
       "slug": "wrong-way-driving",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "once upon a winter",
+      "slug": "once-upon-a-winter",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "james bond films",
+      "slug": "james-bond-films",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dubai speed limit buffer change",
+      "slug": "dubai-speed-limit-buffer-change",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -203,62 +254,6 @@
       "traffic": 1000,
       "geos": [
         "AE"
-      ]
-    },
-    {
-      "topic": "luistro sara duterte impeachment conviction",
-      "slug": "luistro-sara-duterte-impeachment-conviction",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "news today",
-      "slug": "news-today",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "brown brothers milawa vineyard recall",
-      "slug": "brown-brothers-milawa-vineyard-recall",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "appeal",
-      "slug": "appeal",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "ebonyi lawmakers support speaker odunwa",
-      "slug": "ebonyi-lawmakers-support-speaker-odunwa",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "once upon a winter",
-      "slug": "once-upon-a-winter",
-      "traffic": 500,
-      "geos": [
-        "IE"
       ]
     }
   ]
