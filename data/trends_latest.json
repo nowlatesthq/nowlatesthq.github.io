@@ -1,112 +1,118 @@
 {
-  "updated": "2026-12-19T13:01:23+00:00",
+  "updated": "2026-12-19T14:01:28+00:00",
   "items": [
+    {
+      "topic": "rohit sharma",
+      "slug": "rohit-sharma",
+      "traffic": 20100,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 19400,
+      "traffic": 13500,
       "geos": [
-        "US",
         "CA",
         "AU",
         "SG",
-        "ZA",
         "MY",
-        "PK",
-        "AE"
+        "PK"
       ]
     },
     {
       "topic": "brentford vs newcastle",
       "slug": "brentford-vs-newcastle",
-      "traffic": 16500,
+      "traffic": 8200,
       "geos": [
-        "CA",
-        "AU",
+        "NZ",
         "SG",
-        "IE",
-        "MY",
+        "PH",
         "PK",
-        "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs sydney sixers standings",
-      "slug": "sydney-thunder-vs-sydney-sixers-standings",
-      "traffic": 21000,
-      "geos": [
-        "AU",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "AU"
       ]
     },
     {
       "topic": "birmingham vs west ham",
       "slug": "birmingham-vs-west-ham",
-      "traffic": 4500,
+      "traffic": 4000,
       "geos": [
+        "CA",
         "AU",
         "SG",
-        "IE",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
+      "topic": "malaysian financial institutions transaction limit",
+      "slug": "malaysian-financial-institutions-transaction-limit",
+      "traffic": 7000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
       "topic": "brighton vs chelsea",
       "slug": "brighton-vs-chelsea",
-      "traffic": 4600,
+      "traffic": 3900,
       "geos": [
-        "US",
-        "IN",
-        "ZA",
+        "AU",
+        "IE",
         "MY",
-        "NG",
         "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
-      "traffic": 5200,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 5000,
       "geos": [
-        "NZ",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "sassuolo vs parma",
+      "slug": "sassuolo-vs-parma",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "saurav das",
-      "slug": "saurav-das",
-      "traffic": 5000,
+      "topic": "nvidia investment returns by 2027",
+      "slug": "nvidia-investment-returns-by-2027",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "sevilla vs racing santander",
-      "slug": "sevilla-vs-racing-santander",
-      "traffic": 1600,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "ZA",
-        "NG",
-        "KE",
-        "GH"
+        "HK"
+      ]
+    },
+    {
+      "topic": "morrisons car parks new rules",
+      "slug": "morrisons-car-parks-new-rules",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -118,59 +124,49 @@
       ]
     },
     {
-      "topic": "the sticks netflix",
-      "slug": "the-sticks-netflix",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "bryce cotton sixers comeback win",
+      "slug": "bryce-cotton-sixers-comeback-win",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sia survivor",
-      "slug": "sia-survivor",
-      "traffic": 1000,
+      "topic": "sevilla vs racing santander",
+      "slug": "sevilla-vs-racing-santander",
+      "traffic": 1400,
       "geos": [
-        "US"
+        "MY",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "malaysian financial institutions transaction limit",
-      "slug": "malaysian-financial-institutions-transaction-limit",
-      "traffic": 2000,
+      "topic": "fpl",
+      "slug": "fpl",
+      "traffic": 700,
       "geos": [
-        "SG"
+        "IN",
+        "AU",
+        "IE",
+        "NG"
       ]
     },
     {
-      "topic": "data breaches",
-      "slug": "data-breaches",
+      "topic": "lisa ashton",
+      "slug": "lisa-ashton",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "miguel cardoso mamelodi sundowns legacy",
-      "slug": "miguel-cardoso-mamelodi-sundowns-legacy",
+      "topic": "pbb collab 3.0 eviction night",
+      "slug": "pbb-collab-3-0-eviction-night",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 2000,
-      "geos": [
-        "HK"
+        "PH"
       ]
     },
     {
@@ -183,105 +179,106 @@
       ]
     },
     {
-      "topic": "motorists stranded nairobi nakuru road",
-      "slug": "motorists-stranded-nairobi-nakuru-road",
-      "traffic": 2000,
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
+      "traffic": 700,
       "geos": [
-        "KE"
+        "IN",
+        "ZA",
+        "PK"
       ]
     },
     {
-      "topic": "william and mary basketball",
-      "slug": "william-and-mary-basketball",
+      "topic": "caoimhin kelleher",
+      "slug": "caoimhin-kelleher",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "college gameday today",
+      "slug": "college-gameday-today",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
+      "topic": "dewalt saw blade recall",
+      "slug": "dewalt-saw-blade-recall",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
-      "topic": "irish citizenship changes debate",
-      "slug": "irish-citizenship-changes-debate",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday movie",
-      "slug": "marvel-avengers-doomsday-movie",
-      "traffic": 1000,
-      "geos": [
-        "PH",
-        "GH"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "boston united vs yeovil town",
-      "slug": "boston-united-vs-yeovil-town",
+      "topic": "princess eugenie family relocating dubai",
+      "slug": "princess-eugenie-family-relocating-dubai",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kuwait airways",
-      "slug": "kuwait-airways",
+      "topic": "mbekezeli mbokazi wins chicago awards",
+      "slug": "mbekezeli-mbokazi-wins-chicago-awards",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "services vs saurashtra",
-      "slug": "services-vs-saurashtra",
+      "topic": "cuaca besok",
+      "slug": "cuaca-besok",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "fantasy premier league",
+      "slug": "fantasy-premier-league",
       "traffic": 500,
       "geos": [
-        "IN"
+        "IE",
+        "ZA",
+        "MY"
       ]
     },
     {
-      "topic": "michigan",
-      "slug": "michigan",
-      "traffic": 400,
+      "topic": "nfl schedule",
+      "slug": "nfl-schedule",
+      "traffic": 500,
       "geos": [
-        "NZ",
+        "CA"
+      ]
+    },
+    {
+      "topic": "saturday night live timothee chalamet / charli xcx",
+      "slug": "saturday-night-live-timothee-chalamet-charli-xcx",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "joão pedro",
+      "slug": "joao-pedro",
+      "traffic": 700,
+      "geos": [
+        "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "nitish kumar reddy",
-      "slug": "nitish-kumar-reddy",
-      "traffic": 400,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "wanindu hasaranga",
-      "slug": "wanindu-hasaranga",
-      "traffic": 400,
-      "geos": [
-        "PK",
-        "AE"
       ]
     }
   ]
