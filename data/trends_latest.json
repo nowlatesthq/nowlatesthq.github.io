@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-19T00:01:23+00:00",
+  "updated": "2026-12-19T01:01:23+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 13400,
+      "traffic": 12400,
       "geos": [
-        "IN",
         "SG",
         "IE",
         "ZA",
@@ -19,26 +18,11 @@
       ]
     },
     {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 17200,
-      "geos": [
-        "SG",
-        "IE",
-        "ZA",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 19700,
+      "traffic": 19200,
       "geos": [
         "NZ",
-        "SG",
         "KE",
         "PK",
         "AE",
@@ -46,11 +30,30 @@
       ]
     },
     {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 5000,
+      "topic": "cfp",
+      "slug": "cfp",
+      "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 6500,
+      "geos": [
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -66,18 +69,9 @@
       ]
     },
     {
-      "topic": "canadiens vs sabres",
-      "slug": "canadiens-vs-sabres",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
       "topic": "jensen huang",
       "slug": "jensen-huang",
-      "traffic": 2400,
+      "traffic": 3000,
       "geos": [
         "NZ",
         "SG",
@@ -85,45 +79,44 @@
       ]
     },
     {
-      "topic": "cavaliers vs pistons",
-      "slug": "cavaliers-vs-pistons",
+      "topic": "isobella perrie sullivan",
+      "slug": "isobella-perrie-sullivan",
+      "traffic": 3000,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "steve young",
+      "slug": "steve-young",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 1700,
-      "geos": [
-        "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "3",
-      "slug": "3",
+      "topic": "charlie becker",
+      "slug": "charlie-becker",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "doomsday cast",
-      "slug": "doomsday-cast",
+      "topic": "avengers doomsday post credits scene",
+      "slug": "avengers-doomsday-post-credits-scene",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "venezuela",
-      "slug": "venezuela",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -137,24 +130,20 @@
       ]
     },
     {
-      "topic": "magic vs nets",
-      "slug": "magic-vs-nets",
-      "traffic": 1000,
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 800,
       "geos": [
-        "US"
+        "IN",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY"
       ]
     },
     {
-      "topic": "people",
-      "slug": "people",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nz rescue liquidation bid",
-      "slug": "nz-rescue-liquidation-bid",
+      "topic": "kmart cyber attack",
+      "slug": "kmart-cyber-attack",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -169,45 +158,22 @@
       ]
     },
     {
-      "topic": "isobella perrie sullivan",
-      "slug": "isobella-perrie-sullivan",
-      "traffic": 2000,
+      "topic": "luigi mangione",
+      "slug": "luigi-mangione",
+      "traffic": 700,
       "geos": [
-        "IE"
+        "IN",
+        "NZ",
+        "SG",
+        "ZA"
       ]
     },
     {
-      "topic": "serie a",
-      "slug": "serie-a",
-      "traffic": 1300,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "coach",
-      "slug": "coach",
+      "topic": "coronation street",
+      "slug": "coronation-street",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "december full moon",
-      "slug": "december-full-moon",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 2000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -219,62 +185,97 @@
       ]
     },
     {
-      "topic": "wizards vs knicks",
-      "slug": "wizards-vs-knicks",
-      "traffic": 1000,
+      "topic": "chi mcbride",
+      "slug": "chi-mcbride",
+      "traffic": 600,
       "geos": [
         "AU",
-        "PH"
+        "GB",
+        "NZ"
       ]
     },
     {
-      "topic": "up",
-      "slug": "up",
+      "topic": "ekadashi kab ki hai",
+      "slug": "ekadashi-kab-ki-hai",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "u.s. lecce vs inter milan standings",
-      "slug": "u-s-lecce-vs-inter-milan-standings",
+      "topic": "elizabeth holmes theranos",
+      "slug": "elizabeth-holmes-theranos",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "serie a",
+      "slug": "serie-a",
       "traffic": 800,
       "geos": [
-        "SG",
-        "MY",
+        "ZA",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "cfb games today",
-      "slug": "cfb-games-today",
+      "topic": "charles iii",
+      "slug": "charles-iii",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "warriors - raptors",
-      "slug": "warriors-raptors",
+      "topic": "made in america david muir tonight",
+      "slug": "made-in-america-david-muir-tonight",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chip lindsey",
-      "slug": "chip-lindsey",
+      "topic": "indiana football schedule",
+      "slug": "indiana-football-schedule",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is luka playing tonight",
-      "slug": "is-luka-playing-tonight",
-      "traffic": 500,
+      "topic": "mining",
+      "slug": "mining",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "william o connor",
+      "slug": "william-o-connor",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "tennis",
+      "slug": "tennis",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "u.s. lecce vs inter milan standings",
+      "slug": "u-s-lecce-vs-inter-milan-standings",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "AE"
       ]
     }
   ]
