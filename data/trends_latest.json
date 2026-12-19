@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T02:01:23+00:00",
+  "updated": "2026-12-19T03:01:25+00:00",
   "items": [
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 18200,
+      "traffic": 21200,
       "geos": [
         "SG",
         "IE",
@@ -17,12 +17,62 @@
       ]
     },
     {
+      "topic": "are there end credits in doomsday",
+      "slug": "are-there-end-credits-in-doomsday",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 19000,
+      "traffic": 17000,
       "geos": [
         "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "selangor f.c.",
+      "slug": "selangor-f-c",
+      "traffic": 20000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 8500,
+      "geos": [
+        "GB",
+        "NZ",
         "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 6000,
+      "geos": [
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 2100,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
         "AE",
         "GH"
       ]
@@ -30,72 +80,18 @@
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 6100,
+      "traffic": 1500,
       "geos": [
-        "AU",
         "GB",
         "NZ",
         "SG",
-        "PH",
+        "ZA",
         "MY"
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 6500,
-      "geos": [
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "youtube tv",
-      "slug": "youtube-tv",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 3500,
-      "geos": [
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "flyers",
-      "slug": "flyers",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lsu basketball",
-      "slug": "lsu-basketball",
+      "topic": "sylvester stallone",
+      "slug": "sylvester-stallone",
       "traffic": 2000,
       "geos": [
         "US"
@@ -113,18 +109,6 @@
       ]
     },
     {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG"
-      ]
-    },
-    {
       "topic": "kmart cyber attack",
       "slug": "kmart-cyber-attack",
       "traffic": 2000,
@@ -133,111 +117,88 @@
       ]
     },
     {
-      "topic": "serie a",
-      "slug": "serie-a",
-      "traffic": 1300,
+      "topic": "spurs vs bulls",
+      "slug": "spurs-vs-bulls",
+      "traffic": 600,
       "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "tennis",
-      "slug": "tennis",
-      "traffic": 1200,
-      "geos": [
+        "IN",
+        "GB",
         "NZ",
-        "IE"
+        "MY"
       ]
     },
     {
-      "topic": "harry meghan miss king charles",
-      "slug": "harry-meghan-miss-king-charles",
+      "topic": "college football",
+      "slug": "college-football",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 900,
+      "geos": [
+        "SG",
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "cfb",
+      "slug": "cfb",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "elizabeth holmes theranos",
-      "slug": "elizabeth-holmes-theranos",
-      "traffic": 2000,
+      "topic": "u.s. lecce vs inter milan standings",
+      "slug": "u-s-lecce-vs-inter-milan-standings",
+      "traffic": 800,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "chi mcbride",
-      "slug": "chi-mcbride",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "luigi mangione",
-      "slug": "luigi-mangione",
-      "traffic": 600,
-      "geos": [
-        "NZ",
         "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 1200,
-      "geos": [
         "PK",
-        "GH"
+        "AE"
       ]
     },
     {
-      "topic": "jennifer garner",
-      "slug": "jennifer-garner",
+      "topic": "jordan rodgers",
+      "slug": "jordan-rodgers",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "detención",
-      "slug": "detencion",
+      "topic": "matt turner",
+      "slug": "matt-turner",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl mock draft",
-      "slug": "nfl-mock-draft",
+      "topic": "appletv",
+      "slug": "appletv",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "justice department comey indictment failure",
-      "slug": "justice-department-comey-indictment-failure",
+      "topic": "espn nba",
+      "slug": "espn-nba",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brandon miller",
-      "slug": "brandon-miller",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "faletau satuala",
-      "slug": "faletau-satuala",
+      "topic": "knicks score",
+      "slug": "knicks-score",
       "traffic": 500,
       "geos": [
         "US"
@@ -252,22 +213,29 @@
       ]
     },
     {
-      "topic": "u.s. lecce vs inter milan standings",
-      "slug": "u-s-lecce-vs-inter-milan-standings",
-      "traffic": 700,
+      "topic": "bruno caicedo",
+      "slug": "bruno-caicedo",
+      "traffic": 400,
       "geos": [
-        "SG",
-        "AE"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
+      "topic": "grant",
+      "slug": "grant",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "state pension",
+      "slug": "state-pension",
       "traffic": 500,
       "geos": [
-        "SG",
-        "IE",
-        "MY"
+        "GB"
       ]
     },
     {
@@ -276,6 +244,38 @@
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "josh inglis",
+      "slug": "josh-inglis",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "real madrid football",
+      "slug": "real-madrid-football",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "singapore vs philippines",
+      "slug": "singapore-vs-philippines",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "islanders vs golden knights",
+      "slug": "islanders-vs-golden-knights",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]

@@ -12,6 +12,7 @@
     "sports news"
   ],
   "key_points": [
+    "Travis Head hits a fifty as Australia reaches 108-2 on day three in response to New Zealand's 384.",
     "Travis Head returns to Adelaide for the second Test against New Zealand.",
     "Australia's bowling attack and fielding stifled New Zealand's progress on day one.",
     "Search interest for Travis Head spiked across Australia and Pakistan following recent play.",
@@ -39,6 +40,21 @@
   ],
   "traffic": 1500,
   "sources": [
+    {
+      "title": "Australia v New Zealand: second men’s Test, day three – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Australia vs New Zealand LIVE: Second Test, day two, Adelaide - cricket score & radio commentary",
+      "url": "https://www.bbc.co.uk/sport/cricket/live/c81dv42k5z71t",
+      "source": "BBC"
+    },
+    {
+      "title": "A tale of two Smiths",
+      "url": "https://www.cricinfo.com/story/aus-v-nz-2nd-test-a-tale-of-two-smiths-nathan-smith-and-steven-smith-1567555",
+      "source": "Cricinfo"
+    },
     {
       "title": "'Trav City': Hometown hero tipped to fire in second Test",
       "url": "https://www.cricket.com.au/news/4624588",
@@ -77,8 +93,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Travis_Head"
   },
   "published": "2026-12-18T06:03:59+00:00",
-  "modified": "2026-12-18T06:03:59+00:00",
+  "modified": "2026-12-19T03:02:06+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T03:02:06+00:00",
+      "html": "<p>Action at the Adelaide Oval moved into day three as Australia fought to narrow a significant first-innings deficit against New Zealand. After the Black Caps concluded their batting effort with a total of 384 runs, the home side mounted a strong response.</p><p>Travis Head anchored the Australian lineup with a steady half-century, pushing the score to 108-2. Despite trailing by 276 runs, the hosts displayed strong momentum while opposing bowlers hunted for crucial breakthroughs. Meanwhile, cricket analysts noted a distinct 'tale of two Smiths' as the match unfolded across the weekend.</p>"
+    }
+  ]
 }
