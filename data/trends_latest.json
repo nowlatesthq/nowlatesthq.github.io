@@ -1,41 +1,63 @@
 {
-  "updated": "2026-12-20T04:01:19+00:00",
+  "updated": "2026-12-20T05:01:27+00:00",
   "items": [
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 200000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "nfl standings",
+      "slug": "nfl-standings",
+      "traffic": 52000,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 45500,
+      "traffic": 30000,
       "geos": [
-        "IE",
-        "ZA",
         "NG",
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "dune cast",
-      "slug": "dune-cast",
+      "topic": "bills schedule",
+      "slug": "bills-schedule",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 10000,
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 3900,
       "geos": [
-        "US"
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "anthony cacace fight",
-      "slug": "anthony-cacace-fight",
+      "topic": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
+      "slug": "australia-women-s-national-cricket-team-vs-sri-lanka-women-s-national",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
@@ -47,116 +69,80 @@
       ]
     },
     {
-      "topic": "saint-pierre milizac vs psg",
-      "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 9000,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "mavericks",
-      "slug": "mavericks",
+      "topic": "sports",
+      "slug": "sports",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 2300,
+      "topic": "nfc north standings",
+      "slug": "nfc-north-standings",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "AE",
-        "HK"
+        "US"
+      ]
+    },
+    {
+      "topic": "saint-pierre milizac vs psg",
+      "slug": "saint-pierre-milizac-vs-psg",
+      "traffic": 7000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "devon conway",
       "slug": "devon-conway",
-      "traffic": 5000,
+      "traffic": 2700,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "macaulay culkin",
-      "slug": "macaulay-culkin",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "electoral search",
-      "slug": "electoral-search",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "canadiens de montréal – wild du minnesota",
-      "slug": "canadiens-de-montreal-wild-du-minnesota",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
-      "traffic": 1000,
-      "geos": [
-        "GB",
+        "AU",
         "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ac milan vs como 1907 standings",
-      "slug": "ac-milan-vs-como-1907-standings",
-      "traffic": 2500,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "baylor vs washington",
-      "slug": "baylor-vs-washington",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cooper flagg stats",
-      "slug": "cooper-flagg-stats",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "byu vs san diego st",
-      "slug": "byu-vs-san-diego-st",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "PK"
       ]
     },
     {
       "topic": "alice huang",
       "slug": "alice-huang",
+      "traffic": 2600,
+      "geos": [
+        "CA",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "au-w vs sl-w",
+      "slug": "au-w-vs-sl-w",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "lions schedule",
+      "slug": "lions-schedule",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fake cyclist protest image singapore",
+      "slug": "fake-cyclist-protest-image-singapore",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -171,69 +157,68 @@
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 1100,
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
+      "traffic": 800,
       "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "rb leipzig vs borussia dortmund standings",
-      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
-      "traffic": 1300,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "avengers doomsday post credits scenes",
-      "slug": "avengers-doomsday-post-credits-scenes",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mr irrelevant",
-      "slug": "mr-irrelevant",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "travis head psl contract offer",
-      "slug": "travis-head-psl-contract-offer",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "jensen huang",
       "slug": "jensen-huang",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "MY",
         "HK"
       ]
     },
     {
-      "topic": "roma",
-      "slug": "roma",
+      "topic": "nfl",
+      "slug": "nfl",
       "traffic": 1200,
       "geos": [
-        "ZA",
-        "KE"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
+      "topic": "government migrant crime data",
+      "slug": "government-migrant-crime-data",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "marvel movies in order to watch",
+      "slug": "marvel-movies-in-order-to-watch",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "daredevil ajith kumar",
+      "slug": "daredevil-ajith-kumar",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "buffalo bills standings",
+      "slug": "buffalo-bills-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "today weather",
+      "slug": "today-weather",
       "traffic": 2000,
       "geos": [
         "PK"
@@ -248,22 +233,36 @@
       ]
     },
     {
-      "topic": "nam vs uae",
-      "slug": "nam-vs-uae",
-      "traffic": 600,
+      "topic": "rb leipzig vs borussia dortmund standings",
+      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
+      "traffic": 1200,
       "geos": [
-        "AU",
-        "AE"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "andy burnham",
-      "slug": "andy-burnham",
+      "topic": "denver broncos schedule",
+      "slug": "denver-broncos-schedule",
       "traffic": 500,
       "geos": [
-        "AU",
-        "NZ",
-        "IE"
+        "US"
+      ]
+    },
+    {
+      "topic": "michael b jordan",
+      "slug": "michael-b-jordan",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "walker kessler",
+      "slug": "walker-kessler",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
