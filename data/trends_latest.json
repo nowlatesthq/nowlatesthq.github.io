@@ -1,10 +1,43 @@
 {
-  "updated": "2026-12-20T18:01:23+00:00",
+  "updated": "2026-12-20T19:01:20+00:00",
   "items": [
     {
-      "topic": "weather forecast snow storm",
-      "slug": "weather-forecast-snow-storm",
-      "traffic": 200000,
+      "topic": "trevor lawrence",
+      "slug": "trevor-lawrence",
+      "traffic": 50200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "epl table",
+      "slug": "epl-table",
+      "traffic": 32000,
+      "geos": [
+        "CA",
+        "AU",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al kholood",
+      "slug": "al-nassr-vs-al-kholood",
+      "traffic": 23400,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG",
+        "PH",
+        "IE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "carnell tate",
+      "slug": "carnell-tate",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
@@ -12,107 +45,49 @@
     {
       "topic": "arsenal vs man utd",
       "slug": "arsenal-vs-man-utd",
-      "traffic": 45000,
+      "traffic": 24000,
       "geos": [
-        "NZ",
-        "SG",
         "PH",
         "PK",
-        "HK",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "al-nassr vs al kholood",
-      "slug": "al-nassr-vs-al-kholood",
-      "traffic": 17800,
+      "topic": "tampa bay buccaneers",
+      "slug": "tampa-bay-buccaneers",
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH",
-        "IE",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "saints vs buccaneers",
-      "slug": "saints-vs-buccaneers",
-      "traffic": 20000,
-      "geos": [
-        "CA"
+        "US"
       ]
     },
     {
       "topic": "rc celta de vigo vs atlético madrid",
       "slug": "rc-celta-de-vigo-vs-atletico-madrid",
-      "traffic": 6400,
+      "traffic": 8900,
       "geos": [
-        "US",
-        "IN",
-        "GB",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
-      "traffic": 10000,
-      "geos": [
-        "AU",
-        "SG",
+        "ZA",
+        "NG",
+        "KE",
         "PK",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "england cricket team vs south africa national cricket team",
-      "slug": "england-cricket-team-vs-south-africa-national-cricket-team",
+      "topic": "ada metformin",
+      "slug": "ada-metformin",
       "traffic": 10000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "भारत श्रीलंका अंडर 19 एशिया कप",
-      "slug": "19",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "man utd",
-      "slug": "man-utd",
-      "traffic": 20000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "adam schefter",
-      "slug": "adam-schefter",
+      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
+      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
       "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kyren williams",
-      "slug": "kyren-williams",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nottingham forest vs everton f.c. standings",
-      "slug": "nottingham-forest-vs-everton-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "SG",
-        "MY",
+        "IN",
+        "PK",
         "AE"
       ]
     },
@@ -122,23 +97,6 @@
       "traffic": 10000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "arsenal f.c. lwn manchester united f.c.",
-      "slug": "arsenal-f-c-lwn-manchester-united-f-c",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "union vs club brugge",
-      "slug": "union-vs-club-brugge",
-      "traffic": 5200,
-      "geos": [
-        "ZA",
-        "NG"
       ]
     },
     {
@@ -160,20 +118,11 @@
       ]
     },
     {
-      "topic": "steelers game today",
-      "slug": "steelers-game-today",
+      "topic": "alavés vs elche",
+      "slug": "alaves-vs-elche",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alaves vs elche",
-      "slug": "alaves-vs-elche",
-      "traffic": 1800,
-      "geos": [
-        "ZA",
-        "ZA",
+        "MY",
         "NG",
         "KE",
         "AE",
@@ -181,47 +130,63 @@
       ]
     },
     {
-      "topic": "brighton vs ipswich town",
-      "slug": "brighton-vs-ipswich-town",
-      "traffic": 1700,
+      "topic": "gulf giants vs abu dhabi knight riders",
+      "slug": "gulf-giants-vs-abu-dhabi-knight-riders",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "SG",
         "PK"
       ]
     },
     {
-      "topic": "ajax fc",
-      "slug": "ajax-fc",
-      "traffic": 2300,
+      "topic": "chuba hubbard",
+      "slug": "chuba-hubbard",
+      "traffic": 1100,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "shilpa shetty",
-      "slug": "shilpa-shetty",
+      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
+      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
+      "traffic": 2100,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "psv vs pec zwolle",
+      "slug": "psv-vs-pec-zwolle",
+      "traffic": 900,
+      "geos": [
+        "US",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "sean tucker",
+      "slug": "sean-tucker",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "paramount+",
+      "slug": "paramount",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
       "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dexter lawrence",
-      "slug": "dexter-lawrence",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "budget airline shuts down forever",
-      "slug": "budget-airline-shuts-down-forever",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IE"
       ]
     },
     {
@@ -233,11 +198,11 @@
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
+      "topic": "andre fletcher",
+      "slug": "andre-fletcher",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "AE"
       ]
     },
     {
@@ -249,29 +214,62 @@
       ]
     },
     {
-      "topic": "ivan van zyl",
-      "slug": "ivan-van-zyl",
-      "traffic": 2000,
+      "topic": "nottingham forest vs everton f.c. standings",
+      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "traffic": 1100,
       "geos": [
-        "ZA"
+        "NZ",
+        "SG"
       ]
     },
     {
-      "topic": "brighton & hove albion f.c. vs ipswich town standings",
-      "slug": "brighton-hove-albion-f-c-vs-ipswich-town-standings",
-      "traffic": 2000,
+      "topic": "finn allen",
+      "slug": "finn-allen",
+      "traffic": 1500,
       "geos": [
-        "MY"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "ajax",
-      "slug": "ajax",
-      "traffic": 1200,
+      "topic": "pakistan vs west indies",
+      "slug": "pakistan-vs-west-indies",
+      "traffic": 700,
       "geos": [
-        "ZA",
-        "KE",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "colts vs titans",
+      "slug": "colts-vs-titans",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "premier league games",
+      "slug": "premier-league-games",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "young apostles fc vs accra hearts of oak s.c. standings",
+      "slug": "young-apostles-fc-vs-accra-hearts-of-oak-s-c-standings",
+      "traffic": 2000,
+      "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "deion sanders",
+      "slug": "deion-sanders",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
