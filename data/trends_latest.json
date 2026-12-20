@@ -1,44 +1,62 @@
 {
-  "updated": "2026-12-20T11:01:22+00:00",
+  "updated": "2026-12-20T12:01:24+00:00",
   "items": [
     {
-      "topic": "electricity",
-      "slug": "electricity",
-      "traffic": 200000,
+      "topic": "fiorentina vs bologna",
+      "slug": "fiorentina-vs-bologna",
+      "traffic": 4100,
+      "geos": [
+        "US",
+        "IN",
+        "AU",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "sharks vs bulls player ratings",
+      "slug": "sharks-vs-bulls-player-ratings",
+      "traffic": 10000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "today kerala lottery result",
-      "slug": "today-kerala-lottery-result",
-      "traffic": 10000,
+      "topic": "sc delhi vs churchill brothers",
+      "slug": "sc-delhi-vs-churchill-brothers",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "kuching vs selangor",
-      "slug": "kuching-vs-selangor",
-      "traffic": 10000,
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
+      "traffic": 2800,
       "geos": [
-        "MY"
+        "AU",
+        "GB",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "fc barcelona vs real sociedad standings",
-      "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 10000,
+      "topic": "kopitiam 50 cent drinks singapore",
+      "slug": "kopitiam-50-cent-drinks-singapore",
+      "traffic": 5000,
       "geos": [
-        "GH"
+        "SG"
       ]
     },
     {
@@ -51,52 +69,46 @@
       ]
     },
     {
-      "topic": "antti niemi",
-      "slug": "antti-niemi",
-      "traffic": 2000,
+      "topic": "arsenal vs man utd",
+      "slug": "arsenal-vs-man-utd",
+      "traffic": 2100,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "starship",
-      "slug": "starship",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 2000,
-      "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 2000,
+      "topic": "tnt katropa vs road warriors",
+      "slug": "tnt-katropa-vs-road-warriors",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "PH"
       ]
     },
     {
-      "topic": "milwaukee bucks gary trent jr",
-      "slug": "milwaukee-bucks-gary-trent-jr",
-      "traffic": 2000,
+      "topic": "arema vs persib",
+      "slug": "arema-vs-persib",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "heather locklear",
-      "slug": "heather-locklear",
-      "traffic": 1000,
+      "topic": "charlton vs arsenal",
+      "slug": "charlton-vs-arsenal",
+      "traffic": 1700,
       "geos": [
-        "US"
+        "GB",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "bank cyber attack canada",
+      "slug": "bank-cyber-attack-canada",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -105,22 +117,6 @@
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "ntuc member coffee discount",
-      "slug": "ntuc-member-coffee-discount",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ronan o'gara la rochelle defeat",
-      "slug": "ronan-o-gara-la-rochelle-defeat",
-      "traffic": 2000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -133,49 +129,57 @@
       ]
     },
     {
-      "topic": "endrick",
-      "slug": "endrick",
-      "traffic": 1200,
+      "topic": "antti niemi died",
+      "slug": "antti-niemi-died",
+      "traffic": 700,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "clarkson criticizes hamilton after musk",
-      "slug": "clarkson-criticizes-hamilton-after-musk",
-      "traffic": 1000,
+      "topic": "gerville luistro",
+      "slug": "gerville-luistro",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "liga super",
-      "slug": "liga-super",
+      "topic": "south africa economic growth prospects",
+      "slug": "south-africa-economic-growth-prospects",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "soccer laduma",
+      "slug": "soccer-laduma",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "mangsa",
+      "slug": "mangsa",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "arema vs persib",
-      "slug": "arema-vs-persib",
+      "topic": "penyanyi",
+      "slug": "penyanyi",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "kerala lottery result today 3pm",
-      "slug": "kerala-lottery-result-today-3pm",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bank cyber attack canada",
-      "slug": "bank-cyber-attack-canada",
+      "topic": "donald trump",
+      "slug": "donald-trump",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -190,27 +194,16 @@
       ]
     },
     {
-      "topic": "ray gunn rotten tomatoes",
-      "slug": "ray-gunn-rotten-tomatoes",
-      "traffic": 600,
+      "topic": "soldier",
+      "slug": "soldier",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB"
+        "GH"
       ]
     },
     {
-      "topic": "lamine yamal",
-      "slug": "lamine-yamal",
-      "traffic": 700,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "to",
-      "slug": "to",
+      "topic": "solstice 2026",
+      "slug": "solstice-2026",
       "traffic": 500,
       "geos": [
         "US"
@@ -233,19 +226,36 @@
       ]
     },
     {
-      "topic": "yellow wind warning",
-      "slug": "yellow-wind-warning",
+      "topic": "police",
+      "slug": "police",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
+      "topic": "bohemians kit launch ad issues",
+      "slug": "bohemians-kit-launch-ad-issues",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "weather warning",
+      "slug": "weather-warning",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "aberdeen vs celtic",
+      "slug": "aberdeen-vs-celtic",
+      "traffic": 700,
+      "geos": [
+        "IE",
+        "NG"
       ]
     }
   ]

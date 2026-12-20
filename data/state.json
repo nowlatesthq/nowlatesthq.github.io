@@ -1,8 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/weather-tomorrow/",
-    "https://nowlatesthq.github.io/donald-trump/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2026-12-20": 40
   },
