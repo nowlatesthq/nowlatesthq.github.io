@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20T12:01:24+00:00",
+  "updated": "2026-12-20T13:01:22+00:00",
   "items": [
     {
-      "topic": "fiorentina vs bologna",
-      "slug": "fiorentina-vs-bologna",
-      "traffic": 4100,
+      "topic": "charlton vs arsenal",
+      "slug": "charlton-vs-arsenal",
+      "traffic": 5000,
       "geos": [
         "US",
-        "IN",
         "AU",
+        "IE",
         "MY",
         "NG",
         "KE",
@@ -17,38 +17,31 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "aberdeen vs celtic",
+      "slug": "aberdeen-vs-celtic",
+      "traffic": 4200,
       "geos": [
-        "CA"
+        "AU",
+        "IE",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "sharks vs bulls player ratings",
-      "slug": "sharks-vs-bulls-player-ratings",
+      "topic": "tnt katropa vs road warriors",
+      "slug": "tnt-katropa-vs-road-warriors",
       "traffic": 10000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "sc delhi vs churchill brothers",
-      "slug": "sc-delhi-vs-churchill-brothers",
+      "topic": "rrb ntpc",
+      "slug": "rrb-ntpc",
       "traffic": 5000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
-      "traffic": 2800,
-      "geos": [
-        "AU",
-        "GB",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -60,81 +53,93 @@
       ]
     },
     {
-      "topic": "hobart hurricanes vs perth scorchers",
-      "slug": "hobart-hurricanes-vs-perth-scorchers",
-      "traffic": 5500,
+      "topic": "police",
+      "slug": "police",
+      "traffic": 2400,
       "geos": [
-        "PK",
+        "IN",
+        "IE",
         "AE"
       ]
     },
     {
-      "topic": "arsenal vs man utd",
-      "slug": "arsenal-vs-man-utd",
-      "traffic": 2100,
+      "topic": "fiorentina vs bologna",
+      "slug": "fiorentina-vs-bologna",
+      "traffic": 2000,
       "geos": [
         "AU",
-        "GB"
+        "SG",
+        "MY",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "tnt katropa vs road warriors",
-      "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 5000,
+      "topic": "rayo vs málaga",
+      "slug": "rayo-vs-malaga",
+      "traffic": 1500,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "arema vs persib",
-      "slug": "arema-vs-persib",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "charlton vs arsenal",
-      "slug": "charlton-vs-arsenal",
-      "traffic": 1700,
-      "geos": [
+        "IN",
         "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "politics",
+      "slug": "politics",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "international student",
+      "slug": "international-student",
+      "traffic": 1400,
+      "geos": [
+        "IN",
+        "NG",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "rayo vallecano - málaga",
+      "slug": "rayo-vallecano-malaga",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "man city vs everton",
+      "slug": "man-city-vs-everton",
+      "traffic": 1500,
+      "geos": [
+        "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "bank cyber attack canada",
-      "slug": "bank-cyber-attack-canada",
-      "traffic": 2000,
+      "topic": "united arab emirates national cricket team vs namibia national cricket team standings",
+      "slug": "united-arab-emirates-national-cricket-team-vs-namibia-national-cricket",
+      "traffic": 1200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jim beam homegrown headliner exits",
-      "slug": "jim-beam-homegrown-headliner-exits",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "antti niemi died",
-      "slug": "antti-niemi-died",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
+        "AU",
+        "AE"
       ]
     },
     {
@@ -146,64 +151,81 @@
       ]
     },
     {
-      "topic": "south africa economic growth prospects",
-      "slug": "south-africa-economic-growth-prospects",
+      "topic": "restaurant",
+      "slug": "restaurant",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "soccer laduma",
-      "slug": "soccer-laduma",
+      "topic": "n1",
+      "slug": "n1",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "mangsa",
-      "slug": "mangsa",
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "HK"
       ]
     },
     {
-      "topic": "penyanyi",
-      "slug": "penyanyi",
+      "topic": "女神配對計劃2",
+      "slug": "2",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "HK"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
+      "topic": "senators vs blackhawks",
+      "slug": "senators-vs-blackhawks",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "mike phillips baseball",
-      "slug": "mike-phillips-baseball",
+      "topic": "gardien de but",
+      "slug": "gardien-de-but",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "soldier",
-      "slug": "soldier",
+      "topic": "temba bavuma",
+      "slug": "temba-bavuma",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "colchester vs fleetwood",
+      "slug": "colchester-vs-fleetwood",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "KE"
+      ]
+    },
+    {
+      "topic": "power outage",
+      "slug": "power-outage",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "solstice 2026",
-      "slug": "solstice-2026",
+      "topic": "malik willis",
+      "slug": "malik-willis",
       "traffic": 500,
       "geos": [
         "US"
@@ -226,36 +248,27 @@
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
+      "topic": "kobbie mainoo",
+      "slug": "kobbie-mainoo",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "bohemians kit launch ad issues",
-      "slug": "bohemians-kit-launch-ad-issues",
-      "traffic": 1000,
+      "topic": "chelsea fc",
+      "slug": "chelsea-fc",
+      "traffic": 500,
       "geos": [
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "weather warning",
-      "slug": "weather-warning",
-      "traffic": 1000,
+      "topic": "kerch railway bridge",
+      "slug": "kerch-railway-bridge",
+      "traffic": 500,
       "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "aberdeen vs celtic",
-      "slug": "aberdeen-vs-celtic",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "NG"
+        "GB"
       ]
     }
   ]
