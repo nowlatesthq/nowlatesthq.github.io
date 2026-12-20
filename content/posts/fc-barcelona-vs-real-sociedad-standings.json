@@ -12,6 +12,7 @@
     "soccer standings"
   ],
   "key_points": [
+    "Barcelona extends their La Liga lead to 11 points following a 3-0 win over Real Sociedad.",
     "Barcelona secured a victory over Real Sociedad to extend their lead in the La Liga standings.",
     "Raphinha made history with a stellar performance, scoring a crucial double for the Catalan side.",
     "Hansi Flick praised his squad's resilience as they played a portion of the match with 10 men."
@@ -41,6 +42,21 @@
   ],
   "traffic": 52400,
   "sources": [
+    {
+      "title": "Four talking points from Barcelona 3-0 Real Sociedad as Raphinha stars again with double",
+      "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141352/talking-points-from-real-sociedad-raphinha-double",
+      "source": "Barca Blaugranes"
+    },
+    {
+      "title": "Barcelona 3-0 Real Sociedad - La Liga result as 10-man Barcelona put three past Sociedad and go 11 points clear",
+      "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml",
+      "source": "TNT Sports"
+    },
+    {
+      "title": "Barcelona - Real Sociedad LIVE. LALIGA EA Sports latest updates",
+      "url": "https://www.marca.com/en/soccer/laliga-ea-sports/barcelona-real-sociedad/2026/12/19/01_0101_20261219_178_188-live.html",
+      "source": "MARCA"
+    },
     {
       "title": "‘I’m in love with my team’ - Hansi Flick hails Barcelona after Real Sociedad win",
       "url": "https://www.barcablaugranes.com/barcelona-la-liga/141393/hansi-flick-hails-barcelona-after-real-sociedad",
@@ -74,10 +90,15 @@
     "credit_url": ""
   },
   "published": "2026-12-20T00:01:44+00:00",
-  "modified": "2026-12-20T00:01:44+00:00",
+  "modified": "2026-12-20T09:02:13+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-20T09:02:13+00:00",
+      "html": "<p>Recent coverage following Barcelona's decisive three-goal triumph over Real Sociedad highlights the widening margin at the top of the table. Hansi Flick's squad successfully navigated a stretch with ten players on the pitch to claim the clean sheet victory.</p><p>Raphinha delivered another standout display, netting two goals to anchor the Catalan club's latest success. With this result, the league leaders have extended their advantage to an 11-point margin in the standings. Analysts and outlets continue to evaluate the tactical implications of the match as details are still emerging from the fixture.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "FC Barcelona vs Real Sociedad standings today and La Liga lead",

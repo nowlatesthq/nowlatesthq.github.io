@@ -1,179 +1,132 @@
 {
-  "updated": "2026-12-20T08:01:25+00:00",
+  "updated": "2026-12-20T09:01:32+00:00",
   "items": [
     {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 10000,
+      "topic": "electricity",
+      "slug": "electricity",
+      "traffic": 500000,
       "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
-      "topic": "fc barcelona vs real sociedad standings",
-      "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 15000,
+      "topic": "hobart hurricanes vs perth scorchers",
+      "slug": "hobart-hurricanes-vs-perth-scorchers",
+      "traffic": 7100,
       "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "barcelona vs real sociedad",
-      "slug": "barcelona-vs-real-sociedad",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "glenn phillips",
-      "slug": "glenn-phillips",
-      "traffic": 4000,
-      "geos": [
-        "IN",
         "AU",
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 2400,
-      "geos": [
-        "GB",
-        "ZA",
-        "MY",
+        "PK",
         "AE"
       ]
     },
     {
       "topic": "fake cyclist protest image singapore",
       "slug": "fake-cyclist-protest-image-singapore",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "hobart hurricanes vs perth scorchers",
-      "slug": "hobart-hurricanes-vs-perth-scorchers",
-      "traffic": 2500,
+      "topic": "fc barcelona vs real sociedad standings",
+      "slug": "fc-barcelona-vs-real-sociedad-standings",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 1900,
+      "topic": "tragedi",
+      "slug": "tragedi",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "HK"
+        "MY"
       ]
     },
     {
-      "topic": "artificial intelligence hacking surge",
-      "slug": "artificial-intelligence-hacking-surge",
+      "topic": "u19 t20 asia cup",
+      "slug": "u19-t20-asia-cup",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sco vs hur",
-      "slug": "sco-vs-hur",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "coles christmas gains woolworths aldi",
-      "slug": "coles-christmas-gains-woolworths-aldi",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team vs australia national cricket team",
-      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
-      "traffic": 1600,
-      "geos": [
-        "ZA",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "doomsday budget",
-      "slug": "doomsday-budget",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jim beam homegrown headliner exits",
-      "slug": "jim-beam-homegrown-headliner-exits",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "death notice",
-      "slug": "death-notice",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "israel",
-      "slug": "israel",
+      "topic": "endrick",
+      "slug": "endrick",
       "traffic": 1200,
       "geos": [
-        "ZA",
+        "SG",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "counterterrorism",
+      "slug": "counterterrorism",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "zimbabwe bank south africa exit",
+      "slug": "zimbabwe-bank-south-africa-exit",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "kuching vs selangor",
+      "slug": "kuching-vs-selangor",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "estevao willian",
+      "slug": "estevao-willian",
+      "traffic": 1300,
+      "geos": [
+        "GB",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "adelaide united vs newcastle jets",
-      "slug": "adelaide-united-vs-newcastle-jets",
-      "traffic": 1000,
+      "topic": "new zealand national cricket team vs australia national cricket team",
+      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "king charles andy burnham",
-      "slug": "king-charles-andy-burnham",
+      "topic": "services vs saurashtra",
+      "slug": "services-vs-saurashtra",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "services cricket team vs saurashtra cricket team",
+      "slug": "services-cricket-team-vs-saurashtra-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "israel",
+      "slug": "israel",
+      "traffic": 1100,
+      "geos": [
+        "ZA",
+        "NG",
+        "GH"
       ]
     },
     {
@@ -181,7 +134,7 @@
       "slug": "fc-barcelona-vs-real-sociedad",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "GH"
       ]
     },
     {
@@ -193,11 +146,21 @@
       ]
     },
     {
-      "topic": "roma vs juventus",
-      "slug": "roma-vs-juventus",
-      "traffic": 2000,
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 900,
       "geos": [
-        "GH"
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "did sentry die in doomsday",
+      "slug": "did-sentry-die-in-doomsday",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -209,24 +172,8 @@
       ]
     },
     {
-      "topic": "daycare",
-      "slug": "daycare",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pedro pascal",
-      "slug": "pedro-pascal",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liam lawson news",
-      "slug": "liam-lawson-news",
+      "topic": "nathan smith",
+      "slug": "nathan-smith",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -241,19 +188,67 @@
       ]
     },
     {
-      "topic": "daily mirror",
-      "slug": "daily-mirror",
+      "topic": "bubble tea",
+      "slug": "bubble-tea",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ronan o'gara la rochelle defeat",
+      "slug": "ronan-o-gara-la-rochelle-defeat",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
+      "topic": "devin haney vs liam paro fight time",
+      "slug": "devin-haney-vs-liam-paro-fight-time",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "PH"
+      ]
+    },
+    {
+      "topic": "arema vs persib",
+      "slug": "arema-vs-persib",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "nikhil chaudhary",
+      "slug": "nikhil-chaudhary",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "does doomsday have a post credit scene",
+      "slug": "does-doomsday-have-a-post-credit-scene",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dinghy",
+      "slug": "dinghy",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "heather locklear",
+      "slug": "heather-locklear",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
