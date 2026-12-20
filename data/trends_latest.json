@@ -1,19 +1,17 @@
 {
-  "updated": "2026-12-20T20:01:32+00:00",
+  "updated": "2026-12-20T21:01:24+00:00",
   "items": [
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 70900,
+      "traffic": 75200,
       "geos": [
-        "IN",
-        "AU",
         "NZ",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -21,31 +19,12 @@
       ]
     },
     {
-      "topic": "al-nassr vs al kholood",
-      "slug": "al-nassr-vs-al-kholood",
-      "traffic": 21400,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 55000,
       "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "PK"
-      ]
-    },
-    {
-      "topic": "packers",
-      "slug": "packers",
-      "traffic": 20000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "arsenal f.c. vs manchester united f.c. standings",
-      "slug": "arsenal-f-c-vs-manchester-united-f-c-standings",
-      "traffic": 22000,
-      "geos": [
-        "PH",
-        "MY"
+        "GB",
+        "IE"
       ]
     },
     {
@@ -58,89 +37,92 @@
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 10000,
+      "topic": "arsenal f.c. vs manchester united f.c. standings",
+      "slug": "arsenal-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 20000,
       "geos": [
-        "AU"
+        "MY"
       ]
     },
     {
-      "topic": "rockets vs raptors",
-      "slug": "rockets-vs-raptors",
-      "traffic": 3000,
+      "topic": "real madrid vs",
+      "slug": "real-madrid-vs",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 2200,
+      "topic": "beau greaves",
+      "slug": "beau-greaves",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
+      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
+      "traffic": 5100,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "atalanta vs napoli",
+      "slug": "atalanta-vs-napoli",
+      "traffic": 1700,
       "geos": [
         "AU",
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "panthers schedule",
-      "slug": "panthers-schedule",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jacory croskey-merritt",
-      "slug": "jacory-croskey-merritt",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ben sauls",
-      "slug": "ben-sauls",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rc celta de vigo vs atlético madrid",
-      "slug": "rc-celta-de-vigo-vs-atletico-madrid",
-      "traffic": 2000,
-      "geos": [
+        "IE",
         "MY",
-        "KE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "atalanta vs napoli",
-      "slug": "atalanta-vs-napoli",
-      "traffic": 1200,
+      "topic": "malik nabers",
+      "slug": "malik-nabers",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "CA",
-        "MY",
-        "AE",
-        "GH"
+        "US"
       ]
     },
     {
-      "topic": "psv vs pec zwolle",
-      "slug": "psv-vs-pec-zwolle",
-      "traffic": 1800,
+      "topic": "olivia babcock",
+      "slug": "olivia-babcock",
+      "traffic": 2000,
       "geos": [
-        "IN",
+        "US"
+      ]
+    },
+    {
+      "topic": "kylian mbappé",
+      "slug": "kylian-mbappe",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "psv",
+      "slug": "psv",
+      "traffic": 3200,
+      "geos": [
         "ZA",
         "NG",
-        "KE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "deportivo alavés vs elche cf standings",
+      "slug": "deportivo-alaves-vs-elche-cf-standings",
+      "traffic": 2700,
+      "geos": [
+        "ZA",
+        "NG",
         "GH"
       ]
     },
@@ -154,78 +136,56 @@
       ]
     },
     {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
-      "traffic": 2100,
+      "topic": "deportivo de la coruna vs real madrid lineups",
+      "slug": "deportivo-de-la-coruna-vs-real-madrid-lineups",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "nottingham forest vs everton f.c. standings",
-      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "topic": "ukraine crimea bridge attack",
+      "slug": "ukraine-crimea-bridge-attack",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tj watt",
+      "slug": "tj-watt",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 1500,
+      "geos": [
+        "NZ",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "rc celta de vigo vs atlético madrid",
+      "slug": "rc-celta-de-vigo-vs-atletico-madrid",
+      "traffic": 1000,
+      "geos": [
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al kholood",
+      "slug": "al-nassr-vs-al-kholood",
       "traffic": 1200,
       "geos": [
-        "AU",
         "NZ",
         "SG"
-      ]
-    },
-    {
-      "topic": "tommy tremble",
-      "slug": "tommy-tremble",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nico collins",
-      "slug": "nico-collins",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "2026 strictly finale overnight ratings",
-      "slug": "2026-strictly-finale-overnight-ratings",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "andre fletcher",
-      "slug": "andre-fletcher",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "cameron diaz",
-      "slug": "cameron-diaz",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gary oneil",
-      "slug": "gary-oneil",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jude law",
-      "slug": "jude-law",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -246,24 +206,12 @@
       ]
     },
     {
-      "topic": "union berlin vs hoffenheim standings",
-      "slug": "union-berlin-vs-hoffenheim-standings",
+      "topic": "nets vs wizards",
+      "slug": "nets-vs-wizards",
       "traffic": 1200,
       "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "alavés vs elche",
-      "slug": "alaves-vs-elche",
-      "traffic": 900,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "AE"
+        "AU",
+        "PH"
       ]
     },
     {
@@ -275,13 +223,53 @@
       ]
     },
     {
-      "topic": "psv",
-      "slug": "psv",
+      "topic": "napoli fc",
+      "slug": "napoli-fc",
       "traffic": 1100,
       "geos": [
         "ZA",
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "madrid",
+      "slug": "madrid",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "real madrid match today",
+      "slug": "real-madrid-match-today",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "young apostles fc vs accra hearts of oak s.c. standings",
+      "slug": "young-apostles-fc-vs-accra-hearts-of-oak-s-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "gta 6 snow",
+      "slug": "gta-6-snow",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kevin mccallister",
+      "slug": "kevin-mccallister",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
