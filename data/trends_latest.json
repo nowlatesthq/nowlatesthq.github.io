@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-20T02:01:25+00:00",
+  "updated": "2026-12-20T03:01:31+00:00",
   "items": [
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 36700,
+      "traffic": 44500,
       "geos": [
-        "NZ",
         "IE",
         "ZA",
         "NG",
@@ -26,32 +25,39 @@
       ]
     },
     {
+      "topic": "bulls game",
+      "slug": "bulls-game",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anthony cacace fight",
+      "slug": "anthony-cacace-fight",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "saint-pierre milizac vs psg",
       "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 11000,
+      "traffic": 9000,
       "geos": [
         "KE",
-        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "liverpool f.c. vs tottenham standings",
-      "slug": "liverpool-f-c-vs-tottenham-standings",
-      "traffic": 7000,
+      "topic": "bills vs bears",
+      "slug": "bills-vs-bears",
+      "traffic": 3200,
       "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "hailee steinfeld",
-      "slug": "hailee-steinfeld",
-      "traffic": 2100,
-      "geos": [
-        "US",
-        "CA"
+        "GB",
+        "NZ",
+        "IE"
       ]
     },
     {
@@ -66,47 +72,30 @@
       ]
     },
     {
-      "topic": "waimakariri river",
-      "slug": "waimakariri-river",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "bills vs bears",
-      "slug": "bills-vs-bears",
-      "traffic": 1600,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH",
-        "IE"
-      ]
-    },
-    {
-      "topic": "landon jackson",
-      "slug": "landon-jackson",
+      "topic": "dillon thieneman",
+      "slug": "dillon-thieneman",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south carolina vs ucla",
-      "slug": "south-carolina-vs-ucla",
-      "traffic": 2000,
+      "topic": "nam vs uae",
+      "slug": "nam-vs-uae",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "IN",
+        "AU"
       ]
     },
     {
       "topic": "nfl",
       "slug": "nfl",
-      "traffic": 2200,
+      "traffic": 1300,
       "geos": [
         "SG",
-        "IE"
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -119,59 +108,54 @@
       ]
     },
     {
-      "topic": "gary trent jr",
-      "slug": "gary-trent-jr",
+      "topic": "kalif raymond",
+      "slug": "kalif-raymond",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dj moore",
-      "slug": "dj-moore",
+      "topic": "jahdae walker",
+      "slug": "jahdae-walker",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jennifer garner",
-      "slug": "jennifer-garner",
+      "topic": "channing tatum",
+      "slug": "channing-tatum",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
+      "topic": "daily mirror",
+      "slug": "daily-mirror",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "IE"
       ]
     },
     {
-      "topic": "lelaki",
-      "slug": "lelaki",
+      "topic": "liverpool f.c. vs tottenham standings",
+      "slug": "liverpool-f-c-vs-tottenham-standings",
       "traffic": 2000,
       "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "canadien montreal",
-      "slug": "canadien-montreal",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "christmas storm forecast",
-      "slug": "christmas-storm-forecast",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -192,35 +176,43 @@
       ]
     },
     {
-      "topic": "melissa fumero",
-      "slug": "melissa-fumero",
+      "topic": "abel ramos",
+      "slug": "abel-ramos",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "directv",
-      "slug": "directv",
+      "topic": "clay matthews",
+      "slug": "clay-matthews",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the night before",
-      "slug": "the-night-before",
+      "topic": "deone walker",
+      "slug": "deone-walker",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "car driven on cycle bridge",
-      "slug": "car-driven-on-cycle-bridge",
+      "topic": "alice huang",
+      "slug": "alice-huang",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
+      ]
+    },
+    {
+      "topic": "tariff",
+      "slug": "tariff",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -232,29 +224,22 @@
       ]
     },
     {
-      "topic": "kate o connor",
-      "slug": "kate-o-connor",
-      "traffic": 1000,
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
+      "traffic": 400,
       "geos": [
-        "IE"
+        "GB",
+        "NZ",
+        "MY"
       ]
     },
     {
-      "topic": "alice huang",
-      "slug": "alice-huang",
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
       "traffic": 700,
       "geos": [
         "SG",
-        "HK"
-      ]
-    },
-    {
-      "topic": "bears vs bills",
-      "slug": "bears-vs-bills",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
+        "MY"
       ]
     },
     {
@@ -263,6 +248,23 @@
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 700,
+      "geos": [
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "classement canadiens de montréal",
+      "slug": "classement-canadiens-de-montreal",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
