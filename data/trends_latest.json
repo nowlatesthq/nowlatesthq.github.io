@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-20T13:01:22+00:00",
+  "updated": "2026-12-20T14:01:23+00:00",
   "items": [
     {
-      "topic": "charlton vs arsenal",
-      "slug": "charlton-vs-arsenal",
-      "traffic": 5000,
+      "topic": "brighton vs ipswich town",
+      "slug": "brighton-vs-ipswich-town",
+      "traffic": 13600,
       "geos": [
         "US",
+        "CA",
         "AU",
+        "GB",
+        "SG",
         "IE",
+        "ZA",
         "MY",
         "NG",
         "KE",
@@ -17,15 +21,49 @@
       ]
     },
     {
-      "topic": "aberdeen vs celtic",
-      "slug": "aberdeen-vs-celtic",
-      "traffic": 4200,
+      "topic": "sunderland vs palace",
+      "slug": "sunderland-vs-palace",
+      "traffic": 15400,
       "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
+        "SG",
         "IE",
         "ZA",
+        "MY",
         "NG",
-        "KE"
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "odisha vs kerala blasters",
+      "slug": "odisha-vs-kerala-blasters",
+      "traffic": 21200,
+      "geos": [
+        "IN",
+        "GB",
+        "AE"
+      ]
+    },
+    {
+      "topic": "nottm forest vs everton",
+      "slug": "nottm-forest-vs-everton",
+      "traffic": 11000,
+      "geos": [
+        "IN",
+        "AU",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -37,141 +75,89 @@
       ]
     },
     {
-      "topic": "rrb ntpc",
-      "slug": "rrb-ntpc",
-      "traffic": 5000,
+      "topic": "aberdeen vs celtic",
+      "slug": "aberdeen-vs-celtic",
+      "traffic": 2600,
       "geos": [
-        "IN"
+        "CA",
+        "AU",
+        "IE"
       ]
     },
     {
-      "topic": "kopitiam 50 cent drinks singapore",
-      "slug": "kopitiam-50-cent-drinks-singapore",
-      "traffic": 5000,
+      "topic": "charlton vs arsenal",
+      "slug": "charlton-vs-arsenal",
+      "traffic": 1500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "IE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "fiorentina vs bologna",
-      "slug": "fiorentina-vs-bologna",
-      "traffic": 2000,
-      "geos": [
+        "CA",
         "AU",
         "SG",
+        "IE",
         "MY",
         "AE",
         "GH"
       ]
     },
     {
+      "topic": "gerville luistro",
+      "slug": "gerville-luistro",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
       "topic": "rayo vs málaga",
       "slug": "rayo-vs-malaga",
-      "traffic": 1500,
+      "traffic": 1300,
       "geos": [
-        "IN",
-        "GB",
-        "ZA",
         "MY",
-        "NG",
+        "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "politics",
-      "slug": "politics",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "international student",
-      "slug": "international-student",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "NG",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
-      "traffic": 2200,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "rayo vallecano - málaga",
-      "slug": "rayo-vallecano-malaga",
+      "topic": "feyenoord vs twente",
+      "slug": "feyenoord-vs-twente",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man city vs everton",
-      "slug": "man-city-vs-everton",
-      "traffic": 1500,
-      "geos": [
+        "IN",
         "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "united arab emirates national cricket team vs namibia national cricket team standings",
-      "slug": "united-arab-emirates-national-cricket-team-vs-namibia-national-cricket",
-      "traffic": 1200,
+      "topic": "wales christmas weather",
+      "slug": "wales-christmas-weather",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "AE"
+        "GB"
       ]
     },
     {
-      "topic": "gerville luistro",
-      "slug": "gerville-luistro",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "restaurant",
-      "slug": "restaurant",
+      "topic": "o.r. tambo international airport",
+      "slug": "o-r-tambo-international-airport",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "n1",
-      "slug": "n1",
+      "topic": "soh wooi yik marriage",
+      "slug": "soh-wooi-yik-marriage",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 2000,
-      "geos": [
-        "HK"
+        "MY"
       ]
     },
     {
@@ -183,49 +169,51 @@
       ]
     },
     {
-      "topic": "senators vs blackhawks",
-      "slug": "senators-vs-blackhawks",
+      "topic": "israel protests netanyahu",
+      "slug": "israel-protests-netanyahu",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "gardien de but",
-      "slug": "gardien-de-but",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "temba bavuma",
-      "slug": "temba-bavuma",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "colchester vs fleetwood",
-      "slug": "colchester-vs-fleetwood",
+      "topic": "lewis hamilton",
+      "slug": "lewis-hamilton",
       "traffic": 600,
       "geos": [
-        "GB",
-        "KE"
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "power outage",
-      "slug": "power-outage",
+      "topic": "rayo vallecano",
+      "slug": "rayo-vallecano",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "wsl",
+      "slug": "wsl",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "NG"
       ]
     },
     {
-      "topic": "malik willis",
-      "slug": "malik-willis",
+      "topic": "epstein files transparency act",
+      "slug": "epstein-files-transparency-act",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sugar cookie recipe",
+      "slug": "sugar-cookie-recipe",
       "traffic": 500,
       "geos": [
         "US"
@@ -248,27 +236,59 @@
       ]
     },
     {
-      "topic": "kobbie mainoo",
-      "slug": "kobbie-mainoo",
+      "topic": "traffic collision",
+      "slug": "traffic-collision",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "chelsea fc",
-      "slug": "chelsea-fc",
+      "topic": "court",
+      "slug": "court",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kerch railway bridge",
-      "slug": "kerch-railway-bridge",
+      "topic": "nottingham forest",
+      "slug": "nottingham-forest",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "tokyo snow forecast",
+      "slug": "tokyo-snow-forecast",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "supreme court",
+      "slug": "supreme-court",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "kedudukan kuching city f.c. lwn selangor f.c.",
+      "slug": "kedudukan-kuching-city-f-c-lwn-selangor-f-c",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "cuaca besok",
+      "slug": "cuaca-besok",
+      "traffic": 1000,
+      "geos": [
+        "HK"
       ]
     }
   ]
