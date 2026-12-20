@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T23:01:27+00:00",
+  "updated": "2026-12-20T00:01:24+00:00",
   "items": [
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 48700,
+      "traffic": 52400,
       "geos": [
         "IN",
-        "CA",
-        "GB",
+        "NZ",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
@@ -23,11 +23,9 @@
     {
       "topic": "barcelona vs real sociedad",
       "slug": "barcelona-vs-real-sociedad",
-      "traffic": 67200,
+      "traffic": 62200,
       "geos": [
         "SG",
-        "PH",
-        "MY",
         "KE",
         "AE",
         "HK",
@@ -35,9 +33,25 @@
       ]
     },
     {
-      "topic": "nfl games today",
-      "slug": "nfl-games-today",
+      "topic": "travis head",
+      "slug": "travis-head",
       "traffic": 50000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "texas tech vs miami fl",
+      "slug": "texas-tech-vs-miami-fl",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texas tech football",
+      "slug": "texas-tech-football",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
@@ -45,11 +59,10 @@
     {
       "topic": "saint-pierre milizac vs psg",
       "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 11200,
+      "traffic": 10400,
       "geos": [
         "NZ",
         "SG",
-        "MY",
         "KE",
         "PK",
         "AE",
@@ -57,48 +70,39 @@
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 7400,
+      "topic": "roma vs juventus",
+      "slug": "roma-vs-juventus",
+      "traffic": 4200,
       "geos": [
-        "CA",
-        "AU",
-        "NZ",
-        "IE"
+        "SG",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "liverpool f.c. vs tottenham standings",
-      "slug": "liverpool-f-c-vs-tottenham-standings",
-      "traffic": 13000,
-      "geos": [
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "thomas müller comments on mls",
-      "slug": "thomas-muller-comments-on-mls",
+      "topic": "waimakariri river",
+      "slug": "waimakariri-river",
       "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "coach",
-      "slug": "coach",
-      "traffic": 10000,
       "geos": [
         "NZ"
       ]
     },
     {
+      "topic": "rb leipzig vs borussia dortmund standings",
+      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
+      "traffic": 2900,
+      "geos": [
+        "ZA",
+        "MY",
+        "KE",
+        "GH"
+      ]
+    },
+    {
       "topic": "ac milan vs como 1907 standings",
       "slug": "ac-milan-vs-como-1907-standings",
-      "traffic": 4200,
+      "traffic": 3200,
       "geos": [
-        "MY",
         "KE",
         "PK",
         "AE",
@@ -106,38 +110,46 @@
       ]
     },
     {
-      "topic": "earthshot prize",
-      "slug": "earthshot-prize",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "barca match",
-      "slug": "barca-match",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "jalen hurts",
-      "slug": "jalen-hurts",
+      "topic": "supreme court of the united states",
+      "slug": "supreme-court-of-the-united-states",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "roma vs juventus",
-      "slug": "roma-vs-juventus",
-      "traffic": 2600,
+      "topic": "eagles vs seahawks",
+      "slug": "eagles-vs-seahawks",
+      "traffic": 2100,
       "geos": [
-        "SG",
+        "NZ",
+        "PH",
+        "IE"
+      ]
+    },
+    {
+      "topic": "liverpool f.c. vs tottenham standings",
+      "slug": "liverpool-f-c-vs-tottenham-standings",
+      "traffic": 3000,
+      "geos": [
         "PK",
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "prince",
+      "slug": "prince",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "roblox 2026 wrapped",
+      "slug": "roblox-2026-wrapped",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -149,130 +161,77 @@
       ]
     },
     {
-      "topic": "rb leipzig vs borussia dortmund standings",
-      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
-      "traffic": 1700,
+      "topic": "hornets vs trail blazers",
+      "slug": "hornets-vs-trail-blazers",
+      "traffic": 1200,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "smu basketball",
-      "slug": "smu-basketball",
+      "topic": "arkansas vs arizona",
+      "slug": "arkansas-vs-arizona",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "waimakariri river",
-      "slug": "waimakariri-river",
-      "traffic": 2000,
+      "topic": "cooper kupp",
+      "slug": "cooper-kupp",
+      "traffic": 1000,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "andy burnham king charles dispute",
-      "slug": "andy-burnham-king-charles-dispute",
+      "topic": "dune 3 cast",
+      "slug": "dune-3-cast",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dune 1",
-      "slug": "dune-1",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "grayson allen",
+      "slug": "grayson-allen",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "classement fc barcelone – real sociedad",
-      "slug": "classement-fc-barcelone-real-sociedad",
+      "topic": "trump",
+      "slug": "trump",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "secret weight loss medication use",
-      "slug": "secret-weight-loss-medication-use",
+      "topic": "stars vs jets",
+      "slug": "stars-vs-jets",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "molly picklum",
-      "slug": "molly-picklum",
+      "topic": "asiana airlines",
+      "slug": "asiana-airlines",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "liverpool vs spurs",
-      "slug": "liverpool-vs-spurs",
-      "traffic": 1200,
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 1000,
       "geos": [
-        "PH",
-        "HK"
-      ]
-    },
-    {
-      "topic": "roma",
-      "slug": "roma",
-      "traffic": 1200,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "gerard martín",
-      "slug": "gerard-martin",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "NG"
-      ]
-    },
-    {
-      "topic": "serie a",
-      "slug": "serie-a",
-      "traffic": 700,
-      "geos": [
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "seattle seahawks game today",
-      "slug": "seattle-seahawks-game-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iowa state vs kansas state",
-      "slug": "iowa-state-vs-kansas-state",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -281,6 +240,39 @@
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "afc bournemouth vs coventry city fc standings",
+      "slug": "afc-bournemouth-vs-coventry-city-fc-standings",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nathan aspinall",
+      "slug": "nathan-aspinall",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "kate o connor",
+      "slug": "kate-o-connor",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "serbia explosion russia",
+      "slug": "serbia-explosion-russia",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "GB"
       ]
     }
   ]

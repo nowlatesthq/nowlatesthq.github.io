@@ -1,7 +1,12 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/fc-barcelona-vs-real-sociedad-standings/",
+    "https://nowlatesthq.github.io/fc-barcelona-vs-real-sociedad-standings-today/",
+    "https://nowlatesthq.github.io/fc-barcelona-vs-real-sociedad-standings-prediction/",
+    "https://nowlatesthq.github.io/travis-head/"
+  ],
   "daily": {
-    "2026-12-19": 40
+    "2026-12-20": 4
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
