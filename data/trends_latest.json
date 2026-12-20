@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-20T06:01:41+00:00",
+  "updated": "2026-12-20T07:01:42+00:00",
   "items": [
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
-      "geos": [
-        "ZA"
-      ]
-    },
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
@@ -29,26 +21,21 @@
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 3100,
+      "topic": "doomsday post credit scene how many",
+      "slug": "doomsday-post-credit-scene-how-many",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "HK"
+        "US"
       ]
     },
     {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 3200,
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 4200,
       "geos": [
-        "CA",
-        "SG",
-        "MY"
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -60,13 +47,11 @@
       ]
     },
     {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 3100,
+      "topic": "batman 2 casting johansson pattinson",
+      "slug": "batman-2-casting-johansson-pattinson",
+      "traffic": 2000,
       "geos": [
-        "MY",
-        "PK",
-        "AE"
+        "US"
       ]
     },
     {
@@ -80,45 +65,47 @@
       ]
     },
     {
-      "topic": "tropical cyclone forecast",
-      "slug": "tropical-cyclone-forecast",
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 1900,
+      "geos": [
+        "SG",
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "snow",
+      "slug": "snow",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "liam lawson news",
-      "slug": "liam-lawson-news",
-      "traffic": 1500,
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "NZ"
+        "CA"
       ]
     },
     {
-      "topic": "tom hiddleston",
-      "slug": "tom-hiddleston",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tucker carlson",
-      "slug": "tucker-carlson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfl",
-      "slug": "nfl",
+      "topic": "taipans vs wildcats",
+      "slug": "taipans-vs-wildcats",
       "traffic": 1200,
       "geos": [
-        "IE",
-        "ZA"
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "did tobey maguire survive in doomsday",
+      "slug": "did-tobey-maguire-survive-in-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -130,28 +117,30 @@
       ]
     },
     {
-      "topic": "government migrant crime data",
-      "slug": "government-migrant-crime-data",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chicago bears standings",
-      "slug": "chicago-bears-standings",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "today weather",
-      "slug": "today-weather",
+      "topic": "basic education",
+      "slug": "basic-education",
       "traffic": 2000,
       "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "israel",
+      "slug": "israel",
+      "traffic": 1000,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE",
         "PK"
+      ]
+    },
+    {
+      "topic": "fc barcelona vs real sociedad",
+      "slug": "fc-barcelona-vs-real-sociedad",
+      "traffic": 2000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -171,33 +160,32 @@
       ]
     },
     {
-      "topic": "rb leipzig vs borussia dortmund standings",
-      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hannah hidalgo",
-      "slug": "hannah-hidalgo",
+      "topic": "is doom a tony stark variant",
+      "slug": "is-doom-a-tony-stark-variant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl mock draft 2027",
-      "slug": "nfl-mock-draft-2027",
-      "traffic": 500,
+      "topic": "nathan smith",
+      "slug": "nathan-smith",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "homegrown festival 2027 lineup change",
-      "slug": "homegrown-festival-2027-lineup-change",
+      "topic": "jim beam homegrown headliner exits",
+      "slug": "jim-beam-homegrown-headliner-exits",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "liam lawson news",
+      "slug": "liam-lawson-news",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -212,21 +200,19 @@
       ]
     },
     {
-      "topic": "bills vs bears",
-      "slug": "bills-vs-bears",
-      "traffic": 700,
+      "topic": "nfl",
+      "slug": "nfl",
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA"
+        "IE"
       ]
     },
     {
-      "topic": "devon conway",
-      "slug": "devon-conway",
-      "traffic": 700,
+      "topic": "charles iii",
+      "slug": "charles-iii",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "PK"
+        "GB"
       ]
     },
     {
@@ -238,27 +224,35 @@
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
+      "topic": "stock market today",
+      "slug": "stock-market-today",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "weather islamabad",
-      "slug": "weather-islamabad",
+      "topic": "al ahli tripoli durban city",
+      "slug": "al-ahli-tripoli-durban-city",
       "traffic": 1000,
       "geos": [
-        "PK"
+        "ZA"
       ]
     },
     {
-      "topic": "ndc national elections",
-      "slug": "ndc-national-elections",
+      "topic": "alice huang",
+      "slug": "alice-huang",
       "traffic": 1000,
       "geos": [
-        "GH"
+        "MY"
+      ]
+    },
+    {
+      "topic": "chamari athapaththu",
+      "slug": "chamari-athapaththu",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
