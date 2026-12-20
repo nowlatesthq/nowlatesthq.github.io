@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-20T07:01:42+00:00",
+  "updated": "2026-12-20T08:01:25+00:00",
   "items": [
+    {
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 30500,
+      "traffic": 15000,
       "geos": [
-        "IE",
-        "NG",
         "KE",
         "GH"
       ]
@@ -21,20 +27,24 @@
       ]
     },
     {
-      "topic": "doomsday post credit scene how many",
-      "slug": "doomsday-post-credit-scene-how-many",
-      "traffic": 5000,
+      "topic": "glenn phillips",
+      "slug": "glenn-phillips",
+      "traffic": 4000,
       "geos": [
-        "US"
+        "IN",
+        "AU",
+        "NZ",
+        "PK"
       ]
     },
     {
       "topic": "australia vs sri lanka",
       "slug": "australia-vs-sri-lanka",
-      "traffic": 4200,
+      "traffic": 2400,
       "geos": [
+        "GB",
+        "ZA",
         "MY",
-        "PK",
         "AE"
       ]
     },
@@ -47,21 +57,12 @@
       ]
     },
     {
-      "topic": "batman 2 casting johansson pattinson",
-      "slug": "batman-2-casting-johansson-pattinson",
-      "traffic": 2000,
+      "topic": "hobart hurricanes vs perth scorchers",
+      "slug": "hobart-hurricanes-vs-perth-scorchers",
+      "traffic": 2500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team vs australia national cricket team",
-      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
-      "traffic": 1700,
-      "geos": [
-        "GB",
-        "ZA",
-        "AE"
+        "IN",
+        "PK"
       ]
     },
     {
@@ -76,8 +77,8 @@
       ]
     },
     {
-      "topic": "snow",
-      "slug": "snow",
+      "topic": "artificial intelligence hacking surge",
+      "slug": "artificial-intelligence-hacking-surge",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -92,47 +93,87 @@
       ]
     },
     {
-      "topic": "taipans vs wildcats",
-      "slug": "taipans-vs-wildcats",
-      "traffic": 1200,
+      "topic": "sco vs hur",
+      "slug": "sco-vs-hur",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PH"
+        "AU"
       ]
     },
     {
-      "topic": "did tobey maguire survive in doomsday",
-      "slug": "did-tobey-maguire-survive-in-doomsday",
+      "topic": "coles christmas gains woolworths aldi",
+      "slug": "coles-christmas-gains-woolworths-aldi",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new zealand national cricket team vs australia national cricket team",
+      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
+      "traffic": 1600,
+      "geos": [
+        "ZA",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "doomsday budget",
+      "slug": "doomsday-budget",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "steve mcclaren",
-      "slug": "steve-mcclaren",
+      "topic": "jim beam homegrown headliner exits",
+      "slug": "jim-beam-homegrown-headliner-exits",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "death notice",
+      "slug": "death-notice",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "charles iii",
+      "slug": "charles-iii",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "basic education",
-      "slug": "basic-education",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "israel",
       "slug": "israel",
-      "traffic": 1000,
+      "traffic": 1200,
       "geos": [
         "ZA",
         "NG",
-        "KE",
-        "PK"
+        "KE"
+      ]
+    },
+    {
+      "topic": "adelaide united vs newcastle jets",
+      "slug": "adelaide-united-vs-newcastle-jets",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "king charles andy burnham",
+      "slug": "king-charles-andy-burnham",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -160,27 +201,27 @@
       ]
     },
     {
-      "topic": "is doom a tony stark variant",
-      "slug": "is-doom-a-tony-stark-variant",
+      "topic": "kindergarten",
+      "slug": "kindergarten",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nathan smith",
-      "slug": "nathan-smith",
-      "traffic": 1000,
+      "topic": "daycare",
+      "slug": "daycare",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "jim beam homegrown headliner exits",
-      "slug": "jim-beam-homegrown-headliner-exits",
-      "traffic": 1000,
+      "topic": "pedro pascal",
+      "slug": "pedro-pascal",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -192,8 +233,16 @@
       ]
     },
     {
-      "topic": "death notice",
-      "slug": "death-notice",
+      "topic": "ming tsai",
+      "slug": "ming-tsai",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "daily mirror",
+      "slug": "daily-mirror",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -205,54 +254,6 @@
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al ahli tripoli durban city",
-      "slug": "al-ahli-tripoli-durban-city",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "chamari athapaththu",
-      "slug": "chamari-athapaththu",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]
