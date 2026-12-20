@@ -1,29 +1,15 @@
 {
-  "updated": "2026-12-20T15:01:21+00:00",
+  "updated": "2026-12-20T16:01:17+00:00",
   "items": [
     {
-      "topic": "sunderland vs palace",
-      "slug": "sunderland-vs-palace",
-      "traffic": 24200,
+      "topic": "al-nassr vs al kholood",
+      "slug": "al-nassr-vs-al-kholood",
+      "traffic": 21400,
       "geos": [
+        "US",
+        "CA",
         "AU",
         "SG",
-        "IE",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "celta vs atlético",
-      "slug": "celta-vs-atletico",
-      "traffic": 8500,
-      "geos": [
-        "IN",
-        "CA",
-        "GB",
         "ZA",
         "MY",
         "NG",
@@ -34,56 +20,51 @@
       ]
     },
     {
-      "topic": "nottm forest vs everton",
-      "slug": "nottm-forest-vs-everton",
-      "traffic": 10400,
+      "topic": "arsenal vs man utd",
+      "slug": "arsenal-vs-man-utd",
+      "traffic": 23200,
       "geos": [
+        "US",
         "CA",
         "SG",
-        "IE",
-        "KE",
         "PK",
         "AE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "brighton vs ipswich town",
-      "slug": "brighton-vs-ipswich-town",
-      "traffic": 9100,
+      "topic": "celta vs atlético",
+      "slug": "celta-vs-atletico",
+      "traffic": 6600,
       "geos": [
         "AU",
         "SG",
         "IE",
-        "KE",
+        "MY",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "met office weather",
-      "slug": "met-office-weather",
+      "topic": "jiohotstar",
+      "slug": "jiohotstar",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "man city vs hull city",
-      "slug": "man-city-vs-hull-city",
-      "traffic": 7000,
+      "topic": "sunderland vs palace",
+      "slug": "sunderland-vs-palace",
+      "traffic": 5700,
       "geos": [
         "AU",
-        "AE"
-      ]
-    },
-    {
-      "topic": "celta de vigo - atlético madrid",
-      "slug": "celta-de-vigo-atletico-madrid",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "SG",
+        "PK",
+        "HK",
+        "GH"
       ]
     },
     {
@@ -95,155 +76,127 @@
       ]
     },
     {
-      "topic": "lotto result december 20 2026",
-      "slug": "lotto-result-december-20-2026",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "ilt20",
-      "slug": "ilt20",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "crystal palace",
-      "slug": "crystal-palace",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "IE",
-        "NG"
-      ]
-    },
-    {
-      "topic": "kate william royal holiday card",
-      "slug": "kate-william-royal-holiday-card",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gerville luistro",
-      "slug": "gerville-luistro",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 5000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "martha stewart",
-      "slug": "martha-stewart",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "injury",
-      "slug": "injury",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "week 15 fantasy rankings",
-      "slug": "week-15-fantasy-rankings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "odisha vs kerala blasters",
-      "slug": "odisha-vs-kerala-blasters",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "freiburg vs vfb stuttgart",
-      "slug": "freiburg-vs-vfb-stuttgart",
-      "traffic": 900,
-      "geos": [
-        "US",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "darío osorio",
-      "slug": "dario-osorio",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuaca besok",
-      "slug": "cuaca-besok",
-      "traffic": 2000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "aberdeen vs celtic",
-      "slug": "aberdeen-vs-celtic",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "rayo vs málaga",
-      "slug": "rayo-vs-malaga",
-      "traffic": 900,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "charlton vs arsenal",
-      "slug": "charlton-vs-arsenal",
-      "traffic": 600,
+      "topic": "brighton vs ipswich town",
+      "slug": "brighton-vs-ipswich-town",
+      "traffic": 2700,
       "geos": [
         "AU",
         "SG",
+        "PK",
         "GH"
       ]
     },
     {
-      "topic": "man utd vs tottenham",
-      "slug": "man-utd-vs-tottenham",
-      "traffic": 600,
+      "topic": "japan heavy snow highway closures",
+      "slug": "japan-heavy-snow-highway-closures",
+      "traffic": 5000,
       "geos": [
-        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "aberdeen f.c. vs celtic f.c. standings",
+      "slug": "aberdeen-f-c-vs-celtic-f-c-standings",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "nottm forest vs everton",
+      "slug": "nottm-forest-vs-everton",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "paris fc",
+      "slug": "paris-fc",
+      "traffic": 800,
+      "geos": [
+        "US",
+        "GB",
         "ZA",
         "KE"
       ]
     },
     {
-      "topic": "national weather service",
-      "slug": "national-weather-service",
+      "topic": "iron man return secret wars",
+      "slug": "iron-man-return-secret-wars",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rayo vallecano vs málaga cf standings",
+      "slug": "rayo-vallecano-vs-malaga-cf-standings",
+      "traffic": 2000,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "rangers vs hearts",
+      "slug": "rangers-vs-hearts",
+      "traffic": 800,
+      "geos": [
+        "AU",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "go ahead eagles vs ajax",
+      "slug": "go-ahead-eagles-vs-ajax",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "gg vs adkr",
+      "slug": "gg-vs-adkr",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "beşiktaş vs rizespor",
+      "slug": "besiktas-vs-rizespor",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "brandon aiyuk",
+      "slug": "brandon-aiyuk",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bernie sanders",
+      "slug": "bernie-sanders",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "senator john kennedy",
+      "slug": "senator-john-kennedy",
       "traffic": 500,
       "geos": [
         "US"
@@ -258,28 +211,75 @@
       ]
     },
     {
-      "topic": "brown brothers prosecco recall",
-      "slug": "brown-brothers-prosecco-recall",
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "IE"
       ]
     },
     {
-      "topic": "traffic collision",
-      "slug": "traffic-collision",
+      "topic": "club hurling semi finals",
+      "slug": "club-hurling-semi-finals",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "rangers vs hearts",
-      "slug": "rangers-vs-hearts",
-      "traffic": 700,
+      "topic": "harrison armstrong",
+      "slug": "harrison-armstrong",
+      "traffic": 500,
       "geos": [
-        "IE",
+        "GB"
+      ]
+    },
+    {
+      "topic": "tokyo snow forecast",
+      "slug": "tokyo-snow-forecast",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "supreme court",
+      "slug": "supreme-court",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "manchester city w.f.c. vs everton f.c. women standings",
+      "slug": "manchester-city-w-f-c-vs-everton-f-c-women-standings",
+      "traffic": 1000,
+      "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. lwn manchester united f.c.",
+      "slug": "arsenal-f-c-lwn-manchester-united-f-c",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "is xat admit card out",
+      "slug": "is-xat-admit-card-out",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "brad marchand",
+      "slug": "brad-marchand",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
