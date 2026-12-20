@@ -1,32 +1,30 @@
 {
-  "updated": "2026-12-20T03:01:31+00:00",
+  "updated": "2026-12-20T04:01:19+00:00",
   "items": [
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 44500,
+      "traffic": 45500,
       "geos": [
         "IE",
         "ZA",
         "NG",
         "KE",
-        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "barcelona vs real sociedad",
-      "slug": "barcelona-vs-real-sociedad",
-      "traffic": 40000,
+      "topic": "dune cast",
+      "slug": "dune-cast",
+      "traffic": 10000,
       "geos": [
-        "KE",
-        "GH"
+        "US"
       ]
     },
     {
-      "topic": "bulls game",
-      "slug": "bulls-game",
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
       "traffic": 10000,
       "geos": [
         "US"
@@ -41,6 +39,14 @@
       ]
     },
     {
+      "topic": "barcelona vs real sociedad",
+      "slug": "barcelona-vs-real-sociedad",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "saint-pierre milizac vs psg",
       "slug": "saint-pierre-milizac-vs-psg",
       "traffic": 9000,
@@ -51,51 +57,68 @@
       ]
     },
     {
-      "topic": "bills vs bears",
-      "slug": "bills-vs-bears",
-      "traffic": 3200,
+      "topic": "mavericks",
+      "slug": "mavericks",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 2300,
       "geos": [
         "GB",
         "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "rb leipzig vs borussia dortmund standings",
-      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
-      "traffic": 3300,
-      "geos": [
+        "SG",
         "ZA",
-        "KE",
+        "MY",
         "AE",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "dillon thieneman",
-      "slug": "dillon-thieneman",
+      "topic": "devon conway",
+      "slug": "devon-conway",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "macaulay culkin",
+      "slug": "macaulay-culkin",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nam vs uae",
-      "slug": "nam-vs-uae",
-      "traffic": 1200,
+      "topic": "electoral search",
+      "slug": "electoral-search",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 1300,
+      "topic": "canadiens de montréal – wild du minnesota",
+      "slug": "canadiens-de-montreal-wild-du-minnesota",
+      "traffic": 2000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "NZ",
         "SG",
-        "IE",
-        "ZA"
+        "MY"
       ]
     },
     {
@@ -108,27 +131,35 @@
       ]
     },
     {
-      "topic": "kalif raymond",
-      "slug": "kalif-raymond",
+      "topic": "baylor vs washington",
+      "slug": "baylor-vs-washington",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jahdae walker",
-      "slug": "jahdae-walker",
+      "topic": "cooper flagg stats",
+      "slug": "cooper-flagg-stats",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "channing tatum",
-      "slug": "channing-tatum",
+      "topic": "byu vs san diego st",
+      "slug": "byu-vs-san-diego-st",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "alice huang",
+      "slug": "alice-huang",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -140,22 +171,55 @@
       ]
     },
     {
-      "topic": "liverpool f.c. vs tottenham standings",
-      "slug": "liverpool-f-c-vs-tottenham-standings",
-      "traffic": 2000,
+      "topic": "nfl",
+      "slug": "nfl",
+      "traffic": 1100,
       "geos": [
-        "AE"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 800,
+      "topic": "rb leipzig vs borussia dortmund standings",
+      "slug": "rb-leipzig-vs-borussia-dortmund-standings",
+      "traffic": 1300,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "avengers doomsday post credits scenes",
+      "slug": "avengers-doomsday-post-credits-scenes",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mr irrelevant",
+      "slug": "mr-irrelevant",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "travis head psl contract offer",
+      "slug": "travis-head-psl-contract-offer",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
+      "traffic": 1200,
+      "geos": [
+        "MY",
+        "HK"
       ]
     },
     {
@@ -168,6 +232,14 @@
       ]
     },
     {
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
       "topic": "roma vs juventus",
       "slug": "roma-vs-juventus",
       "traffic": 2000,
@@ -176,95 +248,22 @@
       ]
     },
     {
-      "topic": "abel ramos",
-      "slug": "abel-ramos",
+      "topic": "nam vs uae",
+      "slug": "nam-vs-uae",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "AE"
+      ]
+    },
+    {
+      "topic": "andy burnham",
+      "slug": "andy-burnham",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "clay matthews",
-      "slug": "clay-matthews",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "deone walker",
-      "slug": "deone-walker",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "tariff",
-      "slug": "tariff",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "death notice",
-      "slug": "death-notice",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
-      "traffic": 400,
-      "geos": [
-        "GB",
+        "AU",
         "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nfl scores",
-      "slug": "nfl-scores",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 700,
-      "geos": [
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "classement canadiens de montréal",
-      "slug": "classement-canadiens-de-montreal",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "IE"
       ]
     }
   ]
