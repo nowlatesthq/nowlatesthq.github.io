@@ -1,11 +1,10 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/nfl-standings/",
-    "https://nowlatesthq.github.io/how-s-the-nfl-standings/",
-    "https://nowlatesthq.github.io/nuggets-vs-lakers/"
+    "https://nowlatesthq.github.io/weather/",
+    "https://nowlatesthq.github.io/alice-huang/"
   ],
   "daily": {
-    "2026-12-20": 24
+    "2026-12-20": 26
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:01:27+00:00",
+  "updated": "2026-12-20T06:01:41+00:00",
   "items": [
     {
       "topic": "weather",
@@ -10,54 +10,14 @@
       ]
     },
     {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
-      "traffic": 52000,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 30000,
+      "traffic": 30500,
       "geos": [
+        "IE",
         "NG",
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "bills schedule",
-      "slug": "bills-schedule",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 3900,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
-      "slug": "australia-women-s-national-cricket-team-vs-sri-lanka-women-s-national",
-      "traffic": 10000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -69,54 +29,22 @@
       ]
     },
     {
-      "topic": "sports",
-      "slug": "sports",
-      "traffic": 5000,
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 3100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfc north standings",
-      "slug": "nfc-north-standings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "saint-pierre milizac vs psg",
-      "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 7000,
-      "geos": [
+        "GB",
+        "SG",
+        "ZA",
+        "NG",
         "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "devon conway",
-      "slug": "devon-conway",
-      "traffic": 2700,
-      "geos": [
-        "AU",
-        "NZ",
-        "PK"
+        "HK"
       ]
     },
     {
       "topic": "alice huang",
       "slug": "alice-huang",
-      "traffic": 2600,
+      "traffic": 3200,
       "geos": [
         "CA",
         "SG",
@@ -124,55 +52,64 @@
       ]
     },
     {
-      "topic": "au-w vs sl-w",
-      "slug": "au-w-vs-sl-w",
-      "traffic": 1200,
+      "topic": "fake cyclist protest image singapore",
+      "slug": "fake-cyclist-protest-image-singapore",
+      "traffic": 5000,
       "geos": [
-        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 3100,
+      "geos": [
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "new zealand national cricket team vs australia national cricket team",
+      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
+      "traffic": 1700,
+      "geos": [
+        "GB",
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "tropical cyclone forecast",
+      "slug": "tropical-cyclone-forecast",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lions schedule",
-      "slug": "lions-schedule",
+      "topic": "liam lawson news",
+      "slug": "liam-lawson-news",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fake cyclist protest image singapore",
-      "slug": "fake-cyclist-protest-image-singapore",
-      "traffic": 2000,
+      "topic": "tucker carlson",
+      "slug": "tucker-carlson",
+      "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "daily mirror",
-      "slug": "daily-mirror",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
-      "traffic": 800,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 1500,
-      "geos": [
-        "MY",
-        "HK"
+        "US"
       ]
     },
     {
@@ -185,6 +122,14 @@
       ]
     },
     {
+      "topic": "steve mcclaren",
+      "slug": "steve-mcclaren",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "government migrant crime data",
       "slug": "government-migrant-crime-data",
       "traffic": 1000,
@@ -193,27 +138,12 @@
       ]
     },
     {
-      "topic": "marvel movies in order to watch",
-      "slug": "marvel-movies-in-order-to-watch",
-      "traffic": 2000,
+      "topic": "chicago bears standings",
+      "slug": "chicago-bears-standings",
+      "traffic": 700,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "daredevil ajith kumar",
-      "slug": "daredevil-ajith-kumar",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "buffalo bills standings",
-      "slug": "buffalo-bills-standings",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "CA",
+        "AU"
       ]
     },
     {
@@ -222,6 +152,14 @@
       "traffic": 2000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "saint-pierre milizac vs psg",
+      "slug": "saint-pierre-milizac-vs-psg",
+      "traffic": 2000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -242,27 +180,85 @@
       ]
     },
     {
-      "topic": "denver broncos schedule",
-      "slug": "denver-broncos-schedule",
+      "topic": "hannah hidalgo",
+      "slug": "hannah-hidalgo",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "michael b jordan",
-      "slug": "michael-b-jordan",
+      "topic": "nfl mock draft 2027",
+      "slug": "nfl-mock-draft-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walker kessler",
-      "slug": "walker-kessler",
+      "topic": "homegrown festival 2027 lineup change",
+      "slug": "homegrown-festival-2027-lineup-change",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "death notice",
+      "slug": "death-notice",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "bills vs bears",
+      "slug": "bills-vs-bears",
+      "traffic": 700,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "devon conway",
+      "slug": "devon-conway",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "PK"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "car",
+      "slug": "car",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather islamabad",
+      "slug": "weather-islamabad",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "ndc national elections",
+      "slug": "ndc-national-elections",
+      "traffic": 1000,
+      "geos": [
+        "GH"
       ]
     }
   ]

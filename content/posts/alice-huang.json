@@ -11,6 +11,7 @@
     "singapore news"
   ],
   "key_points": [
+    "Alice Huang surfaces in Shanghai while global regulators weigh new semiconductor tracking rules and acknowledge China's leverage in the chip trade.",
     "Alice Huang has emerged as a central figure in discussions surrounding advanced AI chips and export controls.",
     "Authorities in Singapore and the U.S. have identified her as the former chief executive of Singapore-based tech firm Megaspeed.",
     "Megaspeed maintains she departed the firm on August 30, 2025, leaving her current operational status disputed.",
@@ -45,6 +46,21 @@
   ],
   "traffic": 1200,
   "sources": [
+    {
+      "title": "Where Is Alice Huang?",
+      "url": "https://www.cnn.com/2026/12/19/business/video/where-is-alice-huang-will-ripley-digvid-hnk",
+      "source": "CNN"
+    },
+    {
+      "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes",
+      "url": "https://www.thestandard.com.hk/world/article/351845/Former-Megaspeed-CEO-tied-to-Nvidia-boss-surfaces-in-Shanghai-amid-legal-woes",
+      "source": "The Standard (HK)"
+    },
+    {
+      "title": "Exclusive | Jensen Huang’s Chinese 'spy' lover back to business in Shanghai, where she’s become a minor celeb",
+      "url": "https://nypost.com/2026/12/18/tech/jensen-huangs-chinese-spy-lover-back-to-business-in-shanghai-where-shes-become-a-minor-celeb/",
+      "source": "New York Post"
+    },
     {
       "title": "Five Key Takeaways From Lutnick’s Fiery Senate Hearing",
       "url": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7",
@@ -83,8 +99,13 @@
     "credit_url": "https://www.flickr.com/photos/92423150@N03/55657923898"
   },
   "published": "2026-12-19T07:03:11+00:00",
-  "modified": "2026-12-19T07:03:11+00:00",
+  "modified": "2026-12-20T06:02:08+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-20T06:02:08+00:00",
+      "html": "<p>Former Megaspeed chief executive Alice Huang has resurfaced publicly in Shanghai, stepping back into business endeavors and drawing attention as a local celebrity amidst ongoing legal challenges. Her reappearance follows intense international focus regarding her ties to the leadership at Nvidia and questions over her whereabouts.</p><p>Meanwhile, the broader regulatory landscape continues to shift. Officials, including Lutnick, have disclosed plans for new chip-tracking mandates while acknowledging the significant leverage China maintains within the ongoing hardware conflict. Discussions persist across multiple fronts regarding the methods by which sophisticated semiconductor technology bypasses established United States export restrictions to enter restricted Chinese territories.</p>"
+    }
+  ]
 }
