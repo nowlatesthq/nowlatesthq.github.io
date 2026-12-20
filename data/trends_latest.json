@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-20T00:01:24+00:00",
+  "updated": "2026-12-20T01:01:23+00:00",
   "items": [
     {
       "topic": "fc barcelona vs real sociedad standings",
       "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 52400,
+      "traffic": 42200,
       "geos": [
-        "IN",
         "NZ",
         "SG",
-        "PH",
         "IE",
         "ZA",
         "MY",
@@ -33,25 +31,25 @@
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
+      "topic": "australia",
+      "slug": "australia",
       "traffic": 50000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "texas tech vs miami fl",
-      "slug": "texas-tech-vs-miami-fl",
+      "topic": "zach charbonnet",
+      "slug": "zach-charbonnet",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "texas tech football",
-      "slug": "texas-tech-football",
-      "traffic": 20000,
+      "topic": "christmas storm forecast",
+      "slug": "christmas-storm-forecast",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
@@ -59,14 +57,29 @@
     {
       "topic": "saint-pierre milizac vs psg",
       "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 10400,
+      "traffic": 10200,
       "geos": [
-        "NZ",
         "SG",
         "KE",
         "PK",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "national lottery results",
+      "slug": "national-lottery-results",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vampire survivors party",
+      "slug": "vampire-survivors-party",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -88,6 +101,14 @@
       ]
     },
     {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "rb leipzig vs borussia dortmund standings",
       "slug": "rb-leipzig-vs-borussia-dortmund-standings",
       "traffic": 2900,
@@ -99,70 +120,44 @@
       ]
     },
     {
-      "topic": "ac milan vs como 1907 standings",
-      "slug": "ac-milan-vs-como-1907-standings",
-      "traffic": 3200,
+      "topic": "nfl",
+      "slug": "nfl",
+      "traffic": 2000,
       "geos": [
-        "KE",
-        "PK",
-        "AE",
-        "GH"
+        "GB",
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "supreme court of the united states",
-      "slug": "supreme-court-of-the-united-states",
+      "topic": "joe milton injury",
+      "slug": "joe-milton-injury",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eagles vs seahawks",
-      "slug": "eagles-vs-seahawks",
-      "traffic": 2100,
+      "topic": "ac milan vs como 1907 standings",
+      "slug": "ac-milan-vs-como-1907-standings",
+      "traffic": 3000,
       "geos": [
-        "NZ",
-        "PH",
-        "IE"
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "liverpool f.c. vs tottenham standings",
       "slug": "liverpool-f-c-vs-tottenham-standings",
-      "traffic": 3000,
+      "traffic": 5000,
       "geos": [
-        "PK",
-        "AE"
+        "PK"
       ]
     },
     {
-      "topic": "prince",
-      "slug": "prince",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "roblox 2026 wrapped",
-      "slug": "roblox-2026-wrapped",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pakistani drama dar e nijaat episode 40",
-      "slug": "pakistani-drama-dar-e-nijaat-episode-40",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hornets vs trail blazers",
-      "slug": "hornets-vs-trail-blazers",
+      "topic": "bills vs bears",
+      "slug": "bills-vs-bears",
       "traffic": 1200,
       "geos": [
         "AU",
@@ -170,65 +165,74 @@
       ]
     },
     {
-      "topic": "arkansas vs arizona",
-      "slug": "arkansas-vs-arizona",
+      "topic": "jesse palmer",
+      "slug": "jesse-palmer",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cooper kupp",
-      "slug": "cooper-kupp",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dune 3 cast",
-      "slug": "dune-3-cast",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "grayson allen",
-      "slug": "grayson-allen",
+      "topic": "japan earthquakes hokkaido",
+      "slug": "japan-earthquakes-hokkaido",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "trump",
-      "slug": "trump",
-      "traffic": 1000,
+      "topic": "lelaki",
+      "slug": "lelaki",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "stars vs jets",
-      "slug": "stars-vs-jets",
-      "traffic": 1000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "HK"
       ]
     },
     {
-      "topic": "asiana airlines",
-      "slug": "asiana-airlines",
+      "topic": "eagles vs seahawks",
+      "slug": "eagles-vs-seahawks",
       "traffic": 1000,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "soh wooi yik",
+      "slug": "soh-wooi-yik",
+      "traffic": 1100,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
+      "topic": "jalen hurts injury",
+      "slug": "jalen-hurts-injury",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl standings 2026",
+      "slug": "nfl-standings-2026",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "car driven on cycle bridge",
+      "slug": "car-driven-on-cycle-bridge",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -243,16 +247,16 @@
       ]
     },
     {
-      "topic": "afc bournemouth vs coventry city fc standings",
-      "slug": "afc-bournemouth-vs-coventry-city-fc-standings",
+      "topic": "asiana airlines",
+      "slug": "asiana-airlines",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nathan aspinall",
-      "slug": "nathan-aspinall",
+      "topic": "death notice",
+      "slug": "death-notice",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -264,15 +268,6 @@
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "serbia explosion russia",
-      "slug": "serbia-explosion-russia",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "GB"
       ]
     }
   ]
