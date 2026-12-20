@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-20T22:01:21+00:00",
+  "updated": "2026-12-20T23:01:25+00:00",
   "items": [
+    {
+      "topic": "deportivo de la coruna vs real madrid standings",
+      "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
+      "traffic": 62700,
+      "geos": [
+        "IN",
+        "GB",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 47500,
+      "traffic": 47000,
       "geos": [
         "NZ",
         "SG",
-        "PH",
         "MY",
         "KE",
         "PK",
@@ -16,61 +34,11 @@
       ]
     },
     {
-      "topic": "afc playoff picture",
-      "slug": "afc-playoff-picture",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rams vs cowboys",
-      "slug": "rams-vs-cowboys",
-      "traffic": 10200,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "lac ontario (lac d'amérique)",
-      "slug": "lac-ontario-lac-d-amerique",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfc east standings",
-      "slug": "nfc-east-standings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stars vs jets",
-      "slug": "stars-vs-jets",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
-      "traffic": 5100,
-      "geos": [
-        "NZ",
-        "SG"
       ]
     },
     {
@@ -82,40 +50,38 @@
       ]
     },
     {
-      "topic": "atalanta vs napoli",
-      "slug": "atalanta-vs-napoli",
-      "traffic": 2400,
+      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
+      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
+      "traffic": 5000,
       "geos": [
-        "IE",
-        "MY",
-        "PK",
-        "AE",
-        "GH"
+        "SG"
       ]
     },
     {
-      "topic": "deportivo de la coruna vs real madrid lineups",
-      "slug": "deportivo-de-la-coruna-vs-real-madrid-lineups",
-      "traffic": 2100,
+      "topic": "atalanta bc vs ssc napoli standings",
+      "slug": "atalanta-bc-vs-ssc-napoli-standings",
+      "traffic": 2900,
       "geos": [
         "IN",
-        "GB"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "konata mumpfield",
-      "slug": "konata-mumpfield",
+      "topic": "ashton jeanty",
+      "slug": "ashton-jeanty",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 5000,
+      "topic": "tormenta",
+      "slug": "tormenta",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
@@ -127,11 +93,20 @@
       ]
     },
     {
-      "topic": "madrid",
-      "slug": "madrid",
-      "traffic": 5000,
+      "topic": "pittsburgh steelers standings",
+      "slug": "pittsburgh-steelers-standings",
+      "traffic": 2000,
       "geos": [
-        "NG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
+      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
+      "traffic": 3000,
+      "geos": [
+        "PK",
+        "AE"
       ]
     },
     {
@@ -143,70 +118,50 @@
       ]
     },
     {
-      "topic": "canada banks cyber attacks",
-      "slug": "canada-banks-cyber-attacks",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "laliga",
-      "slug": "laliga",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "real madrid fc",
-      "slug": "real-madrid-fc",
-      "traffic": 2200,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "real madrid match today",
-      "slug": "real-madrid-match-today",
+      "topic": "la liga",
+      "slug": "la-liga",
       "traffic": 2500,
       "geos": [
-        "NG",
-        "GH"
+        "ZA",
+        "MY"
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
+      "topic": "adam trautman",
+      "slug": "adam-trautman",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "beau greaves",
-      "slug": "beau-greaves",
+      "topic": "javonte williams",
+      "slug": "javonte-williams",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "andre fletcher",
-      "slug": "andre-fletcher",
+      "topic": "karl carpenter",
+      "slug": "karl-carpenter",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "IE"
       ]
     },
     {
       "topic": "psv",
       "slug": "psv",
-      "traffic": 1300,
+      "traffic": 1400,
       "geos": [
         "ZA",
         "KE",
@@ -214,27 +169,51 @@
       ]
     },
     {
-      "topic": "kylian mbappé",
-      "slug": "kylian-mbappe",
-      "traffic": 800,
-      "geos": [
-        "CA",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "grizzlies vs suns",
-      "slug": "grizzlies-vs-suns",
+      "topic": "atalanta vs napoli",
+      "slug": "atalanta-vs-napoli",
       "traffic": 1200,
       "geos": [
-        "AU",
-        "PH"
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "lightning vs red wings",
-      "slug": "lightning-vs-red-wings",
+      "topic": "winter solstice shortest day",
+      "slug": "winter-solstice-shortest-day",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "finn allen",
+      "slug": "finn-allen",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "bhojpuri",
+      "slug": "bhojpuri",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "donald trump cuba",
+      "slug": "donald-trump-cuba",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kings vs sabres",
+      "slug": "kings-vs-sabres",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -250,22 +229,44 @@
       ]
     },
     {
-      "topic": "raptors vs rockets",
-      "slug": "raptors-vs-rockets",
-      "traffic": 1100,
+      "topic": "madrid match today",
+      "slug": "madrid-match-today",
+      "traffic": 1500,
       "geos": [
-        "NZ",
-        "PH"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "rc celta de vigo vs atlético madrid",
-      "slug": "rc-celta-de-vigo-vs-atletico-madrid",
-      "traffic": 800,
+      "topic": "jacob elordi",
+      "slug": "jacob-elordi",
+      "traffic": 500,
       "geos": [
-        "MY",
-        "PK",
-        "AE"
+        "US"
+      ]
+    },
+    {
+      "topic": "izzy starck volleyball",
+      "slug": "izzy-starck-volleyball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "referee asks panthers fans stop booing",
+      "slug": "referee-asks-panthers-fans-stop-booing",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "aaron donald",
+      "slug": "aaron-donald",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
