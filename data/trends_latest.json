@@ -1,50 +1,35 @@
 {
-  "updated": "2026-12-21T12:01:26+00:00",
+  "updated": "2026-12-21T13:01:28+00:00",
   "items": [
     {
-      "topic": "weather forecast snow storm",
-      "slug": "weather-forecast-snow-storm",
+      "topic": "winter storm",
+      "slug": "winter-storm",
       "traffic": 200000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kim mulkey",
-      "slug": "kim-mulkey",
-      "traffic": 20000,
-      "geos": [
         "US"
       ]
     },
     {
-      "topic": "tan sri johan mahmood merican",
-      "slug": "tan-sri-johan-mahmood-merican",
-      "traffic": 20000,
+      "topic": "melbourne stars vs brisbane heat standings",
+      "slug": "melbourne-stars-vs-brisbane-heat-standings",
+      "traffic": 31000,
       "geos": [
-        "MY"
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 6000,
-      "geos": [
-        "IN",
-        "NG"
-      ]
-    },
-    {
-      "topic": "buffalo bills news",
-      "slug": "buffalo-bills-news",
+      "topic": "météo",
+      "slug": "meteo",
       "traffic": 5000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "heatwave melbourne",
-      "slug": "heatwave-melbourne",
+      "topic": "melbourne heatwave",
+      "slug": "melbourne-heatwave",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -76,38 +61,52 @@
       ]
     },
     {
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "crimean peninsula",
+      "slug": "crimean-peninsula",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "liverpool midfielder transfer talk romano",
+      "slug": "liverpool-midfielder-transfer-talk-romano",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
+      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "traffic": 2100,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
       "topic": "peter siddle",
       "slug": "peter-siddle",
-      "traffic": 2500,
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK"
+        "AU"
       ]
     },
     {
-      "topic": "weekend box office",
-      "slug": "weekend-box-office",
-      "traffic": 2000,
+      "topic": "sony playstation",
+      "slug": "sony-playstation",
+      "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "equatorial guinea",
-      "slug": "equatorial-guinea",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "vocm",
-      "slug": "vocm",
-      "traffic": 2000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -135,37 +134,39 @@
       ]
     },
     {
-      "topic": "family homeless despite finding house",
-      "slug": "family-homeless-despite-finding-house",
-      "traffic": 2000,
+      "topic": "mers",
+      "slug": "mers",
+      "traffic": 900,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
-      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
-      "traffic": 2000,
-      "geos": [
+        "ZA",
+        "NG",
+        "KE",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "frankie valli",
-      "slug": "frankie-valli",
-      "traffic": 1300,
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "PH",
-        "AE"
+        "GB"
       ]
     },
     {
-      "topic": "malou tiquia",
-      "slug": "malou-tiquia",
+      "topic": "fuel rollback december 2026",
+      "slug": "fuel-rollback-december-2026",
       "traffic": 2000,
       "geos": [
         "PH"
+      ]
+    },
+    {
+      "topic": "expected january fuel price cuts",
+      "slug": "expected-january-fuel-price-cuts",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -177,27 +178,53 @@
       ]
     },
     {
-      "topic": "malaysia banks cyberattack",
-      "slug": "malaysia-banks-cyberattack",
-      "traffic": 2000,
+      "topic": "wicknell chivayo",
+      "slug": "wicknell-chivayo",
+      "traffic": 1500,
       "geos": [
-        "MY"
+        "ZA",
+        "KE"
       ]
     },
     {
-      "topic": "rinku singh",
-      "slug": "rinku-singh",
+      "topic": "aiims",
+      "slug": "aiims",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "edwin sifuna",
-      "slug": "edwin-sifuna",
-      "traffic": 2000,
+      "topic": "nicole kidman first single christmas",
+      "slug": "nicole-kidman-first-single-christmas",
+      "traffic": 1000,
       "geos": [
-        "KE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "equatorial guinea",
+      "slug": "equatorial-guinea",
+      "traffic": 1500,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "nws",
+      "slug": "nws",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "national weather service",
+      "slug": "national-weather-service",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -217,35 +244,11 @@
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
+      "topic": "irish credit union merger talks",
+      "slug": "irish-credit-union-merger-talks",
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "fire",
-      "slug": "fire",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "guardian best tv shows 2026",
-      "slug": "guardian-best-tv-shows-2026",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "itv news",
-      "slug": "itv-news",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
