@@ -1,15 +1,21 @@
 {
-  "updated": "2026-12-21T00:01:27+00:00",
+  "updated": "2026-12-21T01:01:28+00:00",
   "items": [
+    {
+      "topic": "broncos nfl standings",
+      "slug": "broncos-nfl-standings",
+      "traffic": 200000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "deportivo de la coruna vs real madrid standings",
       "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 78400,
+      "traffic": 64200,
       "geos": [
-        "IN",
         "NZ",
         "SG",
-        "PH",
         "IE",
         "ZA",
         "MY",
@@ -23,40 +29,68 @@
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 77200,
+      "traffic": 52200,
       "geos": [
-        "NZ",
         "SG",
-        "MY",
         "KE",
         "PK",
         "AE",
-        "HK",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "raiders vs broncos",
-      "slug": "raiders-vs-broncos",
-      "traffic": 5000,
+      "topic": "nfl games tonight",
+      "slug": "nfl-games-tonight",
+      "traffic": 50000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new zealand",
-      "slug": "new-zealand",
+      "topic": "south carolina vs notre dame",
+      "slug": "south-carolina-vs-notre-dame",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bills vs broncos",
+      "slug": "bills-vs-broncos",
       "traffic": 10000,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "jets standings nfl",
+      "slug": "jets-standings-nfl",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl standings rams",
+      "slug": "nfl-standings-rams",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lions schedule",
+      "slug": "lions-schedule",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "atalanta bc vs ssc napoli standings",
       "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 3000,
+      "traffic": 2400,
       "geos": [
-        "IN",
         "ZA",
         "MY",
         "NG",
@@ -64,113 +98,68 @@
       ]
     },
     {
+      "topic": "pelicans vs spurs",
+      "slug": "pelicans-vs-spurs",
+      "traffic": 2300,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "airline",
+      "slug": "airline",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nazaré portugal waves",
+      "slug": "nazare-portugal-waves",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "laliga",
+      "slug": "laliga",
+      "traffic": 1300,
+      "geos": [
+        "SG",
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "atalanta vs napoli",
       "slug": "atalanta-vs-napoli",
-      "traffic": 2200,
+      "traffic": 1700,
       "geos": [
-        "MY",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
-      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
-      "traffic": 3000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "finn allen",
-      "slug": "finn-allen",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "bhojpuri",
-      "slug": "bhojpuri",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "heat vs kings",
-      "slug": "heat-vs-kings",
-      "traffic": 1400,
+      "topic": "bucks vs warriors",
+      "slug": "bucks-vs-warriors",
+      "traffic": 1500,
       "geos": [
         "AU",
-        "GB",
         "PH"
-      ]
-    },
-    {
-      "topic": "rams vs cowboys",
-      "slug": "rams-vs-cowboys",
-      "traffic": 900,
-      "geos": [
-        "IN",
-        "NZ",
-        "PH",
-        "IE"
-      ]
-    },
-    {
-      "topic": "breece hall",
-      "slug": "breece-hall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tori anderson",
-      "slug": "tori-anderson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran war",
-      "slug": "iran-war",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "waymo",
-      "slug": "waymo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "harrison wallace",
-      "slug": "harrison-wallace",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "nottingham forest vs everton f.c. standings",
       "slug": "nottingham-forest-vs-everton-f-c-standings",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -185,58 +174,16 @@
       ]
     },
     {
-      "topic": "mers",
-      "slug": "mers",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "kent police public order bluewater",
-      "slug": "kent-police-public-order-bluewater",
+      "topic": "the other bennet sister mrs hayward",
+      "slug": "the-other-bennet-sister-mrs-hayward",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tomasz schafernaker",
-      "slug": "tomasz-schafernaker",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "when is the other bennet sister on tv",
-      "slug": "when-is-the-other-bennet-sister-on-tv",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "theft",
-      "slug": "theft",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "cavaliers vs jazz",
-      "slug": "cavaliers-vs-jazz",
+      "topic": "hawks vs thunder",
+      "slug": "hawks-vs-thunder",
       "traffic": 1200,
       "geos": [
         "AU",
@@ -244,35 +191,83 @@
       ]
     },
     {
-      "topic": "harry grant",
-      "slug": "harry-grant",
+      "topic": "jets game",
+      "slug": "jets-game",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "warriors vs bucks",
+      "slug": "warriors-vs-bucks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ricky ponting",
+      "slug": "ricky-ponting",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "courtland sutton",
-      "slug": "courtland-sutton",
+      "topic": "russo brothers",
+      "slug": "russo-brothers",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "municipal - xelajú mc",
-      "slug": "municipal-xelaju-mc",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "qantaslink",
-      "slug": "qantaslink",
+      "topic": "cyberattack",
+      "slug": "cyberattack",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
+      ]
+    },
+    {
+      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
+      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "liverpool transfer news",
+      "slug": "liverpool-transfer-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "iceland polar bears",
+      "slug": "iceland-polar-bears",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "klasemen deportivo vs real madrid",
+      "slug": "klasemen-deportivo-vs-real-madrid",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "isteri",
+      "slug": "isteri",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
