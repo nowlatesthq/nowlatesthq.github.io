@@ -1,25 +1,26 @@
 {
-  "updated": "2026-12-21T01:01:28+00:00",
+  "updated": "2026-12-21T02:01:22+00:00",
   "items": [
     {
-      "topic": "broncos nfl standings",
-      "slug": "broncos-nfl-standings",
-      "traffic": 200000,
+      "topic": "deportivo vs real madrid",
+      "slug": "deportivo-vs-real-madrid",
+      "traffic": 62200,
       "geos": [
-        "US"
+        "SG",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
       "topic": "deportivo de la coruna vs real madrid standings",
       "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 64200,
+      "traffic": 37000,
       "geos": [
-        "NZ",
         "SG",
         "IE",
         "ZA",
-        "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -27,115 +28,66 @@
       ]
     },
     {
-      "topic": "deportivo vs real madrid",
-      "slug": "deportivo-vs-real-madrid",
-      "traffic": 52200,
+      "topic": "kirk cousins",
+      "slug": "kirk-cousins",
+      "traffic": 10500,
       "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "detroit lions vs minnesota vikings match player stats",
+      "slug": "detroit-lions-vs-minnesota-vikings-match-player-stats",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nlex pba",
+      "slug": "nlex-pba",
+      "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bobby wagner",
+      "slug": "bobby-wagner",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "niu vs iowa",
+      "slug": "niu-vs-iowa",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bangladesh vs new zealand",
+      "slug": "bangladesh-vs-new-zealand",
+      "traffic": 1800,
+      "geos": [
+        "NZ",
         "SG",
-        "KE",
         "PK",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "nfl games tonight",
-      "slug": "nfl-games-tonight",
-      "traffic": 50000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "south carolina vs notre dame",
-      "slug": "south-carolina-vs-notre-dame",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bills vs broncos",
-      "slug": "bills-vs-broncos",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jets standings nfl",
-      "slug": "jets-standings-nfl",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfl standings rams",
-      "slug": "nfl-standings-rams",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lions schedule",
-      "slug": "lions-schedule",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "AE"
       ]
     },
     {
       "topic": "atalanta bc vs ssc napoli standings",
       "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 2400,
+      "traffic": 2200,
       "geos": [
         "ZA",
-        "MY",
         "NG",
         "KE"
-      ]
-    },
-    {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 2300,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "airline",
-      "slug": "airline",
-      "traffic": 1100,
-      "geos": [
-        "AU",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nazaré portugal waves",
-      "slug": "nazare-portugal-waves",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "laliga",
-      "slug": "laliga",
-      "traffic": 1300,
-      "geos": [
-        "SG",
-        "ZA",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -149,20 +101,19 @@
       ]
     },
     {
-      "topic": "bucks vs warriors",
-      "slug": "bucks-vs-warriors",
-      "traffic": 1500,
+      "topic": "neuromancer apple tv",
+      "slug": "neuromancer-apple-tv",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "PH"
+        "US"
       ]
     },
     {
-      "topic": "nottingham forest vs everton f.c. standings",
-      "slug": "nottingham-forest-vs-everton-f-c-standings",
-      "traffic": 2000,
+      "topic": "jordan mason",
+      "slug": "jordan-mason",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -174,6 +125,17 @@
       ]
     },
     {
+      "topic": "bucks vs warriors",
+      "slug": "bucks-vs-warriors",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
       "topic": "the other bennet sister mrs hayward",
       "slug": "the-other-bennet-sister-mrs-hayward",
       "traffic": 1000,
@@ -182,44 +144,98 @@
       ]
     },
     {
-      "topic": "hawks vs thunder",
-      "slug": "hawks-vs-thunder",
-      "traffic": 1200,
+      "topic": "gaji",
+      "slug": "gaji",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "vikings vs lions",
+      "slug": "vikings-vs-lions",
+      "traffic": 700,
       "geos": [
         "AU",
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "jets game",
-      "slug": "jets-game",
+      "topic": "lions",
+      "slug": "lions",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "warriors vs bucks",
-      "slug": "warriors-vs-bucks",
+      "topic": "colorado avalanche",
+      "slug": "colorado-avalanche",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "ricky ponting",
-      "slug": "ricky-ponting",
-      "traffic": 1000,
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 700,
       "geos": [
-        "AU"
+        "CA",
+        "SG"
       ]
     },
     {
-      "topic": "russo brothers",
-      "slug": "russo-brothers",
+      "topic": "airline",
+      "slug": "airline",
+      "traffic": 1000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "mers",
+      "slug": "mers",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "pelicans vs spurs",
+      "slug": "pelicans-vs-spurs",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kyler murray",
+      "slug": "kyler-murray",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "jared goff wife",
+      "slug": "jared-goff-wife",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new zealand national cricket team",
+      "slug": "new-zealand-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -231,43 +247,27 @@
       ]
     },
     {
-      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
-      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "liverpool transfer news",
-      "slug": "liverpool-transfer-news",
+      "topic": "eurostar cyber attack",
+      "slug": "eurostar-cyber-attack",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "iceland polar bears",
-      "slug": "iceland-polar-bears",
+      "topic": "dallas cowboys",
+      "slug": "dallas-cowboys",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "klasemen deportivo vs real madrid",
-      "slug": "klasemen-deportivo-vs-real-madrid",
+      "topic": "laliga",
+      "slug": "laliga",
       "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "isteri",
-      "slug": "isteri",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "ZA"
       ]
     }
   ]
