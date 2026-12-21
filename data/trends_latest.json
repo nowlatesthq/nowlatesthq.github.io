@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-21T06:01:28+00:00",
+  "updated": "2026-12-21T07:01:31+00:00",
   "items": [
     {
       "topic": "frankie valli",
       "slug": "frankie-valli",
-      "traffic": 12700,
+      "traffic": 21900,
       "geos": [
         "CA",
-        "AU",
         "GB",
         "NZ",
-        "PH"
+        "SG",
+        "PH",
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "deportivo vs real madrid",
-      "slug": "deportivo-vs-real-madrid",
-      "traffic": 20200,
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 12000,
       "geos": [
-        "HK",
-        "GH"
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -40,133 +42,179 @@
       ]
     },
     {
-      "topic": "pakistan women's national cricket team vs west indies women",
-      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "nepal vs kuwait",
       "slug": "nepal-vs-kuwait",
-      "traffic": 7200,
+      "traffic": 5500,
       "geos": [
         "GB",
-        "MY",
         "AE"
       ]
     },
     {
-      "topic": "lance henriksen",
-      "slug": "lance-henriksen",
-      "traffic": 2600,
+      "topic": "johor darul ta'zim f.c.",
+      "slug": "johor-darul-ta-zim-f-c",
+      "traffic": 10000,
       "geos": [
-        "GB",
-        "NZ",
-        "PH"
+        "MY"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 4000,
-      "geos": [
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "brad bird",
-      "slug": "brad-bird",
+      "topic": "openai agents",
+      "slug": "openai-agents",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "amon ra st brown injury",
-      "slug": "amon-ra-st-brown-injury",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "atalanta bc vs ssc napoli standings",
-      "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 2500,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "ardie savea",
-      "slug": "ardie-savea",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "news today",
-      "slug": "news-today",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "kate middleton christmas card",
-      "slug": "kate-middleton-christmas-card",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "pike",
-      "slug": "pike",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
       "topic": "charmaine sheh",
       "slug": "charmaine-sheh",
-      "traffic": 1200,
+      "traffic": 2500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "aus vs nz test",
+      "slug": "aus-vs-nz-test",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "real madrid",
+      "slug": "real-madrid",
+      "traffic": 3000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "openai",
+      "slug": "openai",
+      "traffic": 1400,
+      "geos": [
+        "SG",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "marvel",
+      "slug": "marvel",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "doomsday explained",
+      "slug": "doomsday-explained",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ukraine",
+      "slug": "ukraine",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "abu dhabi",
+      "slug": "abu-dhabi",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "andrew scott",
+      "slug": "andrew-scott",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tokyo snowfall",
+      "slug": "tokyo-snowfall",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "national student financial aid scheme",
+      "slug": "national-student-financial-aid-scheme",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "beau greaves",
-      "slug": "beau-greaves",
-      "traffic": 700,
+      "topic": "mayor of johannesburg",
+      "slug": "mayor-of-johannesburg",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "NZ",
         "ZA"
+      ]
+    },
+    {
+      "topic": "lance henriksen",
+      "slug": "lance-henriksen",
+      "traffic": 900,
+      "geos": [
+        "NZ",
+        "PH",
+        "IE"
+      ]
+    },
+    {
+      "topic": "parliament winter session",
+      "slug": "parliament-winter-session",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hall ticket rrb ntpc admit card",
+      "slug": "hall-ticket-rrb-ntpc-admit-card",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -186,13 +234,11 @@
       ]
     },
     {
-      "topic": "openai",
-      "slug": "openai",
-      "traffic": 800,
+      "topic": "west indies women's cricket team",
+      "slug": "west-indies-women-s-cricket-team",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "AE",
-        "HK"
+        "PK"
       ]
     },
     {
@@ -207,63 +253,11 @@
       ]
     },
     {
-      "topic": "latveria",
-      "slug": "latveria",
+      "topic": "fresno weather",
+      "slug": "fresno-weather",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "immigration & checkpoints authority",
-      "slug": "immigration-checkpoints-authority",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "clippers vs pacers",
-      "slug": "clippers-vs-pacers",
-      "traffic": 500,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mayor of johannesburg",
-      "slug": "mayor-of-johannesburg",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "grant",
-      "slug": "grant",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "mary fowler",
-      "slug": "mary-fowler",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "celtics vs pistons",
-      "slug": "celtics-vs-pistons",
-      "traffic": 400,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
       ]
     }
   ]
