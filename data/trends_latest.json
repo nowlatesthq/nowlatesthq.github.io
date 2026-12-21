@@ -1,146 +1,113 @@
 {
-  "updated": "2026-12-21T03:01:37+00:00",
+  "updated": "2026-12-21T04:01:24+00:00",
   "items": [
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 60200,
+      "traffic": 40200,
       "geos": [
         "KE",
-        "AE",
         "HK",
         "GH"
       ]
     },
     {
+      "topic": "prince",
+      "slug": "prince",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "deportivo de la coruna vs real madrid standings",
       "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 36000,
+      "traffic": 15000,
       "geos": [
-        "IE",
-        "ZA",
         "KE",
-        "PK",
-        "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "strait of hormuz",
-      "slug": "strait-of-hormuz",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bangladesh vs new zealand",
-      "slug": "bangladesh-vs-new-zealand",
-      "traffic": 3100,
-      "geos": [
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "scarlett johansson",
-      "slug": "scarlett-johansson",
-      "traffic": 2000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "bucks vs warriors",
       "slug": "bucks-vs-warriors",
-      "traffic": 1400,
+      "traffic": 2000,
       "geos": [
         "GB",
         "NZ",
         "SG",
-        "MY"
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "nz vs aus test",
-      "slug": "nz-vs-aus-test",
-      "traffic": 2000,
+      "topic": "nepal vs kuwait",
+      "slug": "nepal-vs-kuwait",
+      "traffic": 4000,
       "geos": [
-        "IN"
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "abbas araghchi",
-      "slug": "abbas-araghchi",
+      "topic": "colorado avalanche",
+      "slug": "colorado-avalanche",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "jack campbell nfl",
-      "slug": "jack-campbell-nfl",
-      "traffic": 2000,
+      "topic": "border management authority sa",
+      "slug": "border-management-authority-sa",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "lance henriksen",
+      "slug": "lance-henriksen",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "GB"
       ]
     },
     {
       "topic": "atalanta bc vs ssc napoli standings",
       "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 2200,
+      "traffic": 2600,
       "geos": [
-        "ZA",
         "NG",
-        "KE"
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "mers",
-      "slug": "mers",
-      "traffic": 1400,
+      "topic": "vikings vs lions",
+      "slug": "vikings-vs-lions",
+      "traffic": 1200,
       "geos": [
-        "SG",
-        "IE",
-        "MY"
+        "GB",
+        "NZ"
       ]
     },
     {
-      "topic": "fred warner",
-      "slug": "fred-warner",
+      "topic": "barry sanders",
+      "slug": "barry-sanders",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gilded age cast",
-      "slug": "gilded-age-cast",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lions coach",
-      "slug": "lions-coach",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "udta teer",
-      "slug": "udta-teer",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "colin jost",
-      "slug": "colin-jost",
+      "topic": "norwegian cruise line",
+      "slug": "norwegian-cruise-line",
       "traffic": 1000,
       "geos": [
         "US"
@@ -155,30 +122,38 @@
       ]
     },
     {
-      "topic": "matt renshaw",
-      "slug": "matt-renshaw",
-      "traffic": 1500,
+      "topic": "bangladesh vs new zealand",
+      "slug": "bangladesh-vs-new-zealand",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK"
+        "AE"
       ]
     },
     {
-      "topic": "vikings vs lions",
-      "slug": "vikings-vs-lions",
-      "traffic": 700,
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1500,
       "geos": [
-        "GB",
         "NZ",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "stephen curry",
+      "slug": "stephen-curry",
+      "traffic": 900,
+      "geos": [
+        "IN",
+        "AU",
         "PH"
       ]
     },
     {
-      "topic": "eurostar cyber attack",
-      "slug": "eurostar-cyber-attack",
-      "traffic": 1000,
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -190,74 +165,39 @@
       ]
     },
     {
-      "topic": "malaysiakini",
-      "slug": "malaysiakini",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "carlos tevez farewell match",
-      "slug": "carlos-tevez-farewell-match",
-      "traffic": 1400,
+      "topic": "tevez farewell match",
+      "slug": "tevez-farewell-match",
+      "traffic": 1300,
       "geos": [
         "ZA",
         "NG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "atalanta vs napoli",
-      "slug": "atalanta-vs-napoli",
-      "traffic": 1500,
-      "geos": [
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "money laundering",
-      "slug": "money-laundering",
-      "traffic": 1100,
-      "geos": [
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "avengers doomsday 180 million debut",
-      "slug": "avengers-doomsday-180-million-debut",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nep vs kuw",
-      "slug": "nep-vs-kuw",
-      "traffic": 700,
-      "geos": [
-        "AU",
         "AE"
       ]
     },
     {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 800,
+      "topic": "matthew fisher",
+      "slug": "matthew-fisher",
+      "traffic": 1200,
       "geos": [
         "NZ",
-        "SG",
-        "MY"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "will reichard",
-      "slug": "will-reichard",
-      "traffic": 500,
+      "topic": "gary trent jr.",
+      "slug": "gary-trent-jr",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "peter gallagher",
+      "slug": "peter-gallagher",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -265,8 +205,69 @@
       "slug": "clippers-vs-pacers",
       "traffic": 700,
       "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "celtics vs pistons",
+      "slug": "celtics-vs-pistons",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "openai",
+      "slug": "openai",
+      "traffic": 600,
+      "geos": [
         "AU",
-        "PH"
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kelvin sheppard",
+      "slug": "kelvin-sheppard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nevada basketball",
+      "slug": "nevada-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "openai bsd conjecture",
+      "slug": "openai-bsd-conjecture",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "money laundering",
+      "slug": "money-laundering",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "grant",
+      "slug": "grant",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
       ]
     }
   ]
