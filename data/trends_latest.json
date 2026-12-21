@@ -1,37 +1,6 @@
 {
-  "updated": "2026-12-21T18:01:29+00:00",
+  "updated": "2026-12-21T19:01:23+00:00",
   "items": [
-    {
-      "topic": "al-riyadh vs al hilal sfc standings",
-      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
-      "traffic": 6600,
-      "geos": [
-        "US",
-        "IN",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "trabzonspor vs kocaelispor",
-      "slug": "trabzonspor-vs-kocaelispor",
-      "traffic": 7500,
-      "geos": [
-        "IN",
-        "CA",
-        "GB",
-        "ZA",
-        "MY",
-        "KE",
-        "AE"
-      ]
-    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -41,40 +10,72 @@
       ]
     },
     {
+      "topic": "capitals vs maple leafs",
+      "slug": "capitals-vs-maple-leafs",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al hilal sfc standings",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
+      "traffic": 7000,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
       "topic": "al-ittihad vs al-shabab",
       "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 6000,
+      "traffic": 4900,
       "geos": [
+        "CA",
+        "ZA",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "rio ave vs benfica",
+      "slug": "rio-ave-vs-benfica",
+      "traffic": 2800,
+      "geos": [
+        "IN",
         "CA",
         "GB",
         "ZA",
-        "MY",
         "NG",
         "KE",
-        "PK",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "al-riyadh vs al-hilal",
-      "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 5700,
+      "topic": "trabzonspor vs kocaelispor",
+      "slug": "trabzonspor-vs-kocaelispor",
+      "traffic": 4600,
       "geos": [
-        "SG",
+        "AU",
+        "ZA",
         "MY",
         "KE",
-        "PK",
-        "AE",
-        "GH"
+        "AE"
       ]
     },
     {
-      "topic": "gerwyn price darts decision",
-      "slug": "gerwyn-price-darts-decision",
+      "topic": "open ai wedding",
+      "slug": "open-ai-wedding",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
@@ -88,56 +89,40 @@
       ]
     },
     {
-      "topic": "new zealand national cricket team",
-      "slug": "new-zealand-national-cricket-team",
+      "topic": "matt fisher",
+      "slug": "matt-fisher",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "trump accounts for kids",
-      "slug": "trump-accounts-for-kids",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sony playstation",
-      "slug": "sony-playstation",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "money",
-      "slug": "money",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dax index",
-      "slug": "dax-index",
+      "topic": "mumbai city fc vs inter kashi",
+      "slug": "mumbai-city-fc-vs-inter-kashi",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "winter storm",
-      "slug": "winter-storm",
+      "topic": "dr anjali malpani passes away",
+      "slug": "dr-anjali-malpani-passes-away",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "capitals – maple leafs",
+      "slug": "capitals-maple-leafs",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "melbourne heatwave",
-      "slug": "melbourne-heatwave",
+      "topic": "breaking news",
+      "slug": "breaking-news",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -152,16 +137,8 @@
       ]
     },
     {
-      "topic": "space x stock price",
-      "slug": "space-x-stock-price",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "capital one cars.com acquisition",
-      "slug": "capital-one-cars-com-acquisition",
+      "topic": "taika waititi",
+      "slug": "taika-waititi",
       "traffic": 1000,
       "geos": [
         "US"
@@ -176,8 +153,8 @@
       ]
     },
     {
-      "topic": "jamie laing",
-      "slug": "jamie-laing",
+      "topic": "kelvin fletcher",
+      "slug": "kelvin-fletcher",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -200,11 +177,19 @@
       ]
     },
     {
-      "topic": "fernando da cruz kaizer chiefs",
-      "slug": "fernando-da-cruz-kaizer-chiefs",
+      "topic": "brandon truter chippa united suspension",
+      "slug": "brandon-truter-chippa-united-suspension",
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "n chandrasekaran",
+      "slug": "n-chandrasekaran",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -216,14 +201,6 @@
       ]
     },
     {
-      "topic": "wicknell chivayo",
-      "slug": "wicknell-chivayo",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
       "topic": "openai chatgpt",
       "slug": "openai-chatgpt",
       "traffic": 2000,
@@ -232,22 +209,45 @@
       ]
     },
     {
-      "topic": "rio ngumoha",
-      "slug": "rio-ngumoha",
-      "traffic": 600,
+      "topic": "trabzonspor fc",
+      "slug": "trabzonspor-fc",
+      "traffic": 800,
       "geos": [
-        "SG",
-        "IE",
-        "MY",
+        "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "hubble exploding star photo",
-      "slug": "hubble-exploding-star-photo",
+      "topic": "isabel may",
+      "slug": "isabel-may",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "clavicular",
+      "slug": "clavicular",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jeff probst",
+      "slug": "jeff-probst",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new zealand stock market peak",
+      "slug": "new-zealand-stock-market-peak",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -259,19 +259,11 @@
       ]
     },
     {
-      "topic": "death",
-      "slug": "death",
+      "topic": "gerwyn price",
+      "slug": "gerwyn-price",
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "mamelodi sundowns sales news",
-      "slug": "mamelodi-sundowns-sales-news",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
       ]
     }
   ]
