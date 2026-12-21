@@ -1,26 +1,33 @@
 {
-  "updated": "2026-12-21T17:01:31+00:00",
+  "updated": "2026-12-21T18:01:29+00:00",
   "items": [
     {
-      "topic": "elon musk",
-      "slug": "elon-musk",
-      "traffic": 20000,
+      "topic": "al-riyadh vs al hilal sfc standings",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
+      "traffic": 6600,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "trabzonspor vs kocaelispor",
       "slug": "trabzonspor-vs-kocaelispor",
-      "traffic": 5300,
+      "traffic": 7500,
       "geos": [
-        "US",
         "IN",
         "CA",
         "GB",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "AE"
       ]
@@ -31,6 +38,22 @@
       "traffic": 20000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "al-ittihad vs al-shabab",
+      "slug": "al-ittihad-vs-al-shabab",
+      "traffic": 6000,
+      "geos": [
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -47,56 +70,11 @@
       ]
     },
     {
-      "topic": "al-ittihad vs al-shabab",
-      "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 2900,
-      "geos": [
-        "US",
-        "IN",
-        "ZA",
-        "NG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "2026 disney home alone reboot",
-      "slug": "2026-disney-home-alone-reboot",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trump accounts",
-      "slug": "trump-accounts",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "missing children london",
-      "slug": "missing-children-london",
+      "topic": "gerwyn price darts decision",
+      "slug": "gerwyn-price-darts-decision",
       "traffic": 5000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "south africa fuel price reversal",
-      "slug": "south-africa-fuel-price-reversal",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "grant",
-      "slug": "grant",
-      "traffic": 10000,
-      "geos": [
-        "NG"
       ]
     },
     {
@@ -110,24 +88,16 @@
       ]
     },
     {
-      "topic": "cricket nz",
-      "slug": "cricket-nz",
+      "topic": "new zealand national cricket team",
+      "slug": "new-zealand-national-cricket-team",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "singapore companies us chip restrictions",
-      "slug": "singapore-companies-us-chip-restrictions",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "trump account for kids",
-      "slug": "trump-account-for-kids",
+      "topic": "trump accounts for kids",
+      "slug": "trump-accounts-for-kids",
       "traffic": 2000,
       "geos": [
         "US"
@@ -136,18 +106,32 @@
     {
       "topic": "sony playstation",
       "slug": "sony-playstation",
-      "traffic": 1500,
+      "traffic": 2000,
       "geos": [
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "kith lord of the rings",
-      "slug": "kith-lord-of-the-rings",
-      "traffic": 1100,
+      "topic": "money",
+      "slug": "money",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "dax index",
+      "slug": "dax-index",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "winter storm",
+      "slug": "winter-storm",
+      "traffic": 2000,
+      "geos": [
         "CA"
       ]
     },
@@ -168,25 +152,35 @@
       ]
     },
     {
-      "topic": "rio ngumoha",
-      "slug": "rio-ngumoha",
+      "topic": "space x stock price",
+      "slug": "space-x-stock-price",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
-        "GH"
+        "US"
       ]
     },
     {
-      "topic": "wicknell chivayo",
-      "slug": "wicknell-chivayo",
-      "traffic": 2100,
+      "topic": "capital one cars.com acquisition",
+      "slug": "capital-one-cars-com-acquisition",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "KE"
+        "US"
+      ]
+    },
+    {
+      "topic": "marks and spencer",
+      "slug": "marks-and-spencer",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jamie laing",
+      "slug": "jamie-laing",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -206,11 +200,11 @@
       ]
     },
     {
-      "topic": "cm kamal yojana first installment",
-      "slug": "cm-kamal-yojana-first-installment",
-      "traffic": 1000,
+      "topic": "fernando da cruz kaizer chiefs",
+      "slug": "fernando-da-cruz-kaizer-chiefs",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
@@ -222,19 +216,38 @@
       ]
     },
     {
-      "topic": "artificial intelligence financial institution hacks",
-      "slug": "artificial-intelligence-financial-institution-hacks",
-      "traffic": 500,
+      "topic": "wicknell chivayo",
+      "slug": "wicknell-chivayo",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "KE"
       ]
     },
     {
-      "topic": "new zealand stock market peak",
-      "slug": "new-zealand-stock-market-peak",
-      "traffic": 1000,
+      "topic": "openai chatgpt",
+      "slug": "openai-chatgpt",
+      "traffic": 2000,
       "geos": [
-        "NZ"
+        "PK"
+      ]
+    },
+    {
+      "topic": "rio ngumoha",
+      "slug": "rio-ngumoha",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "IE",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "hubble exploding star photo",
+      "slug": "hubble-exploding-star-photo",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -246,29 +259,19 @@
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
+      "topic": "death",
+      "slug": "death",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 600,
+      "topic": "mamelodi sundowns sales news",
+      "slug": "mamelodi-sundowns-sales-news",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "IE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "asylum seekers uk",
-      "slug": "asylum-seekers-uk",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "ZA"
       ]
     }
   ]
