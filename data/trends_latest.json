@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20T23:01:25+00:00",
+  "updated": "2026-12-21T00:01:27+00:00",
   "items": [
     {
       "topic": "deportivo de la coruna vs real madrid standings",
       "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 62700,
+      "traffic": 78400,
       "geos": [
         "IN",
-        "GB",
         "NZ",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
@@ -23,81 +23,55 @@
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 47000,
+      "traffic": 77200,
       "geos": [
         "NZ",
         "SG",
         "MY",
         "KE",
         "PK",
-        "AE"
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "kerala lottery results sm 86",
-      "slug": "kerala-lottery-results-sm-86",
+      "topic": "raiders vs broncos",
+      "slug": "raiders-vs-broncos",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
-      "traffic": 5000,
+      "topic": "new zealand",
+      "slug": "new-zealand",
+      "traffic": 10000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
       "topic": "atalanta bc vs ssc napoli standings",
       "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 2900,
+      "traffic": 3000,
       "geos": [
         "IN",
         "ZA",
+        "MY",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "ashton jeanty",
-      "slug": "ashton-jeanty",
-      "traffic": 2000,
+      "topic": "atalanta vs napoli",
+      "slug": "atalanta-vs-napoli",
+      "traffic": 2200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tormenta",
-      "slug": "tormenta",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arsenal vs man utd",
-      "slug": "arsenal-vs-man-utd",
-      "traffic": 5000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "pittsburgh steelers standings",
-      "slug": "pittsburgh-steelers-standings",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "MY",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -110,163 +84,195 @@
       ]
     },
     {
-      "topic": "hayley matthews",
-      "slug": "hayley-matthews",
+      "topic": "finn allen",
+      "slug": "finn-allen",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "bhojpuri",
+      "slug": "bhojpuri",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "la liga",
-      "slug": "la-liga",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "adam trautman",
-      "slug": "adam-trautman",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "javonte williams",
-      "slug": "javonte-williams",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "karl carpenter",
-      "slug": "karl-carpenter",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "psv",
-      "slug": "psv",
+      "topic": "heat vs kings",
+      "slug": "heat-vs-kings",
       "traffic": 1400,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "AU",
+        "GB",
+        "PH"
       ]
     },
     {
-      "topic": "atalanta vs napoli",
-      "slug": "atalanta-vs-napoli",
-      "traffic": 1200,
+      "topic": "rams vs cowboys",
+      "slug": "rams-vs-cowboys",
+      "traffic": 900,
       "geos": [
-        "MY",
-        "PK",
-        "AE"
+        "IN",
+        "NZ",
+        "PH",
+        "IE"
       ]
     },
     {
-      "topic": "winter solstice shortest day",
-      "slug": "winter-solstice-shortest-day",
+      "topic": "breece hall",
+      "slug": "breece-hall",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tori anderson",
+      "slug": "tori-anderson",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "iran war",
+      "slug": "iran-war",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "waymo",
+      "slug": "waymo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "harrison wallace",
+      "slug": "harrison-wallace",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nottingham forest vs everton f.c. standings",
+      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
+      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "kate middleton christmas card",
+      "slug": "kate-middleton-christmas-card",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "mers",
+      "slug": "mers",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "kent police public order bluewater",
+      "slug": "kent-police-public-order-bluewater",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "finn allen",
-      "slug": "finn-allen",
-      "traffic": 1500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "bhojpuri",
-      "slug": "bhojpuri",
+      "topic": "tomasz schafernaker",
+      "slug": "tomasz-schafernaker",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "donald trump cuba",
-      "slug": "donald-trump-cuba",
+      "topic": "when is the other bennet sister on tv",
+      "slug": "when-is-the-other-bennet-sister-on-tv",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "kings vs sabres",
-      "slug": "kings-vs-sabres",
+      "topic": "theft",
+      "slug": "theft",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "pelicans vs spurs",
+      "slug": "pelicans-vs-spurs",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "deportivo alavés vs elche cf standings",
-      "slug": "deportivo-alaves-vs-elche-cf-standings",
+      "topic": "cavaliers vs jazz",
+      "slug": "cavaliers-vs-jazz",
       "traffic": 1200,
       "geos": [
-        "ZA",
-        "GH"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "madrid match today",
-      "slug": "madrid-match-today",
-      "traffic": 1500,
+      "topic": "harry grant",
+      "slug": "harry-grant",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "GH"
+        "AU"
       ]
     },
     {
-      "topic": "jacob elordi",
-      "slug": "jacob-elordi",
+      "topic": "courtland sutton",
+      "slug": "courtland-sutton",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "izzy starck volleyball",
-      "slug": "izzy-starck-volleyball",
+      "topic": "municipal - xelajú mc",
+      "slug": "municipal-xelaju-mc",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "referee asks panthers fans stop booing",
-      "slug": "referee-asks-panthers-fans-stop-booing",
-      "traffic": 500,
+      "topic": "qantaslink",
+      "slug": "qantaslink",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "aaron donald",
-      "slug": "aaron-donald",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     }
   ]
