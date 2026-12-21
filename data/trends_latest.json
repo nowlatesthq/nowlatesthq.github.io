@@ -1,24 +1,22 @@
 {
-  "updated": "2026-12-21T08:01:29+00:00",
+  "updated": "2026-12-21T09:01:30+00:00",
   "items": [
     {
-      "topic": "johor darul ta'zim f.c.",
-      "slug": "johor-darul-ta-zim-f-c",
+      "topic": "australia",
+      "slug": "australia",
       "traffic": 20000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
       "topic": "frankie valli",
       "slug": "frankie-valli",
-      "traffic": 3900,
+      "traffic": 10700,
       "geos": [
-        "NZ",
+        "CA",
         "SG",
-        "PH",
-        "IE",
-        "ZA"
+        "PH"
       ]
     },
     {
@@ -30,82 +28,44 @@
       ]
     },
     {
-      "topic": "openai agents",
-      "slug": "openai-agents",
-      "traffic": 2000,
+      "topic": "matt fisher",
+      "slug": "matt-fisher",
+      "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charmaine sheh",
-      "slug": "charmaine-sheh",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "is today the shortest day of the year",
-      "slug": "is-today-the-shortest-day-of-the-year",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "melbourne stars vs brisbane heat",
-      "slug": "melbourne-stars-vs-brisbane-heat",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "parliament winter session 2026",
-      "slug": "parliament-winter-session-2026",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "minnesota vikings standings",
-      "slug": "minnesota-vikings-standings",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tokyo snowfall",
-      "slug": "tokyo-snowfall",
-      "traffic": 2500,
-      "geos": [
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "michael neser",
-      "slug": "michael-neser",
-      "traffic": 1200,
-      "geos": [
-        "AU",
         "NZ"
       ]
     },
     {
-      "topic": "carlos tevez",
-      "slug": "carlos-tevez",
-      "traffic": 1100,
+      "topic": "abu dhabi",
+      "slug": "abu-dhabi",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "johor darul ta'zim f.c.",
+      "slug": "johor-darul-ta-zim-f-c",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ian smith cricket",
+      "slug": "ian-smith-cricket",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -117,14 +77,6 @@
       ]
     },
     {
-      "topic": "matt fisher",
-      "slug": "matt-fisher",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
       "topic": "bedok tent collapse bird contest",
       "slug": "bedok-tent-collapse-bird-contest",
       "traffic": 2000,
@@ -133,38 +85,36 @@
       ]
     },
     {
-      "topic": "new straits times",
-      "slug": "new-straits-times",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
+      "topic": "galway",
+      "slug": "galway",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "abu dhabi",
-      "slug": "abu-dhabi",
-      "traffic": 2000,
+      "topic": "melbourne stars vs brisbane heat",
+      "slug": "melbourne-stars-vs-brisbane-heat",
+      "traffic": 2200,
       "geos": [
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "lance henriksen",
-      "slug": "lance-henriksen",
-      "traffic": 900,
+      "topic": "openai wedding",
+      "slug": "openai-wedding",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "PH",
-        "IE",
-        "MY"
+        "GB"
+      ]
+    },
+    {
+      "topic": "trent alexander-arnold replacement liverpool",
+      "slug": "trent-alexander-arnold-replacement-liverpool",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -184,58 +134,27 @@
       ]
     },
     {
-      "topic": "sta vs hea",
-      "slug": "sta-vs-hea",
+      "topic": "hang seng",
+      "slug": "hang-seng",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "delta goodrem",
+      "slug": "delta-goodrem",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "boxing day test",
-      "slug": "boxing-day-test",
+      "topic": "isaac heeney",
+      "slug": "isaac-heeney",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "allegra spender capital gains tax",
-      "slug": "allegra-spender-capital-gains-tax",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "openai",
-      "slug": "openai",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "christmas lights",
-      "slug": "christmas-lights",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "bucks vs warriors",
-      "slug": "bucks-vs-warriors",
-      "traffic": 900,
-      "geos": [
-        "NG",
-        "KE",
-        "HK",
-        "GH"
       ]
     },
     {
@@ -247,12 +166,38 @@
       ]
     },
     {
-      "topic": "pike",
-      "slug": "pike",
+      "topic": "michael rae",
+      "slug": "michael-rae",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "peter siddle",
+      "slug": "peter-siddle",
       "traffic": 600,
       "geos": [
-        "CA",
-        "ZA"
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "marks and spencer",
+      "slug": "marks-and-spencer",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ashbourne",
+      "slug": "ashbourne",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -261,6 +206,53 @@
       "traffic": 1000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "openai",
+      "slug": "openai",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "macarthur vs central coast mariners",
+      "slug": "macarthur-vs-central-coast-mariners",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "carlos tevez",
+      "slug": "carlos-tevez",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "ZA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "malou tiquia",
+      "slug": "malou-tiquia",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "kwazulu-natal",
+      "slug": "kwazulu-natal",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
       ]
     }
   ]
