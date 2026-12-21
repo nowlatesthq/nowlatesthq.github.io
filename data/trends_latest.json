@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21T19:01:23+00:00",
+  "updated": "2026-12-21T20:01:33+00:00",
   "items": [
+    {
+      "topic": "chelsea vs aston villa",
+      "slug": "chelsea-vs-aston-villa",
+      "traffic": 17000,
+      "geos": [
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "capitals vs maple leafs",
+      "slug": "capitals-vs-maple-leafs",
+      "traffic": 20000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "australian cricket",
+      "slug": "australian-cricket",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -10,20 +42,15 @@
       ]
     },
     {
-      "topic": "capitals vs maple leafs",
-      "slug": "capitals-vs-maple-leafs",
-      "traffic": 7000,
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 7200,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al hilal sfc standings",
-      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
-      "traffic": 7000,
-      "geos": [
-        "MY",
+        "IN",
+        "CA",
+        "IE",
+        "ZA",
+        "NG",
         "KE",
         "PK",
         "AE",
@@ -33,10 +60,29 @@
     {
       "topic": "al-ittihad vs al-shabab",
       "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 4900,
+      "traffic": 9000,
       "geos": [
-        "CA",
         "ZA",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "spcx",
+      "slug": "spcx",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al hilal sfc standings",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
+      "traffic": 8000,
+      "geos": [
         "MY",
         "KE",
         "PK",
@@ -47,27 +93,47 @@
     {
       "topic": "rio ave vs benfica",
       "slug": "rio-ave-vs-benfica",
-      "traffic": 2800,
+      "traffic": 6100,
       "geos": [
-        "IN",
         "CA",
-        "GB",
         "ZA",
         "NG",
         "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "trabzonspor vs kocaelispor",
-      "slug": "trabzonspor-vs-kocaelispor",
-      "traffic": 4600,
+      "topic": "melbourne heatwave",
+      "slug": "melbourne-heatwave",
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "ZA",
-        "MY",
-        "KE",
-        "AE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "athletic - real betis",
+      "slug": "athletic-real-betis",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "janet street porter",
+      "slug": "janet-street-porter",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
+      "traffic": 6000,
+      "geos": [
+        "SG",
+        "PK"
       ]
     },
     {
@@ -79,85 +145,55 @@
       ]
     },
     {
-      "topic": "mers virus china",
-      "slug": "mers-virus-china",
-      "traffic": 3200,
-      "geos": [
-        "IE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "matt fisher",
-      "slug": "matt-fisher",
+      "topic": "new zealand national cricket team",
+      "slug": "new-zealand-national-cricket-team",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "mumbai city fc vs inter kashi",
-      "slug": "mumbai-city-fc-vs-inter-kashi",
+      "topic": "survivor 52",
+      "slug": "survivor-52",
       "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dr anjali malpani passes away",
-      "slug": "dr-anjali-malpani-passes-away",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "capitals – maple leafs",
-      "slug": "capitals-maple-leafs",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "breaking news",
-      "slug": "breaking-news",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nicole kidman first single christmas",
-      "slug": "nicole-kidman-first-single-christmas",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "taika waititi",
-      "slug": "taika-waititi",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "marks and spencer",
-      "slug": "marks-and-spencer",
+      "topic": "what is a trump account",
+      "slug": "what-is-a-trump-account",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "kelvin fletcher",
-      "slug": "kelvin-fletcher",
-      "traffic": 1000,
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "troy deeney",
+      "slug": "troy-deeney",
+      "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "trabzonspor vs kocaelispor",
+      "slug": "trabzonspor-vs-kocaelispor",
+      "traffic": 1600,
+      "geos": [
+        "AU",
+        "MY",
+        "KE"
       ]
     },
     {
@@ -185,85 +221,60 @@
       ]
     },
     {
-      "topic": "n chandrasekaran",
-      "slug": "n-chandrasekaran",
-      "traffic": 1000,
+      "topic": "winter solstice",
+      "slug": "winter-solstice",
+      "traffic": 1100,
       "geos": [
-        "IN"
+        "SG",
+        "AE"
       ]
     },
     {
-      "topic": "nextdc",
-      "slug": "nextdc",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "openai chatgpt",
-      "slug": "openai-chatgpt",
+      "topic": "fc barcelona news december 2026",
+      "slug": "fc-barcelona-news-december-2026",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "NG"
       ]
     },
     {
-      "topic": "trabzonspor fc",
-      "slug": "trabzonspor-fc",
-      "traffic": 800,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "isabel may",
-      "slug": "isabel-may",
+      "topic": "costco tariff refunds lower prices",
+      "slug": "costco-tariff-refunds-lower-prices",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clavicular",
-      "slug": "clavicular",
+      "topic": "toddler",
+      "slug": "toddler",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jeff probst",
-      "slug": "jeff-probst",
+      "topic": "north florida vs texas a&m",
+      "slug": "north-florida-vs-texas-a-m",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new zealand stock market peak",
-      "slug": "new-zealand-stock-market-peak",
+      "topic": "woolworths group",
+      "slug": "woolworths-group",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "khaled nordin",
-      "slug": "khaled-nordin",
+      "topic": "ken lee thiam hock",
+      "slug": "ken-lee-thiam-hock",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "gerwyn price",
-      "slug": "gerwyn-price",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     }
   ]
