@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-21T13:01:28+00:00",
+  "updated": "2026-12-21T14:01:29+00:00",
   "items": [
-    {
-      "topic": "winter storm",
-      "slug": "winter-storm",
-      "traffic": 200000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -20,28 +12,52 @@
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "openai wedding",
+      "slug": "openai-wedding",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ukraine news",
+      "slug": "ukraine-news",
+      "traffic": 4000,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "australia",
+      "slug": "australia",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "prince william kate christmas photos",
+      "slug": "prince-william-kate-christmas-photos",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "melbourne heatwave",
-      "slug": "melbourne-heatwave",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "pakistan women's national cricket team vs west indies women",
       "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women",
-      "traffic": 7000,
+      "traffic": 10000,
       "geos": [
-        "PK",
-        "AE"
+        "PK"
       ]
     },
     {
@@ -61,52 +77,47 @@
       ]
     },
     {
-      "topic": "real madrid",
-      "slug": "real-madrid",
-      "traffic": 5000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "crimean peninsula",
-      "slug": "crimean-peninsula",
+      "topic": "harry potter (tv series)",
+      "slug": "harry-potter-tv-series",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "liverpool midfielder transfer talk romano",
-      "slug": "liverpool-midfielder-transfer-talk-romano",
+      "topic": "wicknell chivayo",
+      "slug": "wicknell-chivayo",
+      "traffic": 3000,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 1300,
+      "geos": [
+        "GB",
+        "ZA",
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "weather forecast snow storm",
+      "slug": "weather-forecast-snow-storm",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team",
-      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
-      "traffic": 2100,
-      "geos": [
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "peter siddle",
-      "slug": "peter-siddle",
+      "topic": "nicole kidman first single christmas",
+      "slug": "nicole-kidman-first-single-christmas",
       "traffic": 2000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "sony playstation",
-      "slug": "sony-playstation",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -118,39 +129,23 @@
       ]
     },
     {
-      "topic": "bedok tent collapse bird contest",
-      "slug": "bedok-tent-collapse-bird-contest",
-      "traffic": 2000,
+      "topic": "gasoline",
+      "slug": "gasoline",
+      "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ballygunner gaa",
-      "slug": "ballygunner-gaa",
-      "traffic": 2000,
-      "geos": [
+        "GB",
         "IE"
       ]
     },
     {
       "topic": "mers",
       "slug": "mers",
-      "traffic": 900,
+      "traffic": 1300,
       "geos": [
         "ZA",
         "NG",
         "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "mers virus china",
-      "slug": "mers-virus-china",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "PK"
       ]
     },
     {
@@ -159,6 +154,14 @@
       "traffic": 2000,
       "geos": [
         "PH"
+      ]
+    },
+    {
+      "topic": "da cruz january transfer plans",
+      "slug": "da-cruz-january-transfer-plans",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -178,28 +181,14 @@
       ]
     },
     {
-      "topic": "wicknell chivayo",
-      "slug": "wicknell-chivayo",
-      "traffic": 1500,
+      "topic": "china",
+      "slug": "china",
+      "traffic": 600,
       "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "aiims",
-      "slug": "aiims",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nicole kidman first single christmas",
-      "slug": "nicole-kidman-first-single-christmas",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "GB",
+        "SG",
+        "IE",
+        "PK"
       ]
     },
     {
@@ -212,16 +201,24 @@
       ]
     },
     {
-      "topic": "nws",
-      "slug": "nws",
+      "topic": "fundsforngos civil society grants",
+      "slug": "fundsforngos-civil-society-grants",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "heather kovich",
+      "slug": "heather-kovich",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "national weather service",
-      "slug": "national-weather-service",
+      "topic": "royal caribbean",
+      "slug": "royal-caribbean",
       "traffic": 500,
       "geos": [
         "US"
@@ -236,19 +233,27 @@
       ]
     },
     {
-      "topic": "khaled nordin",
-      "slug": "khaled-nordin",
+      "topic": "deputy prime minister of malaysia",
+      "slug": "deputy-prime-minister-of-malaysia",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "irish credit union merger talks",
-      "slug": "irish-credit-union-merger-talks",
+      "topic": "joe brolly",
+      "slug": "joe-brolly",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "jang dong joo",
+      "slug": "jang-dong-joo",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     }
   ]
