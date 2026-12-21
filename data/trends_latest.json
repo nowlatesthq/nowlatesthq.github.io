@@ -1,64 +1,91 @@
 {
-  "updated": "2026-12-21T04:01:24+00:00",
+  "updated": "2026-12-21T05:01:22+00:00",
   "items": [
     {
-      "topic": "deportivo vs real madrid",
-      "slug": "deportivo-vs-real-madrid",
-      "traffic": 40200,
-      "geos": [
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "prince",
-      "slug": "prince",
+      "topic": "bears schedule 2026",
+      "slug": "bears-schedule-2026",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "deportivo de la coruna vs real madrid standings",
-      "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 15000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "bucks vs warriors",
-      "slug": "bucks-vs-warriors",
-      "traffic": 2000,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
       "topic": "nepal vs kuwait",
       "slug": "nepal-vs-kuwait",
-      "traffic": 4000,
+      "traffic": 9200,
       "geos": [
+        "GB",
         "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "colorado avalanche",
-      "slug": "colorado-avalanche",
-      "traffic": 2000,
+      "topic": "deportivo vs real madrid",
+      "slug": "deportivo-vs-real-madrid",
+      "traffic": 20200,
+      "geos": [
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "deportivo de la coruna vs real madrid standings",
+      "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
+      "traffic": 20000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "frankie valli",
+      "slug": "frankie-valli",
+      "traffic": 4500,
+      "geos": [
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "lance henriksen",
+      "slug": "lance-henriksen",
+      "traffic": 4200,
+      "geos": [
+        "AU",
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "seattle kraken vs colorado avalanche",
+      "slug": "seattle-kraken-vs-colorado-avalanche",
+      "traffic": 5000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "minnesota vikings standings",
+      "slug": "minnesota-vikings-standings",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bucks vs warriors",
+      "slug": "bucks-vs-warriors",
+      "traffic": 1900,
+      "geos": [
+        "GB",
+        "SG",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -70,12 +97,12 @@
       ]
     },
     {
-      "topic": "lance henriksen",
-      "slug": "lance-henriksen",
-      "traffic": 1500,
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 3000,
       "geos": [
-        "AU",
-        "GB"
+        "NZ",
+        "ZA"
       ]
     },
     {
@@ -98,22 +125,6 @@
       ]
     },
     {
-      "topic": "barry sanders",
-      "slug": "barry-sanders",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "norwegian cruise line",
-      "slug": "norwegian-cruise-line",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "kate middleton christmas card",
       "slug": "kate-middleton-christmas-card",
       "traffic": 2000,
@@ -122,29 +133,18 @@
       ]
     },
     {
-      "topic": "bangladesh vs new zealand",
-      "slug": "bangladesh-vs-new-zealand",
+      "topic": "matthew fisher",
+      "slug": "matthew-fisher",
       "traffic": 2000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 1500,
+      "topic": "tokyo snowfall",
+      "slug": "tokyo-snowfall",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "stephen curry",
-      "slug": "stephen-curry",
-      "traffic": 900,
-      "geos": [
-        "IN",
-        "AU",
         "PH"
       ]
     },
@@ -157,62 +157,9 @@
       ]
     },
     {
-      "topic": "bn",
-      "slug": "bn",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "tevez farewell match",
-      "slug": "tevez-farewell-match",
-      "traffic": 1300,
-      "geos": [
-        "ZA",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "matthew fisher",
-      "slug": "matthew-fisher",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "gary trent jr.",
-      "slug": "gary-trent-jr",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "peter gallagher",
-      "slug": "peter-gallagher",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "clippers vs pacers",
-      "slug": "clippers-vs-pacers",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
       "topic": "celtics vs pistons",
       "slug": "celtics-vs-pistons",
-      "traffic": 500,
+      "traffic": 600,
       "geos": [
         "GB",
         "NZ",
@@ -221,53 +168,101 @@
       ]
     },
     {
+      "topic": "ruturaj gaikwad",
+      "slug": "ruturaj-gaikwad",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "aireys inlet fire",
+      "slug": "aireys-inlet-fire",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "openai",
       "slug": "openai",
-      "traffic": 600,
+      "traffic": 800,
       "geos": [
-        "AU",
         "SG",
-        "MY"
+        "MY",
+        "HK"
       ]
     },
     {
-      "topic": "kelvin sheppard",
-      "slug": "kelvin-sheppard",
+      "topic": "trump administration name change website",
+      "slug": "trump-administration-name-change-website",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nevada basketball",
-      "slug": "nevada-basketball",
+      "topic": "charlie sheen",
+      "slug": "charlie-sheen",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "openai bsd conjecture",
-      "slug": "openai-bsd-conjecture",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "money laundering",
-      "slug": "money-laundering",
+      "topic": "ardie savea",
+      "slug": "ardie-savea",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "grant",
-      "slug": "grant",
+      "topic": "immigration & checkpoints authority",
+      "slug": "immigration-checkpoints-authority",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "chen xiuhuan",
+      "slug": "chen-xiuhuan",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "snow forecast",
+      "slug": "snow-forecast",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "2027",
+      "slug": "2027",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "rrb ntpc graduate admit card 2026",
+      "slug": "rrb-ntpc-graduate-admit-card-2026",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
