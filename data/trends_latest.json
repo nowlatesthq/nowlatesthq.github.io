@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T15:01:31+00:00",
+  "updated": "2026-12-21T16:01:25+00:00",
   "items": [
+    {
+      "topic": "lottery sambad",
+      "slug": "lottery-sambad",
+      "traffic": 50000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -13,11 +21,10 @@
     {
       "topic": "al-riyadh vs al-hilal",
       "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 6900,
+      "traffic": 11800,
       "geos": [
-        "US",
-        "IN",
-        "GB",
+        "CA",
+        "SG",
         "ZA",
         "MY",
         "NG",
@@ -28,27 +35,11 @@
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kelly morrison",
-      "slug": "kelly-morrison",
+      "topic": "app state vs middle tenn.",
+      "slug": "app-state-vs-middle-tenn",
       "traffic": 5000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "extreme weather",
-      "slug": "extreme-weather",
-      "traffic": 10000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -60,19 +51,51 @@
       ]
     },
     {
-      "topic": "charmaine sheh mother",
-      "slug": "charmaine-sheh-mother",
-      "traffic": 5000,
+      "topic": "polar bears arrive in iceland",
+      "slug": "polar-bears-arrive-in-iceland",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
+      "topic": "south africa fuel price reversal",
+      "slug": "south-africa-fuel-price-reversal",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "adam gawlas",
+      "slug": "adam-gawlas",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "charlie manby",
+      "slug": "charlie-manby",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "shahbaz ahmed",
+      "slug": "shahbaz-ahmed",
       "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "jim hiller",
+      "slug": "jim-hiller",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -92,11 +115,19 @@
       ]
     },
     {
-      "topic": "asts stock",
-      "slug": "asts-stock",
+      "topic": "scarlett johansson netflix sci-fi movie",
+      "slug": "scarlett-johansson-netflix-sci-fi-movie",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "singapore companies us chip restrictions",
+      "slug": "singapore-companies-us-chip-restrictions",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -108,54 +139,44 @@
       ]
     },
     {
-      "topic": "mers",
-      "slug": "mers",
-      "traffic": 1500,
+      "topic": "wicknell chivayo",
+      "slug": "wicknell-chivayo",
+      "traffic": 2100,
       "geos": [
         "NG",
-        "KE",
-        "PK"
+        "KE"
       ]
     },
     {
-      "topic": "tractor",
-      "slug": "tractor",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fuel rollback december 2026",
-      "slug": "fuel-rollback-december-2026",
+      "topic": "fuel prices",
+      "slug": "fuel-prices",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "malaysia banks cyberattack",
-      "slug": "malaysia-banks-cyberattack",
+      "topic": "peso",
+      "slug": "peso",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "PH"
       ]
     },
     {
-      "topic": "katie miller",
-      "slug": "katie-miller",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "lake-effect snow muskoka simcoe",
-      "slug": "lake-effect-snow-muskoka-simcoe",
+      "topic": "anthropic stock",
+      "slug": "anthropic-stock",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "ajay brahmbhatt",
+      "slug": "ajay-brahmbhatt",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -167,49 +188,16 @@
       ]
     },
     {
-      "topic": "equatorial guinea",
-      "slug": "equatorial-guinea",
-      "traffic": 1500,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "fundsforngos civil society grants",
-      "slug": "fundsforngos-civil-society-grants",
+      "topic": "grant",
+      "slug": "grant",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "wicknell chivayo",
-      "slug": "wicknell-chivayo",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "pltr stock",
-      "slug": "pltr-stock",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "inheritance",
-      "slug": "inheritance",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "monique worrell",
-      "slug": "monique-worrell",
+      "topic": "openai voyager",
+      "slug": "openai-voyager",
       "traffic": 500,
       "geos": [
         "US"
@@ -221,14 +209,6 @@
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "singapore companies us chip restrictions",
-      "slug": "singapore-companies-us-chip-restrictions",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -248,11 +228,32 @@
       ]
     },
     {
-      "topic": "joe brolly",
-      "slug": "joe-brolly",
+      "topic": "uae commercial company flexibility",
+      "slug": "uae-commercial-company-flexibility",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "AE"
+      ]
+    },
+    {
+      "topic": "china",
+      "slug": "china",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "IE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "rio ngumoha",
+      "slug": "rio-ngumoha",
+      "traffic": 500,
+      "geos": [
+        "IE",
+        "ZA",
+        "KE",
+        "GH"
       ]
     }
   ]
