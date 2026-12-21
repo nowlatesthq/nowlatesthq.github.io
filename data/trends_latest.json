@@ -1,63 +1,54 @@
 {
-  "updated": "2026-12-21T14:01:29+00:00",
+  "updated": "2026-12-21T15:01:31+00:00",
   "items": [
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
-      "traffic": 31000,
+      "traffic": 30000,
       "geos": [
         "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al-hilal",
+      "slug": "al-riyadh-vs-al-hilal",
+      "traffic": 6900,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
         "PK",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
+      "topic": "mike mccarthy",
+      "slug": "mike-mccarthy",
       "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "openai wedding",
-      "slug": "openai-wedding",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ukraine news",
-      "slug": "ukraine-news",
-      "traffic": 4000,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "australia",
-      "slug": "australia",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "prince william kate christmas photos",
-      "slug": "prince-william-kate-christmas-photos",
-      "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pakistan women's national cricket team vs west indies women",
-      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women",
+      "topic": "kelly morrison",
+      "slug": "kelly-morrison",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "extreme weather",
+      "slug": "extreme-weather",
       "traffic": 10000,
       "geos": [
-        "PK"
+        "IE"
       ]
     },
     {
@@ -77,39 +68,19 @@
       ]
     },
     {
-      "topic": "harry potter (tv series)",
-      "slug": "harry-potter-tv-series",
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "wicknell chivayo",
-      "slug": "wicknell-chivayo",
-      "traffic": 3000,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 1300,
-      "geos": [
-        "GB",
-        "ZA",
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "weather forecast snow storm",
-      "slug": "weather-forecast-snow-storm",
+      "topic": "melbourne heatwave",
+      "slug": "melbourne-heatwave",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -121,6 +92,14 @@
       ]
     },
     {
+      "topic": "asts stock",
+      "slug": "asts-stock",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "marks and spencer",
       "slug": "marks-and-spencer",
       "traffic": 2000,
@@ -129,23 +108,21 @@
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
-      "traffic": 1000,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
       "topic": "mers",
       "slug": "mers",
-      "traffic": 1300,
+      "traffic": 1500,
       "geos": [
-        "ZA",
         "NG",
         "KE",
         "PK"
+      ]
+    },
+    {
+      "topic": "tractor",
+      "slug": "tractor",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -157,38 +134,36 @@
       ]
     },
     {
-      "topic": "da cruz january transfer plans",
-      "slug": "da-cruz-january-transfer-plans",
+      "topic": "malaysia banks cyberattack",
+      "slug": "malaysia-banks-cyberattack",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "MY"
       ]
     },
     {
-      "topic": "expected january fuel price cuts",
-      "slug": "expected-january-fuel-price-cuts",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "funding",
-      "slug": "funding",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "china",
-      "slug": "china",
+      "topic": "katie miller",
+      "slug": "katie-miller",
       "traffic": 600,
       "geos": [
-        "GB",
-        "SG",
-        "IE",
-        "PK"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "lake-effect snow muskoka simcoe",
+      "slug": "lake-effect-snow-muskoka-simcoe",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nextdc",
+      "slug": "nextdc",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -209,16 +184,32 @@
       ]
     },
     {
-      "topic": "heather kovich",
-      "slug": "heather-kovich",
+      "topic": "wicknell chivayo",
+      "slug": "wicknell-chivayo",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "pltr stock",
+      "slug": "pltr-stock",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "royal caribbean",
-      "slug": "royal-caribbean",
+      "topic": "inheritance",
+      "slug": "inheritance",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "monique worrell",
+      "slug": "monique-worrell",
       "traffic": 500,
       "geos": [
         "US"
@@ -233,11 +224,27 @@
       ]
     },
     {
-      "topic": "deputy prime minister of malaysia",
-      "slug": "deputy-prime-minister-of-malaysia",
+      "topic": "singapore companies us chip restrictions",
+      "slug": "singapore-companies-us-chip-restrictions",
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "khaled nordin",
+      "slug": "khaled-nordin",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "gasoline",
+      "slug": "gasoline",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -246,14 +253,6 @@
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "jang dong joo",
-      "slug": "jang-dong-joo",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
