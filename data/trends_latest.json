@@ -1,33 +1,45 @@
 {
-  "updated": "2026-12-21T16:01:25+00:00",
+  "updated": "2026-12-21T17:01:31+00:00",
   "items": [
     {
-      "topic": "lottery sambad",
-      "slug": "lottery-sambad",
-      "traffic": 50000,
+      "topic": "elon musk",
+      "slug": "elon-musk",
+      "traffic": 20000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "trabzonspor vs kocaelispor",
+      "slug": "trabzonspor-vs-kocaelispor",
+      "traffic": 5300,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
-      "traffic": 30000,
+      "traffic": 20000,
       "geos": [
-        "AU",
-        "PK"
+        "AU"
       ]
     },
     {
       "topic": "al-riyadh vs al-hilal",
       "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 11800,
+      "traffic": 5700,
       "geos": [
-        "CA",
         "SG",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -35,66 +47,107 @@
       ]
     },
     {
-      "topic": "app state vs middle tenn.",
-      "slug": "app-state-vs-middle-tenn",
+      "topic": "al-ittihad vs al-shabab",
+      "slug": "al-ittihad-vs-al-shabab",
+      "traffic": 2900,
+      "geos": [
+        "US",
+        "IN",
+        "ZA",
+        "NG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "2026 disney home alone reboot",
+      "slug": "2026-disney-home-alone-reboot",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "matt fisher",
-      "slug": "matt-fisher",
+      "topic": "trump accounts",
+      "slug": "trump-accounts",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "missing children london",
+      "slug": "missing-children-london",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "south africa fuel price reversal",
+      "slug": "south-africa-fuel-price-reversal",
+      "traffic": 10000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "grant",
+      "slug": "grant",
+      "traffic": 10000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
+      "traffic": 3200,
+      "geos": [
+        "IE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cricket nz",
+      "slug": "cricket-nz",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "polar bears arrive in iceland",
-      "slug": "polar-bears-arrive-in-iceland",
+      "topic": "singapore companies us chip restrictions",
+      "slug": "singapore-companies-us-chip-restrictions",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "trump account for kids",
+      "slug": "trump-account-for-kids",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south africa fuel price reversal",
-      "slug": "south-africa-fuel-price-reversal",
-      "traffic": 5000,
+      "topic": "sony playstation",
+      "slug": "sony-playstation",
+      "traffic": 1500,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "adam gawlas",
-      "slug": "adam-gawlas",
-      "traffic": 2000,
-      "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "charlie manby",
-      "slug": "charlie-manby",
-      "traffic": 2000,
+      "topic": "kith lord of the rings",
+      "slug": "kith-lord-of-the-rings",
+      "traffic": 1100,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "shahbaz ahmed",
-      "slug": "shahbaz-ahmed",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jim hiller",
-      "slug": "jim-hiller",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
@@ -115,27 +168,16 @@
       ]
     },
     {
-      "topic": "scarlett johansson netflix sci-fi movie",
-      "slug": "scarlett-johansson-netflix-sci-fi-movie",
+      "topic": "rio ngumoha",
+      "slug": "rio-ngumoha",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore companies us chip restrictions",
-      "slug": "singapore-companies-us-chip-restrictions",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "marks and spencer",
-      "slug": "marks-and-spencer",
-      "traffic": 2000,
-      "geos": [
-        "SG"
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -164,16 +206,8 @@
       ]
     },
     {
-      "topic": "anthropic stock",
-      "slug": "anthropic-stock",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ajay brahmbhatt",
-      "slug": "ajay-brahmbhatt",
+      "topic": "cm kamal yojana first installment",
+      "slug": "cm-kamal-yojana-first-installment",
       "traffic": 1000,
       "geos": [
         "IN"
@@ -188,16 +222,8 @@
       ]
     },
     {
-      "topic": "grant",
-      "slug": "grant",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "openai voyager",
-      "slug": "openai-voyager",
+      "topic": "artificial intelligence financial institution hacks",
+      "slug": "artificial-intelligence-financial-institution-hacks",
       "traffic": 500,
       "geos": [
         "US"
@@ -228,14 +254,6 @@
       ]
     },
     {
-      "topic": "uae commercial company flexibility",
-      "slug": "uae-commercial-company-flexibility",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
       "topic": "china",
       "slug": "china",
       "traffic": 600,
@@ -246,14 +264,11 @@
       ]
     },
     {
-      "topic": "rio ngumoha",
-      "slug": "rio-ngumoha",
+      "topic": "asylum seekers uk",
+      "slug": "asylum-seekers-uk",
       "traffic": 500,
       "geos": [
-        "IE",
-        "ZA",
-        "KE",
-        "GH"
+        "GB"
       ]
     }
   ]
