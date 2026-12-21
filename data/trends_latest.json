@@ -1,34 +1,53 @@
 {
-  "updated": "2026-12-21T22:01:42+00:00",
+  "updated": "2026-12-21T23:01:29+00:00",
   "items": [
+    {
+      "topic": "chelsea f.c. vs aston villa standings",
+      "slug": "chelsea-f-c-vs-aston-villa-standings",
+      "traffic": 43000,
+      "geos": [
+        "IN",
+        "AU",
+        "NZ",
+        "ZA",
+        "MY",
+        "KE"
+      ]
+    },
     {
       "topic": "chelsea vs aston villa",
       "slug": "chelsea-vs-aston-villa",
-      "traffic": 36200,
+      "traffic": 19600,
       "geos": [
         "NZ",
         "SG",
         "PH",
         "PK",
         "AE",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "chelsea",
-      "slug": "chelsea",
-      "traffic": 60200,
+      "topic": "athletic bilbao vs real betis standings",
+      "slug": "athletic-bilbao-vs-real-betis-standings",
+      "traffic": 6600,
       "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "IE",
+        "ZA",
         "NG",
-        "KE",
-        "HK"
+        "GH"
       ]
     },
     {
       "topic": "athletic vs betis",
       "slug": "athletic-vs-betis",
-      "traffic": 11000,
+      "traffic": 11600,
       "geos": [
+        "SG",
         "ZA",
         "MY",
         "KE",
@@ -46,174 +65,134 @@
       ]
     },
     {
-      "topic": "kevin durant",
-      "slug": "kevin-durant",
-      "traffic": 5600,
+      "topic": "richard portnow",
+      "slug": "richard-portnow",
+      "traffic": 5400,
       "geos": [
         "US",
         "CA",
-        "AU"
+        "GB"
       ]
     },
     {
       "topic": "famalicão vs porto",
       "slug": "famalicao-vs-porto",
-      "traffic": 5300,
+      "traffic": 4800,
       "geos": [
         "IN",
         "AU",
         "IE",
         "ZA",
-        "NG",
+        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "alysson",
-      "slug": "alysson",
-      "traffic": 4400,
+      "topic": "rio ave vs benfica",
+      "slug": "rio-ave-vs-benfica",
+      "traffic": 2800,
       "geos": [
-        "IN",
-        "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "AE"
       ]
     },
     {
-      "topic": "opus 5.6",
-      "slug": "opus-5-6",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "al-ittihad club vs al shabab fc standings",
-      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
-      "traffic": 6000,
-      "geos": [
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team",
-      "slug": "new-zealand-national-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "CA",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "peso",
-      "slug": "peso",
+      "topic": "philippine peso record low",
+      "slug": "philippine-peso-record-low",
       "traffic": 5000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 1400,
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 1900,
       "geos": [
         "GB",
         "ZA",
-        "NG"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "gpt ada openai",
-      "slug": "gpt-ada-openai",
+      "topic": "claude opus 5.6",
+      "slug": "claude-opus-5-6",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "canada deposit insurance corporation",
-      "slug": "canada-deposit-insurance-corporation",
+      "topic": "s&p/tsx composite index",
+      "slug": "s-p-tsx-composite-index",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "danny welbeck",
-      "slug": "danny-welbeck",
-      "traffic": 900,
+      "topic": "canada us trade deal",
+      "slug": "canada-us-trade-deal",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "IN",
-        "NG"
+        "CA"
       ]
     },
     {
-      "topic": "rio ave vs benfica",
-      "slug": "rio-ave-vs-benfica",
-      "traffic": 1300,
+      "topic": "nathan aspinall",
+      "slug": "nathan-aspinall",
+      "traffic": 1200,
       "geos": [
-        "MY",
-        "KE",
-        "AE",
-        "GH"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "winter solstice",
-      "slug": "winter-solstice",
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
       "traffic": 1100,
       "geos": [
-        "SG",
-        "AE"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "al-ittihad vs al-shabab",
-      "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 1500,
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 2000,
       "geos": [
-        "MY",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "chelsea f.c. vs aston villa lineups",
+      "slug": "chelsea-f-c-vs-aston-villa-lineups",
+      "traffic": 2200,
+      "geos": [
+        "ZA",
         "KE"
       ]
     },
     {
-      "topic": "rio ave f.c. vs benfica standings",
-      "slug": "rio-ave-f-c-vs-benfica-standings",
-      "traffic": 600,
+      "topic": "2026 boxing day substitute holiday",
+      "slug": "2026-boxing-day-substitute-holiday",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "ZA",
-        "NG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "longest night of the year 2026",
+      "slug": "longest-night-of-the-year-2026",
+      "traffic": 1200,
+      "geos": [
+        "PH",
+        "PK"
       ]
     },
     {
@@ -225,8 +204,49 @@
       ]
     },
     {
-      "topic": "rashod bateman",
-      "slug": "rashod-bateman",
+      "topic": "spacex",
+      "slug": "spacex",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "marlo thomas",
+      "slug": "marlo-thomas",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "phil mickelson",
+      "slug": "phil-mickelson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "boise state basketball",
+      "slug": "boise-state-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vanderbilt basketball",
+      "slug": "vanderbilt-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nascar",
+      "slug": "nascar",
       "traffic": 500,
       "geos": [
         "US"
@@ -241,6 +261,14 @@
       ]
     },
     {
+      "topic": "diana princess of wales",
+      "slug": "diana-princess-of-wales",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "archie self",
       "slug": "archie-self",
       "traffic": 1000,
@@ -249,44 +277,13 @@
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 1100,
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
+      "traffic": 500,
       "geos": [
+        "NZ",
         "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "emma paton",
-      "slug": "emma-paton",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gilded age",
-      "slug": "gilded-age",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "valentin barco",
-      "slug": "valentin-barco",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tyrone mings",
-      "slug": "tyrone-mings",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "AE"
       ]
     }
   ]
