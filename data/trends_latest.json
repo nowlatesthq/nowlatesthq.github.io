@@ -1,39 +1,36 @@
 {
-  "updated": "2026-12-21T21:01:32+00:00",
+  "updated": "2026-12-21T22:01:42+00:00",
   "items": [
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 60000,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
     {
       "topic": "chelsea vs aston villa",
       "slug": "chelsea-vs-aston-villa",
-      "traffic": 40100,
+      "traffic": 36200,
       "geos": [
         "NZ",
         "SG",
         "PH",
-        "IE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
+      "topic": "chelsea",
+      "slug": "chelsea",
+      "traffic": 60200,
+      "geos": [
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
       "topic": "athletic vs betis",
       "slug": "athletic-vs-betis",
-      "traffic": 12900,
+      "traffic": 11000,
       "geos": [
-        "AU",
-        "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -41,41 +38,33 @@
       ]
     },
     {
-      "topic": "australian cricket",
-      "slug": "australian-cricket",
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 20000,
       "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
+      "traffic": 5600,
+      "geos": [
+        "US",
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "chelsea",
-      "slug": "chelsea",
-      "traffic": 25000,
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 5300,
       "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "al-ittihad club vs al shabab fc standings",
-      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
-      "traffic": 8000,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "rio ave vs benfica",
-      "slug": "rio-ave-vs-benfica",
-      "traffic": 3400,
-      "geos": [
+        "IN",
         "AU",
+        "IE",
         "ZA",
-        "MY",
+        "NG",
         "KE",
         "AE",
         "GH"
@@ -84,14 +73,44 @@
     {
       "topic": "alysson",
       "slug": "alysson",
-      "traffic": 1800,
+      "traffic": 4400,
       "geos": [
         "IN",
-        "CA",
-        "AU",
         "IE",
         "ZA",
-        "KE"
+        "MY",
+        "NG",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "NZ",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "al-ittihad club vs al shabab fc standings",
+      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
+      "traffic": 6000,
+      "geos": [
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -103,31 +122,15 @@
       ]
     },
     {
-      "topic": "spacex launch",
-      "slug": "spacex-launch",
-      "traffic": 2200,
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 1400,
       "geos": [
+        "US",
         "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "opus 5.6",
-      "slug": "opus-5-6",
-      "traffic": 1600,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -139,108 +142,50 @@
       ]
     },
     {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 1900,
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 1400,
       "geos": [
-        "CA",
+        "GB",
         "ZA",
-        "NG",
-        "KE"
+        "NG"
       ]
     },
     {
-      "topic": "deposit insurance",
-      "slug": "deposit-insurance",
+      "topic": "gpt ada openai",
+      "slug": "gpt-ada-openai",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "canada deposit insurance corporation",
+      "slug": "canada-deposit-insurance-corporation",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "al-riyadh vs al hilal sfc standings",
-      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
-      "traffic": 1400,
+      "topic": "danny welbeck",
+      "slug": "danny-welbeck",
+      "traffic": 900,
       "geos": [
-        "MY",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "payton gendron",
-      "slug": "payton-gendron",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mls draft",
-      "slug": "mls-draft",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "drew allar",
-      "slug": "drew-allar",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "country music",
-      "slug": "country-music",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chelsea match today",
-      "slug": "chelsea-match-today",
-      "traffic": 2200,
-      "geos": [
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nicolas jackson",
-      "slug": "nicolas-jackson",
-      "traffic": 700,
-      "geos": [
+        "US",
         "IN",
-        "GB",
         "NG"
       ]
     },
     {
-      "topic": "poziții cs universitatea craiova vs oțelul galați",
-      "slug": "pozitii-cs-universitatea-craiova-vs-otelul-galati",
-      "traffic": 1000,
+      "topic": "rio ave vs benfica",
+      "slug": "rio-ave-vs-benfica",
+      "traffic": 1300,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fuel rollback december 2026",
-      "slug": "fuel-rollback-december-2026",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "brandon truter chippa united suspension",
-      "slug": "brandon-truter-chippa-united-suspension",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
+        "MY",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -253,37 +198,95 @@
       ]
     },
     {
-      "topic": "gpt ada openai",
-      "slug": "gpt-ada-openai",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kashmir temperature",
-      "slug": "kashmir-temperature",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-hilal",
-      "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
       "topic": "al-ittihad vs al-shabab",
       "slug": "al-ittihad-vs-al-shabab",
       "traffic": 1500,
       "geos": [
         "MY",
         "KE"
+      ]
+    },
+    {
+      "topic": "rio ave f.c. vs benfica standings",
+      "slug": "rio-ave-f-c-vs-benfica-standings",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "fine",
+      "slug": "fine",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "rashod bateman",
+      "slug": "rashod-bateman",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ken lee thiam hock",
+      "slug": "ken-lee-thiam-hock",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "archie self",
+      "slug": "archie-self",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "epl",
+      "slug": "epl",
+      "traffic": 1100,
+      "geos": [
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "emma paton",
+      "slug": "emma-paton",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gilded age",
+      "slug": "gilded-age",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "valentin barco",
+      "slug": "valentin-barco",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tyrone mings",
+      "slug": "tyrone-mings",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
