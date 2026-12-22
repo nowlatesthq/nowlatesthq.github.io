@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22T10:01:28+00:00",
+  "updated": "2026-12-22T11:01:29+00:00",
   "items": [
-    {
-      "topic": "chelsea f.c. vs aston villa standings",
-      "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 50000,
-      "geos": [
-        "KE"
-      ]
-    },
     {
       "topic": "earthquake now",
       "slug": "earthquake-now",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "earthquake",
+      "slug": "earthquake",
       "traffic": 5000,
       "geos": [
         "US"
@@ -26,40 +26,24 @@
       ]
     },
     {
-      "topic": "big bash",
-      "slug": "big-bash",
+      "topic": "australia cyber attack",
+      "slug": "australia-cyber-attack",
       "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
+      "topic": "chiefs patriots early whistle",
+      "slug": "chiefs-patriots-early-whistle",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fahrin ahmad",
-      "slug": "fahrin-ahmad",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "minister",
-      "slug": "minister",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "tottenham transfer window",
-      "slug": "tottenham-transfer-window",
+      "topic": "kelvin fletcher",
+      "slug": "kelvin-fletcher",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -71,41 +55,6 @@
       "traffic": 2000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "kansas city chiefs standings",
-      "slug": "kansas-city-chiefs-standings",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "plane missing",
-      "slug": "plane-missing",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 1100,
-      "geos": [
-        "IE",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "tucson weather",
-      "slug": "tucson-weather",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -150,38 +99,52 @@
       ]
     },
     {
-      "topic": "poundland",
-      "slug": "poundland",
+      "topic": "m5",
+      "slug": "m5",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "gcash",
-      "slug": "gcash",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "bbl scores",
-      "slug": "bbl-scores",
+      "topic": "cholesterol",
+      "slug": "cholesterol",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 700,
+      "topic": "fire point",
+      "slug": "fire-point",
+      "traffic": 1000,
       "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "NG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "nature reserve",
+      "slug": "nature-reserve",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "actionsa",
+      "slug": "actionsa",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "uttar pradesh",
+      "slug": "uttar-pradesh",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
       ]
     },
     {
@@ -194,6 +157,14 @@
       ]
     },
     {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
       "topic": "chelsea f.c. vs aston villa",
       "slug": "chelsea-f-c-vs-aston-villa",
       "traffic": 2000,
@@ -202,11 +173,38 @@
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
+      "topic": "manchester city f.c.",
+      "slug": "manchester-city-f-c",
       "traffic": 2000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
+      "traffic": 1200,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 900,
+      "geos": [
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "madison brooks",
+      "slug": "madison-brooks",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -218,37 +216,38 @@
       ]
     },
     {
-      "topic": "export control",
-      "slug": "export-control",
-      "traffic": 700,
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 1000,
       "geos": [
-        "SG",
         "IE"
       ]
     },
     {
-      "topic": "ren vs six",
-      "slug": "ren-vs-six",
-      "traffic": 1100,
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 500,
       "geos": [
-        "PK",
-        "AE"
+        "NZ",
+        "SG",
+        "NG"
       ]
     },
     {
-      "topic": "jc de vera",
-      "slug": "jc-de-vera",
-      "traffic": 1000,
+      "topic": "sam elliott",
+      "slug": "sam-elliott",
+      "traffic": 700,
       "geos": [
-        "PH"
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "actionsa",
-      "slug": "actionsa",
-      "traffic": 1000,
+      "topic": "grand theft auto vi snow",
+      "slug": "grand-theft-auto-vi-snow",
+      "traffic": 500,
       "geos": [
-        "ZA"
+        "CA"
       ]
     }
   ]

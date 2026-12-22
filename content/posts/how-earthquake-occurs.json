@@ -1,0 +1,80 @@
+{
+  "title": "How Earthquake Occurs: Lithosphere Energy and Seismic Waves",
+  "meta_description": "Learn how an earthquake occurs through a sudden release of energy in the lithosphere, generating seismic waves that cause shaking across the surface.",
+  "focus_keyword": "how earthquake occurs",
+  "category": "Science",
+  "tags": [
+    "earthquake",
+    "seismic waves",
+    "lithosphere",
+    "geology",
+    "ontario california"
+  ],
+  "key_points": [
+    "An earthquake occurs when a sudden release of energy in the lithosphere generates seismic waves.",
+    "The resulting ground shaking is also known as a quake, tremor, or temblor.",
+    "Impacts range from undetectable ground vibrations to violent destruction that can level entire cities.",
+    "A magnitude 3.1 earthquake recently struck near Ontario in San Bernardino County, California."
+  ],
+  "body_html": "<p>Understanding <strong>how an earthquake occurs</strong> centers on a sudden release of energy stored within the Earth's lithosphere. This abrupt discharge produces seismic waves that ripple outward, resulting in the shaking of the Earth's surface commonly known as a quake, tremor, or temblor.</p><h2>Energy Release in the Lithosphere</h2><p>The ground beneath our feet is part of the lithosphere. When energy is suddenly released within this layer, it converts into seismic waves. These waves travel through the Earth and ultimately disturb the surface, producing ground motions that vary widely in strength.</p><p>Because the amount of energy released varies greatly between events, the effects observed at ground level span a broad spectrum:</p><ul><li><strong>Undetected shaking:</strong> Minor releases produce tremors so faint that humans cannot feel them.</li><li><strong>Moderate tremors:</strong> Events such as light quakes produce noticeable ground movement without causing widespread destruction.</li><li><strong>Violent quakes:</strong> High-energy events can violently shake the ground, throw people and objects into the air, ruin critical infrastructure, and level whole cities.</li></ul><h2>Seismic Activity and Seismicity</h2><p>Researchers monitor these events by evaluating two distinct characteristics of a region:</p><ul><li><strong>Seismic activity:</strong> The specific frequency, type, and magnitude of earthquakes recorded in a region over a given duration.</li><li><strong>Seismicity:</strong> The average rate at which seismic energy is discharged per unit volume at a particular point inside the Earth.</li></ul><h2>Recent Shaking Reported in San Bernardino County</h2><p>Public interest in seismic events surged following a magnitude 3.1 earthquake reported near Ontario, California, located in San Bernardino County. Reports also noted an unconfirmed earthquake or seismic-like event roughly 13 miles northwest of Riverside, California, recorded at 1:36 a.m. GMT-8 on Tuesday, December 22, 2026. A magnitude 3.1 tremor represents the smaller end of the seismic scale, occurring with far less energy than violent, destructive events.</p>",
+  "secondary_keywords": [
+    "seismic waves",
+    "energy release in lithosphere",
+    "seismicity definition",
+    "ontario california earthquake"
+  ],
+  "faq": [
+    {
+      "q": "What is the primary cause of an earthquake?",
+      "a": "An earthquake occurs when there is an abrupt release of energy within the Earth's lithosphere. This sudden release generates seismic waves that travel outward and shake the surface."
+    },
+    {
+      "q": "What is the difference between seismic activity and seismicity?",
+      "a": "Seismic activity describes the frequency, type, and size of earthquakes observed in an area over a period of time. Seismicity refers to the average rate of seismic energy released per unit volume at a specific location."
+    },
+    {
+      "q": "What magnitude was the recent earthquake near Ontario, California?",
+      "a": "Reports recorded a magnitude 3.1 earthquake near Ontario in San Bernardino County. An unconfirmed event was also tracked 13 miles northwest of Riverside, California."
+    }
+  ],
+  "type": "trend",
+  "topic": "how earthquake occurs",
+  "geos": [
+    "US"
+  ],
+  "traffic": 5000,
+  "sources": [
+    {
+      "title": "Magnitude 3.1 Earthquake Strikes Near Ontario California",
+      "url": "https://www.limapagi.id/en/magnitude-3-1-ontario-earthquake",
+      "source": "Limapagi"
+    },
+    {
+      "title": "Magnitude 3.1 Earthquake Strikes San Bernardino County",
+      "url": "https://demokratis.co.id/en/san-bernardino-earthquake-magnitude-3-1",
+      "source": "Demokratis.co.id"
+    },
+    {
+      "title": "Unconfirmed earthquake or seismic-like event: San Bernardino County, 13 mi northwest of Riverside, Riverside County, California, United States, Tuesday, Dec 22, 2026, at 01:36 am (GMT -8)",
+      "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23875433/quake-felt-Dec-22-2026-Near-Riverside-California-USA.html",
+      "source": "Volcano Discovery"
+    },
+    {
+      "title": "Earthquake",
+      "url": "https://en.wikipedia.org/wiki/Earthquake",
+      "source": "Wikipedia"
+    }
+  ],
+  "parent": "earthquake",
+  "slug": "how-earthquake-occurs",
+  "image": {
+    "file": "earthquake.webp",
+    "credit": "Image: Wikimedia Commons",
+    "credit_url": "https://en.wikipedia.org/wiki/Earthquake"
+  },
+  "published": "2026-12-22T11:07:45+00:00",
+  "modified": "2026-12-22T11:07:45+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}
