@@ -1,43 +1,65 @@
 {
-  "updated": "2026-12-22T18:01:29+00:00",
+  "updated": "2026-12-22T19:01:23+00:00",
   "items": [
-    {
-      "topic": "india women's national cricket team vs south africa women's national cricket team",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
-      "traffic": 200500,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team",
-      "traffic": 220000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 23300,
+      "traffic": 32300,
       "geos": [
         "AU",
         "NZ",
         "SG",
-        "KE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "mufg ipo allotment status",
-      "slug": "mufg-ipo-allotment-status",
+      "topic": "what did taylor swift's choreographer say about the pregnancy rumors",
+      "slug": "what-did-taylor-swift-s-choreographer-say-about-the-pregnancy-rumors",
       "traffic": 10000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "microsoft xbox outages",
+      "slug": "microsoft-xbox-outages",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "liverpool f.c.",
+      "slug": "liverpool-f-c",
+      "traffic": 5600,
+      "geos": [
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team vs india national cricket team",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team",
+      "traffic": 20000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "barnet vs leicester city",
+      "slug": "barnet-vs-leicester-city",
+      "traffic": 2800,
+      "geos": [
+        "IN",
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -57,102 +79,56 @@
       ]
     },
     {
-      "topic": "lotto result today",
-      "slug": "lotto-result-today",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "mc stan bigg boss winner",
-      "slug": "mc-stan-bigg-boss-winner",
+      "topic": "woolworths billion dollar cyber loss",
+      "slug": "woolworths-billion-dollar-cyber-loss",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "liverpool f.c.",
-      "slug": "liverpool-f-c",
-      "traffic": 2700,
-      "geos": [
-        "IE",
-        "ZA",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "6/58 lotto result today",
-      "slug": "6-58-lotto-result-today",
+      "topic": "6/49 lotto result today",
+      "slug": "6-49-lotto-result-today",
       "traffic": 5000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "naman dhir",
-      "slug": "naman-dhir",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "winter storms us",
-      "slug": "winter-storms-us",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jamie laing",
-      "slug": "jamie-laing",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cheap christmas vegetables supermarket backlash",
-      "slug": "cheap-christmas-vegetables-supermarket-backlash",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nolan wells",
-      "slug": "nolan-wells",
+      "topic": "sacred heart basketball",
+      "slug": "sacred-heart-basketball",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mario craver",
-      "slug": "mario-craver",
+      "topic": "shannon brown",
+      "slug": "shannon-brown",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "daniel jones",
-      "slug": "daniel-jones",
+      "topic": "alabama a&m vs nc state",
+      "slug": "alabama-a-m-vs-nc-state",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kelvin sheppard",
+      "slug": "kelvin-sheppard",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "irs immigrant tax credit limits",
+      "slug": "irs-immigrant-tax-credit-limits",
       "traffic": 1000,
       "geos": [
         "US"
@@ -167,61 +143,56 @@
       ]
     },
     {
-      "topic": "ireland new year snow forecast",
-      "slug": "ireland-new-year-snow-forecast",
+      "topic": "clare",
+      "slug": "clare",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "pele record vs ronaldo goals",
-      "slug": "pele-record-vs-ronaldo-goals",
-      "traffic": 2100,
+      "topic": "x",
+      "slug": "x",
+      "traffic": 1100,
+      "geos": [
+        "PH",
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "sam neill",
+      "slug": "sam-neill",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 1100,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "notts county vs blackpool",
+      "slug": "notts-county-vs-blackpool",
+      "traffic": 600,
       "geos": [
         "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "bridge strikes before holiday truce",
-      "slug": "bridge-strikes-before-holiday-truce",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sam kerr",
-      "slug": "sam-kerr",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "roblox",
-      "slug": "roblox",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "my safari 2026",
-      "slug": "my-safari-2026",
-      "traffic": 2000,
-      "geos": [
         "KE"
       ]
     },
     {
-      "topic": "kumasi",
-      "slug": "kumasi",
+      "topic": "julius ogamba grade 10 selection",
+      "slug": "julius-ogamba-grade-10-selection",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "KE"
       ]
     },
     {
@@ -235,6 +206,15 @@
       ]
     },
     {
+      "topic": "sam kerr",
+      "slug": "sam-kerr",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "NG"
+      ]
+    },
+    {
       "topic": "cristiano ronaldo",
       "slug": "cristiano-ronaldo",
       "traffic": 1200,
@@ -244,19 +224,43 @@
       ]
     },
     {
-      "topic": "fenerbahçe - 24 erzincanspor",
-      "slug": "fenerbahce-24-erzincanspor",
+      "topic": "fire country",
+      "slug": "fire-country",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "coastal carolina basketball",
-      "slug": "coastal-carolina-basketball",
+      "topic": "jeremy pruitt",
+      "slug": "jeremy-pruitt",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "lucy guo",
+      "slug": "lucy-guo",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
