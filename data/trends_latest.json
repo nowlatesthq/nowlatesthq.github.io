@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:01:29+00:00",
+  "updated": "2026-12-22T08:01:22+00:00",
   "items": [
     {
       "topic": "south australia",
@@ -12,30 +12,17 @@
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 55000,
+      "traffic": 50000,
       "geos": [
-        "KE",
-        "GH"
+        "KE"
       ]
     },
     {
-      "topic": "brad bird",
-      "slug": "brad-bird",
-      "traffic": 5000,
+      "topic": "minister",
+      "slug": "minister",
+      "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "athletic bilbao vs real betis standings",
-      "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 4200,
-      "geos": [
-        "IE",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "MY"
       ]
     },
     {
@@ -47,15 +34,11 @@
       ]
     },
     {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 2100,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "AE"
       ]
     },
     {
@@ -67,29 +50,8 @@
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG"
-      ]
-    },
-    {
-      "topic": "martinelli",
-      "slug": "martinelli",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new private parking rules uk",
-      "slug": "new-private-parking-rules-uk",
+      "topic": "storm",
+      "slug": "storm",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -104,8 +66,8 @@
       ]
     },
     {
-      "topic": "kansas city chiefs standings",
-      "slug": "kansas-city-chiefs-standings",
+      "topic": "nfl playoff picture",
+      "slug": "nfl-playoff-picture",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -120,11 +82,31 @@
       ]
     },
     {
-      "topic": "elijah wood",
-      "slug": "elijah-wood",
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG"
+      ]
+    },
+    {
+      "topic": "snap",
+      "slug": "snap",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "kenyon clarke",
+      "slug": "kenyon-clarke",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -136,36 +118,30 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 2000,
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 1100,
       "geos": [
-        "AE"
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "diesel fuel prices",
-      "slug": "diesel-fuel-prices",
-      "traffic": 2000,
+      "topic": "storm diane spain",
+      "slug": "storm-diane-spain",
+      "traffic": 1000,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "new england patriots standings",
-      "slug": "new-england-patriots-standings",
-      "traffic": 700,
-      "geos": [
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "cat result 2026",
-      "slug": "cat-result-2026",
-      "traffic": 1000,
+      "topic": "gcash",
+      "slug": "gcash",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "PH"
       ]
     },
     {
@@ -177,24 +153,8 @@
       ]
     },
     {
-      "topic": "light aircraft",
-      "slug": "light-aircraft",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
+      "topic": "athletic bilbao vs real betis standings",
+      "slug": "athletic-bilbao-vs-real-betis-standings",
       "traffic": 1500,
       "geos": [
         "KE",
@@ -210,35 +170,20 @@
       ]
     },
     {
-      "topic": "weather los angeles",
-      "slug": "weather-los-angeles",
-      "traffic": 500,
+      "topic": "manchester city f.c.",
+      "slug": "manchester-city-f-c",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "IE",
+        "GH"
       ]
     },
     {
-      "topic": "phoenix weather",
-      "slug": "phoenix-weather",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "invincible",
-      "slug": "invincible",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kenyon clarke",
-      "slug": "kenyon-clarke",
+      "topic": "andy lau daughter at concert",
+      "slug": "andy-lau-daughter-at-concert",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -255,6 +200,55 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "chiefs vs patriots",
+      "slug": "chiefs-vs-patriots",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "richard portnow",
+      "slug": "richard-portnow",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "3d lotto result today",
+      "slug": "3d-lotto-result-today",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "afp sara duterte security withdrawal",
+      "slug": "afp-sara-duterte-security-withdrawal",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "suspek",
+      "slug": "suspek",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "AU"
       ]
     }
   ]
