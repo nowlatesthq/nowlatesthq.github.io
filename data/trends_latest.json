@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T22:01:26+00:00",
+  "updated": "2026-12-22T23:01:23+00:00",
   "items": [
     {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 21100,
+      "traffic": 22600,
       "geos": [
         "NZ",
         "SG",
@@ -17,42 +17,6 @@
       ]
     },
     {
-      "topic": "joe buck",
-      "slug": "joe-buck",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "henry coates",
-      "slug": "henry-coates",
-      "traffic": 10500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "gian van veen",
-      "slug": "gian-van-veen",
-      "traffic": 10200,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
-      "traffic": 12200,
-      "geos": [
-        "NZ",
-        "SG",
-        "HK"
-      ]
-    },
-    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
       "traffic": 20000,
@@ -61,21 +25,11 @@
       ]
     },
     {
-      "topic": "banks cyberattacks",
-      "slug": "banks-cyberattacks",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "sporting vs estoril",
       "slug": "sporting-vs-estoril",
-      "traffic": 5000,
+      "traffic": 8700,
       "geos": [
         "IN",
-        "CA",
-        "AU",
         "ZA",
         "NG",
         "KE",
@@ -83,25 +37,26 @@
       ]
     },
     {
-      "topic": "jerry o connell",
-      "slug": "jerry-o-connell",
-      "traffic": 5000,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 10200,
       "geos": [
-        "US"
+        "SG",
+        "HK"
       ]
     },
     {
-      "topic": "van veen darts",
-      "slug": "van-veen-darts",
-      "traffic": 5000,
+      "topic": "weather forecast",
+      "slug": "weather-forecast",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
       "topic": "liverpool f.c.",
       "slug": "liverpool-f-c",
-      "traffic": 3400,
+      "traffic": 3600,
       "geos": [
         "SG",
         "MY",
@@ -111,25 +66,24 @@
       ]
     },
     {
-      "topic": "barnet vs leicester city",
-      "slug": "barnet-vs-leicester-city",
-      "traffic": 2800,
-      "geos": [
-        "AU",
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "sporting cp",
       "slug": "sporting-cp",
-      "traffic": 3600,
+      "traffic": 4200,
       "geos": [
         "ZA",
         "NG",
         "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "barnet vs leicester city",
+      "slug": "barnet-vs-leicester-city",
+      "traffic": 3600,
+      "geos": [
+        "ZA",
+        "KE",
+        "AE",
         "GH"
       ]
     },
@@ -146,52 +100,104 @@
       ]
     },
     {
-      "topic": "jared goff",
-      "slug": "jared-goff",
+      "topic": "ross smith",
+      "slug": "ross-smith",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "banks cyber attacks",
-      "slug": "banks-cyber-attacks",
+      "topic": "december cold moon supermoon",
+      "slug": "december-cold-moon-supermoon",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "binghamton vs syracuse",
-      "slug": "binghamton-vs-syracuse",
+      "topic": "microsoft xbox outages",
+      "slug": "microsoft-xbox-outages",
+      "traffic": 3000,
+      "geos": [
+        "PH",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lazio",
+      "slug": "lazio",
+      "traffic": 2300,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "gta 6 story expansion rumors",
+      "slug": "gta-6-story-expansion-rumors",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "braga fc",
-      "slug": "braga-fc",
+      "topic": "luke whitelock",
+      "slug": "luke-whitelock",
       "traffic": 2000,
       "geos": [
-        "ZA",
-        "KE"
+        "NZ"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "rob owen",
+      "slug": "rob-owen",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "xbox outages",
-      "slug": "xbox-outages",
+      "topic": "powerball results for today",
+      "slug": "powerball-results-for-today",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bam margera",
+      "slug": "bam-margera",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "AE"
       ]
     },
     {
@@ -203,77 +209,71 @@
       ]
     },
     {
-      "topic": "laura wolvaardt",
-      "slug": "laura-wolvaardt",
-      "traffic": 1000,
+      "topic": "travel visa",
+      "slug": "travel-visa",
+      "traffic": 2000,
       "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "james vowles",
+      "slug": "james-vowles",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "tony stewart",
+      "slug": "tony-stewart",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is curry playing tonight",
+      "slug": "is-curry-playing-tonight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cooper flagg stats",
+      "slug": "cooper-flagg-stats",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "supercoppa italiana",
+      "slug": "supercoppa-italiana",
+      "traffic": 500,
+      "geos": [
+        "AU",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "lazio",
-      "slug": "lazio",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "bam margera",
-      "slug": "bam-margera",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nc central vs south carolina",
-      "slug": "nc-central-vs-south-carolina",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uc riverside vs ucla",
-      "slug": "uc-riverside-vs-ucla",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luke whitelock",
-      "slug": "luke-whitelock",
+      "topic": "futures league",
+      "slug": "futures-league",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "PH"
       ]
     },
     {
-      "topic": "dynamo",
-      "slug": "dynamo",
-      "traffic": 500,
+      "topic": "caernarfon town fc",
+      "slug": "caernarfon-town-fc",
+      "traffic": 700,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "microsoft xbox outages",
-      "slug": "microsoft-xbox-outages",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "klasemen persijap vs persija jakarta",
-      "slug": "klasemen-persijap-vs-persija-jakarta",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "ZA",
+        "NG"
       ]
     }
   ]
