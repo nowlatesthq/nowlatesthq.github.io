@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22T08:01:22+00:00",
+  "updated": "2026-12-22T09:01:25+00:00",
   "items": [
-    {
-      "topic": "south australia",
-      "slug": "south-australia",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
       "traffic": 50000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -50,19 +50,29 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 2000,
+      "topic": "josh brown",
+      "slug": "josh-brown",
+      "traffic": 1400,
       "geos": [
-        "GB"
+        "IN",
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "chelsea fc",
-      "slug": "chelsea-fc",
-      "traffic": 5000,
+      "topic": "sensex nifty stock market",
+      "slug": "sensex-nifty-stock-market",
+      "traffic": 2000,
       "geos": [
-        "KE"
+        "IN"
+      ]
+    },
+    {
+      "topic": "coal tariffs",
+      "slug": "coal-tariffs",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -82,20 +92,17 @@
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 1200,
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
+      "traffic": 1500,
       "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG"
+        "AU",
+        "PK"
       ]
     },
     {
-      "topic": "snap",
-      "slug": "snap",
+      "topic": "charlie kirk",
+      "slug": "charlie-kirk",
       "traffic": 1000,
       "geos": [
         "US"
@@ -110,6 +117,22 @@
       ]
     },
     {
+      "topic": "andy lau daughter at concert",
+      "slug": "andy-lau-daughter-at-concert",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "chavalit yongchaiyudh",
+      "slug": "chavalit-yongchaiyudh",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "choi si-hun",
       "slug": "choi-si-hun",
       "traffic": 2000,
@@ -120,20 +143,23 @@
     {
       "topic": "lakers vs pacers",
       "slug": "lakers-vs-pacers",
-      "traffic": 1100,
+      "traffic": 1000,
       "geos": [
-        "NG",
+        "IE",
         "KE",
         "AE",
         "HK"
       ]
     },
     {
-      "topic": "storm diane spain",
-      "slug": "storm-diane-spain",
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "NZ",
+        "SG",
+        "MY",
+        "NG"
       ]
     },
     {
@@ -145,11 +171,36 @@
       ]
     },
     {
-      "topic": "coal tariffs",
-      "slug": "coal-tariffs",
-      "traffic": 1000,
+      "topic": "diesel fuel prices",
+      "slug": "diesel-fuel-prices",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "PH"
+      ]
+    },
+    {
+      "topic": "actionsa",
+      "slug": "actionsa",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "fahrin ahmad",
+      "slug": "fahrin-ahmad",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "melbourne renegades vs sydney sixers match scorecard",
+      "slug": "melbourne-renegades-vs-sydney-sixers-match-scorecard",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "AU"
       ]
     },
     {
@@ -162,36 +213,29 @@
       ]
     },
     {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 1500,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "chelsea f.c. vs aston villa lineups",
+      "slug": "chelsea-f-c-vs-aston-villa-lineups",
       "traffic": 2000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "manchester city f.c.",
-      "slug": "manchester-city-f-c",
-      "traffic": 1200,
+      "topic": "jonny bairstow",
+      "slug": "jonny-bairstow",
+      "traffic": 600,
       "geos": [
-        "IE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "andy lau daughter at concert",
-      "slug": "andy-lau-daughter-at-concert",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "chavalit yongchaiyudh",
-      "slug": "chavalit-yongchaiyudh",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "IN",
+        "PK"
       ]
     },
     {
@@ -203,52 +247,11 @@
       ]
     },
     {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
-      "traffic": 1000,
+      "topic": "netanyahu iran strike",
+      "slug": "netanyahu-iran-strike",
+      "traffic": 500,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "richard portnow",
-      "slug": "richard-portnow",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "3d lotto result today",
-      "slug": "3d-lotto-result-today",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "afp sara duterte security withdrawal",
-      "slug": "afp-sara-duterte-security-withdrawal",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "suspek",
-      "slug": "suspek",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "ren vs six",
-      "slug": "ren-vs-six",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "AU"
+        "GB"
       ]
     }
   ]

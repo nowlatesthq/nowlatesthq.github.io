@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Officiating red card chaos and Chelsea's defensive immaturity highlighted Aston Villa's 2-0 victory at Stamford Bridge.",
     "Aston Villa secured a 2-0 victory against Chelsea in their Premier League clash.",
     "Pundit Paul Merson suggests Chelsea could emerge as Arsenal's closest title challengers.",
     "Team updates include discussions around Joao Pedro's return and squad lineup choices.",
@@ -52,6 +53,21 @@
   "traffic": 45000,
   "sources": [
     {
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "url": "https://www.bbc.com/sport/football/articles/cx7vv5vzr7reo",
+      "source": "BBC"
+    },
+    {
+      "title": "Chelsea 0-2 Aston Villa: 'Inconsistent' Chelsea once again pay the price for defensive 'immaturity' in home defeat",
+      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Unai Emery loses it with Joao Pedro and Chelsea's undeniable January transfer priority",
+      "url": "https://www.football.london/chelsea-fc/news/unai-emery-loses-joao-pedro-35088344",
+      "source": "Football London"
+    },
+    {
       "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
       "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
       "source": "BBC"
@@ -84,8 +100,13 @@
     "credit_url": ""
   },
   "published": "2026-12-22T00:01:49+00:00",
-  "modified": "2026-12-22T00:01:49+00:00",
+  "modified": "2026-12-22T09:04:18+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-22T09:04:18+00:00",
+      "html": "<p>Aston Villa's recent 2-0 victory over Chelsea at Stamford Bridge was packed with officiating drama, highlighted by a chaotic sequence involving two separate red card incidents—one rushed by the referee and another that was ultimately overturned. The sideline tension spilled over as well, with Villa manager Unai Emery visibly losing his composure during a heated exchange involving Chelsea forward Joao Pedro.</p><p>For Chelsea, the frustrating home defeat laid bare deep-seated squad issues. Match commentators pointed directly to defensive immaturity and persistent team inconsistency as the key reasons why the Blues surrendered all three points on home turf. In the aftermath, the setback has placed immediate focus on Chelsea's roster planning, making targeted signings an undeniable January transfer priority for the club.</p>"
+    }
+  ]
 }
