@@ -1,37 +1,50 @@
 {
-  "updated": "2026-12-22T05:01:23+00:00",
+  "updated": "2026-12-22T06:01:25+00:00",
   "items": [
-    {
-      "topic": "nfl playoff picture",
-      "slug": "nfl-playoff-picture",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 25000,
+      "traffic": 55000,
       "geos": [
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 3100,
       "geos": [
-        "IE"
+        "GB",
+        "NZ",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "broncos schedule",
+      "slug": "broncos-schedule",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "steelers schedule",
+      "slug": "steelers-schedule",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "athletic bilbao vs real betis standings",
       "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 3900,
+      "traffic": 3700,
       "geos": [
-        "IE",
         "NG",
         "KE",
         "PK",
@@ -40,32 +53,28 @@
       ]
     },
     {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 2000,
+      "topic": "khaled nordin swearing-in absence",
+      "slug": "khaled-nordin-swearing-in-absence",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "AE",
-        "HK"
+        "SG"
       ]
     },
     {
-      "topic": "aj brown",
-      "slug": "aj-brown",
+      "topic": "nuggets",
+      "slug": "nuggets",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
-      "traffic": 5000,
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
+      "traffic": 1500,
       "geos": [
-        "ZA"
+        "US",
+        "PH"
       ]
     },
     {
@@ -94,24 +103,24 @@
       ]
     },
     {
-      "topic": "chelsea fc",
-      "slug": "chelsea-fc",
+      "topic": "fine",
+      "slug": "fine",
       "traffic": 5000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "bank of maharashtra share price",
-      "slug": "bank-of-maharashtra-share-price",
+      "topic": "taiwan index",
+      "slug": "taiwan-index",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -126,19 +135,19 @@
       ]
     },
     {
-      "topic": "nfl week 16",
-      "slug": "nfl-week-16",
+      "topic": "walker kessler",
+      "slug": "walker-kessler",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "49ers vs chiefs",
-      "slug": "49ers-vs-chiefs",
-      "traffic": 1000,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AE"
       ]
     },
     {
@@ -160,12 +169,19 @@
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
-      "traffic": 2200,
+      "topic": "israel protests netanyahu",
+      "slug": "israel-protests-netanyahu",
+      "traffic": 1000,
       "geos": [
-        "PK",
-        "AE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "diesel fuel prices",
+      "slug": "diesel-fuel-prices",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -177,89 +193,70 @@
       ]
     },
     {
-      "topic": "timberwolves vs suns",
-      "slug": "timberwolves-vs-suns",
+      "topic": "boxing day test",
+      "slug": "boxing-day-test",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new england patriots standings",
+      "slug": "new-england-patriots-standings",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "chelsea f.c. vs aston villa lineups",
+      "slug": "chelsea-f-c-vs-aston-villa-lineups",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
       "traffic": 600,
       "geos": [
-        "GB",
         "NZ",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "shah rukh khan",
-      "slug": "shah-rukh-khan",
+      "topic": "chavalit yongchaiyudh",
+      "slug": "chavalit-yongchaiyudh",
       "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kansas city chiefs standings",
-      "slug": "kansas-city-chiefs-standings",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "woolworths news",
-      "slug": "woolworths-news",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "spurs vs bucks",
-      "slug": "spurs-vs-bucks",
-      "traffic": 700,
-      "geos": [
-        "GB",
         "SG"
       ]
     },
     {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
+      "topic": "circles.life m1 network outage",
+      "slug": "circles-life-m1-network-outage",
       "traffic": 1000,
       "geos": [
-        "IE",
+        "SG"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 1000,
+      "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "fine",
-      "slug": "fine",
-      "traffic": 2000,
+      "topic": "suspek",
+      "slug": "suspek",
+      "traffic": 1000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "mahomes pass bounces kelce helmet",
-      "slug": "mahomes-pass-bounces-kelce-helmet",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "MY"
       ]
     }
   ]
