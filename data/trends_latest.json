@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:01:25+00:00",
+  "updated": "2026-12-22T10:01:28+00:00",
   "items": [
     {
       "topic": "chelsea f.c. vs aston villa standings",
@@ -7,6 +7,14 @@
       "traffic": 50000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "earthquake now",
+      "slug": "earthquake-now",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -18,53 +26,43 @@
       ]
     },
     {
-      "topic": "minister",
-      "slug": "minister",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "khaled nordin swearing-in absence",
-      "slug": "khaled-nordin-swearing-in-absence",
+      "topic": "big bash",
+      "slug": "big-bash",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "elfira loy",
-      "slug": "elfira-loy",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "josh brown",
-      "slug": "josh-brown",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sensex nifty stock market",
-      "slug": "sensex-nifty-stock-market",
+      "topic": "earthquake",
+      "slug": "earthquake",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "fahrin ahmad",
+      "slug": "fahrin-ahmad",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "minister",
+      "slug": "minister",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tottenham transfer window",
+      "slug": "tottenham-transfer-window",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -76,33 +74,35 @@
       ]
     },
     {
-      "topic": "nfl playoff picture",
-      "slug": "nfl-playoff-picture",
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "greenland",
-      "slug": "greenland",
+      "topic": "plane missing",
+      "slug": "plane-missing",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "ren vs six",
-      "slug": "ren-vs-six",
-      "traffic": 1500,
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 1100,
       "geos": [
-        "AU",
-        "PK"
+        "IE",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "charlie kirk",
-      "slug": "charlie-kirk",
+      "topic": "tucson weather",
+      "slug": "tucson-weather",
       "traffic": 1000,
       "geos": [
         "US"
@@ -133,33 +133,28 @@
       ]
     },
     {
-      "topic": "choi si-hun",
-      "slug": "choi-si-hun",
+      "topic": "circles.life m1 network outage",
+      "slug": "circles-life-m1-network-outage",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 1000,
+      "topic": "jake fraser-mcgurk",
+      "slug": "jake-fraser-mcgurk",
+      "traffic": 2200,
       "geos": [
-        "IE",
-        "KE",
-        "AE",
-        "HK"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
+      "topic": "poundland",
+      "slug": "poundland",
       "traffic": 1000,
       "geos": [
-        "NZ",
-        "SG",
-        "MY",
-        "NG"
+        "GB"
       ]
     },
     {
@@ -171,36 +166,22 @@
       ]
     },
     {
-      "topic": "diesel fuel prices",
-      "slug": "diesel-fuel-prices",
-      "traffic": 2000,
+      "topic": "bbl scores",
+      "slug": "bbl-scores",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "AU"
       ]
     },
     {
-      "topic": "actionsa",
-      "slug": "actionsa",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "fahrin ahmad",
-      "slug": "fahrin-ahmad",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "melbourne renegades vs sydney sixers match scorecard",
-      "slug": "melbourne-renegades-vs-sydney-sixers-match-scorecard",
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
       "traffic": 700,
       "geos": [
-        "IN",
-        "AU"
+        "NZ",
+        "SG",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -213,45 +194,61 @@
       ]
     },
     {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 1500,
+      "topic": "chelsea f.c. vs aston villa",
+      "slug": "chelsea-f-c-vs-aston-villa",
+      "traffic": 2000,
       "geos": [
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "chelsea f.c. vs aston villa lineups",
-      "slug": "chelsea-f-c-vs-aston-villa-lineups",
+      "topic": "epl",
+      "slug": "epl",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "GH"
       ]
     },
     {
-      "topic": "jonny bairstow",
-      "slug": "jonny-bairstow",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "circles.life m1 network outage",
-      "slug": "circles-life-m1-network-outage",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "netanyahu iran strike",
-      "slug": "netanyahu-iran-strike",
+      "topic": "earthquake near me",
+      "slug": "earthquake-near-me",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "export control",
+      "slug": "export-control",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "IE"
+      ]
+    },
+    {
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
+      "traffic": 1100,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "jc de vera",
+      "slug": "jc-de-vera",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "actionsa",
+      "slug": "actionsa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
       ]
     }
   ]
