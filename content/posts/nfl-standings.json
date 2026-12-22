@@ -11,6 +11,7 @@
     "eagles"
   ],
   "key_points": [
+    "Fresh post-Week 15 bracket projections and updated postseason seedings have been released by major sports outlets.",
     "Week 15 brings crucial clinching scenarios for multiple NFL division titles and postseason spots.",
     "The Seattle Seahawks secured a notable second-half comeback win against the Philadelphia Eagles.",
     "Questions remain regarding playoff races, including the AFC East status for teams like the Patriots.",
@@ -49,6 +50,21 @@
   "traffic": 52000,
   "sources": [
     {
+      "title": "NFL Playoff Picture 2026-27 and AFC, NFC Bracket Standings After Week 15 SNF",
+      "url": "https://bleacherreport.com/articles/25547535-nfl-playoff-picture-2026-27-and-afc-nfc-bracket-standings-after-week-15-snf",
+      "source": "Bleacher Report"
+    },
+    {
+      "title": "NFL Playoff Picture: Postseason seeds, projected draft order",
+      "url": "https://www.thescore.com/nfl/news/3689661/nfl-playoff-picture-postseason-seeds-projected-draft-order",
+      "source": "theScore"
+    },
+    {
+      "title": "The updated NFL playoff picture, plus college sports’ new future",
+      "url": "https://www.nytimes.com/athletic/7879553/2026/12/21/nfl-playoff-picture-week-15-the-pulse/",
+      "source": "The New York Times"
+    },
+    {
       "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
       "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
       "source": "ESPN"
@@ -81,10 +97,15 @@
     "credit_url": ""
   },
   "published": "2026-12-20T05:01:45+00:00",
-  "modified": "2026-12-20T05:01:45+00:00",
+  "modified": "2026-12-22T05:04:01+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22T05:04:01+00:00",
+      "html": "<p>Following the conclusion of Sunday Night Football in Week 15, the updated postseason race has shifted into sharper focus. Major sports outlets including Bleacher Report, theScore, and The New York Times have published fresh bracket projections, seedings, and updated draft orders as the regular season enters its final stretch.</p><p>With only three weeks left on the schedule, analysis of the AFC and NFC landscapes highlights how recent results are reshaping the playoff bracket. While specific clinching scenarios and divisional races continue to evolve, the latest updates give fans a clearer look at who currently holds postseason positioning and who is sliding down the projected draft board.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "How's the NFL standings? Week 15 playoff picture",

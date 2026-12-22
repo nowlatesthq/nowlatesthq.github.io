@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-22T04:01:26+00:00",
+  "updated": "2026-12-22T05:01:23+00:00",
   "items": [
+    {
+      "topic": "nfl playoff picture",
+      "slug": "nfl-playoff-picture",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 45000,
+      "traffic": 25000,
       "geos": [
-        "ZA",
         "KE",
         "GH"
       ]
     },
     {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "athletic bilbao vs real betis standings",
       "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 4600,
+      "traffic": 3900,
       "geos": [
         "IE",
-        "ZA",
         "NG",
         "KE",
         "PK",
@@ -26,49 +40,32 @@
       ]
     },
     {
-      "topic": "canada banks cyber attacks",
-      "slug": "canada-banks-cyber-attacks",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 1300,
-      "geos": [
-        "US",
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "chicago bulls vs miami heat",
-      "slug": "chicago-bulls-vs-miami-heat",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "portland trail blazers vs brooklyn nets",
-      "slug": "portland-trail-blazers-vs-brooklyn-nets",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "lakers vs pacers",
       "slug": "lakers-vs-pacers",
-      "traffic": 1300,
+      "traffic": 2000,
       "geos": [
         "GB",
         "NZ",
         "SG",
-        "MY",
-        "AE"
+        "ZA",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "aj brown",
+      "slug": "aj-brown",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gasoline",
+      "slug": "gasoline",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -81,36 +78,75 @@
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 2500,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "hmrc data breach",
-      "slug": "hmrc-data-breach",
+      "topic": "arsenal transfer news",
+      "slug": "arsenal-transfer-news",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "chelsea f.c. vs aston villa lineups",
-      "slug": "chelsea-f-c-vs-aston-villa-lineups",
+      "topic": "hmrc hacked",
+      "slug": "hmrc-hacked",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "chelsea fc",
+      "slug": "chelsea-fc",
       "traffic": 5000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "umno withdraw support",
-      "slug": "umno-withdraw-support",
+      "topic": "bank of maharashtra share price",
+      "slug": "bank-of-maharashtra-share-price",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IN"
+      ]
+    },
+    {
+      "topic": "nfl standings",
+      "slug": "nfl-standings",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "greenland",
+      "slug": "greenland",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nfl week 16",
+      "slug": "nfl-week-16",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "49ers vs chiefs",
+      "slug": "49ers-vs-chiefs",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "saudi arabia",
+      "slug": "saudi-arabia",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -124,36 +160,26 @@
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
+      "topic": "price",
+      "slug": "price",
+      "traffic": 2200,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "richard portnow",
-      "slug": "richard-portnow",
-      "traffic": 1000,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
-      "traffic": 800,
-      "geos": [
-        "NZ",
-        "IE",
-        "ZA"
+        "MY"
       ]
     },
     {
       "topic": "timberwolves vs suns",
       "slug": "timberwolves-vs-suns",
-      "traffic": 500,
+      "traffic": 600,
       "geos": [
         "GB",
         "NZ",
@@ -162,14 +188,45 @@
       ]
     },
     {
-      "topic": "heat vs bulls",
-      "slug": "heat-vs-bulls",
-      "traffic": 500,
+      "topic": "shah rukh khan",
+      "slug": "shah-rukh-khan",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "woolworths news",
+      "slug": "woolworths-news",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "spurs vs bucks",
+      "slug": "spurs-vs-bucks",
+      "traffic": 700,
       "geos": [
         "GB",
-        "NZ",
-        "SG",
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "chiefs vs patriots",
+      "slug": "chiefs-vs-patriots",
+      "traffic": 1000,
+      "geos": [
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -181,22 +238,11 @@
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
-      "traffic": 1200,
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 2000,
       "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "spurs vs bucks",
-      "slug": "spurs-vs-bucks",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG"
+        "PK"
       ]
     },
     {
@@ -209,67 +255,11 @@
       ]
     },
     {
-      "topic": "the rookie north",
-      "slug": "the-rookie-north",
+      "topic": "mahomes pass bounces kelce helmet",
+      "slug": "mahomes-pass-bounces-kelce-helmet",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "mn timberwolves",
-      "slug": "mn-timberwolves",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robert spillane",
-      "slug": "robert-spillane",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "danny ramirez",
-      "slug": "danny-ramirez",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "saudi arabia",
-      "slug": "saudi-arabia",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "israel protests netanyahu",
-      "slug": "israel-protests-netanyahu",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "amanda bynes",
-      "slug": "amanda-bynes",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "miami heat",
-      "slug": "miami-heat",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
