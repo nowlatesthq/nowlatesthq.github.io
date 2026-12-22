@@ -1,56 +1,60 @@
 {
-  "updated": "2026-12-22T15:01:28+00:00",
+  "updated": "2026-12-22T16:01:50+00:00",
   "items": [
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 121300,
+      "traffic": 22800,
       "geos": [
         "SG",
         "IE",
-        "ZA",
         "MY",
         "NG",
         "KE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sam neill",
-      "slug": "sam-neill",
-      "traffic": 14400,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "janith liyanage",
-      "slug": "janith-liyanage",
-      "traffic": 20000,
-      "geos": [
-        "IN"
+        "HK"
       ]
     },
     {
       "topic": "sl vs ind",
       "slug": "sl-vs-ind",
-      "traffic": 10500,
+      "traffic": 11000,
       "geos": [
         "AU",
         "NZ"
       ]
     },
     {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 12000,
+      "topic": "dasun shanaka",
+      "slug": "dasun-shanaka",
+      "traffic": 10200,
       "geos": [
-        "AU",
-        "SG",
+        "IN",
+        "AE"
+      ]
+    },
+    {
+      "topic": "6/58 lotto result today",
+      "slug": "6-58-lotto-result-today",
+      "traffic": 20000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "harmanpreet kaur",
+      "slug": "harmanpreet-kaur",
+      "traffic": 5400,
+      "geos": [
+        "IN",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team vs india national cricket team",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team",
+      "traffic": 20000,
+      "geos": [
         "PK"
       ]
     },
@@ -63,11 +67,23 @@
       ]
     },
     {
-      "topic": "lotto result today",
-      "slug": "lotto-result-today",
-      "traffic": 10000,
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
+      "traffic": 5600,
       "geos": [
-        "PH"
+        "AU",
+        "SG",
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "GB"
       ]
     },
     {
@@ -79,46 +95,60 @@
       ]
     },
     {
-      "topic": "bo bragason",
-      "slug": "bo-bragason",
-      "traffic": 1200,
+      "topic": "launceston fire",
+      "slug": "launceston-fire",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 2200,
       "geos": [
         "US",
+        "NG"
+      ]
+    },
+    {
+      "topic": "grand theft auto vi",
+      "slug": "grand-theft-auto-vi",
+      "traffic": 2000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "uidai my aadhaar",
-      "slug": "uidai-my-aadhaar",
+      "topic": "coinbase",
+      "slug": "coinbase",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "peter gregory obi",
+      "slug": "peter-gregory-obi",
+      "traffic": 5000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "live cricket match today",
+      "slug": "live-cricket-match-today",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "smriti mandhana",
-      "slug": "smriti-mandhana",
-      "traffic": 2200,
+      "topic": "iran attacks",
+      "slug": "iran-attacks",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "dementia jab",
-      "slug": "dementia-jab",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran news",
-      "slug": "iran-news",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -130,45 +160,44 @@
       ]
     },
     {
-      "topic": "johor singapore rail link pricing",
-      "slug": "johor-singapore-rail-link-pricing",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "jérémy doku",
-      "slug": "jeremy-doku",
-      "traffic": 2200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
       "topic": "victor osimhen",
       "slug": "victor-osimhen",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "ZA",
         "NG"
       ]
     },
     {
-      "topic": "stellenbosch fc vs sundowns cancelled",
-      "slug": "stellenbosch-fc-vs-sundowns-cancelled",
-      "traffic": 2000,
+      "topic": "iran news",
+      "slug": "iran-news",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
-      "topic": "danielle smith",
-      "slug": "danielle-smith",
+      "topic": "carlsberg ipo",
+      "slug": "carlsberg-ipo",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "juhi bhatt",
+      "slug": "juhi-bhatt",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "vaibhav suryavanshi",
+      "slug": "vaibhav-suryavanshi",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -180,19 +209,12 @@
       ]
     },
     {
-      "topic": "steve smith mitchell marsh psl",
-      "slug": "steve-smith-mitchell-marsh-psl",
-      "traffic": 1000,
+      "topic": "sam neill",
+      "slug": "sam-neill",
+      "traffic": 700,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "peter gregory obi",
-      "slug": "peter-gregory-obi",
-      "traffic": 2000,
-      "geos": [
-        "NG"
+        "AU",
+        "PH"
       ]
     },
     {
@@ -212,52 +234,27 @@
       ]
     },
     {
-      "topic": "grab platform fee increase 2027",
-      "slug": "grab-platform-fee-increase-2027",
+      "topic": "stock market futures",
+      "slug": "stock-market-futures",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "aikman espn crew exchange",
+      "slug": "aikman-espn-crew-exchange",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "flu season",
-      "slug": "flu-season",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "abhishek sharma",
-      "slug": "abhishek-sharma",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "xbox outage",
-      "slug": "xbox-outage",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "sky sports darts",
-      "slug": "sky-sports-darts",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "iraq",
-      "slug": "iraq",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
