@@ -1,20 +1,22 @@
 {
-  "updated": "2026-12-22T13:01:29+00:00",
+  "updated": "2026-12-22T14:01:30+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 1057000,
       "geos": [
-        "US"
+        "IN",
+        "SG",
+        "ZA",
+        "AE"
       ]
     },
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 40000,
+      "traffic": 44000,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "ZA",
@@ -24,37 +26,39 @@
       ]
     },
     {
-      "topic": "clima",
-      "slug": "clima",
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 16000,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "IE"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 55000,
+      "geos": [
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "winter storm",
+      "slug": "winter-storm",
       "traffic": 20000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
-      "traffic": 20200,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "archie self prize money purchase",
-      "slug": "archie-self-prize-money-purchase",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 4500,
+      "topic": "xbox outage",
+      "slug": "xbox-outage",
+      "traffic": 5400,
       "geos": [
         "AU",
-        "GB",
         "IE",
         "ZA"
       ]
@@ -68,29 +72,46 @@
       ]
     },
     {
-      "topic": "melbourne renegades vs sydney sixers standings",
-      "slug": "melbourne-renegades-vs-sydney-sixers-standings",
-      "traffic": 6000,
+      "topic": "bengaluru fc vs punjab fc standings",
+      "slug": "bengaluru-fc-vs-punjab-fc-standings",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 4100,
+      "geos": [
+        "IE",
+        "ZA",
+        "HK"
+      ]
+    },
+    {
+      "topic": "grant",
+      "slug": "grant",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ai banking scams south africa",
+      "slug": "ai-banking-scams-south-africa",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "smriti mandhana",
+      "slug": "smriti-mandhana",
+      "traffic": 2000,
       "geos": [
         "PK",
         "AE"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 4000,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "xbox outage",
-      "slug": "xbox-outage",
-      "traffic": 2000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -110,64 +131,24 @@
       ]
     },
     {
-      "topic": "extreme weather",
-      "slug": "extreme-weather",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "your first home scheme register",
-      "slug": "your-first-home-scheme-register",
+      "topic": "carrot",
+      "slug": "carrot",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "grant",
-      "slug": "grant",
+      "topic": "6/58 lotto result today",
+      "slug": "6-58-lotto-result-today",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "ai banking scams south africa",
-      "slug": "ai-banking-scams-south-africa",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "mayat",
-      "slug": "mayat",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "nadine de klerk",
-      "slug": "nadine-de-klerk",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "xbox server status",
-      "slug": "xbox-server-status",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dye and durham cyber attack",
-      "slug": "dye-and-durham-cyber-attack",
+      "topic": "roblox",
+      "slug": "roblox",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -183,19 +164,27 @@
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
+      "topic": "peter gregory obi",
+      "slug": "peter-gregory-obi",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 2000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "aamina sheikh",
-      "slug": "aamina-sheikh",
+      "topic": "epl",
+      "slug": "epl",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "KE"
       ]
     },
     {
@@ -207,16 +196,8 @@
       ]
     },
     {
-      "topic": "mcentee",
-      "slug": "mcentee",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "roller coaster",
-      "slug": "roller-coaster",
+      "topic": "nancy mace",
+      "slug": "nancy-mace",
       "traffic": 500,
       "geos": [
         "US"
@@ -231,29 +212,51 @@
       ]
     },
     {
-      "topic": "prison",
-      "slug": "prison",
+      "topic": "flu season",
+      "slug": "flu-season",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "extreme weather",
+      "slug": "extreme-weather",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 700,
+      "topic": "prisoner",
+      "slug": "prisoner",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "AE"
       ]
     },
     {
-      "topic": "victor osimhen",
-      "slug": "victor-osimhen",
-      "traffic": 700,
+      "topic": "avengers doomsday post credits scene",
+      "slug": "avengers-doomsday-post-credits-scene",
+      "traffic": 500,
       "geos": [
-        "GB",
-        "NG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "immigration rules",
+      "slug": "immigration-rules",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
