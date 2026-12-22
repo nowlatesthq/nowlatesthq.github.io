@@ -1,37 +1,35 @@
 {
-  "updated": "2026-12-22T00:01:28+00:00",
+  "updated": "2026-12-22T01:01:42+00:00",
   "items": [
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 45000,
+      "traffic": 89000,
       "geos": [
-        "IN",
         "NZ",
         "SG",
         "ZA",
-        "MY",
+        "NG",
         "KE",
-        "AE"
+        "PK",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "knicks vs cavaliers",
-      "slug": "knicks-vs-cavaliers",
-      "traffic": 20500,
+      "topic": "white",
+      "slug": "white",
+      "traffic": 50000,
       "geos": [
-        "US",
-        "CA"
+        "GB"
       ]
     },
     {
       "topic": "chelsea vs aston villa",
       "slug": "chelsea-vs-aston-villa",
-      "traffic": 17500,
+      "traffic": 15000,
       "geos": [
         "SG",
-        "PH",
-        "PK",
         "AE"
       ]
     },
@@ -44,25 +42,23 @@
       ]
     },
     {
-      "topic": "wayne mardle",
-      "slug": "wayne-mardle",
-      "traffic": 10000,
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 10100,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 4600,
-      "geos": [
-        "IN",
-        "IE",
+        "SG",
         "ZA",
-        "MY",
         "KE",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "robert downey jr",
+      "slug": "robert-downey-jr",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -70,7 +66,7 @@
       "slug": "athletic-bilbao-vs-real-betis-standings",
       "traffic": 5000,
       "geos": [
-        "IN",
+        "IE",
         "ZA",
         "MY",
         "NG",
@@ -78,95 +74,31 @@
       ]
     },
     {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
-      "traffic": 5600,
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 3900,
       "geos": [
-        "SG",
+        "IE",
+        "ZA",
         "KE",
-        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "los angeles lakers",
-      "slug": "los-angeles-lakers",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "sigourney weaver",
       "slug": "sigourney-weaver",
-      "traffic": 5100,
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "PH"
+        "NZ"
       ]
     },
     {
-      "topic": "richard portnow",
-      "slug": "richard-portnow",
-      "traffic": 2400,
-      "geos": [
-        "AU",
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "al-ittihad club vs al shabab fc standings",
-      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
-      "traffic": 5500,
-      "geos": [
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "claude opus 5.6",
-      "slug": "claude-opus-5-6",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "bulls vs heat",
-      "slug": "bulls-vs-heat",
+      "topic": "servicio de control de inmigración y aduanas",
+      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "trail blazers vs nets",
-      "slug": "trail-blazers-vs-nets",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gta 6",
-      "slug": "gta-6",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 1900,
-      "geos": [
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
       ]
     },
     {
@@ -178,28 +110,54 @@
       ]
     },
     {
-      "topic": "gpt ada openai",
-      "slug": "gpt-ada-openai",
+      "topic": "patriots vs chiefs",
+      "slug": "patriots-vs-chiefs",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "heather locklear",
-      "slug": "heather-locklear",
+      "topic": "us canada trade deal",
+      "slug": "us-canada-trade-deal",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "heat vs bulls",
+      "slug": "heat-vs-bulls",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 1700,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "rosa delauro",
+      "slug": "rosa-delauro",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "amanda bynes",
-      "slug": "amanda-bynes",
-      "traffic": 600,
+      "topic": "kim kardashian",
+      "slug": "kim-kardashian",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
@@ -212,6 +170,50 @@
       ]
     },
     {
+      "topic": "spurs vs bucks",
+      "slug": "spurs-vs-bucks",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "magic vs kings",
+      "slug": "magic-vs-kings",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "chiefs vs patriots",
+      "slug": "chiefs-vs-patriots",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sam konstas",
+      "slug": "sam-konstas",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1000,
+      "geos": [
+        "NZ",
+        "MY"
+      ]
+    },
+    {
       "topic": "fine",
       "slug": "fine",
       "traffic": 2000,
@@ -220,50 +222,24 @@
       ]
     },
     {
-      "topic": "rio ave vs benfica",
-      "slug": "rio-ave-vs-benfica",
-      "traffic": 900,
-      "geos": [
-        "MY",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "susan dell",
-      "slug": "susan-dell",
+      "topic": "gta vi game",
+      "slug": "gta-vi-game",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "patriots depth chart",
-      "slug": "patriots-depth-chart",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bob woodward",
-      "slug": "bob-woodward",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "archie self",
-      "slug": "archie-self",
+      "topic": "umno",
+      "slug": "umno",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "hornets vs 76ers",
-      "slug": "hornets-vs-76ers",
+      "topic": "nets vs trail blazers",
+      "slug": "nets-vs-trail-blazers",
       "traffic": 700,
       "geos": [
         "AU",
@@ -271,12 +247,29 @@
       ]
     },
     {
-      "topic": "cavaliers vs knicks",
-      "slug": "cavaliers-vs-knicks",
-      "traffic": 700,
+      "topic": "claude",
+      "slug": "claude",
+      "traffic": 600,
       "geos": [
-        "AU",
-        "PH"
+        "SG",
+        "HK"
+      ]
+    },
+    {
+      "topic": "chelsea f.c",
+      "slug": "chelsea-f-c",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ailee",
+      "slug": "ailee",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "MY"
       ]
     }
   ]
