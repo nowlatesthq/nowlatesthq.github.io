@@ -1,18 +1,21 @@
 {
-  "updated": "2026-12-22T02:01:23+00:00",
+  "updated": "2026-12-22T03:01:26+00:00",
   "items": [
-    {
-      "topic": "chiefs",
-      "slug": "chiefs",
-      "traffic": 100000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 45000,
+      "traffic": 47000,
+      "geos": [
+        "ZA",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 9000,
       "geos": [
         "ZA",
         "KE",
@@ -20,39 +23,14 @@
       ]
     },
     {
-      "topic": "chelsea vs aston villa",
-      "slug": "chelsea-vs-aston-villa",
-      "traffic": 15000,
+      "topic": "athletic bilbao vs real betis standings",
+      "slug": "athletic-bilbao-vs-real-betis-standings",
+      "traffic": 3900,
       "geos": [
-        "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "taylor swift",
-      "slug": "taylor-swift",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "giannis antetokounmpo",
-      "slug": "giannis-antetokounmpo",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
-      "traffic": 5100,
-      "geos": [
-        "SG",
+        "ZA",
+        "NG",
         "KE",
+        "PK",
         "AE",
         "GH"
       ]
@@ -70,15 +48,14 @@
       ]
     },
     {
-      "topic": "athletic bilbao vs real betis standings",
-      "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 3700,
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 2900,
       "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "IN",
+        "AU",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -90,54 +67,87 @@
       ]
     },
     {
-      "topic": "isiah pacheco",
-      "slug": "isiah-pacheco",
+      "topic": "nuggets vs clippers",
+      "slug": "nuggets-vs-clippers",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pats",
-      "slug": "pats",
+      "topic": "ja morant",
+      "slug": "ja-morant",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-ittihad club vs al shabab fc standings",
-      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
-      "traffic": 1400,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "newfoundland winter storm road closures",
-      "slug": "newfoundland-winter-storm-road-closures",
+      "topic": "fred warner",
+      "slug": "fred-warner",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "flyers",
+      "slug": "flyers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "andy reid",
+      "slug": "andy-reid",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather jammu",
+      "slug": "weather-jammu",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "opus 5.6",
       "slug": "opus-5-6",
-      "traffic": 1300,
+      "traffic": 1600,
       "geos": [
         "SG",
         "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ailee",
+      "slug": "ailee",
+      "traffic": 1600,
+      "geos": [
+        "SG",
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 1200,
+      "geos": [
+        "IN",
         "AE"
       ]
     },
@@ -152,62 +162,64 @@
       ]
     },
     {
-      "topic": "justin tucker",
-      "slug": "justin-tucker",
-      "traffic": 1000,
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "mack hollins",
-      "slug": "mack-hollins",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rhamondre stevenson",
-      "slug": "rhamondre-stevenson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
+      "topic": "umno withdraw support",
+      "slug": "umno-withdraw-support",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 1500,
+      "topic": "chiefs vs patriots",
+      "slug": "chiefs-vs-patriots",
+      "traffic": 1100,
       "geos": [
         "NZ",
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "spider-man: brand new day",
+      "slug": "spider-man-brand-new-day",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB",
+        "PH",
         "MY"
+      ]
+    },
+    {
+      "topic": "hmrc data breach",
+      "slug": "hmrc-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pacers vs lakers",
+      "slug": "pacers-vs-lakers",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "chelsea f.c. vs aston villa lineups",
       "slug": "chelsea-f-c-vs-aston-villa-lineups",
-      "traffic": 2200,
+      "traffic": 2000,
       "geos": [
-        "ZA",
         "KE"
-      ]
-    },
-    {
-      "topic": "hornets vs 76ers",
-      "slug": "hornets-vs-76ers",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "MY"
       ]
     },
     {
@@ -219,13 +231,19 @@
       ]
     },
     {
-      "topic": "claude opus 5.6",
-      "slug": "claude-opus-5-6",
-      "traffic": 900,
+      "topic": "thor loki after avengers doomsday",
+      "slug": "thor-loki-after-avengers-doomsday",
+      "traffic": 500,
       "geos": [
-        "PH",
-        "IE",
-        "PK"
+        "US"
+      ]
+    },
+    {
+      "topic": "chris jones",
+      "slug": "chris-jones",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -233,43 +251,25 @@
       "slug": "saudi-arabia",
       "traffic": 1000,
       "geos": [
-        "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "richard portnow",
+      "slug": "richard-portnow",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "IE"
       ]
     },
     {
       "topic": "manchester city f.c.",
       "slug": "manchester-city-f-c",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 1200,
-      "geos": [
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "george karlaftis",
-      "slug": "george-karlaftis",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "data breach",
-      "slug": "data-breach",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
+        "SG"
       ]
     }
   ]

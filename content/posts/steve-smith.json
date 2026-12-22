@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Australia suffered a humiliating and historic loss to New Zealand amid a ruinous run out of Green and a shock sandpaper decision regarding Steve Smith.",
     "Steve Smith reached a record-breaking fifty during a chaotic day in Adelaide.",
     "Australia faces a challenging run chase against New Zealand on the final day.",
     "Details are still emerging regarding overall match statistics and injury impacts."
@@ -32,6 +33,21 @@
   ],
   "traffic": 12000,
   "sources": [
+    {
+      "title": "Green in the headlights: Run out brings ruin as Australia face a 40-year low",
+      "url": "https://www.theage.com.au/sport/cricket/green-in-the-headlights-run-out-brings-ruin-as-australia-face-a-40-year-low-20261221-p61nyy.html",
+      "source": "The Age"
+    },
+    {
+      "title": "Shock Steve Smith sandpaper decision made",
+      "url": "https://www.news.com.au/sport/cricket/steve-smith-sandpapergate-rule-stuns-after-shock-new-zealand-defeat/news-story/3edf9e628aeb80da065739b42c42d108",
+      "source": "News.com.au"
+    },
+    {
+      "title": "Historic and humiliating loss to little brother confirms fall from grace",
+      "url": "https://www.theaustralian.com.au/sport/cricket/historic-and-humiliating-loss-to-little-brother-confirms-our-fall-from-grace/news-story/8a34c58403a87c3619b088084065a6d1",
+      "source": "The Australian"
+    },
     {
       "title": "Live: Smith and Green both dismissed in over of chaos as tide turns in Adelaide",
       "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
@@ -70,8 +86,13 @@
     "credit_url": "https://www.flickr.com/photos/28990363@N05/11705303043"
   },
   "published": "2026-12-21T07:01:51+00:00",
-  "modified": "2026-12-21T07:01:51+00:00",
+  "modified": "2026-12-22T03:05:54+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-22T03:05:54+00:00",
+      "html": "<p>Australia has succumbed to a historic and humiliating loss against New Zealand, marking a severe fall from grace. The defeat exposes the team to a 40-year low following a disastrous collapse on the pitch.</p><p>A critical run out involving Green proved ruinous during the contest, leaving the batter stranded as Australia's chances unraveled. The costly breakdown sealed a nightmare outcome in the match, compounding the team's struggles and paving the way to defeat.</p><p>Alongside the on-field disappointment, new drama has emerged following a shock decision made regarding Steve Smith and sandpaper. The unexpected ruling adds further turbulence to a crushing defeat, as the Australian squad grapples with a painful setback against their rival and fresh controversy surrounding the veteran cricketer.</p>"
+    }
+  ]
 }

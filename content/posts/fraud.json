@@ -11,6 +11,7 @@
     "legal"
   ],
   "key_points": [
+    "A San Jose tech CEO pleaded guilty to visa and PPP loan fraud, while automotive data shows nearly 98% of dealers facing fraud issues this year.",
     "Underworld figure Mick Gatto faces fresh fraud and weapons charges.",
     "South African authorities secure major convictions in Road Accident Fund fraud.",
     "Investigations reveal extensive visa corruption involving Home Affairs officials."
@@ -40,6 +41,21 @@
   ],
   "traffic": 1500,
   "sources": [
+    {
+      "title": "San Jose Tech CEO Pleads Guilty to H-1B Visa Fraud and PPP Loan Fraud",
+      "url": "https://californiaglobe.com/fr/san-jose-tech-ceo-pleads-guilty-to-h-1b-visa-fraud-and-ppp-loan-fraud/",
+      "source": "California Globe"
+    },
+    {
+      "title": "Capital One Research Finds Car Buyers Welcome Stronger Identity Verification, Even When It Adds Time to the Sale",
+      "url": "https://www.businesswire.com/news/home/20261214428025/en/Capital-One-Research-Finds-Car-Buyers-Welcome-Stronger-Identity-Verification-Even-When-It-Adds-Time-to-the-Sale",
+      "source": "Business Wire"
+    },
+    {
+      "title": "Nearly 98% of dealers say they’ve been affected by fraud this year",
+      "url": "https://www.autofinancenews.net/allposts/risk-management/nearly-98-of-dealers-say-theyve-been-affected-by-fraud-this-year/",
+      "source": "Auto Finance News"
+    },
     {
       "title": "Underworld figure Mick Gatto charged with fraud, weapons offences",
       "url": "https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470",
@@ -78,8 +94,13 @@
     "credit_url": ""
   },
   "published": "2026-12-21T04:04:57+00:00",
-  "modified": "2026-12-21T04:04:57+00:00",
+  "modified": "2026-12-22T03:06:40+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-22T03:06:40+00:00",
+      "html": "<p>Recent developments highlight growing financial crimes and identity challenges across multiple sectors. A technology executive based in San Jose has entered a guilty plea regarding federal charges tied to H-1B visa manipulation and fraudulent Paycheck Protection Program loan applications.</p><p>Meanwhile, the automotive industry continues to battle rampant deceptive practices. A recent study indicates that nearly ninety-eight percent of vehicle dealers report feeling the impact of fraudulent activities over the course of the year. In response, consumer sentiment appears increasingly favorable toward stricter identity verification measures, even if those extra security steps prolong the purchasing process.</p>"
+    }
+  ]
 }
