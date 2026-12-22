@@ -1,66 +1,57 @@
 {
-  "updated": "2026-12-22T14:01:30+00:00",
+  "updated": "2026-12-22T15:01:28+00:00",
   "items": [
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 1057000,
+      "traffic": 121300,
       "geos": [
-        "IN",
         "SG",
+        "IE",
         "ZA",
-        "AE"
+        "MY",
+        "NG",
+        "KE",
+        "PK"
       ]
     },
     {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 44000,
+      "topic": "sam neill",
+      "slug": "sam-neill",
+      "traffic": 14400,
       "geos": [
+        "US",
+        "CA",
         "AU",
-        "SG",
-        "ZA",
-        "MY",
-        "PK",
-        "AE"
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "janith liyanage",
+      "slug": "janith-liyanage",
+      "traffic": 20000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "sl vs ind",
       "slug": "sl-vs-ind",
-      "traffic": 16000,
+      "traffic": 10500,
       "geos": [
-        "US",
-        "CA",
         "AU",
-        "IE"
+        "NZ"
       ]
     },
     {
-      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
-      "traffic": 55000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 12000,
       "geos": [
-        "MY",
+        "AU",
+        "SG",
         "PK"
-      ]
-    },
-    {
-      "topic": "winter storm",
-      "slug": "winter-storm",
-      "traffic": 20000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "xbox outage",
-      "slug": "xbox-outage",
-      "traffic": 5400,
-      "geos": [
-        "AU",
-        "IE",
-        "ZA"
       ]
     },
     {
@@ -72,46 +63,62 @@
       ]
     },
     {
-      "topic": "bengaluru fc vs punjab fc standings",
-      "slug": "bengaluru-fc-vs-punjab-fc-standings",
+      "topic": "lotto result today",
+      "slug": "lotto-result-today",
+      "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "woolworths billion dollar cyber loss",
+      "slug": "woolworths-billion-dollar-cyber-loss",
       "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bo bragason",
+      "slug": "bo-bragason",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "uidai my aadhaar",
+      "slug": "uidai-my-aadhaar",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 4100,
-      "geos": [
-        "IE",
-        "ZA",
-        "HK"
-      ]
-    },
-    {
-      "topic": "grant",
-      "slug": "grant",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ai banking scams south africa",
-      "slug": "ai-banking-scams-south-africa",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "smriti mandhana",
       "slug": "smriti-mandhana",
-      "traffic": 2000,
+      "traffic": 2200,
       "geos": [
-        "PK",
-        "AE"
+        "ZA",
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "dementia jab",
+      "slug": "dementia-jab",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "iran news",
+      "slug": "iran-news",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -131,19 +138,37 @@
       ]
     },
     {
-      "topic": "carrot",
-      "slug": "carrot",
-      "traffic": 1000,
+      "topic": "jérémy doku",
+      "slug": "jeremy-doku",
+      "traffic": 2200,
       "geos": [
-        "GB"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "6/58 lotto result today",
-      "slug": "6-58-lotto-result-today",
+      "topic": "victor osimhen",
+      "slug": "victor-osimhen",
+      "traffic": 2100,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "stellenbosch fc vs sundowns cancelled",
+      "slug": "stellenbosch-fc-vs-sundowns-cancelled",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "danielle smith",
+      "slug": "danielle-smith",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -155,12 +180,11 @@
       ]
     },
     {
-      "topic": "athletic bilbao vs real betis standings",
-      "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 1500,
+      "topic": "steve smith mitchell marsh psl",
+      "slug": "steve-smith-mitchell-marsh-psl",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "AU"
       ]
     },
     {
@@ -172,35 +196,19 @@
       ]
     },
     {
+      "topic": "my safari 2026",
+      "slug": "my-safari-2026",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
       "topic": "bank",
       "slug": "bank",
       "traffic": 2000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "jérémy doku",
-      "slug": "jeremy-doku",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "nancy mace",
-      "slug": "nancy-mace",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -220,14 +228,6 @@
       ]
     },
     {
-      "topic": "extreme weather",
-      "slug": "extreme-weather",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
       "topic": "abhishek sharma",
       "slug": "abhishek-sharma",
       "traffic": 1000,
@@ -236,24 +236,25 @@
       ]
     },
     {
-      "topic": "prisoner",
-      "slug": "prisoner",
-      "traffic": 1000,
+      "topic": "xbox outage",
+      "slug": "xbox-outage",
+      "traffic": 700,
       "geos": [
-        "AE"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "avengers doomsday post credits scene",
-      "slug": "avengers-doomsday-post-credits-scene",
+      "topic": "sky sports darts",
+      "slug": "sky-sports-darts",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "immigration rules",
-      "slug": "immigration-rules",
+      "topic": "iraq",
+      "slug": "iraq",
       "traffic": 500,
       "geos": [
         "GB"
