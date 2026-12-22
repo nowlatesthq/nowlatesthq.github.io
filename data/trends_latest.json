@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:01:32+00:00",
+  "updated": "2026-12-22T18:01:29+00:00",
   "items": [
     {
       "topic": "india women's national cricket team vs south africa women's national cricket team",
@@ -11,35 +11,33 @@
       ]
     },
     {
+      "topic": "sri lanka national cricket team vs india national cricket team",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team",
+      "traffic": 220000,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 23100,
+      "traffic": 23300,
       "geos": [
         "AU",
         "NZ",
         "SG",
-        "NG",
         "KE",
-        "HK"
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "naman dhir",
-      "slug": "naman-dhir",
-      "traffic": 7500,
+      "topic": "mufg ipo allotment status",
+      "slug": "mufg-ipo-allotment-status",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA",
-        "GB",
-        "PK"
-      ]
-    },
-    {
-      "topic": "patriots veteran hurt kansas city",
-      "slug": "patriots-veteran-hurt-kansas-city",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -51,28 +49,56 @@
       ]
     },
     {
-      "topic": "6/58 lotto result today",
-      "slug": "6-58-lotto-result-today",
+      "topic": "iran attacks",
+      "slug": "iran-attacks",
+      "traffic": 10000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "lotto result today",
+      "slug": "lotto-result-today",
       "traffic": 10000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "iran attacks",
-      "slug": "iran-attacks",
-      "traffic": 2500,
+      "topic": "mc stan bigg boss winner",
+      "slug": "mc-stan-bigg-boss-winner",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "lotto result dec 22",
-      "slug": "lotto-result-dec-22",
+      "topic": "liverpool f.c.",
+      "slug": "liverpool-f-c",
+      "traffic": 2700,
+      "geos": [
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "6/58 lotto result today",
+      "slug": "6-58-lotto-result-today",
       "traffic": 5000,
       "geos": [
         "PH"
+      ]
+    },
+    {
+      "topic": "naman dhir",
+      "slug": "naman-dhir",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -85,42 +111,48 @@
       ]
     },
     {
-      "topic": "mufg ipo allotment status",
-      "slug": "mufg-ipo-allotment-status",
+      "topic": "winter storms us",
+      "slug": "winter-storms-us",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "steve smith mitchell marsh psl",
-      "slug": "steve-smith-mitchell-marsh-psl",
+      "topic": "jamie laing",
+      "slug": "jamie-laing",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 1600,
+      "topic": "cheap christmas vegetables supermarket backlash",
+      "slug": "cheap-christmas-vegetables-supermarket-backlash",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
-      "topic": "nvidia news",
-      "slug": "nvidia-news",
+      "topic": "nolan wells",
+      "slug": "nolan-wells",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "maradona",
-      "slug": "maradona",
+      "topic": "mario craver",
+      "slug": "mario-craver",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "daniel jones",
+      "slug": "daniel-jones",
       "traffic": 1000,
       "geos": [
         "US"
@@ -143,6 +175,15 @@
       ]
     },
     {
+      "topic": "pele record vs ronaldo goals",
+      "slug": "pele-record-vs-ronaldo-goals",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "NG"
+      ]
+    },
+    {
       "topic": "bridge strikes before holiday truce",
       "slug": "bridge-strikes-before-holiday-truce",
       "traffic": 1000,
@@ -151,37 +192,12 @@
       ]
     },
     {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
-      "traffic": 1000,
+      "topic": "sam kerr",
+      "slug": "sam-kerr",
+      "traffic": 700,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sam neill",
-      "slug": "sam-neill",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
-      "traffic": 1500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "jim hiller tenure maple leafs",
-      "slug": "jim-hiller-tenure-maple-leafs",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "US",
+        "AU"
       ]
     },
     {
@@ -219,40 +235,25 @@
       ]
     },
     {
-      "topic": "nolan wells",
-      "slug": "nolan-wells",
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "fenerbahçe - 24 erzincanspor",
+      "slug": "fenerbahce-24-erzincanspor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mario craver",
-      "slug": "mario-craver",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "daniel jones",
-      "slug": "daniel-jones",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "diego maradona",
-      "slug": "diego-maradona",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "xavier miles",
-      "slug": "xavier-miles",
+      "topic": "coastal carolina basketball",
+      "slug": "coastal-carolina-basketball",
       "traffic": 500,
       "geos": [
         "US"
