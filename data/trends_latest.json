@@ -1,18 +1,23 @@
 {
-  "updated": "2026-12-22T11:01:29+00:00",
+  "updated": "2026-12-22T12:01:29+00:00",
   "items": [
     {
-      "topic": "earthquake now",
-      "slug": "earthquake-now",
-      "traffic": 5000,
+      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
+      "traffic": 109700,
       "geos": [
-        "US"
+        "IN",
+        "SG",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
-      "traffic": 5000,
+      "topic": "flood watch",
+      "slug": "flood-watch",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
@@ -26,35 +31,76 @@
       ]
     },
     {
-      "topic": "australia cyber attack",
-      "slug": "australia-cyber-attack",
+      "topic": "is xbox down",
+      "slug": "is-xbox-down",
       "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "chiefs patriots early whistle",
-      "slug": "chiefs-patriots-early-whistle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kelvin fletcher",
-      "slug": "kelvin-fletcher",
-      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "coal tariffs",
-      "slug": "coal-tariffs",
-      "traffic": 2000,
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 1900,
       "geos": [
-        "CA"
+        "US",
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "andy lau daughter at concert",
+      "slug": "andy-lau-daughter-at-concert",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jake fraser-mcgurk",
+      "slug": "jake-fraser-mcgurk",
+      "traffic": 5500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 2700,
+      "geos": [
+        "AU",
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "uttar pradesh",
+      "slug": "uttar-pradesh",
+      "traffic": 3100,
+      "geos": [
+        "NG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "actionsa",
+      "slug": "actionsa",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 3000,
+      "geos": [
+        "ZA",
+        "KE"
       ]
     },
     {
@@ -66,32 +112,16 @@
       ]
     },
     {
-      "topic": "andy lau daughter at concert",
-      "slug": "andy-lau-daughter-at-concert",
+      "topic": "johor singapore rail link pricing",
+      "slug": "johor-singapore-rail-link-pricing",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "chavalit yongchaiyudh",
-      "slug": "chavalit-yongchaiyudh",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "circles.life m1 network outage",
-      "slug": "circles-life-m1-network-outage",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "jake fraser-mcgurk",
-      "slug": "jake-fraser-mcgurk",
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
       "traffic": 2200,
       "geos": [
         "PK",
@@ -99,24 +129,8 @@
       ]
     },
     {
-      "topic": "m5",
-      "slug": "m5",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cholesterol",
-      "slug": "cholesterol",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fire point",
-      "slug": "fire-point",
+      "topic": "nick ferrari",
+      "slug": "nick-ferrari",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -131,20 +145,27 @@
       ]
     },
     {
-      "topic": "actionsa",
-      "slug": "actionsa",
-      "traffic": 2000,
+      "topic": "bushfire emergency warning",
+      "slug": "bushfire-emergency-warning",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "uttar pradesh",
-      "slug": "uttar-pradesh",
-      "traffic": 1500,
+      "topic": "xbox outage",
+      "slug": "xbox-outage",
+      "traffic": 1000,
       "geos": [
-        "PK",
-        "AE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "dye and durham cyber attack",
+      "slug": "dye-and-durham-cyber-attack",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -157,97 +178,86 @@
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "chelsea f.c. vs aston villa",
-      "slug": "chelsea-f-c-vs-aston-villa",
+      "topic": "jérémy doku",
+      "slug": "jeremy-doku",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "manchester city f.c.",
-      "slug": "manchester-city-f-c",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "ren vs six",
-      "slug": "ren-vs-six",
-      "traffic": 1200,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 900,
-      "geos": [
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "madison brooks",
-      "slug": "madison-brooks",
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "earthquake near me",
-      "slug": "earthquake-near-me",
-      "traffic": 500,
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
+      "topic": "extreme weather",
+      "slug": "extreme-weather",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 500,
+      "topic": "xbox",
+      "slug": "xbox",
+      "traffic": 400,
       "geos": [
-        "NZ",
-        "SG",
-        "NG"
-      ]
-    },
-    {
-      "topic": "sam elliott",
-      "slug": "sam-elliott",
-      "traffic": 700,
-      "geos": [
+        "CA",
         "AU",
-        "PK"
+        "PH"
       ]
     },
     {
-      "topic": "grand theft auto vi snow",
-      "slug": "grand-theft-auto-vi-snow",
+      "topic": "paul scholes",
+      "slug": "paul-scholes",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "lotto draw today",
+      "slug": "lotto-draw-today",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "brendon mccullum",
+      "slug": "brendon-mccullum",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "passport",
+      "slug": "passport",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "iru ekun",
+      "slug": "iru-ekun",
+      "traffic": 1000,
+      "geos": [
+        "NG"
       ]
     }
   ]
