@@ -1,21 +1,10 @@
 {
-  "updated": "2026-12-22T03:01:26+00:00",
+  "updated": "2026-12-22T04:01:26+00:00",
   "items": [
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 47000,
-      "geos": [
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
-      "traffic": 9000,
+      "traffic": 45000,
       "geos": [
         "ZA",
         "KE",
@@ -25,8 +14,9 @@
     {
       "topic": "athletic bilbao vs real betis standings",
       "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 3900,
+      "traffic": 4600,
       "geos": [
+        "IE",
         "ZA",
         "NG",
         "KE",
@@ -36,137 +26,83 @@
       ]
     },
     {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 3900,
+      "topic": "canada banks cyber attacks",
+      "slug": "canada-banks-cyber-attacks",
+      "traffic": 5000,
       "geos": [
-        "IE",
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "lamelo ball",
+      "slug": "lamelo-ball",
+      "traffic": 1300,
+      "geos": [
+        "US",
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "chicago bulls vs miami heat",
+      "slug": "chicago-bulls-vs-miami-heat",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "portland trail blazers vs brooklyn nets",
+      "slug": "portland-trail-blazers-vs-brooklyn-nets",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "lakers vs pacers",
       "slug": "lakers-vs-pacers",
-      "traffic": 2900,
+      "traffic": 1300,
       "geos": [
-        "IN",
-        "AU",
-        "PH",
-        "MY"
+        "GB",
+        "NZ",
+        "SG",
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "reaction to black caps victory",
-      "slug": "reaction-to-black-caps-victory",
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 4000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 2500,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "hmrc data breach",
+      "slug": "hmrc-data-breach",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "chelsea f.c. vs aston villa lineups",
+      "slug": "chelsea-f-c-vs-aston-villa-lineups",
       "traffic": 5000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "nuggets vs clippers",
-      "slug": "nuggets-vs-clippers",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ja morant",
-      "slug": "ja-morant",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fred warner",
-      "slug": "fred-warner",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "flyers",
-      "slug": "flyers",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "andy reid",
-      "slug": "andy-reid",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather jammu",
-      "slug": "weather-jammu",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "opus 5.6",
-      "slug": "opus-5-6",
-      "traffic": 1600,
-      "geos": [
-        "SG",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ailee",
-      "slug": "ailee",
-      "traffic": 1600,
-      "geos": [
-        "SG",
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "AE"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 1700,
-      "geos": [
-        "ZA",
-        "NG",
         "KE"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -178,9 +114,36 @@
       ]
     },
     {
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 1700,
+      "geos": [
+        "IE",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "gasoline",
+      "slug": "gasoline",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "richard portnow",
+      "slug": "richard-portnow",
+      "traffic": 1000,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
       "topic": "chiefs vs patriots",
       "slug": "chiefs-vs-patriots",
-      "traffic": 1100,
+      "traffic": 800,
       "geos": [
         "NZ",
         "IE",
@@ -188,38 +151,25 @@
       ]
     },
     {
-      "topic": "spider-man: brand new day",
-      "slug": "spider-man-brand-new-day",
-      "traffic": 700,
+      "topic": "timberwolves vs suns",
+      "slug": "timberwolves-vs-suns",
+      "traffic": 500,
       "geos": [
-        "AU",
         "GB",
-        "PH",
+        "NZ",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "hmrc data breach",
-      "slug": "hmrc-data-breach",
-      "traffic": 1000,
+      "topic": "heat vs bulls",
+      "slug": "heat-vs-bulls",
+      "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pacers vs lakers",
-      "slug": "pacers-vs-lakers",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chelsea f.c. vs aston villa lineups",
-      "slug": "chelsea-f-c-vs-aston-villa-lineups",
-      "traffic": 2000,
-      "geos": [
-        "KE"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -231,16 +181,60 @@
       ]
     },
     {
-      "topic": "thor loki after avengers doomsday",
-      "slug": "thor-loki-after-avengers-doomsday",
+      "topic": "price",
+      "slug": "price",
+      "traffic": 1200,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "spurs vs bucks",
+      "slug": "spurs-vs-bucks",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 1200,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "the rookie north",
+      "slug": "the-rookie-north",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris jones",
-      "slug": "chris-jones",
+      "topic": "mn timberwolves",
+      "slug": "mn-timberwolves",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robert spillane",
+      "slug": "robert-spillane",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "danny ramirez",
+      "slug": "danny-ramirez",
       "traffic": 500,
       "geos": [
         "US"
@@ -255,21 +249,27 @@
       ]
     },
     {
-      "topic": "richard portnow",
-      "slug": "richard-portnow",
-      "traffic": 700,
+      "topic": "israel protests netanyahu",
+      "slug": "israel-protests-netanyahu",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "manchester city f.c.",
-      "slug": "manchester-city-f-c",
-      "traffic": 700,
+      "topic": "amanda bynes",
+      "slug": "amanda-bynes",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "SG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "miami heat",
+      "slug": "miami-heat",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     }
   ]

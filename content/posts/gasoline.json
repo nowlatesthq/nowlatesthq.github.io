@@ -11,6 +11,7 @@
     "business"
   ],
   "key_points": [
+    "AAA tracks falling gas and diesel prices for holiday travelers, with some regions seeing faster declines.",
     "Gasoline prices have fallen to a nine-month low.",
     "The recent drop in fuel costs comes just in time for the holidays.",
     "Drivers are wondering how close rates are to pre-war levels."
@@ -46,6 +47,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Map Shows Where Gas Prices Falling Fastest Ahead of Christmas",
+      "url": "https://www.newsweek.com/map-gas-prices-fall-christmas-12845197",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Going down!",
+      "url": "https://www.mininggazette.com/news/local-news/2026/12/going-down/",
+      "source": "The Mining Gazette"
+    },
+    {
+      "title": "AAA reports gas and diesel prices for holiday travelers",
+      "url": "https://www.northernnewsnow.com/2026/12/21/aaa-reports-gas-diesel-prices-holiday-travelers/",
+      "source": "Northern News Now"
+    },
+    {
       "title": "Gas Prices Fall to a 9-Month Low. How Close Are We to Pre-War Prices?",
       "url": "https://www.investopedia.com/gas-prices-fall-to-a-9-month-low-how-close-are-we-to-pre-war-prices-12364033",
       "source": "Investopedia"
@@ -73,8 +89,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Gasoline"
   },
   "published": "2026-12-14T04:04:25+00:00",
-  "modified": "2026-12-14T04:04:25+00:00",
+  "modified": "2026-12-22T04:09:37+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-22T04:09:37+00:00",
+      "html": "<p>Fuel costs continue their descent as the Christmas holiday approaches. According to AAA, both gasoline and diesel rates are shifting downward for motorists hitting the road. Newsweek reports that certain regions are experiencing much steeper declines than others, giving drivers extra relief during holiday travel. Details are still emerging on regional variances and how these falling numbers compare against pre-conflict averages.</p>"
+    }
+  ]
 }

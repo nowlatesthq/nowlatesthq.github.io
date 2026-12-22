@@ -1,0 +1,79 @@
+{
+  "title": "HMRC Data Breach 2007: Millions of Tax Records Exposed",
+  "meta_description": "Discover the truth behind the historic HMRC data breach 2007, where hackers stole the personal details of 8.5 million taxpayers in an unpublicized hack.",
+  "focus_keyword": "hmrc data breach 2007",
+  "category": "Politics",
+  "tags": [
+    "hmrc",
+    "data breach",
+    "cybersecurity",
+    "uk news",
+    "taxpayers"
+  ],
+  "key_points": [
+    "Hackers stole the personal details of 8.5 million people during an HMRC security incident.",
+    "The British tax agency allegedly kept the hack quiet and never notified the affected individuals.",
+    "A separate 2007 scandal involved lost computer discs containing all UK child benefit records.",
+    "Chancellor Alistair Darling publicly disclosed the lost discs scandal on November 20, 2007."
+  ],
+  "body_html": "<p>The historic <strong>hmrc data breach 2007</strong> involved the exposure of sensitive records belonging to millions of individuals across the United Kingdom. Reports reveal that hackers successfully stole the personal information of 8.5 million taxpayers after the agency failed to patch a critical system flaw.</p>\n\n<p>Details surrounding the incident indicate that the British tax agency experienced a major hack but chose not to inform the millions of citizens whose data was compromised. While public attention often focuses on physical storage mishaps from that autumn, the digital breach added severe pressure to government data security practices.</p>\n\n<h2>The 2007 Child Benefit Discs Scandal</h2>\n<p>Aside from the digital hack, late 2007 brought another massive data security scandal to HM Revenue and Customs. In October of that year, two computer discs containing the records of every child benefit recipient in the UK went missing. The incident sparked widespread panic regarding how government departments handled confidential information.</p>\n\n<p>Chancellor of the Exchequer Alistair Darling ultimately revealed the lost discs blunder to the public on November 20, 2007. The combination of lost physical media and digital vulnerabilities exposed systemic flaws in how taxpayer information was protected during that era.</p>\n\n<h2>Aftermath and Ongoing Concerns</h2>\n<p>The revelation that millions of taxpayer records were compromised without direct notification to victims raised serious questions about transparency and accountability within public sector institutions. Investigations and subsequent reviews highlighted the urgent need for stricter protocols to prevent future breaches.</p>",
+  "secondary_keywords": [
+    "hmrc hackers 8.5m people",
+    "hmrc covered up hack",
+    "child benefit data breach 2007"
+  ],
+  "faq": [
+    {
+      "q": "How many people were affected by the HMRC data breach in 2007?",
+      "a": "The digital hack compromised the data of 8.5 million taxpayers. Additionally, a separate October 2007 incident involved lost computer discs containing the records of all UK child benefit recipients."
+    },
+    {
+      "q": "Did HMRC notify the victims of the 2007 hack?",
+      "a": "Reports indicate that the British tax agency was hacked and never directly told the 8.5 million people whose personal data was stolen."
+    },
+    {
+      "q": "Who disclosed the 2007 HMRC child benefit scandal?",
+      "a": "Chancellor of the Exchequer Alistair Darling publicly disclosed the lost computer discs incident on November 20, 2007."
+    }
+  ],
+  "type": "trend",
+  "topic": "hmrc data breach 2007",
+  "geos": [
+    "GB"
+  ],
+  "traffic": 2000,
+  "sources": [
+    {
+      "title": "HMRC ‘covered up’ hack of 8.5 million taxpayers’ details",
+      "url": "https://www.telegraph.co.uk/money/tax/news/hmrc-covered-up-hack-8-million-taxpayers-details/",
+      "source": "The Telegraph"
+    },
+    {
+      "title": "HMRC hackers stole data of 8.5m people after failure to fix flaw",
+      "url": "https://www.thetimes.com/uk/crime/article/hmrc-hackers-data-cyber-attack-jhqwznmk0",
+      "source": "The Times"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "United Kingdom child benefit data breach",
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_child_benefit_data_breach",
+      "source": "Wikipedia"
+    }
+  ],
+  "parent": "hmrc-data-breach",
+  "slug": "hmrc-data-breach-2007",
+  "image": {
+    "file": "hmrc-data-breach.webp",
+    "credit": "Photo: Lars Plougmann (BY-SA 2.0)",
+    "credit_url": "https://www.flickr.com/photos/75062596@N00/2099001396"
+  },
+  "published": "2026-12-22T04:08:22+00:00",
+  "modified": "2026-12-22T04:08:22+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}
