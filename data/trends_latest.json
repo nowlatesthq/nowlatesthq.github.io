@@ -1,24 +1,49 @@
 {
-  "updated": "2026-12-22T19:01:23+00:00",
+  "updated": "2026-12-22T20:01:22+00:00",
   "items": [
     {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
-      "traffic": 32300,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 100000,
       "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 50000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "inter vs lazio",
+      "slug": "inter-vs-lazio",
+      "traffic": 10300,
+      "geos": [
+        "IN",
+        "CA",
         "AU",
-        "NZ",
-        "SG",
-        "HK",
+        "GB",
+        "IE",
+        "ZA",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "what did taylor swift's choreographer say about the pregnancy rumors",
-      "slug": "what-did-taylor-swift-s-choreographer-say-about-the-pregnancy-rumors",
-      "traffic": 10000,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 12300,
       "geos": [
-        "US"
+        "NZ",
+        "SG",
+        "HK",
+        "GH"
       ]
     },
     {
@@ -32,42 +57,14 @@
     {
       "topic": "liverpool f.c.",
       "slug": "liverpool-f-c",
-      "traffic": 5600,
+      "traffic": 6800,
       "geos": [
-        "IE",
+        "CA",
         "ZA",
         "NG",
         "KE",
         "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team",
-      "traffic": 20000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "barnet vs leicester city",
-      "slug": "barnet-vs-leicester-city",
-      "traffic": 2800,
-      "geos": [
-        "IN",
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -79,94 +76,107 @@
       ]
     },
     {
-      "topic": "woolworths billion dollar cyber loss",
-      "slug": "woolworths-billion-dollar-cyber-loss",
-      "traffic": 5000,
+      "topic": "inter - lazio",
+      "slug": "inter-lazio",
+      "traffic": 2400,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "6/49 lotto result today",
-      "slug": "6-49-lotto-result-today",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "sacred heart basketball",
-      "slug": "sacred-heart-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shannon brown",
-      "slug": "shannon-brown",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alabama a&m vs nc state",
-      "slug": "alabama-a-m-vs-nc-state",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kelvin sheppard",
-      "slug": "kelvin-sheppard",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "irs immigrant tax credit limits",
-      "slug": "irs-immigrant-tax-credit-limits",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kenyon clarke",
-      "slug": "kenyon-clarke",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "clare",
-      "slug": "clare",
-      "traffic": 2000,
-      "geos": [
-        "IE"
+        "US",
+        "CA",
+        "GB"
       ]
     },
     {
       "topic": "x",
       "slug": "x",
-      "traffic": 1100,
+      "traffic": 2600,
       "geos": [
+        "AU",
+        "SG",
         "PH",
         "MY",
+        "NG",
         "HK"
       ]
     },
     {
-      "topic": "sam neill",
-      "slug": "sam-neill",
+      "topic": "barnet vs leicester city",
+      "slug": "barnet-vs-leicester-city",
+      "traffic": 2900,
+      "geos": [
+        "CA",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "raymond van barneveld",
+      "slug": "raymond-van-barneveld",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "stock market",
+      "slug": "stock-market",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "princess charlotte pink manicure",
+      "slug": "princess-charlotte-pink-manicure",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lotto results dec 22 2026",
+      "slug": "lotto-results-dec-22-2026",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "braga fc",
+      "slug": "braga-fc",
+      "traffic": 2000,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
+      "traffic": 2500,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "andy dalton passes joe montana",
+      "slug": "andy-dalton-passes-joe-montana",
       "traffic": 1000,
       "geos": [
-        "AU",
-        "PH"
+        "US"
+      ]
+    },
+    {
+      "topic": "epf",
+      "slug": "epf",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -179,72 +189,69 @@
       ]
     },
     {
-      "topic": "notts county vs blackpool",
-      "slug": "notts-county-vs-blackpool",
-      "traffic": 600,
+      "topic": "tax",
+      "slug": "tax",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "KE"
+        "AU"
       ]
     },
     {
-      "topic": "julius ogamba grade 10 selection",
-      "slug": "julius-ogamba-grade-10-selection",
+      "topic": "spacex",
+      "slug": "spacex",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "green africa introduces new fares",
+      "slug": "green-africa-introduces-new-fares",
       "traffic": 2000,
       "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "kamindu mendis",
-      "slug": "kamindu-mendis",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sam kerr",
-      "slug": "sam-kerr",
-      "traffic": 600,
-      "geos": [
-        "AU",
         "NG"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 1200,
+      "topic": "laura wolvaardt",
+      "slug": "laura-wolvaardt",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "fire country",
-      "slug": "fire-country",
+      "topic": "brian wright football",
+      "slug": "brian-wright-football",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jeremy pruitt",
-      "slug": "jeremy-pruitt",
+      "topic": "davidson basketball",
+      "slug": "davidson-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lucy guo",
-      "slug": "lucy-guo",
+      "topic": "avengers doomsday audience scores drop",
+      "slug": "avengers-doomsday-audience-scores-drop",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "crime",
+      "slug": "crime",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -256,11 +263,19 @@
       ]
     },
     {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "salmonella",
+      "slug": "salmonella",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "xbox outages",
+      "slug": "xbox-outages",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     }
   ]
