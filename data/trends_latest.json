@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T06:01:25+00:00",
+  "updated": "2026-12-22T07:01:29+00:00",
   "items": [
+    {
+      "topic": "south australia",
+      "slug": "south-australia",
+      "traffic": 50000,
+      "geos": [
+        "AU"
+      ]
+    },
     {
       "topic": "chelsea f.c. vs aston villa standings",
       "slug": "chelsea-f-c-vs-aston-villa-standings",
@@ -11,30 +19,8 @@
       ]
     },
     {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 3100,
-      "geos": [
-        "GB",
-        "NZ",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "broncos schedule",
-      "slug": "broncos-schedule",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "steelers schedule",
-      "slug": "steelers-schedule",
+      "topic": "brad bird",
+      "slug": "brad-bird",
       "traffic": 5000,
       "geos": [
         "US"
@@ -43,11 +29,11 @@
     {
       "topic": "athletic bilbao vs real betis standings",
       "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 3700,
+      "traffic": 4200,
       "geos": [
+        "IE",
         "NG",
         "KE",
-        "PK",
         "AE",
         "GH"
       ]
@@ -61,61 +47,60 @@
       ]
     },
     {
-      "topic": "nuggets",
-      "slug": "nuggets",
-      "traffic": 2000,
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 2100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luka dončić",
-      "slug": "luka-doncic",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
-      "traffic": 4000,
-      "geos": [
+        "NZ",
+        "NG",
         "KE",
-        "GH"
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "arsenal transfer news",
-      "slug": "arsenal-transfer-news",
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG"
+      ]
+    },
+    {
+      "topic": "martinelli",
+      "slug": "martinelli",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hmrc hacked",
-      "slug": "hmrc-hacked",
+      "topic": "new private parking rules uk",
+      "slug": "new-private-parking-rules-uk",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "fine",
-      "slug": "fine",
+      "topic": "chelsea fc",
+      "slug": "chelsea-fc",
       "traffic": 5000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "taiwan index",
-      "slug": "taiwan-index",
-      "traffic": 2000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -135,11 +120,19 @@
       ]
     },
     {
-      "topic": "walker kessler",
-      "slug": "walker-kessler",
+      "topic": "elijah wood",
+      "slug": "elijah-wood",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "choi si-hun",
+      "slug": "choi-si-hun",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -151,32 +144,6 @@
       ]
     },
     {
-      "topic": "saudi arabia",
-      "slug": "saudi-arabia",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 1700,
-      "geos": [
-        "IE",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "israel protests netanyahu",
-      "slug": "israel-protests-netanyahu",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "diesel fuel prices",
       "slug": "diesel-fuel-prices",
       "traffic": 2000,
@@ -185,46 +152,93 @@
       ]
     },
     {
-      "topic": "elfira loy",
-      "slug": "elfira-loy",
-      "traffic": 2000,
+      "topic": "new england patriots standings",
+      "slug": "new-england-patriots-standings",
+      "traffic": 700,
       "geos": [
-        "MY"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "boxing day test",
-      "slug": "boxing-day-test",
+      "topic": "cat result 2026",
+      "slug": "cat-result-2026",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "coal tariffs",
+      "slug": "coal-tariffs",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "light aircraft",
+      "slug": "light-aircraft",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "new england patriots standings",
-      "slug": "new-england-patriots-standings",
-      "traffic": 700,
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
       "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "chelsea f.c. vs aston villa lineups",
-      "slug": "chelsea-f-c-vs-aston-villa-lineups",
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 1500,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
       "traffic": 2000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 600,
+      "topic": "weather los angeles",
+      "slug": "weather-los-angeles",
+      "traffic": 500,
       "geos": [
-        "NZ",
-        "SG",
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "phoenix weather",
+      "slug": "phoenix-weather",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "invincible",
+      "slug": "invincible",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kenyon clarke",
+      "slug": "kenyon-clarke",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -241,22 +255,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "suspek",
-      "slug": "suspek",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     }
   ]

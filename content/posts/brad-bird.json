@@ -11,6 +11,7 @@
     "movies"
   ],
   "key_points": [
+    "Critical reviews and rival sci-fi streaming metrics add to the ongoing momentum surrounding Brad Bird's project.",
     "Filmmaker Brad Bird is trending as his new project Ray Gunn debuts on Netflix.",
     "Ray Gunn has broken audience score records on Rotten Tomatoes.",
     "Netflix has rolled out a barrage of character posters and new promotional pictures.",
@@ -47,6 +48,11 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Scarlett Johansson's New 119-Minute Sci-Fi Action Epic Is Already a Global Hit on Netflix",
+      "url": "https://movieweb.com/ray-gunn-scarlett-johansson-stream-netflix-december-2026/",
+      "source": "MovieWeb"
+    },
+    {
       "title": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
       "url": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/",
       "source": "Forbes"
@@ -74,10 +80,15 @@
     "credit_url": "https://en.wikipedia.org/wiki/Brad_Bird"
   },
   "published": "2026-12-21T06:03:19+00:00",
-  "modified": "2026-12-21T06:03:19+00:00",
+  "modified": "2026-12-22T07:02:02+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22T07:02:02+00:00",
+      "html": "<p>Critical and audience reception continues to evolve around Brad Bird's latest project. <em>The New York Times</em> published a fresh review welcoming the futuristic scope of the film. Meanwhile, data from <em>Forbes</em> indicates that the sci-fi feature has officially secured a brand new high mark for audience metrics on Rotten Tomatoes, outperforming previous milestones for the director.</p><p>Beyond the animated release, streaming charts show strong momentum for platform rivals. A separate 119-minute science fiction action epic starring Scarlett Johansson has rapidly emerged as a massive worldwide success on the service, drawing substantial viewing figures.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "Who Is Brad Bird? The Filmmaker Behind Netflix's Ray Gunn",
