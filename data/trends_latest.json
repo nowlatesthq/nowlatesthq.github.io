@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-23T15:01:24+00:00",
+  "updated": "2026-12-23T16:01:27+00:00",
   "items": [
+    {
+      "topic": "al-ahli vs al-nassr",
+      "slug": "al-ahli-vs-al-nassr",
+      "traffic": 61900,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
     {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
@@ -11,27 +32,35 @@
       ]
     },
     {
-      "topic": "category b coe price drop",
-      "slug": "category-b-coe-price-drop",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "christmas 2026",
       "slug": "christmas-2026",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "mdac",
-      "slug": "mdac",
+      "topic": "stephanie ruhle",
+      "slug": "stephanie-ruhle",
       "traffic": 5000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mdac",
+      "slug": "mdac",
+      "traffic": 10000,
+      "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "werwulf reviews",
+      "slug": "werwulf-reviews",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -51,14 +80,6 @@
       ]
     },
     {
-      "topic": "pirates chiefs coca-cola partnership",
-      "slug": "pirates-chiefs-coca-cola-partnership",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "terengganu vs kuching",
       "slug": "terengganu-vs-kuching",
       "traffic": 5000,
@@ -67,33 +88,25 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
-      "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 5000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
       "topic": "executor",
       "slug": "executor",
-      "traffic": 2200,
+      "traffic": 2500,
       "geos": [
         "IE",
         "KE"
       ]
     },
     {
-      "topic": "supreme court of the united states",
-      "slug": "supreme-court-of-the-united-states",
+      "topic": "december 23 gold rates india",
+      "slug": "december-23-gold-rates-india",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nancy sinatra frankie valli friendship",
+      "slug": "nancy-sinatra-frankie-valli-friendship",
       "traffic": 1000,
       "geos": [
         "US"
@@ -116,6 +129,14 @@
       ]
     },
     {
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "malaysian defence minister khaled stepping down",
       "slug": "malaysian-defence-minister-khaled-stepping-down",
       "traffic": 2000,
@@ -124,34 +145,16 @@
       ]
     },
     {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 1300,
-      "geos": [
-        "US",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "uncontacted tribe brazil",
-      "slug": "uncontacted-tribe-brazil",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nlex vs tnt",
-      "slug": "nlex-vs-tnt",
+      "topic": "tnt vs nlex game 4",
+      "slug": "tnt-vs-nlex-game-4",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
+      "topic": "klasemen persib bandung vs bhayangkara fc",
+      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -167,13 +170,20 @@
       ]
     },
     {
-      "topic": "cliff booth",
-      "slug": "cliff-booth",
+      "topic": "werwulf",
+      "slug": "werwulf",
       "traffic": 700,
       "geos": [
         "CA",
-        "PH",
-        "ZA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "severe storms",
+      "slug": "severe-storms",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -193,24 +203,24 @@
       ]
     },
     {
-      "topic": "steelers mike mccarthy frustration",
-      "slug": "steelers-mike-mccarthy-frustration",
+      "topic": "clint eastwood",
+      "slug": "clint-eastwood",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "disney+ marvel series after doomsday",
+      "slug": "disney-marvel-series-after-doomsday",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "colossal biosciences dire wolf project",
-      "slug": "colossal-biosciences-dire-wolf-project",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "silas demary jr",
-      "slug": "silas-demary-jr",
+      "topic": "keke palmer",
+      "slug": "keke-palmer",
       "traffic": 500,
       "geos": [
         "US"
@@ -222,6 +232,14 @@
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "shopping",
+      "slug": "shopping",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -238,14 +256,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "clare teen safe after search",
-      "slug": "clare-teen-safe-after-search",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     }
   ]
