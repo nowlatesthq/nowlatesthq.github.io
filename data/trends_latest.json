@@ -1,20 +1,40 @@
 {
-  "updated": "2026-12-23T12:01:32+00:00",
+  "updated": "2026-12-23T13:01:25+00:00",
   "items": [
     {
-      "topic": "clima",
-      "slug": "clima",
-      "traffic": 100000,
+      "topic": "thunderstorm",
+      "slug": "thunderstorm",
+      "traffic": 200000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "sydney thunder vs adelaide strikers standings",
+      "slug": "sydney-thunder-vs-adelaide-strikers-standings",
+      "traffic": 15400,
+      "geos": [
+        "AU",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "greg gutfeld",
+      "slug": "greg-gutfeld",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
+      "topic": "johor darul ta'zim vs selangor",
+      "slug": "johor-darul-ta-zim-vs-selangor",
+      "traffic": 10500,
       "geos": [
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -26,14 +46,6 @@
       ]
     },
     {
-      "topic": "banks exiting south africa",
-      "slug": "banks-exiting-south-africa",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "christmas 2026",
       "slug": "christmas-2026",
       "traffic": 10000,
@@ -42,11 +54,27 @@
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
+      "topic": "somali refugees",
+      "slug": "somali-refugees",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "eric winter the rookie",
+      "slug": "eric-winter-the-rookie",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 5000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -69,14 +97,6 @@
       ]
     },
     {
-      "topic": "festivus 2026",
-      "slug": "festivus-2026",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "sigourney weaver",
       "slug": "sigourney-weaver",
       "traffic": 2000,
@@ -93,11 +113,11 @@
       ]
     },
     {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 2000,
+      "topic": "alternative christmas message",
+      "slug": "alternative-christmas-message",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -109,27 +129,76 @@
       ]
     },
     {
-      "topic": "minimum wage",
-      "slug": "minimum-wage",
+      "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
+      "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "moon",
+      "slug": "moon",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "eenadu",
+      "slug": "eenadu",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "clima",
+      "slug": "clima",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "sydney thunder vs adelaide strikers standings",
-      "slug": "sydney-thunder-vs-adelaide-strikers-standings",
+      "topic": "ngozi orabueze",
+      "slug": "ngozi-orabueze",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "ind vs zim",
+      "slug": "ind-vs-zim",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "christmas eve eve",
-      "slug": "christmas-eve-eve",
-      "traffic": 500,
+      "topic": "santa tracker",
+      "slug": "santa-tracker",
+      "traffic": 700,
       "geos": [
-        "US"
+        "CA",
+        "IE"
+      ]
+    },
+    {
+      "topic": "airplane",
+      "slug": "airplane",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -149,99 +218,35 @@
       ]
     },
     {
-      "topic": "coventry city football club",
-      "slug": "coventry-city-football-club",
+      "topic": "joe brolly barrister daniel kinahan",
+      "slug": "joe-brolly-barrister-daniel-kinahan",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "sir edward troup",
+      "slug": "sir-edward-troup",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dillian whyte",
-      "slug": "dillian-whyte",
+      "topic": "richard taylor",
+      "slug": "richard-taylor",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "zelda",
-      "slug": "zelda",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "thunderstorm",
-      "slug": "thunderstorm",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "persib vs bhayangkara",
-      "slug": "persib-vs-bhayangkara",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kereta",
-      "slug": "kereta",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "peletakan jawatan",
-      "slug": "peletakan-jawatan",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "twitch",
-      "slug": "twitch",
+      "topic": "uk argentina trade dispute falklands",
+      "slug": "uk-argentina-trade-dispute-falklands",
       "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "xbox panne majeure",
-      "slug": "xbox-panne-majeure",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "super c",
-      "slug": "super-c",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "GB"
       ]
     }
   ]
