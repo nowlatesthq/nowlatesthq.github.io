@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-23T07:01:32+00:00",
+  "updated": "2026-12-23T08:01:27+00:00",
   "items": [
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 27700,
+      "traffic": 31200,
       "geos": [
         "NZ",
         "IE",
-        "NG",
         "KE",
         "GH"
       ]
@@ -16,10 +15,9 @@
     {
       "topic": "christmas 2026",
       "slug": "christmas-2026",
-      "traffic": 40000,
+      "traffic": 20000,
       "geos": [
         "IE",
-        "NG",
         "KE",
         "GH"
       ]
@@ -27,26 +25,15 @@
     {
       "topic": "warriors vs mavericks",
       "slug": "warriors-vs-mavericks",
-      "traffic": 8200,
+      "traffic": 4700,
       "geos": [
-        "GB",
         "NZ",
         "SG",
-        "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "morrisons",
-      "slug": "morrisons",
-      "traffic": 5000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -58,36 +45,9 @@
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 3200,
-      "geos": [
-        "GB",
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "mohd shuhaily mohd zain",
-      "slug": "mohd-shuhaily-mohd-zain",
-      "traffic": 5200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "apple security flaw",
-      "slug": "apple-security-flaw",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "meteorite",
       "slug": "meteorite",
-      "traffic": 1600,
+      "traffic": 2900,
       "geos": [
         "IN",
         "AU",
@@ -96,11 +56,28 @@
       ]
     },
     {
-      "topic": "inter vs lazio",
-      "slug": "inter-vs-lazio",
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 4000,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "uae diesel petrol trends 2026",
+      "slug": "uae-diesel-petrol-trends-2026",
       "traffic": 5000,
       "geos": [
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "eci telangana",
+      "slug": "eci-telangana",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -120,15 +97,6 @@
       ]
     },
     {
-      "topic": "golden state warriors vs dallas mavericks",
-      "slug": "golden-state-warriors-vs-dallas-mavericks",
-      "traffic": 2200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
       "topic": "sporting vs estoril",
       "slug": "sporting-vs-estoril",
       "traffic": 2500,
@@ -138,8 +106,8 @@
       ]
     },
     {
-      "topic": "pregnancy",
-      "slug": "pregnancy",
+      "topic": "red",
+      "slug": "red",
       "traffic": 1000,
       "geos": [
         "US"
@@ -154,43 +122,32 @@
       ]
     },
     {
-      "topic": "uae diesel petrol trends 2026",
-      "slug": "uae-diesel-petrol-trends-2026",
+      "topic": "judge",
+      "slug": "judge",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
+      "topic": "sassa grant payment dates 2027",
+      "slug": "sassa-grant-payment-dates-2027",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "christmas eve supermoon",
+      "slug": "christmas-eve-supermoon",
       "traffic": 1000,
       "geos": [
-        "NZ",
-        "SG",
-        "ZA",
-        "NG"
+        "AU"
       ]
     },
     {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas eve cold supermoon",
-      "slug": "christmas-eve-cold-supermoon",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "power outage near me",
-      "slug": "power-outage-near-me",
+      "topic": "artex",
+      "slug": "artex",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -205,6 +162,14 @@
       ]
     },
     {
+      "topic": "inter vs lazio",
+      "slug": "inter-vs-lazio",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "sporting cp",
       "slug": "sporting-cp",
       "traffic": 1200,
@@ -214,43 +179,28 @@
       ]
     },
     {
-      "topic": "weather springfield mo",
-      "slug": "weather-springfield-mo",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jack",
-      "slug": "jack",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "morez johnson jr.",
-      "slug": "morez-johnson-jr",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wayne brown",
-      "slug": "wayne-brown",
+      "topic": "n z news",
+      "slug": "n-z-news",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "judge",
-      "slug": "judge",
+      "topic": "travel visa",
+      "slug": "travel-visa",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "play time",
+      "slug": "play-time",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -262,11 +212,51 @@
       ]
     },
     {
-      "topic": "supermoon",
-      "slug": "supermoon",
+      "topic": "lawyer",
+      "slug": "lawyer",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "layar lara",
+      "slug": "layar-lara",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "shuhaily zain police suspension",
+      "slug": "shuhaily-zain-police-suspension",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "anil ambani",
+      "slug": "anil-ambani",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "snow storm calgary",
+      "slug": "snow-storm-calgary",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lotto max draw",
+      "slug": "lotto-max-draw",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
