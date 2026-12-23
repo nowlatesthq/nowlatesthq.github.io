@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-23T03:01:52+00:00",
+  "updated": "2026-12-23T04:01:26+00:00",
   "items": [
+    {
+      "topic": "weather storm forecast",
+      "slug": "weather-storm-forecast",
+      "traffic": 500000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 35900,
+      "traffic": 78500,
       "geos": [
         "GB",
         "NZ",
         "SG",
-        "PH",
         "IE",
         "ZA",
         "MY",
@@ -17,15 +24,6 @@
         "PK",
         "AE",
         "HK"
-      ]
-    },
-    {
-      "topic": "mavericks vs warriors",
-      "slug": "mavericks-vs-warriors",
-      "traffic": 10500,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -55,32 +53,30 @@
       ]
     },
     {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
-      "traffic": 8600,
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
+      "traffic": 5900,
       "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "NZ",
+        "SG",
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "cnn news",
-      "slug": "cnn-news",
+      "topic": "steph curry",
+      "slug": "steph-curry",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hacker",
-      "slug": "hacker",
-      "traffic": 5100,
+      "topic": "radar",
+      "slug": "radar",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "NZ"
+        "US"
       ]
     },
     {
@@ -95,9 +91,9 @@
       ]
     },
     {
-      "topic": "barnet vs leicester city",
-      "slug": "barnet-vs-leicester-city",
-      "traffic": 3600,
+      "topic": "sporting vs estoril",
+      "slug": "sporting-vs-estoril",
+      "traffic": 4600,
       "geos": [
         "ZA",
         "KE",
@@ -106,28 +102,30 @@
       ]
     },
     {
-      "topic": "bruce willis",
-      "slug": "bruce-willis",
-      "traffic": 2000,
+      "topic": "vedanta aluminium share price",
+      "slug": "vedanta-aluminium-share-price",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "columbus blue jackets",
-      "slug": "columbus-blue-jackets",
-      "traffic": 2000,
+      "topic": "asic christmas break portal closure",
+      "slug": "asic-christmas-break-portal-closure",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "braga fc",
-      "slug": "braga-fc",
-      "traffic": 3000,
+      "topic": "thunder vs pistons",
+      "slug": "thunder-vs-pistons",
+      "traffic": 1400,
       "geos": [
-        "ZA",
-        "KE"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -141,72 +139,20 @@
       ]
     },
     {
-      "topic": "woolworths australia",
-      "slug": "woolworths-australia",
+      "topic": "sheikh hasina",
+      "slug": "sheikh-hasina",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "liverpool f.c.",
-      "slug": "liverpool-f-c",
-      "traffic": 3000,
+      "topic": "barnet vs leicester city",
+      "slug": "barnet-vs-leicester-city",
+      "traffic": 1500,
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "news on 6",
-      "slug": "news-on-6",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "westpac scheduled payments technical issue",
-      "slug": "westpac-scheduled-payments-technical-issue",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "aj dybantsa",
-      "slug": "aj-dybantsa",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "canadien de montreal",
-      "slug": "canadien-de-montreal",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -226,52 +172,101 @@
       ]
     },
     {
-      "topic": "ryan fitzpatrick",
-      "slug": "ryan-fitzpatrick",
+      "topic": "kourtney kardashian",
+      "slug": "kourtney-kardashian",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nick saban",
-      "slug": "nick-saban",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alisha wainwright",
-      "slug": "alisha-wainwright",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "callum turner",
-      "slug": "callum-turner",
+      "topic": "bribery charges facilities firm coo",
+      "slug": "bribery-charges-facilities-firm-coo",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "uae iran",
-      "slug": "uae-iran",
-      "traffic": 1000,
+      "topic": "news",
+      "slug": "news",
+      "traffic": 500,
       "geos": [
-        "AE"
+        "GB"
       ]
     },
     {
-      "topic": "warriors vs mavericks",
-      "slug": "warriors-vs-mavericks",
+      "topic": "channing tatum",
+      "slug": "channing-tatum",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "caernarfon town fc",
+      "slug": "caernarfon-town-fc",
       "traffic": 700,
       "geos": [
-        "AU",
-        "PH"
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bank of maharashtra cyberattack",
+      "slug": "bank-of-maharashtra-cyberattack",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "vtac university offers",
+      "slug": "vtac-university-offers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "braga fc",
+      "slug": "braga-fc",
+      "traffic": 1000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "punjab",
+      "slug": "punjab",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "liverpool f.c.",
+      "slug": "liverpool-f-c",
+      "traffic": 1000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "shai gilgeous-alexander",
+      "slug": "shai-gilgeous-alexander",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "qantaslink",
+      "slug": "qantaslink",
+      "traffic": 500,
+      "geos": [
+        "NZ"
       ]
     }
   ]
