@@ -1,47 +1,65 @@
 {
-  "updated": "2026-12-23T02:01:22+00:00",
+  "updated": "2026-12-23T03:01:52+00:00",
   "items": [
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 27200,
+      "traffic": 35900,
       "geos": [
-        "CA",
-        "AU",
         "GB",
         "NZ",
         "SG",
-        "IE"
+        "PH",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "PK",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 40000,
+      "topic": "mavericks vs warriors",
+      "slug": "mavericks-vs-warriors",
+      "traffic": 10500,
       "geos": [
-        "CA",
-        "IE"
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 23000,
+      "traffic": 20000,
       "geos": [
         "ZA",
         "KE",
-        "PK",
-        "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
+      "traffic": 10000,
+      "geos": [
+        "GB"
       ]
     },
     {
       "topic": "sporting vs estoril",
       "slug": "sporting-vs-estoril",
-      "traffic": 8800,
+      "traffic": 8600,
       "geos": [
         "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
@@ -49,11 +67,20 @@
       ]
     },
     {
-      "topic": "météo pour demain",
-      "slug": "meteo-pour-demain",
-      "traffic": 10000,
+      "topic": "cnn news",
+      "slug": "cnn-news",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "hacker",
+      "slug": "hacker",
+      "traffic": 5100,
+      "geos": [
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -68,14 +95,6 @@
       ]
     },
     {
-      "topic": "centrelink early holiday payment dates",
-      "slug": "centrelink-early-holiday-payment-dates",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "barnet vs leicester city",
       "slug": "barnet-vs-leicester-city",
       "traffic": 3600,
@@ -87,58 +106,63 @@
       ]
     },
     {
-      "topic": "tmz",
-      "slug": "tmz",
+      "topic": "bruce willis",
+      "slug": "bruce-willis",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "golden knights vs ducks",
-      "slug": "golden-knights-vs-ducks",
+      "topic": "columbus blue jackets",
+      "slug": "columbus-blue-jackets",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "braga fc",
+      "slug": "braga-fc",
+      "traffic": 3000,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "lazio",
+      "slug": "lazio",
+      "traffic": 2700,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "woolworths australia",
+      "slug": "woolworths-australia",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "liverpool f.c.",
       "slug": "liverpool-f-c",
-      "traffic": 3200,
+      "traffic": 3000,
       "geos": [
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
-      "traffic": 1400,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "supercoppa italiana",
-      "slug": "supercoppa-italiana",
-      "traffic": 2400,
-      "geos": [
-        "NG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "météo demain",
-      "slug": "meteo-demain",
+      "topic": "news on 6",
+      "slug": "news-on-6",
       "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
@@ -150,39 +174,39 @@
       ]
     },
     {
-      "topic": "braga fc",
-      "slug": "braga-fc",
-      "traffic": 2000,
+      "topic": "aj dybantsa",
+      "slug": "aj-dybantsa",
+      "traffic": 600,
       "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "wizards vs raptors",
-      "slug": "wizards-vs-raptors",
-      "traffic": 800,
-      "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "apple iphone warning",
-      "slug": "apple-iphone-warning",
-      "traffic": 1000,
-      "geos": [
+        "US",
         "AU"
       ]
     },
     {
-      "topic": "liu wai hung",
-      "slug": "liu-wai-hung",
-      "traffic": 1100,
+      "topic": "thunder vs pistons",
+      "slug": "thunder-vs-pistons",
+      "traffic": 600,
       "geos": [
+        "GB",
+        "NZ",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "canadien de montreal",
+      "slug": "canadien-de-montreal",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -202,80 +226,52 @@
       ]
     },
     {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "quinn finley",
-      "slug": "quinn-finley",
+      "topic": "ryan fitzpatrick",
+      "slug": "ryan-fitzpatrick",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather forecast",
-      "slug": "weather-forecast",
+      "topic": "nick saban",
+      "slug": "nick-saban",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "microsoft xbox outages",
-      "slug": "microsoft-xbox-outages",
+      "topic": "alisha wainwright",
+      "slug": "alisha-wainwright",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "callum turner",
+      "slug": "callum-turner",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "IE"
       ]
     },
     {
-      "topic": "isaiah hartenstein",
-      "slug": "isaiah-hartenstein",
-      "traffic": 400,
+      "topic": "uae iran",
+      "slug": "uae-iran",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "PH"
+        "AE"
       ]
     },
     {
-      "topic": "ausar thompson",
-      "slug": "ausar-thompson",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "caernarfon town fc",
-      "slug": "caernarfon-town-fc",
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
       "traffic": 700,
       "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "bayleigh bentley-hape",
-      "slug": "bayleigh-bentley-hape",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "AU",
+        "PH"
       ]
     }
   ]
