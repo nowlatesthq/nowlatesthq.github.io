@@ -1,37 +1,20 @@
 {
-  "updated": "2026-12-23T13:01:25+00:00",
+  "updated": "2026-12-23T14:01:26+00:00",
   "items": [
-    {
-      "topic": "thunderstorm",
-      "slug": "thunderstorm",
-      "traffic": 200000,
-      "geos": [
-        "ZA"
-      ]
-    },
     {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
-      "traffic": 15400,
+      "traffic": 15200,
       "geos": [
         "AU",
-        "GB",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "greg gutfeld",
-      "slug": "greg-gutfeld",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "johor darul ta'zim vs selangor",
       "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 10500,
+      "traffic": 20500,
       "geos": [
         "SG",
         "MY"
@@ -46,6 +29,14 @@
       ]
     },
     {
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
       "topic": "christmas 2026",
       "slug": "christmas-2026",
       "traffic": 10000,
@@ -54,46 +45,75 @@
       ]
     },
     {
-      "topic": "somali refugees",
-      "slug": "somali-refugees",
+      "topic": "pce report",
+      "slug": "pce-report",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eric winter the rookie",
-      "slug": "eric-winter-the-rookie",
+      "topic": "2027 prime-time tv lineup changes",
+      "slug": "2027-prime-time-tv-lineup-changes",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
+      "topic": "tmpd officer nonyane bail",
+      "slug": "tmpd-officer-nonyane-bail",
       "traffic": 5000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "warriors vs mavericks",
-      "slug": "warriors-vs-mavericks",
-      "traffic": 1700,
+      "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
+      "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "KE",
-        "GH"
+        "MY"
       ]
     },
     {
-      "topic": "clint eastwood",
-      "slug": "clint-eastwood",
-      "traffic": 3000,
+      "topic": "december 26 snowfall locations uk",
+      "slug": "december-26-snowfall-locations-uk",
+      "traffic": 2000,
       "geos": [
-        "KE",
-        "GH"
+        "GB"
+      ]
+    },
+    {
+      "topic": "prince harry uk residence switch",
+      "slug": "prince-harry-uk-residence-switch",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 5000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "king movie",
+      "slug": "king-movie",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "plaques d immatriculation",
+      "slug": "plaques-d-immatriculation",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -113,84 +133,79 @@
       ]
     },
     {
-      "topic": "alternative christmas message",
-      "slug": "alternative-christmas-message",
-      "traffic": 1000,
+      "topic": "mdac",
+      "slug": "mdac",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "tmpd officer nonyane bail",
-      "slug": "tmpd-officer-nonyane-bail",
+      "topic": "police",
+      "slug": "police",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
-      "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
+      "topic": "terengganu vs kuching",
+      "slug": "terengganu-vs-kuching",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "moon",
-      "slug": "moon",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "eenadu",
-      "slug": "eenadu",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "clima",
-      "slug": "clima",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "persib bandung vs bhayangkara fc",
+      "slug": "persib-bandung-vs-bhayangkara-fc",
       "traffic": 2000,
       "geos": [
-        "NG"
+        "MY"
       ]
     },
     {
-      "topic": "ngozi orabueze",
-      "slug": "ngozi-orabueze",
-      "traffic": 2000,
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
+      "traffic": 1200,
       "geos": [
-        "NG"
+        "NZ",
+        "GH"
       ]
     },
     {
-      "topic": "ind vs zim",
-      "slug": "ind-vs-zim",
-      "traffic": 2000,
+      "topic": "executor",
+      "slug": "executor",
+      "traffic": 1200,
       "geos": [
-        "PK"
+        "IE",
+        "KE"
       ]
     },
     {
-      "topic": "santa tracker",
-      "slug": "santa-tracker",
-      "traffic": 700,
+      "topic": "church",
+      "slug": "church",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "IE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "boxing day",
+      "slug": "boxing-day",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "refugee",
+      "slug": "refugee",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -202,51 +217,36 @@
       ]
     },
     {
-      "topic": "apple security flaw",
-      "slug": "apple-security-flaw",
+      "topic": "vehicle",
+      "slug": "vehicle",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "singapore companies cyber defence advice",
-      "slug": "singapore-companies-cyber-defence-advice",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "joe brolly barrister daniel kinahan",
-      "slug": "joe-brolly-barrister-daniel-kinahan",
+      "topic": "daniel kinahan",
+      "slug": "daniel-kinahan",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "sir edward troup",
-      "slug": "sir-edward-troup",
-      "traffic": 500,
+      "topic": "world star holding",
+      "slug": "world-star-holding",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "AE"
       ]
     },
     {
-      "topic": "richard taylor",
-      "slug": "richard-taylor",
-      "traffic": 500,
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 1100,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "uk argentina trade dispute falklands",
-      "slug": "uk-argentina-trade-dispute-falklands",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "PK",
+        "GH"
       ]
     }
   ]
