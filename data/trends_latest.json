@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T10:01:26+00:00",
+  "updated": "2026-12-23T11:01:27+00:00",
   "items": [
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 21500,
+      "traffic": 22000,
       "geos": [
         "NZ",
         "KE",
@@ -14,51 +14,35 @@
     {
       "topic": "christmas 2026",
       "slug": "christmas-2026",
-      "traffic": 25000,
+      "traffic": 30000,
       "geos": [
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "weather tornado warning",
-      "slug": "weather-tornado-warning",
+      "topic": "weather new york",
+      "slug": "weather-new-york",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sassa grant payment dates 2027",
-      "slug": "sassa-grant-payment-dates-2027",
-      "traffic": 20000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "sigourney weaver",
       "slug": "sigourney-weaver",
-      "traffic": 7000,
+      "traffic": 12000,
       "geos": [
         "NZ",
         "IE"
       ]
     },
     {
-      "topic": "cat 2026",
-      "slug": "cat-2026",
-      "traffic": 5000,
+      "topic": "coe price",
+      "slug": "coe-price",
+      "traffic": 10000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "oicl ao recruitment notification",
-      "slug": "oicl-ao-recruitment-notification",
-      "traffic": 5000,
-      "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
@@ -70,26 +54,6 @@
       ]
     },
     {
-      "topic": "warriors vs mavericks",
-      "slug": "warriors-vs-mavericks",
-      "traffic": 2700,
-      "geos": [
-        "NZ",
-        "KE",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "coe price",
-      "slug": "coe-price",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "judge",
       "slug": "judge",
       "traffic": 5000,
@@ -98,27 +62,37 @@
       ]
     },
     {
-      "topic": "inter vs lazio",
-      "slug": "inter-vs-lazio",
+      "topic": "banks exiting south africa",
+      "slug": "banks-exiting-south-africa",
       "traffic": 5000,
       "geos": [
-        "GH"
+        "ZA"
       ]
     },
     {
-      "topic": "apple iphone security breach",
-      "slug": "apple-iphone-security-breach",
+      "topic": "lotto max",
+      "slug": "lotto-max",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "centerpoint outage",
-      "slug": "centerpoint-outage",
-      "traffic": 1000,
+      "topic": "lotto max winning numbers",
+      "slug": "lotto-max-winning-numbers",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
+      "traffic": 1700,
+      "geos": [
+        "NZ",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -130,28 +104,75 @@
       ]
     },
     {
-      "topic": "banks exiting south africa",
-      "slug": "banks-exiting-south-africa",
+      "topic": "ruler of dubai",
+      "slug": "ruler-of-dubai",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "export",
+      "slug": "export",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather edinburgh",
+      "slug": "weather-edinburgh",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ralph recto",
+      "slug": "ralph-recto",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "shebeshxt news",
+      "slug": "shebeshxt-news",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "sporting cp",
-      "slug": "sporting-cp",
-      "traffic": 1200,
+      "topic": "friday ott releases",
+      "slug": "friday-ott-releases",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "earthquake today",
-      "slug": "earthquake-today",
-      "traffic": 500,
+      "topic": "dl83",
+      "slug": "dl83",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "minimum wage",
+      "slug": "minimum-wage",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "apple security flaw",
+      "slug": "apple-security-flaw",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -180,24 +201,16 @@
       ]
     },
     {
-      "topic": "kitty cafe",
-      "slug": "kitty-cafe",
+      "topic": "emmerdale",
+      "slug": "emmerdale",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ralph recto",
-      "slug": "ralph-recto",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "play time",
-      "slug": "play-time",
+      "topic": "zelda",
+      "slug": "zelda",
       "traffic": 1000,
       "geos": [
         "PH"
@@ -220,35 +233,19 @@
       ]
     },
     {
-      "topic": "lotto max winning numbers",
-      "slug": "lotto-max-winning-numbers",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "snow storm calgary",
-      "slug": "snow-storm-calgary",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "full moon",
-      "slug": "full-moon",
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ngozi orabueze",
-      "slug": "ngozi-orabueze",
-      "traffic": 1000,
+      "topic": "steven may",
+      "slug": "steven-may",
+      "traffic": 500,
       "geos": [
-        "NG"
+        "AU"
       ]
     }
   ]
