@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T21:01:22+00:00",
+  "updated": "2026-12-23T22:01:20+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 53500,
+      "traffic": 43500,
       "geos": [
         "NZ",
         "SG",
@@ -15,11 +15,11 @@
       ]
     },
     {
-      "topic": "lotto results",
-      "slug": "lotto-results",
+      "topic": "utsa vs air force",
+      "slug": "utsa-vs-air-force",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
@@ -31,16 +31,11 @@
       ]
     },
     {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 4600,
+      "topic": "saquon barkley",
+      "slug": "saquon-barkley",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "IE",
-        "MY",
-        "KE",
-        "AE",
-        "GH"
+        "US"
       ]
     },
     {
@@ -52,8 +47,8 @@
       ]
     },
     {
-      "topic": "cte accident",
-      "slug": "cte-accident",
+      "topic": "cte bus",
+      "slug": "cte-bus",
       "traffic": 10000,
       "geos": [
         "SG"
@@ -68,45 +63,65 @@
       ]
     },
     {
-      "topic": "data breach",
-      "slug": "data-breach",
+      "topic": "boston bruins",
+      "slug": "boston-bruins",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 4000,
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 4200,
       "geos": [
-        "ZA",
+        "MY",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "boise state vs new mexico",
+      "slug": "boise-state-vs-new-mexico",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "olympiacos vs aek",
+      "slug": "olympiacos-vs-aek",
+      "traffic": 3100,
+      "geos": [
         "NG",
-        "KE"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "georgetown vs uconn",
-      "slug": "georgetown-vs-uconn",
-      "traffic": 2000,
+      "topic": "traffic ticket",
+      "slug": "traffic-ticket",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "GH"
       ]
     },
     {
-      "topic": "cooper rush",
-      "slug": "cooper-rush",
-      "traffic": 2000,
+      "topic": "deportation",
+      "slug": "deportation",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "GH"
       ]
     },
     {
-      "topic": "love actually",
-      "slug": "love-actually",
-      "traffic": 2000,
+      "topic": "poe2 patch notes",
+      "slug": "poe2-patch-notes",
+      "traffic": 1100,
       "geos": [
-        "GB"
+        "US",
+        "CA"
       ]
     },
     {
@@ -119,19 +134,11 @@
       ]
     },
     {
-      "topic": "pluie verglaçante",
-      "slug": "pluie-verglacante",
+      "topic": "sydney storms",
+      "slug": "sydney-storms",
       "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -143,43 +150,16 @@
       ]
     },
     {
-      "topic": "cliff booth",
-      "slug": "cliff-booth",
-      "traffic": 1100,
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
+      "traffic": 2000,
       "geos": [
-        "PH",
-        "IE",
-        "MY",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "boise state vs new mexico",
-      "slug": "boise-state-vs-new-mexico",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uconn men's basketball",
-      "slug": "uconn-men-s-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "russo brothers avengers doomsday interview",
-      "slug": "russo-brothers-avengers-doomsday-interview",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bears injury report",
-      "slug": "bears-injury-report",
+      "topic": "tank bigsby",
+      "slug": "tank-bigsby",
       "traffic": 1000,
       "geos": [
         "US"
@@ -202,13 +182,11 @@
       ]
     },
     {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 1300,
+      "topic": "love actually cast",
+      "slug": "love-actually-cast",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
@@ -220,43 +198,64 @@
       ]
     },
     {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bhart bhushan bathla bid",
-      "slug": "bhart-bhushan-bathla-bid",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "tash peterson assets frozen",
-      "slug": "tash-peterson-assets-frozen",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "traffic ticket",
-      "slug": "traffic-ticket",
+      "topic": "olympiacos f.c. vs aek athens f.c. standings",
+      "slug": "olympiacos-f-c-vs-aek-athens-f-c-standings",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "ZA"
       ]
     },
     {
-      "topic": "deportation",
-      "slug": "deportation",
+      "topic": "klasemen persib bandung vs bhayangkara fc",
+      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "MY"
+      ]
+    },
+    {
+      "topic": "jang dong-joo",
+      "slug": "jang-dong-joo",
+      "traffic": 900,
+      "geos": [
+        "SG",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "athimanoharam",
+      "slug": "athimanoharam",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bernie farber dead",
+      "slug": "bernie-farber-dead",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cliff booth",
+      "slug": "cliff-booth",
+      "traffic": 900,
+      "geos": [
+        "PH",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
+      "traffic": 1500,
+      "geos": [
+        "NG",
+        "KE"
       ]
     }
   ]
