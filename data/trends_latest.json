@@ -1,39 +1,21 @@
 {
-  "updated": "2026-12-23T14:01:26+00:00",
+  "updated": "2026-12-23T15:01:24+00:00",
   "items": [
     {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
-      "traffic": 15200,
+      "traffic": 10200,
       "geos": [
         "AU",
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 20500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "coe price",
-      "slug": "coe-price",
+      "topic": "category b coe price drop",
+      "slug": "category-b-coe-price-drop",
       "traffic": 10000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 10000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -45,27 +27,43 @@
       ]
     },
     {
-      "topic": "pce report",
-      "slug": "pce-report",
-      "traffic": 2000,
+      "topic": "mdac",
+      "slug": "mdac",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "2027 prime-time tv lineup changes",
-      "slug": "2027-prime-time-tv-lineup-changes",
-      "traffic": 2000,
+      "topic": "philippines",
+      "slug": "philippines",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "PH"
       ]
     },
     {
-      "topic": "tmpd officer nonyane bail",
-      "slug": "tmpd-officer-nonyane-bail",
+      "topic": "police",
+      "slug": "police",
       "traffic": 5000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "pirates chiefs coca-cola partnership",
+      "slug": "pirates-chiefs-coca-cola-partnership",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "terengganu vs kuching",
+      "slug": "terengganu-vs-kuching",
+      "traffic": 5000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -77,22 +75,6 @@
       ]
     },
     {
-      "topic": "december 26 snowfall locations uk",
-      "slug": "december-26-snowfall-locations-uk",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "prince harry uk residence switch",
-      "slug": "prince-harry-uk-residence-switch",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "bank",
       "slug": "bank",
       "traffic": 5000,
@@ -101,19 +83,20 @@
       ]
     },
     {
-      "topic": "king movie",
-      "slug": "king-movie",
-      "traffic": 2000,
+      "topic": "executor",
+      "slug": "executor",
+      "traffic": 2200,
       "geos": [
-        "IN"
+        "IE",
+        "KE"
       ]
     },
     {
-      "topic": "plaques d immatriculation",
-      "slug": "plaques-d-immatriculation",
-      "traffic": 2000,
+      "topic": "supreme court of the united states",
+      "slug": "supreme-court-of-the-united-states",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -133,32 +116,42 @@
       ]
     },
     {
-      "topic": "mdac",
-      "slug": "mdac",
+      "topic": "malaysian defence minister khaled stepping down",
+      "slug": "malaysian-defence-minister-khaled-stepping-down",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 2000,
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 1300,
       "geos": [
-        "ZA"
+        "US",
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "terengganu vs kuching",
-      "slug": "terengganu-vs-kuching",
-      "traffic": 2000,
+      "topic": "uncontacted tribe brazil",
+      "slug": "uncontacted-tribe-brazil",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "persib bandung vs bhayangkara fc",
-      "slug": "persib-bandung-vs-bhayangkara-fc",
+      "topic": "nlex vs tnt",
+      "slug": "nlex-vs-tnt",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "asyraf wajdi dusuki",
+      "slug": "asyraf-wajdi-dusuki",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -174,12 +167,13 @@
       ]
     },
     {
-      "topic": "executor",
-      "slug": "executor",
-      "traffic": 1200,
+      "topic": "cliff booth",
+      "slug": "cliff-booth",
+      "traffic": 700,
       "geos": [
-        "IE",
-        "KE"
+        "CA",
+        "PH",
+        "ZA"
       ]
     },
     {
@@ -191,21 +185,35 @@
       ]
     },
     {
-      "topic": "boxing day",
-      "slug": "boxing-day",
-      "traffic": 1000,
+      "topic": "sanam saeed apologizes aamina sheikh",
+      "slug": "sanam-saeed-apologizes-aamina-sheikh",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "PK"
       ]
     },
     {
-      "topic": "refugee",
-      "slug": "refugee",
-      "traffic": 600,
+      "topic": "steelers mike mccarthy frustration",
+      "slug": "steelers-mike-mccarthy-frustration",
+      "traffic": 500,
       "geos": [
-        "GB",
-        "NG",
-        "KE"
+        "US"
+      ]
+    },
+    {
+      "topic": "colossal biosciences dire wolf project",
+      "slug": "colossal-biosciences-dire-wolf-project",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "silas demary jr",
+      "slug": "silas-demary-jr",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -217,6 +225,14 @@
       ]
     },
     {
+      "topic": "johor darul ta'zim vs selangor",
+      "slug": "johor-darul-ta-zim-vs-selangor",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "vehicle",
       "slug": "vehicle",
       "traffic": 1000,
@@ -225,28 +241,11 @@
       ]
     },
     {
-      "topic": "daniel kinahan",
-      "slug": "daniel-kinahan",
+      "topic": "clare teen safe after search",
+      "slug": "clare-teen-safe-after-search",
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "world star holding",
-      "slug": "world-star-holding",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 1100,
-      "geos": [
-        "PK",
-        "GH"
       ]
     }
   ]
