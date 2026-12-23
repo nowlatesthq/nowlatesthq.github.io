@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T22:01:20+00:00",
+  "updated": "2026-12-23T23:01:25+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 43500,
+      "traffic": 53500,
       "geos": [
         "NZ",
         "SG",
@@ -15,43 +15,11 @@
       ]
     },
     {
-      "topic": "utsa vs air force",
-      "slug": "utsa-vs-air-force",
+      "topic": "mers virus",
+      "slug": "mers-virus",
       "traffic": 10000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "kedudukan johor darul ta'zim f.c. lwn selangor f.c.",
-      "slug": "kedudukan-johor-darul-ta-zim-f-c-lwn-selangor-f-c",
-      "traffic": 20000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "saquon barkley",
-      "slug": "saquon-barkley",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "judge halts somali refugee removal",
-      "slug": "judge-halts-somali-refugee-removal",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cte bus",
-      "slug": "cte-bus",
-      "traffic": 10000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -60,14 +28,6 @@
       "traffic": 10000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "boston bruins",
-      "slug": "boston-bruins",
-      "traffic": 5000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -82,21 +42,11 @@
       ]
     },
     {
-      "topic": "boise state vs new mexico",
-      "slug": "boise-state-vs-new-mexico",
+      "topic": "ayr united f.c. vs greenock morton standings",
+      "slug": "ayr-united-f-c-vs-greenock-morton-standings",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 3100,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
@@ -105,23 +55,6 @@
       "traffic": 5000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "deportation",
-      "slug": "deportation",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "poe2 patch notes",
-      "slug": "poe2-patch-notes",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -134,6 +67,16 @@
       ]
     },
     {
+      "topic": "jang dong-joo",
+      "slug": "jang-dong-joo",
+      "traffic": 1700,
+      "geos": [
+        "SG",
+        "PH",
+        "MY"
+      ]
+    },
+    {
       "topic": "sydney storms",
       "slug": "sydney-storms",
       "traffic": 2000,
@@ -142,24 +85,33 @@
       ]
     },
     {
-      "topic": "apple iphone security breach",
-      "slug": "apple-iphone-security-breach",
-      "traffic": 2000,
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
+      "traffic": 2500,
       "geos": [
-        "AU"
+        "ZA",
+        "KE"
       ]
     },
     {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
-      "traffic": 2000,
+      "topic": "ratcliffe confronts pulte mar-a-lago",
+      "slug": "ratcliffe-confronts-pulte-mar-a-lago",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "tank bigsby",
-      "slug": "tank-bigsby",
+      "topic": "nasdaq composite",
+      "slug": "nasdaq-composite",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sophia wilson",
+      "slug": "sophia-wilson",
       "traffic": 1000,
       "geos": [
         "US"
@@ -182,8 +134,24 @@
       ]
     },
     {
-      "topic": "love actually cast",
-      "slug": "love-actually-cast",
+      "topic": "keane barry",
+      "slug": "keane-barry",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "uae speed limit changes",
+      "slug": "uae-speed-limit-changes",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "ross county f.c. vs montrose f.c. standings",
+      "slug": "ross-county-f-c-vs-montrose-f-c-standings",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -198,28 +166,10 @@
       ]
     },
     {
-      "topic": "olympiacos f.c. vs aek athens f.c. standings",
-      "slug": "olympiacos-f-c-vs-aek-athens-f-c-standings",
+      "topic": "saudi super cup",
+      "slug": "saudi-super-cup",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "klasemen persib bandung vs bhayangkara fc",
-      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 900,
-      "geos": [
-        "SG",
-        "PH",
         "MY"
       ]
     },
@@ -232,11 +182,11 @@
       ]
     },
     {
-      "topic": "bernie farber dead",
-      "slug": "bernie-farber-dead",
+      "topic": "sydney",
+      "slug": "sydney",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -250,12 +200,61 @@
       ]
     },
     {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 1500,
+      "topic": "ross county",
+      "slug": "ross-county",
+      "traffic": 900,
       "geos": [
+        "ZA",
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "davante adams",
+      "slug": "davante-adams",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "liberty football",
+      "slug": "liberty-football",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "red bull beat mclaren 2026",
+      "slug": "red-bull-beat-mclaren-2026",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "shopping",
+      "slug": "shopping",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "johor darul ta'zim vs selangor",
+      "slug": "johor-darul-ta-zim-vs-selangor",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "shuhaily police force suspension",
+      "slug": "shuhaily-police-force-suspension",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
