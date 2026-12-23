@@ -1,24 +1,21 @@
 {
-  "updated": "2026-12-23T09:01:31+00:00",
+  "updated": "2026-12-23T10:01:26+00:00",
   "items": [
     {
-      "topic": "christmas 2026",
-      "slug": "christmas-2026",
-      "traffic": 45000,
+      "topic": "clint eastwood",
+      "slug": "clint-eastwood",
+      "traffic": 21500,
       "geos": [
-        "CA",
-        "IE",
+        "NZ",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "clint eastwood",
-      "slug": "clint-eastwood",
-      "traffic": 41500,
+      "topic": "christmas 2026",
+      "slug": "christmas-2026",
+      "traffic": 25000,
       "geos": [
-        "NZ",
-        "IE",
         "KE",
         "GH"
       ]
@@ -40,19 +37,36 @@
       ]
     },
     {
-      "topic": "hotel",
-      "slug": "hotel",
-      "traffic": 5000,
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 7000,
       "geos": [
-        "US"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "aditya mittal",
-      "slug": "aditya-mittal",
+      "topic": "cat 2026",
+      "slug": "cat-2026",
       "traffic": 5000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "oicl ao recruitment notification",
+      "slug": "oicl-ao-recruitment-notification",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "apple iphone security",
+      "slug": "apple-iphone-security",
+      "traffic": 5000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -68,40 +82,19 @@
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 4000,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "meteorite",
-      "slug": "meteorite",
-      "traffic": 2800,
-      "geos": [
-        "GB",
-        "PH",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "uae diesel petrol trends 2026",
-      "slug": "uae-diesel-petrol-trends-2026",
+      "topic": "coe price",
+      "slug": "coe-price",
       "traffic": 5000,
       "geos": [
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "thu vs str",
-      "slug": "thu-vs-str",
-      "traffic": 2500,
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "PK"
+        "SG"
       ]
     },
     {
@@ -121,25 +114,8 @@
       ]
     },
     {
-      "topic": "noël",
-      "slug": "noel",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
-      "traffic": 2500,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "coach",
-      "slug": "coach",
+      "topic": "centerpoint outage",
+      "slug": "centerpoint-outage",
       "traffic": 1000,
       "geos": [
         "US"
@@ -154,68 +130,11 @@
       ]
     },
     {
-      "topic": "coe",
-      "slug": "coe",
+      "topic": "banks exiting south africa",
+      "slug": "banks-exiting-south-africa",
       "traffic": 2000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ruler of dubai",
-      "slug": "ruler-of-dubai",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "penerbit filem",
-      "slug": "penerbit-filem",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mathrubhumi",
-      "slug": "mathrubhumi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hang seng",
-      "slug": "hang-seng",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "first round university offers",
-      "slug": "first-round-university-offers",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "travel visa",
-      "slug": "travel-visa",
-      "traffic": 1500,
-      "geos": [
-        "NG",
-        "KE"
+        "ZA"
       ]
     },
     {
@@ -228,6 +147,14 @@
       ]
     },
     {
+      "topic": "earthquake today",
+      "slug": "earthquake-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "singapore companies cyber defence advice",
       "slug": "singapore-companies-cyber-defence-advice",
       "traffic": 1000,
@@ -236,27 +163,92 @@
       ]
     },
     {
-      "topic": "navidad",
-      "slug": "navidad",
+      "topic": "carlow",
+      "slug": "carlow",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "meteorite",
+      "slug": "meteorite",
+      "traffic": 700,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "kitty cafe",
+      "slug": "kitty-cafe",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "uncontacted tribe amazon",
-      "slug": "uncontacted-tribe-amazon",
-      "traffic": 500,
+      "topic": "ralph recto",
+      "slug": "ralph-recto",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "worst movies of 2026",
-      "slug": "worst-movies-of-2026",
+      "topic": "play time",
+      "slug": "play-time",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "gagash",
+      "slug": "gagash",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "peletakan jawatan",
+      "slug": "peletakan-jawatan",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "lotto max winning numbers",
+      "slug": "lotto-max-winning-numbers",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "snow storm calgary",
+      "slug": "snow-storm-calgary",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "full moon",
+      "slug": "full-moon",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ngozi orabueze",
+      "slug": "ngozi-orabueze",
+      "traffic": 1000,
+      "geos": [
+        "NG"
       ]
     }
   ]
