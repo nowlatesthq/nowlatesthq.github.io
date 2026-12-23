@@ -1,16 +1,15 @@
 {
-  "updated": "2026-12-23T18:01:25+00:00",
+  "updated": "2026-12-23T19:01:29+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 66600,
+      "traffic": 74700,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "PH",
-        "IE",
         "MY",
         "KE",
         "PK",
@@ -26,29 +25,33 @@
       ]
     },
     {
+      "topic": "nigel farage",
+      "slug": "nigel-farage",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "galatasaray vs muş 1984 muşspor",
       "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 9900,
+      "traffic": 4700,
       "geos": [
         "IN",
         "CA",
-        "GB",
-        "ZA",
-        "NG",
+        "AU",
+        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "al nassr",
-      "slug": "al-nassr",
-      "traffic": 14000,
+      "topic": "iihf canada jerseys dispute",
+      "slug": "iihf-canada-jerseys-dispute",
+      "traffic": 10000,
       "geos": [
-        "ZA",
-        "KE",
-        "PK",
-        "AE"
+        "CA"
       ]
     },
     {
@@ -60,6 +63,22 @@
       ]
     },
     {
+      "topic": "steve harvey",
+      "slug": "steve-harvey",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "louisiana vs jax state",
+      "slug": "louisiana-vs-jax-state",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "mdac",
       "slug": "mdac",
       "traffic": 10000,
@@ -68,69 +87,71 @@
       ]
     },
     {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 2700,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "GB",
-        "ZA"
+        "KE"
       ]
     },
     {
-      "topic": "cte bus",
-      "slug": "cte-bus",
+      "topic": "cte accident",
+      "slug": "cte-accident",
       "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
+      "topic": "cash machine data breach",
+      "slug": "cash-machine-data-breach",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "uconn vs villanova",
+      "slug": "uconn-vs-villanova",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "galatasaray - muş 1984 muşspor",
-      "slug": "galatasaray-mus-1984-musspor",
-      "traffic": 1000,
+      "topic": "olympiacos vs aek",
+      "slug": "olympiacos-vs-aek",
+      "traffic": 1600,
       "geos": [
-        "US"
+        "IN",
+        "CA",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "brad gerstner",
-      "slug": "brad-gerstner",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joe russo",
-      "slug": "joe-russo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "professor x fate avengers doomsday",
-      "slug": "professor-x-fate-avengers-doomsday",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "CA"
+      ]
+    },
+    {
+      "topic": "prince harry",
+      "slug": "prince-harry",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wagner basketball",
+      "slug": "wagner-basketball",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -142,16 +163,8 @@
       ]
     },
     {
-      "topic": "cash machine data breach",
-      "slug": "cash-machine-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "phil taylor",
-      "slug": "phil-taylor",
+      "topic": "red",
+      "slug": "red",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -166,16 +179,24 @@
       ]
     },
     {
-      "topic": "karan johar",
-      "slug": "karan-johar",
-      "traffic": 1000,
+      "topic": "arrival card",
+      "slug": "arrival-card",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "clint eastwood décès",
-      "slug": "clint-eastwood-deces",
+      "topic": "canadian building damaged in kyiv",
+      "slug": "canadian-building-damaged-in-kyiv",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mario lirette",
+      "slug": "mario-lirette",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -190,11 +211,30 @@
       ]
     },
     {
-      "topic": "adc news",
-      "slug": "adc-news",
+      "topic": "zamalek vs el gaish",
+      "slug": "zamalek-vs-el-gaish",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cliff booth",
+      "slug": "cliff-booth",
+      "traffic": 900,
+      "geos": [
+        "PH",
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "traffic ticket",
+      "slug": "traffic-ticket",
       "traffic": 2000,
       "geos": [
-        "NG"
+        "GH"
       ]
     },
     {
@@ -208,59 +248,18 @@
     {
       "topic": "bruno fernandes",
       "slug": "bruno-fernandes",
-      "traffic": 800,
+      "traffic": 1200,
       "geos": [
         "IE",
-        "ZA",
         "KE"
       ]
     },
     {
-      "topic": "iphone duo 2 leaks",
-      "slug": "iphone-duo-2-leaks",
+      "topic": "olympiacos fc",
+      "slug": "olympiacos-fc",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "david benedict",
-      "slug": "david-benedict",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wage",
-      "slug": "wage",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "airplane",
-      "slug": "airplane",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "shopping",
-      "slug": "shopping",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     }
   ]
