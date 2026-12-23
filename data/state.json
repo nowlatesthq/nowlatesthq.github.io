@@ -1,12 +1,10 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/inter-vs-lazio/",
-    "https://nowlatesthq.github.io/sporting-vs-estoril/",
-    "https://nowlatesthq.github.io/earthquake-san-ramon/",
-    "https://nowlatesthq.github.io/why-earthquakes-san-ramon/"
+    "https://nowlatesthq.github.io/weather-tomorrow/",
+    "https://nowlatesthq.github.io/canadiens-vs-blue-jackets/"
   ],
   "daily": {
-    "2026-12-23": 4
+    "2026-12-23": 6
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

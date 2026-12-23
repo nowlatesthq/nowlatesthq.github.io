@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-23T00:01:23+00:00",
+  "updated": "2026-12-23T01:01:35+00:00",
   "items": [
     {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 26100,
+      "traffic": 24100,
       "geos": [
         "NZ",
         "SG",
         "ZA",
-        "MY",
         "KE",
         "PK",
         "AE",
@@ -17,22 +16,16 @@
       ]
     },
     {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
-      "traffic": 8900,
+      "topic": "arizona state vs washington",
+      "slug": "arizona-state-vs-washington",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "US"
       ]
     },
     {
-      "topic": "earthquake san ramon",
-      "slug": "earthquake-san-ramon",
+      "topic": "nba tonight",
+      "slug": "nba-tonight",
       "traffic": 10000,
       "geos": [
         "US"
@@ -47,18 +40,33 @@
       ]
     },
     {
-      "topic": "ross smith darts",
-      "slug": "ross-smith-darts",
-      "traffic": 10000,
+      "topic": "sporting vs estoril",
+      "slug": "sporting-vs-estoril",
+      "traffic": 8800,
       "geos": [
-        "GB"
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "pcso lotto result dec 22 2026",
-      "slug": "pcso-lotto-result-dec-22-2026",
-      "traffic": 10000,
+      "topic": "jumanji open world",
+      "slug": "jumanji-open-world",
+      "traffic": 5000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wizards vs raptors",
+      "slug": "wizards-vs-raptors",
+      "traffic": 5400,
+      "geos": [
+        "GB",
+        "NZ",
         "PH"
       ]
     },
@@ -74,12 +82,19 @@
       ]
     },
     {
+      "topic": "canadiens vs blue jackets",
+      "slug": "canadiens-vs-blue-jackets",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "barnet vs leicester city",
       "slug": "barnet-vs-leicester-city",
-      "traffic": 3700,
+      "traffic": 3600,
       "geos": [
         "ZA",
-        "MY",
         "KE",
         "AE",
         "GH"
@@ -88,22 +103,36 @@
     {
       "topic": "liverpool f.c.",
       "slug": "liverpool-f-c",
-      "traffic": 3900,
+      "traffic": 3400,
       "geos": [
         "SG",
-        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "microsoft xbox outages",
-      "slug": "microsoft-xbox-outages",
-      "traffic": 3000,
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
+      "traffic": 2000,
       "geos": [
-        "PH",
-        "ZA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "இருபது20",
+      "slug": "20",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cold front eastern australia weather",
+      "slug": "cold-front-eastern-australia-weather",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -117,38 +146,29 @@
       ]
     },
     {
-      "topic": "wizards vs raptors",
-      "slug": "wizards-vs-raptors",
-      "traffic": 1200,
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
+      "traffic": 800,
       "geos": [
         "AU",
         "GB",
-        "PH"
+        "NZ"
       ]
     },
     {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "villanova basketball",
-      "slug": "villanova-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luke whitelock",
-      "slug": "luke-whitelock",
+      "topic": "westpac scheduled payments technical issue",
+      "slug": "westpac-scheduled-payments-technical-issue",
       "traffic": 2000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "zheng geping",
+      "slug": "zheng-geping",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -161,30 +181,28 @@
       ]
     },
     {
-      "topic": "x",
-      "slug": "x",
-      "traffic": 1300,
+      "topic": "thunder vs pistons",
+      "slug": "thunder-vs-pistons",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "PH",
-        "HK"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "coles gains woolworths cyber disruption",
-      "slug": "coles-gains-woolworths-cyber-disruption",
+      "topic": "centrelink early holiday payment dates",
+      "slug": "centrelink-early-holiday-payment-dates",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
-      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
-      "traffic": 700,
+      "topic": "qantas",
+      "slug": "qantas",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "AE"
+        "AU"
       ]
     },
     {
@@ -204,35 +222,27 @@
       ]
     },
     {
-      "topic": "kameron johnson",
-      "slug": "kameron-johnson",
+      "topic": "legend bey",
+      "slug": "legend-bey",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "william kennedy",
-      "slug": "william-kennedy",
+      "topic": "america vs monterrey femenil",
+      "slug": "america-vs-monterrey-femenil",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "craig melvin",
-      "slug": "craig-melvin",
+      "topic": "trae young",
+      "slug": "trae-young",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "westpac scheduled payments technical issue",
-      "slug": "westpac-scheduled-payments-technical-issue",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -244,11 +254,12 @@
       ]
     },
     {
-      "topic": "zheng geping",
-      "slug": "zheng-geping",
-      "traffic": 1000,
+      "topic": "rassie erasmus",
+      "slug": "rassie-erasmus",
+      "traffic": 700,
       "geos": [
-        "SG"
+        "NZ",
+        "IE"
       ]
     },
     {
@@ -257,22 +268,6 @@
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "futures basketball league",
-      "slug": "futures-basketball-league",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
