@@ -1,42 +1,38 @@
 {
-  "updated": "2026-12-23T01:01:35+00:00",
+  "updated": "2026-12-23T02:01:22+00:00",
   "items": [
     {
-      "topic": "inter vs lazio",
-      "slug": "inter-vs-lazio",
-      "traffic": 24100,
+      "topic": "clint eastwood",
+      "slug": "clint-eastwood",
+      "traffic": 27200,
       "geos": [
+        "CA",
+        "AU",
+        "GB",
         "NZ",
         "SG",
-        "ZA",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "arizona state vs washington",
-      "slug": "arizona-state-vs-washington",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nba tonight",
-      "slug": "nba-tonight",
-      "traffic": 10000,
-      "geos": [
-        "US"
+        "IE"
       ]
     },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 40000,
       "geos": [
+        "CA",
         "IE"
+      ]
+    },
+    {
+      "topic": "inter vs lazio",
+      "slug": "inter-vs-lazio",
+      "traffic": 23000,
+      "geos": [
+        "ZA",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -53,21 +49,11 @@
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
-      "traffic": 5000,
+      "topic": "météo pour demain",
+      "slug": "meteo-pour-demain",
+      "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wizards vs raptors",
-      "slug": "wizards-vs-raptors",
-      "traffic": 5400,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH"
+        "CA"
       ]
     },
     {
@@ -82,11 +68,11 @@
       ]
     },
     {
-      "topic": "canadiens vs blue jackets",
-      "slug": "canadiens-vs-blue-jackets",
+      "topic": "centrelink early holiday payment dates",
+      "slug": "centrelink-early-holiday-payment-dates",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -101,58 +87,58 @@
       ]
     },
     {
+      "topic": "tmz",
+      "slug": "tmz",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "golden knights vs ducks",
+      "slug": "golden-knights-vs-ducks",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "liverpool f.c.",
       "slug": "liverpool-f-c",
-      "traffic": 3400,
+      "traffic": 3200,
       "geos": [
-        "SG",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "இருபது20",
-      "slug": "20",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cold front eastern australia weather",
-      "slug": "cold-front-eastern-australia-weather",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lazio",
-      "slug": "lazio",
-      "traffic": 2400,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
-      "traffic": 800,
+      "topic": "thunder vs pistons",
+      "slug": "thunder-vs-pistons",
+      "traffic": 1400,
       "geos": [
         "AU",
         "GB",
         "NZ"
+      ]
+    },
+    {
+      "topic": "supercoppa italiana",
+      "slug": "supercoppa-italiana",
+      "traffic": 2400,
+      "geos": [
+        "NG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "météo demain",
+      "slug": "meteo-demain",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -161,14 +147,6 @@
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "zheng geping",
-      "slug": "zheng-geping",
-      "traffic": 2000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -181,36 +159,38 @@
       ]
     },
     {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
-      "traffic": 1000,
+      "topic": "wizards vs raptors",
+      "slug": "wizards-vs-raptors",
+      "traffic": 800,
       "geos": [
-        "AU",
-        "PH"
+        "GB",
+        "NZ",
+        "MY"
       ]
     },
     {
-      "topic": "centrelink early holiday payment dates",
-      "slug": "centrelink-early-holiday-payment-dates",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "qantas",
-      "slug": "qantas",
+      "topic": "apple iphone warning",
+      "slug": "apple-iphone-warning",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lama",
-      "slug": "lama",
+      "topic": "liu wai hung",
+      "slug": "liu-wai-hung",
+      "traffic": 1100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "christmas 2026",
+      "slug": "christmas-2026",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
@@ -222,52 +202,80 @@
       ]
     },
     {
-      "topic": "legend bey",
-      "slug": "legend-bey",
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "america vs monterrey femenil",
-      "slug": "america-vs-monterrey-femenil",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trae young",
-      "slug": "trae-young",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "rassie erasmus",
-      "slug": "rassie-erasmus",
-      "traffic": 700,
-      "geos": [
+        "GB",
         "NZ",
-        "IE"
+        "MY"
       ]
     },
     {
-      "topic": "al pacino",
-      "slug": "al-pacino",
+      "topic": "quinn finley",
+      "slug": "quinn-finley",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather forecast",
+      "slug": "weather-forecast",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "microsoft xbox outages",
+      "slug": "microsoft-xbox-outages",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "isaiah hartenstein",
+      "slug": "isaiah-hartenstein",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "ausar thompson",
+      "slug": "ausar-thompson",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "caernarfon town fc",
+      "slug": "caernarfon-town-fc",
+      "traffic": 700,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bayleigh bentley-hape",
+      "slug": "bayleigh-bentley-hape",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
