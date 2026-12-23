@@ -1,33 +1,54 @@
 {
-  "updated": "2026-12-23T17:01:34+00:00",
+  "updated": "2026-12-23T18:01:25+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 94200,
+      "traffic": 66600,
       "geos": [
-        "CA",
         "AU",
+        "NZ",
         "SG",
         "PH",
         "IE",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "dec 22 lotto max winning numbers",
+      "slug": "dec-22-lotto-max-winning-numbers",
+      "traffic": 50000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 9900,
+      "geos": [
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "werwulf",
-      "slug": "werwulf",
-      "traffic": 5600,
+      "topic": "al nassr",
+      "slug": "al-nassr",
+      "traffic": 14000,
       "geos": [
-        "US",
-        "CA",
-        "AU"
+        "ZA",
+        "KE",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -39,17 +60,6 @@
       ]
     },
     {
-      "topic": "al nassr",
-      "slug": "al-nassr",
-      "traffic": 6000,
-      "geos": [
-        "GB",
-        "ZA",
-        "PK",
-        "GH"
-      ]
-    },
-    {
       "topic": "mdac",
       "slug": "mdac",
       "traffic": 10000,
@@ -58,20 +68,13 @@
       ]
     },
     {
-      "topic": "lotto result dec 23 2026",
-      "slug": "lotto-result-dec-23-2026",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "werewulf",
-      "slug": "werewulf",
-      "traffic": 2100,
+      "topic": "olympiacos vs aek",
+      "slug": "olympiacos-vs-aek",
+      "traffic": 2700,
       "geos": [
         "US",
-        "CA"
+        "GB",
+        "ZA"
       ]
     },
     {
@@ -83,25 +86,40 @@
       ]
     },
     {
-      "topic": "maple leafs hockey",
-      "slug": "maple-leafs-hockey",
+      "topic": "mike mccarthy",
+      "slug": "mike-mccarthy",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "tom holland",
-      "slug": "tom-holland",
+      "topic": "galatasaray - muş 1984 muşspor",
+      "slug": "galatasaray-mus-1984-musspor",
       "traffic": 1000,
       "geos": [
-        "IN",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "schd dividend growth slowing",
-      "slug": "schd-dividend-growth-slowing",
+      "topic": "brad gerstner",
+      "slug": "brad-gerstner",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joe russo",
+      "slug": "joe-russo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "professor x fate avengers doomsday",
+      "slug": "professor-x-fate-avengers-doomsday",
       "traffic": 1000,
       "geos": [
         "US"
@@ -116,14 +134,6 @@
       ]
     },
     {
-      "topic": "qantaslink",
-      "slug": "qantaslink",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
       "topic": "malaysian defence minister khaled stepping down",
       "slug": "malaysian-defence-minister-khaled-stepping-down",
       "traffic": 2000,
@@ -132,52 +142,43 @@
       ]
     },
     {
-      "topic": "rangers f.c.",
-      "slug": "rangers-f-c",
+      "topic": "cash machine data breach",
+      "slug": "cash-machine-data-breach",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "phil taylor",
+      "slug": "phil-taylor",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "nlex vs tnt game 4",
-      "slug": "nlex-vs-tnt-game-4",
+      "topic": "lotto result dec 23 2026",
+      "slug": "lotto-result-dec-23-2026",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "khanyisa mayo",
-      "slug": "khanyisa-mayo",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "warriors vs mavericks",
-      "slug": "warriors-vs-mavericks",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "GH"
-      ]
-    },
-    {
-      "topic": "fog",
-      "slug": "fog",
+      "topic": "karan johar",
+      "slug": "karan-johar",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "severe storms",
-      "slug": "severe-storms",
+      "topic": "clint eastwood décès",
+      "slug": "clint-eastwood-deces",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -189,6 +190,14 @@
       ]
     },
     {
+      "topic": "adc news",
+      "slug": "adc-news",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
       "topic": "deportation",
       "slug": "deportation",
       "traffic": 2000,
@@ -197,24 +206,34 @@
       ]
     },
     {
-      "topic": "covid flu rsv",
-      "slug": "covid-flu-rsv",
+      "topic": "bruno fernandes",
+      "slug": "bruno-fernandes",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "iphone duo 2 leaks",
+      "slug": "iphone-duo-2-leaks",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "devin royal",
-      "slug": "devin-royal",
+      "topic": "david benedict",
+      "slug": "david-benedict",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kelce reaction chiefs patriots game",
-      "slug": "kelce-reaction-chiefs-patriots-game",
+      "topic": "wage",
+      "slug": "wage",
       "traffic": 500,
       "geos": [
         "US"
@@ -242,22 +261,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "vehicle",
-      "slug": "vehicle",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cash machine data breach",
-      "slug": "cash-machine-data-breach",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     }
   ]
