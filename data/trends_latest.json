@@ -1,17 +1,15 @@
 {
-  "updated": "2026-12-23T16:01:27+00:00",
+  "updated": "2026-12-23T17:01:34+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 61900,
+      "traffic": 94200,
       "geos": [
-        "US",
-        "IN",
         "CA",
         "AU",
-        "GB",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
@@ -23,28 +21,32 @@
       ]
     },
     {
+      "topic": "werwulf",
+      "slug": "werwulf",
+      "traffic": 5600,
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
-      "traffic": 10200,
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "christmas 2026",
-      "slug": "christmas-2026",
-      "traffic": 20000,
+      "topic": "al nassr",
+      "slug": "al-nassr",
+      "traffic": 6000,
       "geos": [
+        "GB",
+        "ZA",
+        "PK",
         "GH"
-      ]
-    },
-    {
-      "topic": "stephanie ruhle",
-      "slug": "stephanie-ruhle",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -56,57 +58,50 @@
       ]
     },
     {
-      "topic": "werwulf reviews",
-      "slug": "werwulf-reviews",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "philippines",
-      "slug": "philippines",
-      "traffic": 5000,
+      "topic": "lotto result dec 23 2026",
+      "slug": "lotto-result-dec-23-2026",
+      "traffic": 10000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
+      "topic": "werewulf",
+      "slug": "werewulf",
+      "traffic": 2100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "cte bus",
+      "slug": "cte-bus",
       "traffic": 5000,
       "geos": [
-        "ZA"
+        "SG"
       ]
     },
     {
-      "topic": "terengganu vs kuching",
-      "slug": "terengganu-vs-kuching",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "executor",
-      "slug": "executor",
-      "traffic": 2500,
-      "geos": [
-        "IE",
-        "KE"
-      ]
-    },
-    {
-      "topic": "december 23 gold rates india",
-      "slug": "december-23-gold-rates-india",
+      "topic": "maple leafs hockey",
+      "slug": "maple-leafs-hockey",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "nancy sinatra frankie valli friendship",
-      "slug": "nancy-sinatra-frankie-valli-friendship",
+      "topic": "tom holland",
+      "slug": "tom-holland",
+      "traffic": 1000,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "schd dividend growth slowing",
+      "slug": "schd-dividend-growth-slowing",
       "traffic": 1000,
       "geos": [
         "US"
@@ -129,14 +124,6 @@
       ]
     },
     {
-      "topic": "car chase",
-      "slug": "car-chase",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "malaysian defence minister khaled stepping down",
       "slug": "malaysian-defence-minister-khaled-stepping-down",
       "traffic": 2000,
@@ -145,19 +132,27 @@
       ]
     },
     {
-      "topic": "tnt vs nlex game 4",
-      "slug": "tnt-vs-nlex-game-4",
+      "topic": "rangers f.c.",
+      "slug": "rangers-f-c",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nlex vs tnt game 4",
+      "slug": "nlex-vs-tnt-game-4",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "klasemen persib bandung vs bhayangkara fc",
-      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
+      "topic": "khanyisa mayo",
+      "slug": "khanyisa-mayo",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "ZA"
       ]
     },
     {
@@ -170,12 +165,11 @@
       ]
     },
     {
-      "topic": "werwulf",
-      "slug": "werwulf",
-      "traffic": 700,
+      "topic": "fog",
+      "slug": "fog",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "GB"
+        "IN"
       ]
     },
     {
@@ -195,32 +189,32 @@
       ]
     },
     {
-      "topic": "sanam saeed apologizes aamina sheikh",
-      "slug": "sanam-saeed-apologizes-aamina-sheikh",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "clint eastwood",
-      "slug": "clint-eastwood",
+      "topic": "deportation",
+      "slug": "deportation",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "disney+ marvel series after doomsday",
-      "slug": "disney-marvel-series-after-doomsday",
+      "topic": "covid flu rsv",
+      "slug": "covid-flu-rsv",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "keke palmer",
-      "slug": "keke-palmer",
+      "topic": "devin royal",
+      "slug": "devin-royal",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kelce reaction chiefs patriots game",
+      "slug": "kelce-reaction-chiefs-patriots-game",
       "traffic": 500,
       "geos": [
         "US"
@@ -256,6 +250,14 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "cash machine data breach",
+      "slug": "cash-machine-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
