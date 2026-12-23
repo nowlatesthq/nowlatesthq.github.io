@@ -1,40 +1,20 @@
 {
-  "updated": "2026-12-23T11:01:27+00:00",
+  "updated": "2026-12-23T12:01:32+00:00",
   "items": [
     {
-      "topic": "clint eastwood",
-      "slug": "clint-eastwood",
-      "traffic": 22000,
-      "geos": [
-        "NZ",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "christmas 2026",
-      "slug": "christmas-2026",
-      "traffic": 30000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "weather new york",
-      "slug": "weather-new-york",
-      "traffic": 10000,
+      "topic": "clima",
+      "slug": "clima",
+      "traffic": 100000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 12000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
       "geos": [
-        "NZ",
-        "IE"
+        "CA"
       ]
     },
     {
@@ -46,43 +26,27 @@
       ]
     },
     {
-      "topic": "apple iphone security",
-      "slug": "apple-iphone-security",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "banks exiting south africa",
       "slug": "banks-exiting-south-africa",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "lotto max",
-      "slug": "lotto-max",
-      "traffic": 2000,
+      "topic": "christmas 2026",
+      "slug": "christmas-2026",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "GH"
       ]
     },
     {
-      "topic": "lotto max winning numbers",
-      "slug": "lotto-max-winning-numbers",
+      "topic": "météo",
+      "slug": "meteo",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -96,6 +60,31 @@
       ]
     },
     {
+      "topic": "clint eastwood",
+      "slug": "clint-eastwood",
+      "traffic": 3000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "festivus 2026",
+      "slug": "festivus-2026",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "qantaslink",
       "slug": "qantaslink",
       "traffic": 2000,
@@ -104,59 +93,19 @@
       ]
     },
     {
-      "topic": "ruler of dubai",
-      "slug": "ruler-of-dubai",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "export",
-      "slug": "export",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "weather edinburgh",
-      "slug": "weather-edinburgh",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ralph recto",
-      "slug": "ralph-recto",
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "shebeshxt news",
-      "slug": "shebeshxt-news",
+      "topic": "tmpd officer nonyane bail",
+      "slug": "tmpd-officer-nonyane-bail",
       "traffic": 2000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "friday ott releases",
-      "slug": "friday-ott-releases",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dl83",
-      "slug": "dl83",
-      "traffic": 1000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -165,6 +114,22 @@
       "traffic": 2000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "sydney thunder vs adelaide strikers standings",
+      "slug": "sydney-thunder-vs-adelaide-strikers-standings",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "christmas eve eve",
+      "slug": "christmas-eve-eve",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -184,25 +149,16 @@
       ]
     },
     {
-      "topic": "carlow",
-      "slug": "carlow",
-      "traffic": 1000,
+      "topic": "coventry city football club",
+      "slug": "coventry-city-football-club",
+      "traffic": 500,
       "geos": [
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "meteorite",
-      "slug": "meteorite",
-      "traffic": 700,
-      "geos": [
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "emmerdale",
-      "slug": "emmerdale",
+      "topic": "dillian whyte",
+      "slug": "dillian-whyte",
       "traffic": 500,
       "geos": [
         "GB"
@@ -217,11 +173,35 @@
       ]
     },
     {
-      "topic": "gagash",
-      "slug": "gagash",
+      "topic": "thunderstorm",
+      "slug": "thunderstorm",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "persib vs bhayangkara",
+      "slug": "persib-vs-bhayangkara",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "johor darul ta'zim vs selangor",
+      "slug": "johor-darul-ta-zim-vs-selangor",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kereta",
+      "slug": "kereta",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -233,16 +213,32 @@
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "twitch",
+      "slug": "twitch",
       "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "steven may",
-      "slug": "steven-may",
+      "topic": "xbox panne majeure",
+      "slug": "xbox-panne-majeure",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "super c",
+      "slug": "super-c",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 500,
       "geos": [
         "AU"
