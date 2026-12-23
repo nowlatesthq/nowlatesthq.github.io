@@ -1,10 +1,21 @@
 {
-  "updated": "2026-12-23T08:01:27+00:00",
+  "updated": "2026-12-23T09:01:31+00:00",
   "items": [
+    {
+      "topic": "christmas 2026",
+      "slug": "christmas-2026",
+      "traffic": 45000,
+      "geos": [
+        "CA",
+        "IE",
+        "KE",
+        "GH"
+      ]
+    },
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 31200,
+      "traffic": 41500,
       "geos": [
         "NZ",
         "IE",
@@ -13,46 +24,47 @@
       ]
     },
     {
-      "topic": "christmas 2026",
-      "slug": "christmas-2026",
+      "topic": "weather tornado warning",
+      "slug": "weather-tornado-warning",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sassa grant payment dates 2027",
+      "slug": "sassa-grant-payment-dates-2027",
       "traffic": 20000,
       "geos": [
-        "IE",
-        "KE",
-        "GH"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "hotel",
+      "slug": "hotel",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "aditya mittal",
+      "slug": "aditya-mittal",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "warriors vs mavericks",
       "slug": "warriors-vs-mavericks",
-      "traffic": 4700,
+      "traffic": 2700,
       "geos": [
         "NZ",
-        "SG",
-        "NG",
         "KE",
         "AE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "world juniors hockey canada jerseys",
-      "slug": "world-juniors-hockey-canada-jerseys",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "meteorite",
-      "slug": "meteorite",
-      "traffic": 2900,
-      "geos": [
-        "IN",
-        "AU",
-        "PH",
-        "MY"
       ]
     },
     {
@@ -65,6 +77,17 @@
       ]
     },
     {
+      "topic": "meteorite",
+      "slug": "meteorite",
+      "traffic": 2800,
+      "geos": [
+        "GB",
+        "PH",
+        "MY",
+        "AE"
+      ]
+    },
+    {
       "topic": "uae diesel petrol trends 2026",
       "slug": "uae-diesel-petrol-trends-2026",
       "traffic": 5000,
@@ -73,11 +96,20 @@
       ]
     },
     {
-      "topic": "eci telangana",
-      "slug": "eci-telangana",
-      "traffic": 2000,
+      "topic": "thu vs str",
+      "slug": "thu-vs-str",
+      "traffic": 2500,
       "geos": [
-        "IN"
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "inter vs lazio",
+      "slug": "inter-vs-lazio",
+      "traffic": 5000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -106,8 +138,8 @@
       ]
     },
     {
-      "topic": "red",
-      "slug": "red",
+      "topic": "coach",
+      "slug": "coach",
       "traffic": 1000,
       "geos": [
         "US"
@@ -122,6 +154,14 @@
       ]
     },
     {
+      "topic": "coe",
+      "slug": "coe",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "judge",
       "slug": "judge",
       "traffic": 2000,
@@ -130,43 +170,52 @@
       ]
     },
     {
-      "topic": "sassa grant payment dates 2027",
-      "slug": "sassa-grant-payment-dates-2027",
+      "topic": "ruler of dubai",
+      "slug": "ruler-of-dubai",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "AE"
       ]
     },
     {
-      "topic": "christmas eve supermoon",
-      "slug": "christmas-eve-supermoon",
+      "topic": "penerbit filem",
+      "slug": "penerbit-filem",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mathrubhumi",
+      "slug": "mathrubhumi",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hang seng",
+      "slug": "hang-seng",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "first round university offers",
+      "slug": "first-round-university-offers",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "artex",
-      "slug": "artex",
-      "traffic": 1000,
+      "topic": "travel visa",
+      "slug": "travel-visa",
+      "traffic": 1500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "islamabad high court",
-      "slug": "islamabad-high-court",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "inter vs lazio",
-      "slug": "inter-vs-lazio",
-      "traffic": 2000,
-      "geos": [
-        "GH"
+        "NG",
+        "KE"
       ]
     },
     {
@@ -179,84 +228,35 @@
       ]
     },
     {
-      "topic": "n z news",
-      "slug": "n-z-news",
+      "topic": "singapore companies cyber defence advice",
+      "slug": "singapore-companies-cyber-defence-advice",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
-      "topic": "travel visa",
-      "slug": "travel-visa",
-      "traffic": 1000,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "play time",
-      "slug": "play-time",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "max christie",
-      "slug": "max-christie",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "lawyer",
-      "slug": "lawyer",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "layar lara",
-      "slug": "layar-lara",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "shuhaily zain police suspension",
-      "slug": "shuhaily-zain-police-suspension",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "anil ambani",
-      "slug": "anil-ambani",
+      "topic": "navidad",
+      "slug": "navidad",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "snow storm calgary",
-      "slug": "snow-storm-calgary",
+      "topic": "uncontacted tribe amazon",
+      "slug": "uncontacted-tribe-amazon",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "lotto max draw",
-      "slug": "lotto-max-draw",
+      "topic": "worst movies of 2026",
+      "slug": "worst-movies-of-2026",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]
