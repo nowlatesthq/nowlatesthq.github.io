@@ -1,136 +1,109 @@
 {
-  "updated": "2026-12-24T19:01:25+00:00",
+  "updated": "2026-12-24T20:01:35+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 510000,
+      "traffic": 630000,
       "geos": [
+        "ZA",
+        "NG",
         "KE",
         "PK"
       ]
     },
     {
+      "topic": "ceramica cleopatra vs al ahly",
+      "slug": "ceramica-cleopatra-vs-al-ahly",
+      "traffic": 7600,
+      "geos": [
+        "CA",
+        "ZA",
+        "NG",
+        "KE",
+        "AE"
+      ]
+    },
+    {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 16100,
+      "traffic": 7100,
       "geos": [
-        "AU",
         "NZ",
         "SG",
         "HK"
       ]
     },
     {
-      "topic": "ceramica cleopatra vs al ahly",
-      "slug": "ceramica-cleopatra-vs-al-ahly",
-      "traffic": 3800,
+      "topic": "trabzonspor vs sebat gençlikspor",
+      "slug": "trabzonspor-vs-sebat-genclikspor",
+      "traffic": 2400,
       "geos": [
-        "US",
-        "CA",
-        "GB",
-        "ZA",
+        "AU",
+        "SG",
+        "MY",
         "KE",
-        "AE"
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "west melton fire",
-      "slug": "west-melton-fire",
-      "traffic": 10000,
+      "topic": "johari stays as minister",
+      "slug": "johari-stays-as-minister",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "ford suv toxic fumes recall",
+      "slug": "ford-suv-toxic-fumes-recall",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "scarlett johansson netflix sci-fi movie",
+      "slug": "scarlett-johansson-netflix-sci-fi-movie",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bitcoin zcash price rally anthropic",
+      "slug": "bitcoin-zcash-price-rally-anthropic",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stuff news",
+      "slug": "stuff-news",
+      "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 5500,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "meghan markle princess lilibet video",
-      "slug": "meghan-markle-princess-lilibet-video",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "standard deduction changes 2027",
-      "slug": "standard-deduction-changes-2027",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 2200,
-      "geos": [
-        "SG",
-        "MY",
-        "KE",
-        "PK"
-      ]
-    },
-    {
       "topic": "beşiktaş vs eskişehirspor",
       "slug": "besiktas-vs-eskisehirspor",
-      "traffic": 1800,
+      "traffic": 1400,
       "geos": [
         "CA",
-        "ZA",
         "NG",
         "KE"
-      ]
-    },
-    {
-      "topic": "nba games today",
-      "slug": "nba-games-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kamindu mendis",
-      "slug": "kamindu-mendis",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "skye nicolson",
-      "slug": "skye-nicolson",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "turkish cup",
-      "slug": "turkish-cup",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "CA",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "kate middleton",
-      "slug": "kate-middleton",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -150,6 +123,22 @@
       ]
     },
     {
+      "topic": "overloaded bus n2",
+      "slug": "overloaded-bus-n2",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bus",
+      "slug": "bus",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "ayob khan",
       "slug": "ayob-khan",
       "traffic": 2000,
@@ -158,43 +147,51 @@
       ]
     },
     {
-      "topic": "today",
-      "slug": "today",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "birthday wishes",
-      "slug": "birthday-wishes",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "naseebo lal",
-      "slug": "naseebo-lal",
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "MY"
       ]
     },
     {
-      "topic": "naman dhir",
-      "slug": "naman-dhir",
+      "topic": "kwame governs agbodza",
+      "slug": "kwame-governs-agbodza",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "xo kitty season 4",
-      "slug": "xo-kitty-season-4",
+      "topic": "taser",
+      "slug": "taser",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "bears injury report",
+      "slug": "bears-injury-report",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pete hegseth",
+      "slug": "pete-hegseth",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tree",
+      "slug": "tree",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -224,24 +221,16 @@
       ]
     },
     {
-      "topic": "catherine ohara",
-      "slug": "catherine-ohara",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "young africans",
-      "slug": "young-africans",
+      "topic": "rain data breach south africa",
+      "slug": "rain-data-breach-south-africa",
       "traffic": 1000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "bus",
-      "slug": "bus",
+      "topic": "young africans",
+      "slug": "young-africans",
       "traffic": 1000,
       "geos": [
         "ZA"
@@ -256,12 +245,19 @@
       ]
     },
     {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 700,
+      "topic": "bank of india",
+      "slug": "bank-of-india",
+      "traffic": 500,
       "geos": [
-        "MY",
-        "GH"
+        "IN"
+      ]
+    },
+    {
+      "topic": "shimla weather",
+      "slug": "shimla-weather",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
