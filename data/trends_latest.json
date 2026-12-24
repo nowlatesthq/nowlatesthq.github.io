@@ -1,18 +1,16 @@
 {
-  "updated": "2026-12-24T15:01:26+00:00",
+  "updated": "2026-12-24T16:01:24+00:00",
   "items": [
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 33400,
+      "traffic": 16900,
       "geos": [
-        "US",
         "AU",
         "NZ",
         "SG",
         "PH",
         "IE",
-        "ZA",
         "MY",
         "NG",
         "KE",
@@ -22,15 +20,23 @@
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 50000,
+      "traffic": 100000,
       "geos": [
-        "PH"
+        "PK"
       ]
     },
     {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
-      "traffic": 10700,
+      "topic": "sineth jayawardena",
+      "slug": "sineth-jayawardena",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arshdeep singh",
+      "slug": "arshdeep-singh",
+      "traffic": 5400,
       "geos": [
         "IN",
         "PK",
@@ -38,62 +44,44 @@
       ]
     },
     {
+      "topic": "football today",
+      "slug": "football-today",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 5000,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
-      "traffic": 5100,
+      "traffic": 5200,
       "geos": [
         "NZ",
         "NG"
       ]
     },
     {
-      "topic": "sylvester stallone",
-      "slug": "sylvester-stallone",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "christmas games",
-      "slug": "christmas-games",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "superintelligence",
-      "slug": "superintelligence",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "dushmantha chameera",
-      "slug": "dushmantha-chameera",
+      "topic": "avengers doomsday post credits scene",
+      "slug": "avengers-doomsday-post-credits-scene",
       "traffic": 2000,
       "geos": [
-        "PK",
-        "AE"
+        "GB"
       ]
     },
     {
       "topic": "hull city a.f.c.",
       "slug": "hull-city-a-f-c",
-      "traffic": 1200,
+      "traffic": 1300,
       "geos": [
         "IE",
         "MY",
@@ -103,8 +91,8 @@
       ]
     },
     {
-      "topic": "powerball numbers",
-      "slug": "powerball-numbers",
+      "topic": "musician",
+      "slug": "musician",
       "traffic": 1000,
       "geos": [
         "US"
@@ -135,34 +123,65 @@
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 800,
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "GB",
-        "MY"
+        "AE"
       ]
     },
     {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
-      "traffic": 1000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 1500,
       "geos": [
-        "GB"
+        "IE",
+        "KE"
       ]
     },
     {
-      "topic": "sarah geronimo",
-      "slug": "sarah-geronimo",
+      "topic": "earthquake today",
+      "slug": "earthquake-today",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "abhishek sharma",
-      "slug": "abhishek-sharma",
+      "topic": "national student financial aid scheme",
+      "slug": "national-student-financial-aid-scheme",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "fast food",
+      "slug": "fast-food",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "johannesburg nigerian consulate utility cut",
+      "slug": "johannesburg-nigerian-consulate-utility-cut",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "naman dhir",
+      "slug": "naman-dhir",
       "traffic": 1500,
       "geos": [
         "PK",
@@ -178,6 +197,24 @@
       ]
     },
     {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1100,
+      "geos": [
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "hbo max",
+      "slug": "hbo-max",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
       "topic": "national transport and safety authority",
       "slug": "national-transport-and-safety-authority",
       "traffic": 2000,
@@ -186,24 +223,32 @@
       ]
     },
     {
-      "topic": "ageing",
-      "slug": "ageing",
+      "topic": "terence crawford middleweight title offer",
+      "slug": "terence-crawford-middleweight-title-offer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mortgage rates",
-      "slug": "mortgage-rates",
+      "topic": "songwriter",
+      "slug": "songwriter",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "surf adaptado",
-      "slug": "surf-adaptado",
+      "topic": "kevin mccallister",
+      "slug": "kevin-mccallister",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dunkin bears tote",
+      "slug": "dunkin-bears-tote",
       "traffic": 500,
       "geos": [
         "US"
@@ -215,56 +260,6 @@
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "ireland photo agency shuts down",
-      "slug": "ireland-photo-agency-shuts-down",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "live cricket",
-      "slug": "live-cricket",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "earthquake today",
-      "slug": "earthquake-today",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "fast food",
-      "slug": "fast-food",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 600,
-      "geos": [
-        "IE",
-        "KE",
-        "GH"
       ]
     }
   ]
