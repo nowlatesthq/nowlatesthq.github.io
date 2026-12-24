@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-24T17:01:27+00:00",
+  "updated": "2026-12-24T18:01:24+00:00",
   "items": [
-    {
-      "topic": "kamindu mendis",
-      "slug": "kamindu-mendis",
-      "traffic": 54900,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
-        "PK",
-        "AE"
-      ]
-    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -23,13 +10,11 @@
       ]
     },
     {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
-      "traffic": 20700,
+      "topic": "emma heming willis",
+      "slug": "emma-heming-willis",
+      "traffic": 20000,
       "geos": [
-        "IN",
-        "CA",
-        "AE"
+        "US"
       ]
     },
     {
@@ -40,27 +25,24 @@
         "AU",
         "NZ",
         "SG",
-        "NG",
         "KE",
         "HK"
       ]
     },
     {
-      "topic": "temperature",
-      "slug": "temperature",
-      "traffic": 20000,
+      "topic": "what football games are on today",
+      "slug": "what-football-games-are-on-today",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "janith liyanage",
-      "slug": "janith-liyanage",
-      "traffic": 10700,
+      "topic": "varun chakaravarthy",
+      "slug": "varun-chakaravarthy",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "PK",
-        "AE"
+        "IN"
       ]
     },
     {
@@ -68,9 +50,6 @@
       "slug": "trabzonspor-vs-sebat-genclikspor",
       "traffic": 6000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "ZA",
         "MY",
         "NG",
@@ -79,123 +58,89 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 12100,
+      "topic": "27 year old quarterback retiring",
+      "slug": "27-year-old-quarterback-retiring",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "SG",
-        "IE",
-        "MY"
+        "US"
       ]
     },
     {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
-      "traffic": 5400,
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "beşiktaş vs eskişehirspor",
+      "slug": "besiktas-vs-eskisehirspor",
+      "traffic": 1400,
+      "geos": [
+        "US",
+        "GB",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "universal credit rates 2027",
+      "slug": "universal-credit-rates-2027",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "christmas",
+      "slug": "christmas",
+      "traffic": 2200,
       "geos": [
         "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "sharjah vs al ain",
+      "slug": "sharjah-vs-al-ain",
+      "traffic": 1300,
+      "geos": [
+        "ZA",
         "NG",
         "AE"
       ]
     },
     {
-      "topic": "varun chakaravarthy",
-      "slug": "varun-chakaravarthy",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "earthquake chandigarh",
-      "slug": "earthquake-chandigarh",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "top instagram live views in india",
-      "slug": "top-instagram-live-views-in-india",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "moderna stock",
-      "slug": "moderna-stock",
+      "topic": "market close today",
+      "slug": "market-close-today",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "john wayne",
-      "slug": "john-wayne",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the debut",
-      "slug": "the-debut",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vancouver international airport",
-      "slug": "vancouver-international-airport",
+      "topic": "stuff",
+      "slug": "stuff",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "santa tracker live",
-      "slug": "santa-tracker-live",
+      "topic": "west melton fire",
+      "slug": "west-melton-fire",
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "umno cabinet resignations malaysia",
-      "slug": "umno-cabinet-resignations-malaysia",
-      "traffic": 2000,
-      "geos": [
-        "SG"
       ]
     },
     {
       "topic": "hull city a.f.c.",
       "slug": "hull-city-a-f-c",
-      "traffic": 1400,
+      "traffic": 1700,
       "geos": [
         "MY",
-        "NG",
         "KE",
         "GH"
       ]
@@ -225,51 +170,94 @@
       ]
     },
     {
-      "topic": "national student financial aid scheme",
-      "slug": "national-student-financial-aid-scheme",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lahiru udara",
-      "slug": "lahiru-udara",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sabarimala temple",
-      "slug": "sabarimala-temple",
+      "topic": "qazi touqeer bigg boss",
+      "slug": "qazi-touqeer-bigg-boss",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "supre",
-      "slug": "supre",
+      "topic": "nta",
+      "slug": "nta",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "national transport and safety authority",
-      "slug": "national-transport-and-safety-authority",
+      "topic": "justin timberlake jessica biel",
+      "slug": "justin-timberlake-jessica-biel",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "vijayakanth viyaskanth",
+      "slug": "vijayakanth-viyaskanth",
+      "traffic": 500,
+      "geos": [
+        "US",
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "naseebo lal",
+      "slug": "naseebo-lal",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "PK"
       ]
     },
     {
-      "topic": "arshdeep singh",
-      "slug": "arshdeep-singh",
+      "topic": "naman dhir",
+      "slug": "naman-dhir",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "janith liyanage",
+      "slug": "janith-liyanage",
       "traffic": 1000,
       "geos": [
         "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "kusal mendis",
+      "slug": "kusal-mendis",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "davidson shooting",
+      "slug": "davidson-shooting",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "طرابزون سبور ضد sebat gençlikspor",
+      "slug": "sebat-genclikspor",
+      "traffic": 1000,
+      "geos": [
         "AE"
       ]
     }
