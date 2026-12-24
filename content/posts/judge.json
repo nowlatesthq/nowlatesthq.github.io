@@ -11,6 +11,7 @@
     "ice"
   ],
   "key_points": [
+    "Federal judge temporarily halts administration's plan to deport Somali refugees amid mounting moral and political opposition.",
     "A Washington state judge ordered the immediate release of a woman seized by ICE on a Sea‑Tac jet bridge.",
     "The ruling highlights alleged due‑process failures in the airport detention procedure.",
     "The case could reshape how immigration enforcement operates at U.S. airports."
@@ -55,6 +56,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+      "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+      "source": "The Hill"
+    },
+    {
+      "title": "Rubio's decision to deport Somali refugees called 'morally unacceptable'",
+      "url": "https://www.ncronline.org/news/rubios-decision-deport-somali-refugees-called-morally-unacceptable",
+      "source": "National Catholic Reporter"
+    },
+    {
       "title": "Judge orders release of woman arrested by ICE on jet bridge at Seattle’s airport",
       "url": "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
       "source": "The Guardian"
@@ -82,8 +98,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Judge"
   },
   "published": "2026-12-23T10:10:57+00:00",
-  "modified": "2026-12-23T10:10:57+00:00",
+  "modified": "2026-12-24T00:03:56+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24T00:03:56+00:00",
+      "html": "<p>Legal battles surrounding federal immigration actions have expanded significantly beyond local airport detentions. A federal judge instituted a temporary halt against current administration initiatives targeting Somali refugees for removal. Meanwhile, political timelines are shifting, with a mid-February 2027 deadline proposed for individuals to depart voluntarily.</p><p>Faith-based and advocacy organizations have strongly criticized these sweeping removal plans. Leaders from the National Catholic Reporter shared public condemnation, labeling the policy choices surrounding Somali refugees as entirely unacceptable from a moral standpoint. As these broader federal mandates unfold, details are still emerging regarding how these nationwide directives will intersect with local jurisdiction and prior court rulings involving airport security operations.</p>"
+    }
+  ]
 }

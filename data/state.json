@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/al-ahli-vs-al-nassr/",
+    "https://nowlatesthq.github.io/judge/"
+  ],
   "daily": {
-    "2026-12-23": 40
+    "2026-12-24": 2
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

@@ -1,25 +1,64 @@
 {
-  "updated": "2026-12-23T23:01:25+00:00",
+  "updated": "2026-12-24T00:01:29+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 53500,
+      "traffic": 32000,
       "geos": [
-        "NZ",
         "SG",
-        "PH",
-        "MY",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "mers virus",
-      "slug": "mers-virus",
+      "topic": "spurs vs nets",
+      "slug": "spurs-vs-nets",
+      "traffic": 10500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "stanford vs oregon state",
+      "slug": "stanford-vs-oregon-state",
       "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "rockets vs 76ers",
+      "slug": "rockets-vs-76ers",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cte accident",
+      "slug": "cte-accident",
+      "traffic": 10000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -31,9 +70,17 @@
       ]
     },
     {
+      "topic": "bolick hollis-jefferson crowning glory",
+      "slug": "bolick-hollis-jefferson-crowning-glory",
+      "traffic": 10000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
       "topic": "galatasaray vs muş 1984 muşspor",
       "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 4200,
+      "traffic": 4500,
       "geos": [
         "MY",
         "KE",
@@ -42,11 +89,27 @@
       ]
     },
     {
-      "topic": "ayr united f.c. vs greenock morton standings",
-      "slug": "ayr-united-f-c-vs-greenock-morton-standings",
+      "topic": "woolworths data breach",
+      "slug": "woolworths-data-breach",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "trail blazers vs celtics",
+      "slug": "trail-blazers-vs-celtics",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "travis barker and kourtney kardashian",
+      "slug": "travis-barker-and-kourtney-kardashian",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -67,67 +130,16 @@
       ]
     },
     {
+      "topic": "home alone streaming",
+      "slug": "home-alone-streaming",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "jang dong-joo",
       "slug": "jang-dong-joo",
-      "traffic": 1700,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sydney storms",
-      "slug": "sydney-storms",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "ratcliffe confronts pulte mar-a-lago",
-      "slug": "ratcliffe-confronts-pulte-mar-a-lago",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nasdaq composite",
-      "slug": "nasdaq-composite",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sophia wilson",
-      "slug": "sophia-wilson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woolworths data breach",
-      "slug": "woolworths-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "malaysian defence minister khaled stepping down",
-      "slug": "malaysian-defence-minister-khaled-stepping-down",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -150,27 +162,19 @@
       ]
     },
     {
-      "topic": "ross county f.c. vs montrose f.c. standings",
-      "slug": "ross-county-f-c-vs-montrose-f-c-standings",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lotto result dec 23 2026",
-      "slug": "lotto-result-dec-23-2026",
+      "topic": "pcso lottery results december 23",
+      "slug": "pcso-lottery-results-december-23",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "saudi super cup",
-      "slug": "saudi-super-cup",
+      "topic": "olympiacos f.c. vs aek athens f.c. standings",
+      "slug": "olympiacos-f-c-vs-aek-athens-f-c-standings",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "ZA"
       ]
     },
     {
@@ -182,21 +186,11 @@
       ]
     },
     {
-      "topic": "sydney",
-      "slug": "sydney",
-      "traffic": 1000,
+      "topic": "adc appeal court",
+      "slug": "adc-appeal-court",
+      "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cliff booth",
-      "slug": "cliff-booth",
-      "traffic": 900,
-      "geos": [
-        "PH",
-        "MY",
-        "AE"
+        "NG"
       ]
     },
     {
@@ -210,16 +204,8 @@
       ]
     },
     {
-      "topic": "davante adams",
-      "slug": "davante-adams",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liberty football",
-      "slug": "liberty-football",
+      "topic": "jade chan blind one eye",
+      "slug": "jade-chan-blind-one-eye",
       "traffic": 500,
       "geos": [
         "US"
@@ -234,27 +220,36 @@
       ]
     },
     {
-      "topic": "shopping",
-      "slug": "shopping",
+      "topic": "chow yun fat",
+      "slug": "chow-yun-fat",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
+      "topic": "festive social welfare schedule changes",
+      "slug": "festive-social-welfare-schedule-changes",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "shuhaily police force suspension",
-      "slug": "shuhaily-police-force-suspension",
-      "traffic": 1000,
+      "topic": "olympiacos vs aek",
+      "slug": "olympiacos-vs-aek",
+      "traffic": 1100,
       "geos": [
-        "SG"
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "11 billion uk tunnel project",
+      "slug": "11-billion-uk-tunnel-project",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
