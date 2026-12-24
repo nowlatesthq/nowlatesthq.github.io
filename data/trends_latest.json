@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-24T02:01:30+00:00",
+  "updated": "2026-12-24T03:01:24+00:00",
   "items": [
+    {
+      "topic": "southern ontario snow before christmas",
+      "slug": "southern-ontario-snow-before-christmas",
+      "traffic": 50000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors vs clippers",
+      "slug": "warriors-vs-clippers",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
@@ -8,14 +33,6 @@
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "hayden panettiere",
-      "slug": "hayden-panettiere",
-      "traffic": 10000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -28,21 +45,39 @@
       ]
     },
     {
-      "topic": "keyshawn hall",
-      "slug": "keyshawn-hall",
+      "topic": "mavericks vs kings",
+      "slug": "mavericks-vs-kings",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
+      "topic": "game",
+      "slug": "game",
+      "traffic": 3000,
+      "geos": [
+        "SG",
+        "IE",
+        "MY",
+        "NG",
+        "PK"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 5000,
       "geos": [
-        "KE",
-        "AE",
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -54,19 +89,20 @@
       ]
     },
     {
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 4000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
       "topic": "traffic ticket",
       "slug": "traffic-ticket",
       "traffic": 5000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "ca final nov 2026 result date",
-      "slug": "ca-final-nov-2026-result-date",
-      "traffic": 2000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -79,37 +115,37 @@
       ]
     },
     {
-      "topic": "bucks vs timberwolves",
-      "slug": "bucks-vs-timberwolves",
-      "traffic": 1100,
+      "topic": "nets vs spurs",
+      "slug": "nets-vs-spurs",
+      "traffic": 900,
       "geos": [
-        "AU",
         "GB",
-        "PH"
+        "NZ",
+        "MY"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "jude law",
+      "slug": "jude-law",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "george clooney",
-      "slug": "george-clooney",
-      "traffic": 1000,
+      "topic": "lotto million winner powerball rollover",
+      "slug": "lotto-million-winner-powerball-rollover",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "tim allen",
-      "slug": "tim-allen",
-      "traffic": 1000,
+      "topic": "cyber defence",
+      "slug": "cyber-defence",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -121,45 +157,35 @@
       ]
     },
     {
-      "topic": "uae speed limit changes",
-      "slug": "uae-speed-limit-changes",
-      "traffic": 2000,
+      "topic": "jake paul",
+      "slug": "jake-paul",
+      "traffic": 1000,
       "geos": [
-        "AE"
+        "GB"
       ]
     },
     {
-      "topic": "nets vs spurs",
-      "slug": "nets-vs-spurs",
+      "topic": "robert eggers werwulf",
+      "slug": "robert-eggers-werwulf",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lakers vs nuggets",
+      "slug": "lakers-vs-nuggets",
       "traffic": 700,
       "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "daily lotto",
-      "slug": "daily-lotto",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "barisan nasional ministers withdraw cabinet",
-      "slug": "barisan-nasional-ministers-withdraw-cabinet",
-      "traffic": 2000,
-      "geos": [
-        "MY"
+        "IN",
+        "AU"
       ]
     },
     {
       "topic": "76ers vs rockets",
       "slug": "76ers-vs-rockets",
-      "traffic": 500,
+      "traffic": 600,
       "geos": [
-        "IN",
         "GB",
         "NZ",
         "MY"
@@ -184,35 +210,11 @@
       ]
     },
     {
-      "topic": "shai gilgeous-alexander",
-      "slug": "shai-gilgeous-alexander",
+      "topic": "vince vaughn",
+      "slug": "vince-vaughn",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "milwaukee brewers",
-      "slug": "milwaukee-brewers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kieran culkin",
-      "slug": "kieran-culkin",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lotto million winner powerball rollover",
-      "slug": "lotto-million-winner-powerball-rollover",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -224,11 +226,11 @@
       ]
     },
     {
-      "topic": "red bull beat mclaren 2026",
-      "slug": "red-bull-beat-mclaren-2026",
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -249,8 +251,8 @@
       ]
     },
     {
-      "topic": "grizzlies vs raptors",
-      "slug": "grizzlies-vs-raptors",
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
       "traffic": 700,
       "geos": [
         "AU",
