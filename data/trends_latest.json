@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-24T22:01:19+00:00",
+  "updated": "2026-12-24T23:01:22+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 555000,
+      "traffic": 55000,
       "geos": [
         "IE",
         "NG",
         "KE",
-        "PK",
         "GH"
       ]
     },
@@ -24,12 +23,36 @@
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 5100,
+      "topic": "tesla",
+      "slug": "tesla",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "HK"
+        "US"
+      ]
+    },
+    {
+      "topic": "actor clint eastwood cause of death",
+      "slug": "actor-clint-eastwood-cause-of-death",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "grinch",
+      "slug": "grinch",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -45,8 +68,8 @@
       ]
     },
     {
-      "topic": "subway",
-      "slug": "subway",
+      "topic": "panda",
+      "slug": "panda",
       "traffic": 2000,
       "geos": [
         "US"
@@ -61,78 +84,70 @@
       ]
     },
     {
-      "topic": "bob mortimer",
-      "slug": "bob-mortimer",
+      "topic": "home alone cast",
+      "slug": "home-alone-cast",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "moon tonight",
-      "slug": "moon-tonight",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "robert pattinson",
-      "slug": "robert-pattinson",
+      "topic": "dazn",
+      "slug": "dazn",
       "traffic": 1200,
       "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "abc",
-      "slug": "abc",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brooke rollins christmas message ruling",
-      "slug": "brooke-rollins-christmas-message-ruling",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ayob khan",
-      "slug": "ayob-khan",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bank of india",
-      "slug": "bank-of-india",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "liquidation",
-      "slug": "liquidation",
-      "traffic": 1000,
-      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "beşiktaş vs eskişehirspor",
-      "slug": "besiktas-vs-eskisehirspor",
+      "topic": "arbys",
+      "slug": "arbys",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "umno cabinet resignations malaysia",
+      "slug": "umno-cabinet-resignations-malaysia",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jake paul",
+      "slug": "jake-paul",
       "traffic": 1200,
       "geos": [
         "ZA",
-        "KE"
+        "AE"
+      ]
+    },
+    {
+      "topic": "jake paul vs cedric doumbe",
+      "slug": "jake-paul-vs-cedric-doumbe",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "carl alty",
+      "slug": "carl-alty",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "david jones",
+      "slug": "david-jones",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -144,44 +159,43 @@
       ]
     },
     {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael lewis",
-      "slug": "michael-lewis",
+      "topic": "new tesla models 2027",
+      "slug": "new-tesla-models-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "openai rogue ai story debunked",
-      "slug": "openai-rogue-ai-story-debunked",
+      "topic": "seattle airport ice detention ruling",
+      "slug": "seattle-airport-ice-detention-ruling",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "apple emergency iphone security update",
-      "slug": "apple-emergency-iphone-security-update",
+      "topic": "purple alert",
+      "slug": "purple-alert",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stuff news",
-      "slug": "stuff-news",
-      "traffic": 1000,
+      "topic": "vince young",
+      "slug": "vince-young",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "jack smith",
+      "slug": "jack-smith",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -193,11 +207,11 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "topic": "spectre",
+      "slug": "spectre",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
@@ -225,6 +239,15 @@
       ]
     },
     {
+      "topic": "cliff booth",
+      "slug": "cliff-booth",
+      "traffic": 700,
+      "geos": [
+        "IE",
+        "PK"
+      ]
+    },
+    {
       "topic": "emily in paris",
       "slug": "emily-in-paris",
       "traffic": 500,
@@ -232,30 +255,6 @@
         "SG",
         "AE",
         "HK"
-      ]
-    },
-    {
-      "topic": "how is mark labbett",
-      "slug": "how-is-mark-labbett",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rachel riley",
-      "slug": "rachel-riley",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "saskatoon police service",
-      "slug": "saskatoon-police-service",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
