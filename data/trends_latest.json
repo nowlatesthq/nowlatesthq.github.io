@@ -1,148 +1,136 @@
 {
-  "updated": "2026-12-24T18:01:24+00:00",
+  "updated": "2026-12-24T19:01:25+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 200000,
+      "traffic": 510000,
       "geos": [
+        "KE",
         "PK"
-      ]
-    },
-    {
-      "topic": "emma heming willis",
-      "slug": "emma-heming-willis",
-      "traffic": 20000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 12100,
+      "traffic": 16100,
       "geos": [
         "AU",
         "NZ",
         "SG",
-        "KE",
         "HK"
       ]
     },
     {
-      "topic": "what football games are on today",
-      "slug": "what-football-games-are-on-today",
-      "traffic": 10000,
+      "topic": "ceramica cleopatra vs al ahly",
+      "slug": "ceramica-cleopatra-vs-al-ahly",
+      "traffic": 3800,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "varun chakaravarthy",
-      "slug": "varun-chakaravarthy",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 6000,
-      "geos": [
+        "US",
+        "CA",
+        "GB",
         "ZA",
-        "MY",
-        "NG",
         "KE",
         "AE"
       ]
     },
     {
-      "topic": "27 year old quarterback retiring",
-      "slug": "27-year-old-quarterback-retiring",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 5000,
+      "topic": "west melton fire",
+      "slug": "west-melton-fire",
+      "traffic": 10000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "beşiktaş vs eskişehirspor",
-      "slug": "besiktas-vs-eskisehirspor",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "GB",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "universal credit rates 2027",
-      "slug": "universal-credit-rates-2027",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas",
-      "slug": "christmas",
-      "traffic": 2200,
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
+      "traffic": 5500,
       "geos": [
         "NZ",
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "sharjah vs al ain",
-      "slug": "sharjah-vs-al-ain",
-      "traffic": 1300,
+      "topic": "meghan markle princess lilibet video",
+      "slug": "meghan-markle-princess-lilibet-video",
+      "traffic": 2000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "standard deduction changes 2027",
+      "slug": "standard-deduction-changes-2027",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trabzonspor vs sebat gençlikspor",
+      "slug": "trabzonspor-vs-sebat-genclikspor",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "MY",
+        "KE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "beşiktaş vs eskişehirspor",
+      "slug": "besiktas-vs-eskisehirspor",
+      "traffic": 1800,
+      "geos": [
+        "CA",
         "ZA",
         "NG",
-        "AE"
+        "KE"
       ]
     },
     {
-      "topic": "market close today",
-      "slug": "market-close-today",
+      "topic": "nba games today",
+      "slug": "nba-games-today",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stuff",
-      "slug": "stuff",
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "AE"
       ]
     },
     {
-      "topic": "west melton fire",
-      "slug": "west-melton-fire",
-      "traffic": 2000,
+      "topic": "skye nicolson",
+      "slug": "skye-nicolson",
+      "traffic": 700,
       "geos": [
-        "NZ"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 1700,
+      "topic": "turkish cup",
+      "slug": "turkish-cup",
+      "traffic": 700,
       "geos": [
+        "IN",
+        "CA",
         "MY",
-        "KE",
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "kate middleton",
+      "slug": "kate-middleton",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -154,53 +142,35 @@
       ]
     },
     {
-      "topic": "earthquake today",
-      "slug": "earthquake-today",
+      "topic": "ai",
+      "slug": "ai",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "south african billionaires 2026",
-      "slug": "south-african-billionaires-2026",
+      "topic": "ayob khan",
+      "slug": "ayob-khan",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "qazi touqeer bigg boss",
-      "slug": "qazi-touqeer-bigg-boss",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nta",
-      "slug": "nta",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "justin timberlake jessica biel",
-      "slug": "justin-timberlake-jessica-biel",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vijayakanth viyaskanth",
-      "slug": "vijayakanth-viyaskanth",
-      "traffic": 500,
-      "geos": [
-        "US",
-        "CA",
         "MY"
+      ]
+    },
+    {
+      "topic": "today",
+      "slug": "today",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "birthday wishes",
+      "slug": "birthday-wishes",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -220,26 +190,8 @@
       ]
     },
     {
-      "topic": "janith liyanage",
-      "slug": "janith-liyanage",
-      "traffic": 1000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "davidson shooting",
-      "slug": "davidson-shooting",
+      "topic": "xo kitty season 4",
+      "slug": "xo-kitty-season-4",
       "traffic": 500,
       "geos": [
         "US"
@@ -254,11 +206,62 @@
       ]
     },
     {
-      "topic": "طرابزون سبور ضد sebat gençlikspor",
-      "slug": "sebat-genclikspor",
+      "topic": "sharjah fc vs al ain fc standings",
+      "slug": "sharjah-fc-vs-al-ain-fc-standings",
       "traffic": 1000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "emily in paris",
+      "slug": "emily-in-paris",
+      "traffic": 500,
+      "geos": [
+        "SG",
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "catherine ohara",
+      "slug": "catherine-ohara",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "young africans",
+      "slug": "young-africans",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bus",
+      "slug": "bus",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "aris yeager",
+      "slug": "aris-yeager",
+      "traffic": 1000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
+      "traffic": 700,
+      "geos": [
+        "MY",
+        "GH"
       ]
     }
   ]
