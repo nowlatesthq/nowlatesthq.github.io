@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-24T12:01:26+00:00",
+  "updated": "2026-12-24T13:01:25+00:00",
   "items": [
     {
-      "topic": "gmc typhoon",
-      "slug": "gmc-typhoon",
-      "traffic": 10000,
+      "topic": "hobart hurricanes vs melbourne renegades standings",
+      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
+      "traffic": 15200,
       "geos": [
-        "US"
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "météo",
+      "slug": "meteo",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -18,69 +28,60 @@
       ]
     },
     {
-      "topic": "iowa road conditions",
-      "slug": "iowa-road-conditions",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "clint eastwood cause of passing",
-      "slug": "clint-eastwood-cause-of-passing",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas",
-      "slug": "christmas",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "cash withdrawal rush canada",
-      "slug": "cash-withdrawal-rush-canada",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ikea canada data breach",
-      "slug": "ikea-canada-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "snow totals mn",
-      "slug": "snow-totals-mn",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "nhg data breach",
       "slug": "nhg-data-breach",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "fidelity data breach cyberattack",
+      "slug": "fidelity-data-breach-cyberattack",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christmas games",
+      "slug": "christmas-games",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "gemini ai",
+      "slug": "gemini-ai",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "imd",
+      "slug": "imd",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "santa claus",
+      "slug": "santa-claus",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "vancouver international airport",
+      "slug": "vancouver-international-airport",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -92,46 +93,36 @@
       ]
     },
     {
-      "topic": "santa tracker",
-      "slug": "santa-tracker",
+      "topic": "cheltenham festival",
+      "slug": "cheltenham-festival",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "PH",
-        "MY",
-        "AE"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "nick frost",
-      "slug": "nick-frost",
+      "topic": "ferrari legend on hamilton leclerc",
+      "slug": "ferrari-legend-on-hamilton-leclerc",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "gemini ai",
-      "slug": "gemini-ai",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "jatuh",
-      "slug": "jatuh",
+      "topic": "utem",
+      "slug": "utem",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "hobart hurricanes vs melbourne renegades standings",
-      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
+      "topic": "costco",
+      "slug": "costco",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
@@ -143,56 +134,24 @@
       ]
     },
     {
-      "topic": "essence",
-      "slug": "essence",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jake fraser-mcgurk",
-      "slug": "jake-fraser-mcgurk",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "hur vs ren",
-      "slug": "hur-vs-ren",
+      "topic": "bail",
+      "slug": "bail",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vancouver international airport",
-      "slug": "vancouver-international-airport",
+      "topic": "west melton fire",
+      "slug": "west-melton-fire",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "norad santa tracker",
-      "slug": "norad-santa-tracker",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "fire christchurch",
-      "slug": "fire-christchurch",
+      "topic": "santa tracker live",
+      "slug": "santa-tracker-live",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -207,45 +166,84 @@
       ]
     },
     {
-      "topic": "megaspeed",
-      "slug": "megaspeed",
+      "topic": "ben wallace",
+      "slug": "ben-wallace",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "zohran mamdani",
-      "slug": "zohran-mamdani",
+      "topic": "debt",
+      "slug": "debt",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "spotify issues",
+      "slug": "spotify-issues",
       "traffic": 500,
       "geos": [
-        "US",
-        "IE",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bank fraud",
+      "slug": "bank-fraud",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "e. coli frozen desserts south africa",
+      "slug": "e-coli-frozen-desserts-south-africa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "huguenot tunnel",
+      "slug": "huguenot-tunnel",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "compass",
+      "slug": "compass",
+      "traffic": 600,
+      "geos": [
+        "NZ",
         "PK"
       ]
     },
     {
-      "topic": "mashaba nigerian consulate payment dispute",
-      "slug": "mashaba-nigerian-consulate-payment-dispute",
-      "traffic": 1000,
+      "topic": "walmart christmas eve hours",
+      "slug": "walmart-christmas-eve-hours",
+      "traffic": 500,
       "geos": [
-        "ZA"
+        "CA"
       ]
     },
     {
-      "topic": "naspers shares sold koos bekker",
-      "slug": "naspers-shares-sold-koos-bekker",
-      "traffic": 1000,
+      "topic": "harry potter",
+      "slug": "harry-potter",
+      "traffic": 500,
       "geos": [
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "former chiefs keeper leaves eswatini",
-      "slug": "former-chiefs-keeper-leaves-eswatini",
+      "topic": "safaricom",
+      "slug": "safaricom",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "KE"
       ]
     }
   ]

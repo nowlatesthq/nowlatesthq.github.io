@@ -1,8 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/full-moon-supermoon/",
-    "https://nowlatesthq.github.io/iowa-road-conditions/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2026-12-24": 40
   },
