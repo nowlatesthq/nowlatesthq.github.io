@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-24T21:01:20+00:00",
+  "updated": "2026-12-24T22:01:19+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 647000,
+      "traffic": 555000,
       "geos": [
         "IE",
-        "ZA",
         "NG",
         "KE",
         "PK",
@@ -15,28 +14,13 @@
       ]
     },
     {
-      "topic": "netflix r-rated thriller views",
-      "slug": "netflix-r-rated-thriller-views",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "ceramica cleopatra vs al ahly",
       "slug": "ceramica-cleopatra-vs-al-ahly",
-      "traffic": 7000,
+      "traffic": 7200,
       "geos": [
         "ZA",
+        "KE",
         "AE"
-      ]
-    },
-    {
-      "topic": "johari stays as minister",
-      "slug": "johari-stays-as-minister",
-      "traffic": 10000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -51,7 +35,7 @@
     {
       "topic": "trabzonspor vs sebat gençlikspor",
       "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 2300,
+      "traffic": 2400,
       "geos": [
         "SG",
         "MY",
@@ -61,68 +45,61 @@
       ]
     },
     {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "delta plane off runway",
-      "slug": "delta-plane-off-runway",
+      "topic": "subway",
+      "slug": "subway",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stuff news",
-      "slug": "stuff-news",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "tree",
-      "slug": "tree",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "calima lanzarote airport",
-      "slug": "calima-lanzarote-airport",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "set for life results",
-      "slug": "set-for-life-results",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "overloaded bus n2",
       "slug": "overloaded-bus-n2",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "bus",
-      "slug": "bus",
+      "topic": "bob mortimer",
+      "slug": "bob-mortimer",
       "traffic": 2000,
       "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "moon tonight",
+      "slug": "moon-tonight",
+      "traffic": 1500,
+      "geos": [
+        "CA",
         "ZA"
+      ]
+    },
+    {
+      "topic": "robert pattinson",
+      "slug": "robert-pattinson",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "abc",
+      "slug": "abc",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brooke rollins christmas message ruling",
+      "slug": "brooke-rollins-christmas-message-ruling",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -142,8 +119,8 @@
       ]
     },
     {
-      "topic": "latest news",
-      "slug": "latest-news",
+      "topic": "liquidation",
+      "slug": "liquidation",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -159,36 +136,52 @@
       ]
     },
     {
-      "topic": "kwame governs agbodza",
-      "slug": "kwame-governs-agbodza",
+      "topic": "natasha akpoti-uduaghan interrogated efcc",
+      "slug": "natasha-akpoti-uduaghan-interrogated-efcc",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "NG"
       ]
     },
     {
-      "topic": "christmas messages",
-      "slug": "christmas-messages",
-      "traffic": 700,
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 600,
       "geos": [
-        "AU",
-        "KE"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "caitlin clark",
-      "slug": "caitlin-clark",
+      "topic": "michael lewis",
+      "slug": "michael-lewis",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dijon lee jr",
-      "slug": "dijon-lee-jr",
+      "topic": "openai rogue ai story debunked",
+      "slug": "openai-rogue-ai-story-debunked",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "apple emergency iphone security update",
+      "slug": "apple-emergency-iphone-security-update",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stuff news",
+      "slug": "stuff-news",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -205,6 +198,22 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "die hard",
+      "slug": "die-hard",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "eid al fitr 2027 uae",
+      "slug": "eid-al-fitr-2027-uae",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -226,35 +235,27 @@
       ]
     },
     {
-      "topic": "keira knightley",
-      "slug": "keira-knightley",
+      "topic": "how is mark labbett",
+      "slug": "how-is-mark-labbett",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "claudia schiffer",
-      "slug": "claudia-schiffer",
+      "topic": "rachel riley",
+      "slug": "rachel-riley",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rain data breach south africa",
-      "slug": "rain-data-breach-south-africa",
-      "traffic": 1000,
+      "topic": "saskatoon police service",
+      "slug": "saskatoon-police-service",
+      "traffic": 500,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "aris yeager",
-      "slug": "aris-yeager",
-      "traffic": 1000,
-      "geos": [
-        "HK"
+        "CA"
       ]
     }
   ]
