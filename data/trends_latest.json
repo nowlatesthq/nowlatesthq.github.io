@@ -1,42 +1,62 @@
 {
-  "updated": "2026-12-24T16:01:24+00:00",
+  "updated": "2026-12-24T17:01:27+00:00",
   "items": [
+    {
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
+      "traffic": 54900,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 200000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "kusal mendis",
+      "slug": "kusal-mendis",
+      "traffic": 20700,
+      "geos": [
+        "IN",
+        "CA",
+        "AE"
+      ]
+    },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 16900,
+      "traffic": 12100,
       "geos": [
         "AU",
         "NZ",
         "SG",
-        "PH",
-        "IE",
-        "MY",
         "NG",
         "KE",
         "HK"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 100000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "sineth jayawardena",
-      "slug": "sineth-jayawardena",
+      "topic": "temperature",
+      "slug": "temperature",
       "traffic": 20000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "arshdeep singh",
-      "slug": "arshdeep-singh",
-      "traffic": 5400,
+      "topic": "janith liyanage",
+      "slug": "janith-liyanage",
+      "traffic": 10700,
       "geos": [
         "IN",
         "PK",
@@ -44,55 +64,94 @@
       ]
     },
     {
-      "topic": "football today",
-      "slug": "football-today",
-      "traffic": 5000,
+      "topic": "trabzonspor vs sebat gençlikspor",
+      "slug": "trabzonspor-vs-sebat-genclikspor",
+      "traffic": 6000,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "CA",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 5000,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 12100,
       "geos": [
         "AU",
         "SG",
+        "IE",
         "MY"
       ]
     },
     {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
-      "traffic": 5200,
+      "traffic": 5400,
       "geos": [
         "NZ",
-        "NG"
-      ]
-    },
-    {
-      "topic": "avengers doomsday post credits scene",
-      "slug": "avengers-doomsday-post-credits-scene",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 1300,
-      "geos": [
-        "IE",
-        "MY",
         "NG",
-        "KE",
-        "GH"
+        "AE"
+      ]
+    },
+    {
+      "topic": "varun chakaravarthy",
+      "slug": "varun-chakaravarthy",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "earthquake chandigarh",
+      "slug": "earthquake-chandigarh",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "top instagram live views in india",
+      "slug": "top-instagram-live-views-in-india",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "musician",
       "slug": "musician",
+      "traffic": 1100,
+      "geos": [
+        "CA",
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "moderna stock",
+      "slug": "moderna-stock",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "john wayne",
+      "slug": "john-wayne",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the debut",
+      "slug": "the-debut",
       "traffic": 1000,
       "geos": [
         "US"
@@ -115,6 +174,14 @@
       ]
     },
     {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "umno cabinet resignations malaysia",
       "slug": "umno-cabinet-resignations-malaysia",
       "traffic": 2000,
@@ -123,20 +190,22 @@
       ]
     },
     {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 2000,
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
+      "traffic": 1400,
       "geos": [
-        "AE"
+        "MY",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 1500,
+      "topic": "countdown to christmas",
+      "slug": "countdown-to-christmas",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "KE"
+        "PH"
       ]
     },
     {
@@ -148,6 +217,14 @@
       ]
     },
     {
+      "topic": "south african billionaires 2026",
+      "slug": "south-african-billionaires-2026",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "national student financial aid scheme",
       "slug": "national-student-financial-aid-scheme",
       "traffic": 2000,
@@ -156,36 +233,19 @@
       ]
     },
     {
-      "topic": "fast food",
-      "slug": "fast-food",
+      "topic": "lahiru udara",
+      "slug": "lahiru-udara",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "MY"
       ]
     },
     {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 2000,
+      "topic": "sabarimala temple",
+      "slug": "sabarimala-temple",
+      "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "johannesburg nigerian consulate utility cut",
-      "slug": "johannesburg-nigerian-consulate-utility-cut",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "naman dhir",
-      "slug": "naman-dhir",
-      "traffic": 1500,
-      "geos": [
-        "PK",
-        "AE"
+        "IN"
       ]
     },
     {
@@ -197,24 +257,6 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 1100,
-      "geos": [
-        "IE",
-        "MY"
-      ]
-    },
-    {
-      "topic": "hbo max",
-      "slug": "hbo-max",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
       "topic": "national transport and safety authority",
       "slug": "national-transport-and-safety-authority",
       "traffic": 2000,
@@ -223,43 +265,12 @@
       ]
     },
     {
-      "topic": "terence crawford middleweight title offer",
-      "slug": "terence-crawford-middleweight-title-offer",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "songwriter",
-      "slug": "songwriter",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kevin mccallister",
-      "slug": "kevin-mccallister",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dunkin bears tote",
-      "slug": "dunkin-bears-tote",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "west melton fire",
-      "slug": "west-melton-fire",
+      "topic": "arshdeep singh",
+      "slug": "arshdeep-singh",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "PK",
+        "AE"
       ]
     }
   ]
