@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:01:22+00:00",
+  "updated": "2026-12-24T02:01:30+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
@@ -11,39 +11,46 @@
       ]
     },
     {
+      "topic": "hayden panettiere",
+      "slug": "hayden-panettiere",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "qantas",
+      "slug": "qantas",
+      "traffic": 10100,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "keyshawn hall",
+      "slug": "keyshawn-hall",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "galatasaray vs muş 1984 muşspor",
       "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 5500,
+      "traffic": 5000,
       "geos": [
-        "MY",
         "KE",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "jason momoa",
-      "slug": "jason-momoa",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "woolworths data breach",
-      "slug": "woolworths-data-breach",
+      "topic": "smouha sc vs pyramids fc standings",
+      "slug": "smouha-sc-vs-pyramids-fc-standings",
       "traffic": 5000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "robert bolick",
-      "slug": "robert-bolick",
-      "traffic": 5000,
-      "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
@@ -55,34 +62,59 @@
       ]
     },
     {
-      "topic": "zamalek vs el gaish",
-      "slug": "zamalek-vs-el-gaish",
-      "traffic": 2500,
+      "topic": "ca final nov 2026 result date",
+      "slug": "ca-final-nov-2026-result-date",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "AE"
+        "IN"
       ]
     },
     {
-      "topic": "chow yun fat",
-      "slug": "chow-yun-fat",
-      "traffic": 2100,
+      "topic": "pyramids fc",
+      "slug": "pyramids-fc",
+      "traffic": 2500,
       "geos": [
-        "SG",
-        "MY"
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "bucks vs timberwolves",
+      "slug": "bucks-vs-timberwolves",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "clima para amanhã",
+      "slug": "clima-para-amanha",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "george clooney",
+      "slug": "george-clooney",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tim allen",
+      "slug": "tim-allen",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "keane barry",
       "slug": "keane-barry",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "festive social welfare schedule changes",
-      "slug": "festive-social-welfare-schedule-changes",
       "traffic": 2000,
       "geos": [
         "IE"
@@ -97,38 +129,40 @@
       ]
     },
     {
-      "topic": "celtics vs trail blazers",
-      "slug": "celtics-vs-trail-blazers",
-      "traffic": 900,
+      "topic": "nets vs spurs",
+      "slug": "nets-vs-spurs",
+      "traffic": 700,
       "geos": [
-        "AU",
         "GB",
-        "PH"
+        "NZ",
+        "MY"
       ]
     },
     {
-      "topic": "covid 19 vaccine",
-      "slug": "covid-19-vaccine",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "duncan robinson",
-      "slug": "duncan-robinson",
+      "topic": "daily lotto",
+      "slug": "daily-lotto",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "the night before",
-      "slug": "the-night-before",
-      "traffic": 600,
+      "topic": "barisan nasional ministers withdraw cabinet",
+      "slug": "barisan-nasional-ministers-withdraw-cabinet",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "CA"
+        "MY"
+      ]
+    },
+    {
+      "topic": "76ers vs rockets",
+      "slug": "76ers-vs-rockets",
+      "traffic": 500,
+      "geos": [
+        "IN",
+        "GB",
+        "NZ",
+        "MY"
       ]
     },
     {
@@ -150,35 +184,35 @@
       ]
     },
     {
-      "topic": "jonathan kolb",
-      "slug": "jonathan-kolb",
+      "topic": "shai gilgeous-alexander",
+      "slug": "shai-gilgeous-alexander",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "incredible hulk coaster",
-      "slug": "incredible-hulk-coaster",
+      "topic": "milwaukee brewers",
+      "slug": "milwaukee-brewers",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kai trump",
-      "slug": "kai-trump",
+      "topic": "kieran culkin",
+      "slug": "kieran-culkin",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "zooey deschanel",
-      "slug": "zooey-deschanel",
-      "traffic": 500,
+      "topic": "lotto million winner powerball rollover",
+      "slug": "lotto-million-winner-powerball-rollover",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -206,54 +240,21 @@
       ]
     },
     {
-      "topic": "heat vs bulls",
-      "slug": "heat-vs-bulls",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 1100,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "76ers vs rockets",
-      "slug": "76ers-vs-rockets",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
-      "traffic": 700,
+      "traffic": 1000,
       "geos": [
         "ZA",
         "PK"
       ]
     },
     {
-      "topic": "somali refugees",
-      "slug": "somali-refugees",
-      "traffic": 500,
+      "topic": "grizzlies vs raptors",
+      "slug": "grizzlies-vs-raptors",
+      "traffic": 700,
       "geos": [
-        "CA"
+        "AU",
+        "PH"
       ]
     }
   ]

@@ -11,6 +11,7 @@
     "news"
   ],
   "key_points": [
+    "QantasLink pilots have started a week of industrial action, leading to cancelled flights and widespread airport chaos.",
     "About 250 Qantas pilots delayed their Christmas strike following a Fair Work meeting.",
     "Industrial action involving Qantas and Virgin threatens domestic holiday travel.",
     "Travelers are being warned about little-known rules amid the ongoing disruptions."
@@ -44,6 +45,16 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Aussie airports in total chaos, flights canned",
+      "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
+      "source": "News.com.au"
+    },
+    {
+      "title": "What Can a Regional Jet Tell You About a Pilot Contract?",
+      "url": "https://www.airwaysmag.com/new-post/regional-jets-pilot-contracts",
+      "source": "Airways Magazine"
+    },
+    {
       "title": "‘A last resort’: 250 Qantas pilots delay Christmas strike after Fair Work meeting",
       "url": "https://www.theaustralian.com.au/business/aviation/christmas-flight-chaos-looms-as-qantas-takes-striking-a220-pilots-to-fair-work/news-story/3863f7e1f347d0b3b14b4dca095bbc8e",
       "source": "The Australian"
@@ -71,8 +82,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Qantas"
   },
   "published": "2026-12-19T05:04:02+00:00",
-  "modified": "2026-12-19T05:04:02+00:00",
+  "modified": "2026-12-24T02:03:44+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24T02:03:44+00:00",
+      "html": "<p>Aussie hubs are facing widespread turmoil as regional flights get the axe. QantasLink aviators have officially launched a week-long wave of industrial action, directly threatening holiday travel plans across the domestic network.</p><p>While earlier plans for a Christmas stoppage were temporarily shelved following a Fair Work intervention, the current work disruptions are already causing visible fallout at airports. Passengers are grappling with sudden cancellations and growing operational strain. Meanwhile, aviation analysts are looking closely at regional fleet operations to better understand the broader contract disputes driving the ongoing labor friction.</p><p>As conditions on the ground shift rapidly, details are still emerging regarding the full extent of route cancellations and schedule changes for travelers trying to reach their holiday destinations.</p>"
+    }
+  ]
 }
