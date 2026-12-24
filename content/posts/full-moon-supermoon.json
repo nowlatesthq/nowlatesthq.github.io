@@ -11,6 +11,7 @@
     "london"
   ],
   "key_points": [
+    "The final and largest supermoon of 2026 rises on Christmas Eve, marking the biggest such lunar event in eight years.",
     "A rare Christmas Eve full moon supermoon is set to illuminate the skies.",
     "This event marks the biggest supermoon visible over London in nine years.",
     "UK stargazers are searching for details on how and when to catch the display."
@@ -44,6 +45,21 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "Christmas Eve sky spectacle: Biggest supermoon in eight years rises tonight",
+      "url": "https://www.nzherald.co.nz/nz/supermoon-nz-2026-biggest-brightest-full-moon-in-eight-years-on-christmas-eve/TH2G7OUG4FCDFIIREUN3OTH3LY/",
+      "source": "NZ Herald"
+    },
+    {
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "url": "https://www.bbc.com/news/articles/c84gg2ew9rdgo",
+      "source": "BBC"
+    },
+    {
+      "title": "Hyped for tonight's 'supermoon'? Here's what you need to know",
+      "url": "https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
       "title": "Cold Moon 2026: How and when to see the Christmas Eve supermoon",
       "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
       "source": "BBC"
@@ -66,10 +82,15 @@
     "credit_url": "https://www.flickr.com/photos/68942208@N02/21576273768"
   },
   "published": "2026-12-23T05:02:26+00:00",
-  "modified": "2026-12-23T05:02:26+00:00",
+  "modified": "2026-12-24T12:01:58+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24T12:01:58+00:00",
+      "html": "<p>Skywatchers around the globe are preparing for a remarkable celestial display as the final and largest supermoon of the year ascends tonight. Media outlets report that this rare Christmas Eve occurrence stands out as the most substantial supermoon witnessed in eight years. Observers across multiple regions are tracking viewing times and gathering essential details to make the most of the glowing spectacle.</p><p>As enthusiasm builds for the evening event, communities near and far look upward to catch the impressive lunar phase. Details are still emerging regarding optimal viewing conditions, but excitement remains high as the massive moon comes into full view.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "What Is a Full Moon Supermoon? Christmas Eve 2026 Guide",
