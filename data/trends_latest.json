@@ -1,12 +1,59 @@
 {
-  "updated": "2026-12-24T08:01:19+00:00",
+  "updated": "2026-12-24T09:01:19+00:00",
   "items": [
     {
-      "topic": "minister",
-      "slug": "minister",
+      "topic": "prince harry uk residency change",
+      "slug": "prince-harry-uk-residency-change",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bet365",
+      "slug": "bet365",
+      "traffic": 2600,
+      "geos": [
+        "CA",
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "umno quit anwar cabinet",
+      "slug": "umno-quit-anwar-cabinet",
       "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "2027 coe bidding schedule changes",
+      "slug": "2027-coe-bidding-schedule-changes",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 2300,
+      "geos": [
+        "SG",
+        "NG",
+        "KE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "hur vs ren",
+      "slug": "hur-vs-ren",
+      "traffic": 2200,
+      "geos": [
+        "IN",
+        "PK"
       ]
     },
     {
@@ -18,82 +65,35 @@
       ]
     },
     {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 2200,
-      "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lakers vs nuggets",
-      "slug": "lakers-vs-nuggets",
-      "traffic": 1600,
-      "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "united arab emirates",
-      "slug": "united-arab-emirates",
-      "traffic": 3000,
-      "geos": [
-        "PH",
-        "PK"
-      ]
-    },
-    {
-      "topic": "haris rauf",
-      "slug": "haris-rauf",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ikea data breach",
-      "slug": "ikea-data-breach",
+      "topic": "banks cyber attacks",
+      "slug": "banks-cyber-attacks",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "commuting",
-      "slug": "commuting",
+      "topic": "moon tonight",
+      "slug": "moon-tonight",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
-      "topic": "rough seas uae forecast",
-      "slug": "rough-seas-uae-forecast",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "m&s",
-      "slug": "m-s",
+      "topic": "sir ben wallace",
+      "slug": "sir-ben-wallace",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "lotto max",
+      "slug": "lotto-max",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -113,67 +113,63 @@
       ]
     },
     {
-      "topic": "banks cyber attacks",
-      "slug": "banks-cyber-attacks",
-      "traffic": 1000,
+      "topic": "zohran mamdani",
+      "slug": "zohran-mamdani",
+      "traffic": 800,
       "geos": [
-        "CA"
+        "ZA",
+        "MY",
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "lakers vs denver nuggets",
-      "slug": "lakers-vs-denver-nuggets",
+      "topic": "goa cricket team vs maharashtra cricket team match scorecard",
+      "slug": "goa-cricket-team-vs-maharashtra-cricket-team-match-scorecard",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "delta goodrem",
+      "slug": "delta-goodrem",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "anthony albanese",
-      "slug": "anthony-albanese",
+      "topic": "santa tracker 2026",
+      "slug": "santa-tracker-2026",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "nadra",
-      "slug": "nadra",
+      "topic": "united arab emirates",
+      "slug": "united-arab-emirates",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "white",
-      "slug": "white",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "toyotarou",
-      "slug": "toyotarou",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "government cyber attacks",
-      "slug": "government-cyber-attacks",
+      "topic": "eyrewell forest",
+      "slug": "eyrewell-forest",
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "nhg health",
+      "slug": "nhg-health",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -193,19 +189,32 @@
       ]
     },
     {
-      "topic": "zohran mamdani",
-      "slug": "zohran-mamdani",
-      "traffic": 500,
+      "topic": "yang di-pertuan agong",
+      "slug": "yang-di-pertuan-agong",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "MY",
-        "NG",
+        "SG"
+      ]
+    },
+    {
+      "topic": "paul scholes",
+      "slug": "paul-scholes",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "ahmed al-fahad al-ahmed al-sabah",
+      "slug": "ahmed-al-fahad-al-ahmed-al-sabah",
+      "traffic": 1000,
+      "geos": [
         "AE"
       ]
     },
     {
-      "topic": "ricky gervais bbc licence fee",
-      "slug": "ricky-gervais-bbc-licence-fee",
+      "topic": "bet 365",
+      "slug": "bet-365",
       "traffic": 500,
       "geos": [
         "GB"
@@ -220,33 +229,26 @@
       ]
     },
     {
-      "topic": "manchester united f.c.",
-      "slug": "manchester-united-f-c",
-      "traffic": 1000,
+      "topic": "lakers vs nuggets",
+      "slug": "lakers-vs-nuggets",
+      "traffic": 600,
       "geos": [
-        "ZA"
+        "NG",
+        "KE",
+        "HK"
       ]
     },
     {
-      "topic": "hur vs ren",
-      "slug": "hur-vs-ren",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "luka doncic",
-      "slug": "luka-doncic",
+      "topic": "rte",
+      "slug": "rte",
       "traffic": 500,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "36ers vs wildcats",
-      "slug": "36ers-vs-wildcats",
+      "topic": "mcg boxing day test forecast",
+      "slug": "mcg-boxing-day-test-forecast",
       "traffic": 500,
       "geos": [
         "AU"
