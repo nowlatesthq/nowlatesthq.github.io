@@ -1,10 +1,12 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/al-ahli-vs-al-nassr/",
-    "https://nowlatesthq.github.io/judge/"
+    "https://nowlatesthq.github.io/traffic-ticket/",
+    "https://nowlatesthq.github.io/zamalek-vs-el-gaish/",
+    "https://nowlatesthq.github.io/zamalek-vs-el-gaish-results/",
+    "https://nowlatesthq.github.io/covid-19-vaccine/"
   ],
   "daily": {
-    "2026-12-24": 2
+    "2026-12-24": 6
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

@@ -1,91 +1,33 @@
 {
-  "updated": "2026-12-24T00:01:29+00:00",
+  "updated": "2026-12-24T01:01:22+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 32000,
+      "traffic": 30000,
       "geos": [
-        "SG",
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "spurs vs nets",
-      "slug": "spurs-vs-nets",
-      "traffic": 10500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "stanford vs oregon state",
-      "slug": "stanford-vs-oregon-state",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rockets vs 76ers",
-      "slug": "rockets-vs-76ers",
-      "traffic": 5200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cte accident",
-      "slug": "cte-accident",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mdac",
-      "slug": "mdac",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bolick hollis-jefferson crowning glory",
-      "slug": "bolick-hollis-jefferson-crowning-glory",
-      "traffic": 10000,
-      "geos": [
-        "PH"
       ]
     },
     {
       "topic": "galatasaray vs muş 1984 muşspor",
       "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 4500,
+      "traffic": 5500,
       "geos": [
         "MY",
         "KE",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "jason momoa",
+      "slug": "jason-momoa",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -97,19 +39,11 @@
       ]
     },
     {
-      "topic": "trail blazers vs celtics",
-      "slug": "trail-blazers-vs-celtics",
-      "traffic": 2000,
+      "topic": "robert bolick",
+      "slug": "robert-bolick",
+      "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "travis barker and kourtney kardashian",
-      "slug": "travis-barker-and-kourtney-kardashian",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "PH"
       ]
     },
     {
@@ -130,24 +64,25 @@
       ]
     },
     {
-      "topic": "home alone streaming",
-      "slug": "home-alone-streaming",
-      "traffic": 1000,
+      "topic": "chow yun fat",
+      "slug": "chow-yun-fat",
+      "traffic": 2100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 2000,
-      "geos": [
-        "SG"
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "keane barry",
       "slug": "keane-barry",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "festive social welfare schedule changes",
+      "slug": "festive-social-welfare-schedule-changes",
       "traffic": 2000,
       "geos": [
         "IE"
@@ -162,27 +97,38 @@
       ]
     },
     {
-      "topic": "pcso lottery results december 23",
-      "slug": "pcso-lottery-results-december-23",
+      "topic": "celtics vs trail blazers",
+      "slug": "celtics-vs-trail-blazers",
+      "traffic": 900,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "covid 19 vaccine",
+      "slug": "covid-19-vaccine",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "duncan robinson",
+      "slug": "duncan-robinson",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "olympiacos f.c. vs aek athens f.c. standings",
-      "slug": "olympiacos-f-c-vs-aek-athens-f-c-standings",
-      "traffic": 2000,
+      "topic": "the night before",
+      "slug": "the-night-before",
+      "traffic": 600,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "athimanoharam",
-      "slug": "athimanoharam",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "US",
+        "CA"
       ]
     },
     {
@@ -204,11 +150,43 @@
       ]
     },
     {
-      "topic": "jade chan blind one eye",
-      "slug": "jade-chan-blind-one-eye",
+      "topic": "jonathan kolb",
+      "slug": "jonathan-kolb",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "incredible hulk coaster",
+      "slug": "incredible-hulk-coaster",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kai trump",
+      "slug": "kai-trump",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zooey deschanel",
+      "slug": "zooey-deschanel",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new zealand christmas eve heat",
+      "slug": "new-zealand-christmas-eve-heat",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -220,19 +198,20 @@
       ]
     },
     {
-      "topic": "chow yun fat",
-      "slug": "chow-yun-fat",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "festive social welfare schedule changes",
-      "slug": "festive-social-welfare-schedule-changes",
+      "topic": "earthquake",
+      "slug": "earthquake",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "heat vs bulls",
+      "slug": "heat-vs-bulls",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "PH"
       ]
     },
     {
@@ -245,11 +224,36 @@
       ]
     },
     {
-      "topic": "11 billion uk tunnel project",
-      "slug": "11-billion-uk-tunnel-project",
+      "topic": "76ers vs rockets",
+      "slug": "76ers-vs-rockets",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
+      "traffic": 700,
+      "geos": [
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "somali refugees",
+      "slug": "somali-refugees",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     }
   ]
