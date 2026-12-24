@@ -1,30 +1,85 @@
 {
-  "updated": "2026-12-24T13:01:25+00:00",
+  "updated": "2026-12-24T14:01:27+00:00",
   "items": [
     {
-      "topic": "hobart hurricanes vs melbourne renegades standings",
-      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
-      "traffic": 15200,
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 114000,
       "geos": [
+        "US",
+        "CA",
         "AU",
+        "SG",
+        "MY",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 5000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 11200,
       "geos": [
-        "CA"
+        "GB",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "hotstar",
+      "slug": "hotstar",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hobart hurricanes vs melbourne renegades standings",
+      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
+      "traffic": 10500,
+      "geos": [
+        "AU",
+        "AE"
       ]
     },
     {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
+      "traffic": 5100,
+      "geos": [
+        "NZ",
+        "NG"
+      ]
+    },
+    {
+      "topic": "india national cricket team",
+      "slug": "india-national-cricket-team",
       "traffic": 5000,
       "geos": [
-        "NZ"
+        "IN"
+      ]
+    },
+    {
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 3400,
+      "geos": [
+        "GB",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 2600,
+      "geos": [
+        "IE",
+        "ZA",
+        "MY",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -36,11 +91,12 @@
       ]
     },
     {
-      "topic": "fidelity data breach cyberattack",
-      "slug": "fidelity-data-breach-cyberattack",
-      "traffic": 2000,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 5200,
       "geos": [
-        "US"
+        "SG",
+        "PK"
       ]
     },
     {
@@ -60,20 +116,19 @@
       ]
     },
     {
-      "topic": "imd",
-      "slug": "imd",
+      "topic": "canadian banks running out of cash",
+      "slug": "canadian-banks-running-out-of-cash",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "santa claus",
-      "slug": "santa-claus",
-      "traffic": 1100,
+      "topic": "cuban military",
+      "slug": "cuban-military",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "MY"
+        "US"
       ]
     },
     {
@@ -85,49 +140,16 @@
       ]
     },
     {
-      "topic": "umno quit anwar cabinet",
-      "slug": "umno-quit-anwar-cabinet",
+      "topic": "sarah geronimo",
+      "slug": "sarah-geronimo",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "PH"
       ]
     },
     {
-      "topic": "cheltenham festival",
-      "slug": "cheltenham-festival",
-      "traffic": 1000,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "ferrari legend on hamilton leclerc",
-      "slug": "ferrari-legend-on-hamilton-leclerc",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "utem",
-      "slug": "utem",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "costco",
-      "slug": "costco",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "finnish air force shot down drone",
-      "slug": "finnish-air-force-shot-down-drone",
+      "topic": "singer-songwriter",
+      "slug": "singer-songwriter",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -150,92 +172,79 @@
       ]
     },
     {
-      "topic": "santa tracker live",
-      "slug": "santa-tracker-live",
+      "topic": "norad santa tracker",
+      "slug": "norad-santa-tracker",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "2027 coe bidding schedule changes",
-      "slug": "2027-coe-bidding-schedule-changes",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ben wallace",
-      "slug": "ben-wallace",
+      "topic": "ireland photo agency shuts down",
+      "slug": "ireland-photo-agency-shuts-down",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "debt",
-      "slug": "debt",
+      "topic": "cam crabtree",
+      "slug": "cam-crabtree",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "spotify issues",
-      "slug": "spotify-issues",
+      "topic": "cheltenham festival",
+      "slug": "cheltenham-festival",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IE",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "bank fraud",
-      "slug": "bank-fraud",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "e. coli frozen desserts south africa",
-      "slug": "e-coli-frozen-desserts-south-africa",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "huguenot tunnel",
-      "slug": "huguenot-tunnel",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "compass",
-      "slug": "compass",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "walmart christmas eve hours",
-      "slug": "walmart-christmas-eve-hours",
+      "topic": "vaibhav suryavanshi",
+      "slug": "vaibhav-suryavanshi",
       "traffic": 500,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "harry potter",
-      "slug": "harry-potter",
+      "topic": "supre",
+      "slug": "supre",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
+      "traffic": 700,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "national transport and safety authority",
+      "slug": "national-transport-and-safety-authority",
+      "traffic": 1000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -244,6 +253,14 @@
       "traffic": 1000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "d3 t20 trophy",
+      "slug": "d3-t20-trophy",
+      "traffic": 1000,
+      "geos": [
+        "PK"
       ]
     }
   ]
