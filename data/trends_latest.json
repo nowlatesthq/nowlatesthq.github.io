@@ -1,31 +1,6 @@
 {
-  "updated": "2026-12-24T03:01:24+00:00",
+  "updated": "2026-12-24T04:01:25+00:00",
   "items": [
-    {
-      "topic": "southern ontario snow before christmas",
-      "slug": "southern-ontario-snow-before-christmas",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "warriors vs clippers",
-      "slug": "warriors-vs-clippers",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
@@ -36,45 +11,35 @@
       ]
     },
     {
-      "topic": "qantas",
-      "slug": "qantas",
-      "traffic": 10100,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "mavericks vs kings",
-      "slug": "mavericks-vs-kings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "game",
-      "slug": "game",
-      "traffic": 3000,
-      "geos": [
-        "SG",
-        "IE",
-        "MY",
-        "NG",
-        "PK"
-      ]
-    },
-    {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 5000,
+      "traffic": 20000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
+      "topic": "minister",
+      "slug": "minister",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 1600,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jumanji open world",
+      "slug": "jumanji-open-world",
       "traffic": 2000,
       "geos": [
         "US"
@@ -98,6 +63,14 @@
       ]
     },
     {
+      "topic": "liverpool council christmas market",
+      "slug": "liverpool-council-christmas-market",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "traffic ticket",
       "slug": "traffic-ticket",
       "traffic": 5000,
@@ -106,27 +79,43 @@
       ]
     },
     {
-      "topic": "pyramids fc",
-      "slug": "pyramids-fc",
-      "traffic": 2500,
+      "topic": "ttd",
+      "slug": "ttd",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "KE"
+        "IN"
+      ]
+    },
+    {
+      "topic": "virus",
+      "slug": "virus",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "nets vs spurs",
       "slug": "nets-vs-spurs",
-      "traffic": 900,
+      "traffic": 1000,
       "geos": [
         "GB",
         "NZ",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "jude law",
-      "slug": "jude-law",
+      "topic": "panda",
+      "slug": "panda",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chicago bulls vs miami heat",
+      "slug": "chicago-bulls-vs-miami-heat",
       "traffic": 1000,
       "geos": [
         "US"
@@ -141,11 +130,11 @@
       ]
     },
     {
-      "topic": "cyber defence",
-      "slug": "cyber-defence",
+      "topic": "qantas",
+      "slug": "qantas",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
@@ -157,37 +146,45 @@
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
+      "topic": "76ers vs rockets",
+      "slug": "76ers-vs-rockets",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "GB",
+        "NZ"
       ]
     },
     {
-      "topic": "robert eggers werwulf",
-      "slug": "robert-eggers-werwulf",
+      "topic": "sultan ibrahim ministers remain government",
+      "slug": "sultan-ibrahim-ministers-remain-government",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "alberta government data breach",
+      "slug": "alberta-government-data-breach",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
       "topic": "lakers vs nuggets",
       "slug": "lakers-vs-nuggets",
-      "traffic": 700,
+      "traffic": 1200,
       "geos": [
-        "IN",
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "76ers vs rockets",
-      "slug": "76ers-vs-rockets",
+      "topic": "celtics vs trail blazers",
+      "slug": "celtics-vs-trail-blazers",
       "traffic": 600,
       "geos": [
         "GB",
-        "NZ",
         "MY"
       ]
     },
@@ -210,53 +207,53 @@
       ]
     },
     {
-      "topic": "vince vaughn",
-      "slug": "vince-vaughn",
+      "topic": "game",
+      "slug": "game",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "NG",
+        "PK"
+      ]
+    },
+    {
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new zealand christmas eve heat",
-      "slug": "new-zealand-christmas-eve-heat",
+      "topic": "nikola jokic",
+      "slug": "nikola-jokic",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rudy gobert",
+      "slug": "rudy-gobert",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "celtics schedule",
+      "slug": "celtics-schedule",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "asher thelning christchurch",
+      "slug": "asher-thelning-christchurch",
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "manchester united f.c.",
-      "slug": "manchester-united-f-c",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "earthquake",
-      "slug": "earthquake",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 1000,
-      "geos": [
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PH"
       ]
     }
   ]
