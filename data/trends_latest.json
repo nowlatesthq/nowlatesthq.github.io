@@ -1,22 +1,36 @@
 {
-  "updated": "2026-12-24T09:01:19+00:00",
+  "updated": "2026-12-24T10:01:23+00:00",
   "items": [
     {
-      "topic": "prince harry uk residency change",
-      "slug": "prince-harry-uk-residency-change",
+      "topic": "michael van gerwen world championship",
+      "slug": "michael-van-gerwen-world-championship",
       "traffic": 10000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bet365",
-      "slug": "bet365",
-      "traffic": 2600,
+      "topic": "luka doncic injury",
+      "slug": "luka-doncic-injury",
+      "traffic": 10000,
       "geos": [
-        "CA",
-        "GB",
-        "IE"
+        "PH"
+      ]
+    },
+    {
+      "topic": "zahid hadi after bn exit",
+      "slug": "zahid-hadi-after-bn-exit",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "super moon",
+      "slug": "super-moon",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -28,40 +42,19 @@
       ]
     },
     {
-      "topic": "2027 coe bidding schedule changes",
-      "slug": "2027-coe-bidding-schedule-changes",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 2300,
-      "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hur vs ren",
-      "slug": "hur-vs-ren",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "zahid hadi after bn exit",
-      "slug": "zahid-hadi-after-bn-exit",
+      "topic": "rhb",
+      "slug": "rhb",
       "traffic": 5000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "oracle co-ceo on job cuts",
+      "slug": "oracle-co-ceo-on-job-cuts",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -73,16 +66,59 @@
       ]
     },
     {
-      "topic": "moon tonight",
-      "slug": "moon-tonight",
+      "topic": "nhg data breach",
+      "slug": "nhg-data-breach",
       "traffic": 2000,
       "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore police stolen crypto recovery",
+      "slug": "singapore-police-stolen-crypto-recovery",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ahmed al-fahad al-ahmed al-sabah",
+      "slug": "ahmed-al-fahad-al-ahmed-al-sabah",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "bet365",
+      "slug": "bet365",
+      "traffic": 800,
+      "geos": [
+        "CA",
+        "IE",
+        "NG"
+      ]
+    },
+    {
+      "topic": "compass",
+      "slug": "compass",
+      "traffic": 1000,
+      "geos": [
+        "AU",
         "NZ"
       ]
     },
     {
-      "topic": "sir ben wallace",
-      "slug": "sir-ben-wallace",
+      "topic": "tottenham news",
+      "slug": "tottenham-news",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "incredible hulk coaster death",
+      "slug": "incredible-hulk-coaster-death",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -105,47 +141,19 @@
       ]
     },
     {
-      "topic": "rhb",
-      "slug": "rhb",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "zohran mamdani",
-      "slug": "zohran-mamdani",
-      "traffic": 800,
-      "geos": [
-        "ZA",
-        "MY",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "goa cricket team vs maharashtra cricket team match scorecard",
-      "slug": "goa-cricket-team-vs-maharashtra-cricket-team-match-scorecard",
+      "topic": "king movie review in telugu",
+      "slug": "king-movie-review-in-telugu",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "delta goodrem",
-      "slug": "delta-goodrem",
-      "traffic": 1000,
+      "topic": "tony elumelu",
+      "slug": "tony-elumelu",
+      "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "santa tracker 2026",
-      "slug": "santa-tracker-2026",
-      "traffic": 1000,
-      "geos": [
-        "NZ",
-        "IE"
+        "NG"
       ]
     },
     {
@@ -157,16 +165,24 @@
       ]
     },
     {
-      "topic": "eyrewell forest",
-      "slug": "eyrewell-forest",
+      "topic": "perth wildcats",
+      "slug": "perth-wildcats",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "norad santa tracker",
+      "slug": "norad-santa-tracker",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "nhg health",
-      "slug": "nhg-health",
+      "topic": "2027 coe bidding schedule changes",
+      "slug": "2027-coe-bidding-schedule-changes",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -175,14 +191,6 @@
     {
       "topic": "megaspeed",
       "slug": "megaspeed",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "singapore police stolen crypto recovery",
-      "slug": "singapore-police-stolen-crypto-recovery",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -205,53 +213,37 @@
       ]
     },
     {
-      "topic": "ahmed al-fahad al-ahmed al-sabah",
-      "slug": "ahmed-al-fahad-al-ahmed-al-sabah",
-      "traffic": 1000,
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 800,
       "geos": [
-        "AE"
+        "KE",
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "bet 365",
-      "slug": "bet-365",
+      "topic": "jon dahl tomasson",
+      "slug": "jon-dahl-tomasson",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "absa",
-      "slug": "absa",
+      "topic": "emily in paris season 6",
+      "slug": "emily-in-paris-season-6",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "armed forces of the philippines",
+      "slug": "armed-forces-of-the-philippines",
       "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lakers vs nuggets",
-      "slug": "lakers-vs-nuggets",
-      "traffic": 600,
-      "geos": [
-        "NG",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "rte",
-      "slug": "rte",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mcg boxing day test forecast",
-      "slug": "mcg-boxing-day-test-forecast",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "PH"
       ]
     }
   ]
