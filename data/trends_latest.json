@@ -1,44 +1,39 @@
 {
-  "updated": "2026-12-24T14:01:27+00:00",
+  "updated": "2026-12-24T15:01:26+00:00",
   "items": [
     {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 114000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 33400,
       "geos": [
         "US",
-        "CA",
         "AU",
+        "NZ",
         "SG",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 11200,
-      "geos": [
-        "GB",
+        "PH",
         "IE",
-        "KE"
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "HK"
       ]
     },
     {
-      "topic": "hotstar",
-      "slug": "hotstar",
-      "traffic": 20000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 50000,
       "geos": [
-        "IN"
+        "PH"
       ]
     },
     {
-      "topic": "hobart hurricanes vs melbourne renegades standings",
-      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
-      "traffic": 10500,
+      "topic": "ishan kishan",
+      "slug": "ishan-kishan",
+      "traffic": 10700,
       "geos": [
-        "AU",
+        "IN",
+        "PK",
         "AE"
       ]
     },
@@ -52,51 +47,21 @@
       ]
     },
     {
-      "topic": "india national cricket team",
-      "slug": "india-national-cricket-team",
-      "traffic": 5000,
+      "topic": "sylvester stallone",
+      "slug": "sylvester-stallone",
+      "traffic": 2500,
       "geos": [
-        "IN"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 3400,
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 3000,
       "geos": [
-        "GB",
-        "MY",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 2600,
-      "geos": [
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nhg data breach",
-      "slug": "nhg-data-breach",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 5200,
-      "geos": [
-        "SG",
-        "PK"
+        "AU",
+        "MY"
       ]
     },
     {
@@ -108,24 +73,38 @@
       ]
     },
     {
-      "topic": "gemini ai",
-      "slug": "gemini-ai",
-      "traffic": 5000,
+      "topic": "superintelligence",
+      "slug": "superintelligence",
+      "traffic": 1200,
       "geos": [
-        "PH"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "canadian banks running out of cash",
-      "slug": "canadian-banks-running-out-of-cash",
+      "topic": "dushmantha chameera",
+      "slug": "dushmantha-chameera",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "cuban military",
-      "slug": "cuban-military",
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
+      "traffic": 1200,
+      "geos": [
+        "IE",
+        "MY",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "powerball numbers",
+      "slug": "powerball-numbers",
       "traffic": 1000,
       "geos": [
         "US"
@@ -140,6 +119,40 @@
       ]
     },
     {
+      "topic": "santa tracker live",
+      "slug": "santa-tracker-live",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "umno cabinet resignations malaysia",
+      "slug": "umno-cabinet-resignations-malaysia",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 800,
+      "geos": [
+        "CA",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "sarah geronimo",
       "slug": "sarah-geronimo",
       "traffic": 2000,
@@ -148,32 +161,57 @@
       ]
     },
     {
-      "topic": "singer-songwriter",
-      "slug": "singer-songwriter",
-      "traffic": 1000,
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
+      "traffic": 1500,
       "geos": [
-        "CA"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "bail",
-      "slug": "bail",
+      "topic": "supre",
+      "slug": "supre",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "national transport and safety authority",
+      "slug": "national-transport-and-safety-authority",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "KE"
+      ]
+    },
+    {
+      "topic": "ageing",
+      "slug": "ageing",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mortgage rates",
+      "slug": "mortgage-rates",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "surf adaptado",
+      "slug": "surf-adaptado",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "west melton fire",
       "slug": "west-melton-fire",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "norad santa tracker",
-      "slug": "norad-santa-tracker",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -188,79 +226,45 @@
       ]
     },
     {
-      "topic": "cam crabtree",
-      "slug": "cam-crabtree",
+      "topic": "live cricket",
+      "slug": "live-cricket",
       "traffic": 1000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "cheltenham festival",
-      "slug": "cheltenham-festival",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 500,
-      "geos": [
-        "IE",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "supre",
-      "slug": "supre",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "abhishek sharma",
-      "slug": "abhishek-sharma",
-      "traffic": 700,
-      "geos": [
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "national transport and safety authority",
-      "slug": "national-transport-and-safety-authority",
+      "topic": "earthquake today",
+      "slug": "earthquake-today",
       "traffic": 1000,
       "geos": [
-        "KE"
+        "PH"
       ]
     },
     {
-      "topic": "safaricom",
-      "slug": "safaricom",
+      "topic": "fast food",
+      "slug": "fast-food",
       "traffic": 1000,
       "geos": [
-        "KE"
+        "ZA"
       ]
     },
     {
-      "topic": "d3 t20 trophy",
-      "slug": "d3-t20-trophy",
+      "topic": "snow",
+      "slug": "snow",
       "traffic": 1000,
       "geos": [
-        "PK"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 600,
+      "geos": [
+        "IE",
+        "KE",
+        "GH"
       ]
     }
   ]
