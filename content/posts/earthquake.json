@@ -11,6 +11,7 @@
     "seismic activity"
   ],
   "key_points": [
+    "Moderate earthquakes strike India and Spain while earthquake-proofing discussions continue in California.",
     "A magnitude 3.1 earthquake struck near Ontario and San Bernardino County, California.",
     "The tremor was logged in the early hours of Tuesday, December 22, 2026.",
     "Earthquakes are caused by a sudden release of energy in the Earth's lithosphere.",
@@ -52,6 +53,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Are Earthquake-Proof Buildings Possible? A California Hospital Is Betting on Surviving the Big One.",
+      "url": "https://www.popularmechanics.com/technology/infrastructure/a74782185/are-earthquake-proof-buildings-possible-a-california-hospital-is-betting-on-surviving-the-big-one/",
+      "source": "Popular Mechanics"
+    },
+    {
+      "title": "Moderate mag. 4.4 earthquake - 6 km north of Khandwa, Khandwa district, Madhya Pradesh, India, on Wednesday, Dec 23, 2026, at 11:51 am (Kolkata time)",
+      "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23878151/mag4quake-Dec-23-2026-Madh-Pradesh-Maharashtra-India.html",
+      "source": "Volcano Discovery"
+    },
+    {
+      "title": "M4.4 earthquake strikes near Khandwa, India",
+      "url": "https://cedarnews.net/newstasks/1325355/m4-4-earthquake-strikes-near-khandwa-india/",
+      "source": "cedarnews.net"
+    },
+    {
       "title": "Magnitude 3.1 Earthquake Strikes Near Ontario California",
       "url": "https://www.limapagi.id/en/magnitude-3-1-ontario-earthquake",
       "source": "Limapagi"
@@ -79,10 +95,15 @@
     "credit_url": "https://en.wikipedia.org/wiki/Earthquake"
   },
   "published": "2026-12-22T11:03:49+00:00",
-  "modified": "2026-12-22T11:03:49+00:00",
+  "modified": "2026-12-24T06:12:08+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24T06:12:08+00:00",
+      "html": "<p>While recent attention focused on Southern California, seismic activity made global headlines elsewhere. A moderate 4.4 magnitude earthquake rattled the Khandwa district in Madhya Pradesh, India, midday on Wednesday, December 23, 2026. Meanwhile, European regions also felt the earth move.</p><p>Holiday destinations along Spain's Costa Del Sol experienced what is being described as the worst tremor seen in years. The sudden shaking startled Malaga province right on the day of the Christmas lottery. Fortunately, local authorities confirmed that no structural damage occurred.</p><p>Back in the United States, architectural innovation remains in the spotlight as facilities in earthquake-prone zones look for better ways to withstand major tectonic events.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "How Earthquake Occurs: Lithosphere Energy and Seismic Waves",

@@ -1,49 +1,59 @@
 {
-  "updated": "2026-12-24T05:01:24+00:00",
+  "updated": "2026-12-24T06:01:35+00:00",
   "items": [
     {
-      "topic": "al-ahli vs al-nassr",
-      "slug": "al-ahli-vs-al-nassr",
-      "traffic": 30000,
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 3100,
       "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
         "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
-      "geos": [
-        "AE"
+        "AE",
+        "HK"
       ]
     },
     {
       "topic": "lakers vs nuggets",
       "slug": "lakers-vs-nuggets",
-      "traffic": 2400,
+      "traffic": 2600,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
+        "NG",
+        "KE",
         "AE",
         "HK"
       ]
     },
     {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 1800,
+      "topic": "mavs game",
+      "slug": "mavs-game",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "AE",
-        "HK"
+        "US"
+      ]
+    },
+    {
+      "topic": "asda",
+      "slug": "asda",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "al-ahli vs al-nassr",
+      "slug": "al-ahli-vs-al-nassr",
+      "traffic": 10000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -52,6 +62,23 @@
       "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "mavericks",
+      "slug": "mavericks",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "earthquake",
+      "slug": "earthquake",
+      "traffic": 2000,
+      "geos": [
+        "IN",
+        "IE"
       ]
     },
     {
@@ -64,20 +91,19 @@
       ]
     },
     {
-      "topic": "darius garland",
-      "slug": "darius-garland",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
       "topic": "traffic ticket",
       "slug": "traffic-ticket",
       "traffic": 5000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "22k gold rate december 24",
+      "slug": "22k-gold-rate-december-24",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -89,48 +115,24 @@
       ]
     },
     {
-      "topic": "alberta government data breach",
-      "slug": "alberta-government-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "prince harry news",
-      "slug": "prince-harry-news",
+      "topic": "woolies opening hours",
+      "slug": "woolies-opening-hours",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "flight",
-      "slug": "flight",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "kings",
+      "slug": "kings",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miami heat dancer seizure",
-      "slug": "miami-heat-dancer-seizure",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "keira knightley",
-      "slug": "keira-knightley",
+      "topic": "lakers score",
+      "slug": "lakers-score",
       "traffic": 1000,
       "geos": [
         "US"
@@ -169,19 +171,71 @@
       ]
     },
     {
-      "topic": "sultan ibrahim ministers remain government",
-      "slug": "sultan-ibrahim-ministers-remain-government",
-      "traffic": 2000,
+      "topic": "jamal murray",
+      "slug": "jamal-murray",
+      "traffic": 900,
       "geos": [
-        "MY"
+        "CA",
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "retirement",
-      "slug": "retirement",
+      "topic": "tito sotto children",
+      "slug": "tito-sotto-children",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "earthquake today",
+      "slug": "earthquake-today",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cyber attacks banks",
+      "slug": "cyber-attacks-banks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "vietjet",
+      "slug": "vietjet",
       "traffic": 1000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "luka doncic",
+      "slug": "luka-doncic",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "united arab emirates",
+      "slug": "united-arab-emirates",
+      "traffic": 1200,
+      "geos": [
+        "PH",
+        "PK"
       ]
     },
     {
@@ -193,73 +247,19 @@
       ]
     },
     {
-      "topic": "yanic konan niederhauser",
-      "slug": "yanic-konan-niederhauser",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "game",
-      "slug": "game",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "NG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "blake griffin",
-      "slug": "blake-griffin",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "earthquake",
-      "slug": "earthquake",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "weather dubai",
-      "slug": "weather-dubai",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 1100,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nets vs spurs",
-      "slug": "nets-vs-spurs",
-      "traffic": 500,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA"
-      ]
-    },
-    {
       "topic": "ai",
       "slug": "ai",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "oracle",
+      "slug": "oracle",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
