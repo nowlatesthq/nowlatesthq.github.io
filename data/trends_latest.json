@@ -1,35 +1,49 @@
 {
-  "updated": "2026-12-24T20:01:35+00:00",
+  "updated": "2026-12-24T21:01:20+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 630000,
+      "traffic": 647000,
       "geos": [
+        "IE",
         "ZA",
         "NG",
         "KE",
-        "PK"
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "netflix r-rated thriller views",
+      "slug": "netflix-r-rated-thriller-views",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "ceramica cleopatra vs al ahly",
       "slug": "ceramica-cleopatra-vs-al-ahly",
-      "traffic": 7600,
+      "traffic": 7000,
       "geos": [
-        "CA",
         "ZA",
-        "NG",
-        "KE",
         "AE"
+      ]
+    },
+    {
+      "topic": "johari stays as minister",
+      "slug": "johari-stays-as-minister",
+      "traffic": 10000,
+      "geos": [
+        "MY"
       ]
     },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 7100,
+      "traffic": 5100,
       "geos": [
-        "NZ",
         "SG",
         "HK"
       ]
@@ -37,9 +51,8 @@
     {
       "topic": "trabzonspor vs sebat gençlikspor",
       "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 2400,
+      "traffic": 2300,
       "geos": [
-        "AU",
         "SG",
         "MY",
         "KE",
@@ -48,42 +61,18 @@
       ]
     },
     {
-      "topic": "johari stays as minister",
-      "slug": "johari-stays-as-minister",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "sydney weather",
       "slug": "sydney-weather",
-      "traffic": 1100,
+      "traffic": 2100,
       "geos": [
         "AU",
         "NZ"
       ]
     },
     {
-      "topic": "ford suv toxic fumes recall",
-      "slug": "ford-suv-toxic-fumes-recall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "scarlett johansson netflix sci-fi movie",
-      "slug": "scarlett-johansson-netflix-sci-fi-movie",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bitcoin zcash price rally anthropic",
-      "slug": "bitcoin-zcash-price-rally-anthropic",
-      "traffic": 1000,
+      "topic": "delta plane off runway",
+      "slug": "delta-plane-off-runway",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
@@ -97,29 +86,27 @@
       ]
     },
     {
-      "topic": "beşiktaş vs eskişehirspor",
-      "slug": "besiktas-vs-eskisehirspor",
-      "traffic": 1400,
+      "topic": "tree",
+      "slug": "tree",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "NG",
-        "KE"
+        "NZ"
       ]
     },
     {
-      "topic": "countdown to christmas",
-      "slug": "countdown-to-christmas",
-      "traffic": 2000,
+      "topic": "calima lanzarote airport",
+      "slug": "calima-lanzarote-airport",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "ai",
-      "slug": "ai",
-      "traffic": 2000,
+      "topic": "set for life results",
+      "slug": "set-for-life-results",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -147,11 +134,28 @@
       ]
     },
     {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 2000,
+      "topic": "bank of india",
+      "slug": "bank-of-india",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "latest news",
+      "slug": "latest-news",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "beşiktaş vs eskişehirspor",
+      "slug": "besiktas-vs-eskisehirspor",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "KE"
       ]
     },
     {
@@ -163,40 +167,41 @@
       ]
     },
     {
-      "topic": "taser",
-      "slug": "taser",
+      "topic": "christmas messages",
+      "slug": "christmas-messages",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "KE"
+      ]
+    },
+    {
+      "topic": "caitlin clark",
+      "slug": "caitlin-clark",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bears injury report",
-      "slug": "bears-injury-report",
+      "topic": "dijon lee jr",
+      "slug": "dijon-lee-jr",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "pete hegseth",
-      "slug": "pete-hegseth",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tree",
-      "slug": "tree",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     },
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -221,16 +226,24 @@
       ]
     },
     {
-      "topic": "rain data breach south africa",
-      "slug": "rain-data-breach-south-africa",
-      "traffic": 1000,
+      "topic": "keira knightley",
+      "slug": "keira-knightley",
+      "traffic": 500,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
-      "topic": "young africans",
-      "slug": "young-africans",
+      "topic": "claudia schiffer",
+      "slug": "claudia-schiffer",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "rain data breach south africa",
+      "slug": "rain-data-breach-south-africa",
       "traffic": 1000,
       "geos": [
         "ZA"
@@ -242,22 +255,6 @@
       "traffic": 1000,
       "geos": [
         "HK"
-      ]
-    },
-    {
-      "topic": "bank of india",
-      "slug": "bank-of-india",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "shimla weather",
-      "slug": "shimla-weather",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]
