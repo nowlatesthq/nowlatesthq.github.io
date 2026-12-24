@@ -12,6 +12,7 @@
     "politics"
   ],
   "key_points": [
+    "BBC appeals to the United Nations after Iran labels the broadcaster a military target.",
     "US officials reportedly issued an ultimatum telling Europe to strike a security deal with Putin.",
     "European leadership has pushed back strongly against these reported demands.",
     "South African motorists face grim news regarding upcoming petrol prices.",
@@ -42,6 +43,21 @@
   ],
   "traffic": 5500,
   "sources": [
+    {
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o",
+      "source": "BBC"
+    },
+    {
+      "title": "BBC files UN appeal against Iran after being called ‘military target’",
+      "url": "https://www.timesofisrael.com/liveblog_entry/bbc-files-un-appeal-against-iran-after-being-called-military-target/",
+      "source": "The Times of Israel"
+    },
+    {
+      "title": "BBC Appeals To UN Over “Military Target” Label From Iran",
+      "url": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
+      "source": "Deadline"
+    },
     {
       "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
       "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
@@ -75,8 +91,13 @@
     "credit_url": ""
   },
   "published": "2026-12-23T05:03:18+00:00",
-  "modified": "2026-12-23T05:03:18+00:00",
+  "modified": "2026-12-24T08:06:26+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24T08:06:26+00:00",
+      "html": "<p>International media organizations are taking formal action against state threats. The British Broadcasting Corporation has officially petitioned the United Nations following alarming warnings from Tehran.</p><p>Iranian authorities previously designated the media outlet as a legitimate military target. In response, the broadcasting network escalated the matter to international authorities.</p><p>Details are still emerging regarding the specific actions the United Nations might take following the formal submission. Leadership at the network emphasized the severity of the threat to their personnel and operations abroad.</p>"
+    }
+  ]
 }

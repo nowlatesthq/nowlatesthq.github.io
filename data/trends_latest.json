@@ -1,45 +1,12 @@
 {
-  "updated": "2026-12-24T07:01:22+00:00",
+  "updated": "2026-12-24T08:01:19+00:00",
   "items": [
-    {
-      "topic": "retiree spending increase australia",
-      "slug": "retiree-spending-increase-australia",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 2600,
-      "geos": [
-        "NZ",
-        "SG",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
     {
       "topic": "minister",
       "slug": "minister",
       "traffic": 5000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "lakers vs nuggets",
-      "slug": "lakers-vs-nuggets",
-      "traffic": 2100,
-      "geos": [
-        "NZ",
-        "SG",
-        "NG",
-        "KE",
-        "HK"
       ]
     },
     {
@@ -51,20 +18,50 @@
       ]
     },
     {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 4000,
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 2200,
       "geos": [
+        "SG",
+        "NG",
         "KE",
-        "GH"
+        "HK"
       ]
     },
     {
-      "topic": "kieran maguire man city ffp",
-      "slug": "kieran-maguire-man-city-ffp",
+      "topic": "news",
+      "slug": "news",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "lakers vs nuggets",
+      "slug": "lakers-vs-nuggets",
+      "traffic": 1600,
+      "geos": [
+        "SG",
+        "NG",
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "united arab emirates",
+      "slug": "united-arab-emirates",
+      "traffic": 3000,
+      "geos": [
+        "PH",
+        "PK"
+      ]
+    },
+    {
+      "topic": "haris rauf",
+      "slug": "haris-rauf",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -76,27 +73,11 @@
       ]
     },
     {
-      "topic": "olympic gold medalist retires tennis",
-      "slug": "olympic-gold-medalist-retires-tennis",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "commuting",
       "slug": "commuting",
       "traffic": 2000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "keane barry",
-      "slug": "keane-barry",
-      "traffic": 2000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -108,66 +89,80 @@
       ]
     },
     {
-      "topic": "luka doncic",
-      "slug": "luka-doncic",
+      "topic": "m&s",
+      "slug": "m-s",
       "traffic": 1000,
       "geos": [
-        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ayob khan mydin pitchay",
+      "slug": "ayob-khan-mydin-pitchay",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "rhb",
+      "slug": "rhb",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "banks cyber attacks",
+      "slug": "banks-cyber-attacks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lakers vs denver nuggets",
+      "slug": "lakers-vs-denver-nuggets",
+      "traffic": 1000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "caleb martin",
-      "slug": "caleb-martin",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "rishabh pant",
-      "slug": "rishabh-pant",
+      "topic": "anthony albanese",
+      "slug": "anthony-albanese",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "nitrous oxide canister amanda bynes",
-      "slug": "nitrous-oxide-canister-amanda-bynes",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cyber attacks banks",
-      "slug": "cyber-attacks-banks",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "appeal court adc",
-      "slug": "appeal-court-adc",
+      "topic": "nadra",
+      "slug": "nadra",
       "traffic": 2000,
       "geos": [
-        "NG"
+        "PK"
       ]
     },
     {
-      "topic": "tulane football",
-      "slug": "tulane-football",
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "white",
+      "slug": "white",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anthropic claude opus 5.6",
-      "slug": "anthropic-claude-opus-5-6",
+      "topic": "toyotarou",
+      "slug": "toyotarou",
       "traffic": 500,
       "geos": [
         "US"
@@ -198,59 +193,60 @@
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
       "topic": "zohran mamdani",
       "slug": "zohran-mamdani",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
-        "GB",
         "ZA",
         "MY",
+        "NG",
         "AE"
       ]
     },
     {
-      "topic": "la clippers vs golden state warriors",
-      "slug": "la-clippers-vs-golden-state-warriors",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "ayob khan mydin pitchay",
-      "slug": "ayob-khan-mydin-pitchay",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "rhb",
-      "slug": "rhb",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "anthony albanese",
-      "slug": "anthony-albanese",
+      "topic": "ricky gervais bbc licence fee",
+      "slug": "ricky-gervais-bbc-licence-fee",
       "traffic": 500,
       "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "absa",
+      "slug": "absa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "hur vs ren",
+      "slug": "hur-vs-ren",
+      "traffic": 400,
+      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "snowing australia",
-      "slug": "snowing-australia",
+      "topic": "luka doncic",
+      "slug": "luka-doncic",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "36ers vs wildcats",
+      "slug": "36ers-vs-wildcats",
       "traffic": 500,
       "geos": [
         "AU"
