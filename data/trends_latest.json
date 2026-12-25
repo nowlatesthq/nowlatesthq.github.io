@@ -1,60 +1,83 @@
 {
-  "updated": "2026-12-25T17:01:23+00:00",
+  "updated": "2026-12-25T18:01:24+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 200000,
+      "traffic": 210000,
       "geos": [
+        "KE",
         "PK"
       ]
     },
     {
-      "topic": "66 goals boxing day 1963",
-      "slug": "66-goals-boxing-day-1963",
-      "traffic": 10000,
+      "topic": "angela rippon",
+      "slug": "angela-rippon",
+      "traffic": 20500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "GB",
+        "IE"
       ]
     },
     {
       "topic": "knicks vs spurs",
       "slug": "knicks-vs-spurs",
-      "traffic": 2700,
+      "traffic": 7600,
       "geos": [
-        "IN",
         "AU",
-        "GB",
-        "PH"
+        "SG",
+        "PH",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "myniise app foreigners digital id",
-      "slug": "myniise-app-foreigners-digital-id",
-      "traffic": 5000,
+      "topic": "nba",
+      "slug": "nba",
+      "traffic": 3500,
+      "geos": [
+        "AU",
+        "GB",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "packers vs bears",
+      "slug": "packers-vs-bears",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "malaysia",
+      "slug": "malaysia",
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "earthquake san ramon",
-      "slug": "earthquake-san-ramon",
-      "traffic": 2000,
+      "topic": "boreen",
+      "slug": "boreen",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
-      "topic": "russian cruise missiles",
-      "slug": "russian-cruise-missiles",
+      "topic": "bijan robinson",
+      "slug": "bijan-robinson",
       "traffic": 2000,
       "geos": [
         "US"
@@ -70,19 +93,12 @@
       ]
     },
     {
-      "topic": "nba",
-      "slug": "nba",
-      "traffic": 2000,
+      "topic": "australian snowfall",
+      "slug": "australian-snowfall",
+      "traffic": 1500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "spurs vs knicks",
-      "slug": "spurs-vs-knicks",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "US",
+        "IE"
       ]
     },
     {
@@ -94,8 +110,16 @@
       ]
     },
     {
-      "topic": "trump christmas post",
-      "slug": "trump-christmas-post",
+      "topic": "tobias harris",
+      "slug": "tobias-harris",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dylan harper",
+      "slug": "dylan-harper",
       "traffic": 1000,
       "geos": [
         "US"
@@ -110,41 +134,16 @@
       ]
     },
     {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "boreen",
-      "slug": "boreen",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "IE"
-      ]
-    },
-    {
-      "topic": "ludwig",
-      "slug": "ludwig",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "siya kolisi",
       "slug": "siya-kolisi",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "mandla ncikazi premier soccer league",
+      "slug": "mandla-ncikazi-premier-soccer-league",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -159,29 +158,11 @@
       ]
     },
     {
-      "topic": "passenger train toilet",
-      "slug": "passenger-train-toilet",
+      "topic": "cimb transfer limit changes",
+      "slug": "cimb-transfer-limit-changes",
       "traffic": 2000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "temps",
-      "slug": "temps",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "israel",
-      "slug": "israel",
-      "traffic": 900,
-      "geos": [
-        "NG",
-        "KE",
-        "AE"
       ]
     },
     {
@@ -193,6 +174,14 @@
       ]
     },
     {
+      "topic": "lionel messi",
+      "slug": "lionel-messi",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "2027 vehicle number plates rollout",
       "slug": "2027-vehicle-number-plates-rollout",
       "traffic": 2000,
@@ -201,8 +190,16 @@
       ]
     },
     {
-      "topic": "rhode",
-      "slug": "rhode",
+      "topic": "james wiseman",
+      "slug": "james-wiseman",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jordan clarkson",
+      "slug": "jordan-clarkson",
       "traffic": 500,
       "geos": [
         "US"
@@ -217,35 +214,53 @@
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "australian snowfall",
-      "slug": "australian-snowfall",
+      "topic": "luke littler",
+      "slug": "luke-littler",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "global village",
-      "slug": "global-village",
-      "traffic": 1000,
+      "topic": "home alone 2",
+      "slug": "home-alone-2",
+      "traffic": 700,
       "geos": [
-        "AE"
+        "IE",
+        "HK"
       ]
     },
     {
-      "topic": "richard curtis",
-      "slug": "richard-curtis",
+      "topic": "israel",
+      "slug": "israel",
+      "traffic": 1000,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "famous people",
+      "slug": "famous-people",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "full moon supermoon 2026",
+      "slug": "full-moon-supermoon-2026",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     }
   ]
