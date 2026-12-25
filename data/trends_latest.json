@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:01:26+00:00",
+  "updated": "2026-12-25T11:01:22+00:00",
   "items": [
     {
       "topic": "terremoto",
@@ -18,6 +18,14 @@
       ]
     },
     {
+      "topic": "sk83",
+      "slug": "sk83",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "canada banks",
       "slug": "canada-banks",
       "traffic": 5000,
@@ -26,19 +34,13 @@
       ]
     },
     {
-      "topic": "coach",
-      "slug": "coach",
-      "traffic": 2000,
+      "topic": "nothing phone 4c",
+      "slug": "nothing-phone-4c",
+      "traffic": 3100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia snowfall",
-      "slug": "australia-snowfall",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
+        "PH",
+        "NG",
+        "PK"
       ]
     },
     {
@@ -51,43 +53,35 @@
       ]
     },
     {
+      "topic": "aerial operations over united kingdom",
+      "slug": "aerial-operations-over-united-kingdom",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "queen camilla",
+      "slug": "queen-camilla",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dark matter",
+      "slug": "dark-matter",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "roblox",
       "slug": "roblox",
       "traffic": 2000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "apple tv shows cancelled",
-      "slug": "apple-tv-shows-cancelled",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "full moon supermoon tonight",
-      "slug": "full-moon-supermoon-tonight",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "iraq",
-      "slug": "iraq",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "meta glasses",
-      "slug": "meta-glasses",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -99,40 +93,6 @@
       ]
     },
     {
-      "topic": "domestic worker",
-      "slug": "domestic-worker",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bel powley",
-      "slug": "bel-powley",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "cain dingle",
-      "slug": "cain-dingle",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "what time is eastenders on christmas day",
-      "slug": "what-time-is-eastenders-on-christmas-day",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "nsfas funding shortfall 2027",
       "slug": "nsfas-funding-shortfall-2027",
       "traffic": 2000,
@@ -141,19 +101,11 @@
       ]
     },
     {
-      "topic": "gayton mckenzie lightning strike warning",
-      "slug": "gayton-mckenzie-lightning-strike-warning",
+      "topic": "south africa",
+      "slug": "south-africa",
       "traffic": 2000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "gaji",
-      "slug": "gaji",
-      "traffic": 2000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -166,15 +118,6 @@
       ]
     },
     {
-      "topic": "nick frost",
-      "slug": "nick-frost",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
       "topic": "chatgpt",
       "slug": "chatgpt",
       "traffic": 1000,
@@ -183,18 +126,49 @@
       ]
     },
     {
+      "topic": "coach",
+      "slug": "coach",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "full moon supermoon tonight",
+      "slug": "full-moon-supermoon-tonight",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "nike",
       "slug": "nike",
-      "traffic": 800,
+      "traffic": 1200,
       "geos": [
-        "CA",
         "ZA",
         "AE"
       ]
     },
     {
-      "topic": "history",
-      "slug": "history",
+      "topic": "pastor",
+      "slug": "pastor",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "versant power outages",
+      "slug": "versant-power-outages",
       "traffic": 500,
       "geos": [
         "US"
@@ -209,27 +183,43 @@
       ]
     },
     {
-      "topic": "ukrainian marine corps",
-      "slug": "ukrainian-marine-corps",
+      "topic": "ballinagh",
+      "slug": "ballinagh",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "homelessness",
+      "slug": "homelessness",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "liverpool transfer news",
-      "slug": "liverpool-transfer-news",
+      "topic": "ben shephard",
+      "slug": "ben-shephard",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "south africa",
-      "slug": "south-africa",
+      "topic": "hill-lewis second term vision",
+      "slug": "hill-lewis-second-term-vision",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "cimb default transfer limit change",
+      "slug": "cimb-default-transfer-limit-change",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -241,11 +231,19 @@
       ]
     },
     {
-      "topic": "singapore changi airport",
-      "slug": "singapore-changi-airport",
+      "topic": "hbo",
+      "slug": "hbo",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "HK"
+      ]
+    },
+    {
+      "topic": "west bengal school van accident",
+      "slug": "west-bengal-school-van-accident",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
