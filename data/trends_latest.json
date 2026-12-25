@@ -1,29 +1,54 @@
 {
-  "updated": "2026-12-25T13:01:24+00:00",
+  "updated": "2026-12-25T14:01:37+00:00",
   "items": [
     {
-      "topic": "apple iphone update security",
-      "slug": "apple-iphone-update-security",
-      "traffic": 2000,
+      "topic": "flash flooding",
+      "slug": "flash-flooding",
+      "traffic": 500000,
       "geos": [
         "US"
       ]
     },
     {
+      "topic": "nfl games today",
+      "slug": "nfl-games-today",
+      "traffic": 20200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
       "topic": "tnt katropa vs road warriors",
       "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "foreign visitors digital identity malaysia",
-      "slug": "foreign-visitors-digital-identity-malaysia",
-      "traffic": 2100,
+      "topic": "arrival card",
+      "slug": "arrival-card",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "clarence munyai",
+      "slug": "clarence-munyai",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "IE"
       ]
     },
     {
@@ -35,8 +60,28 @@
       ]
     },
     {
-      "topic": "christmas day parade",
-      "slug": "christmas-day-parade",
+      "topic": "iraq",
+      "slug": "iraq",
+      "traffic": 1100,
+      "geos": [
+        "CA",
+        "NG",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "hank williams jr fan prayers",
+      "slug": "hank-williams-jr-fan-prayers",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is giant eagle open on christmas",
+      "slug": "is-giant-eagle-open-on-christmas",
       "traffic": 1000,
       "geos": [
         "US"
@@ -51,41 +96,65 @@
       ]
     },
     {
-      "topic": "cleaver",
-      "slug": "cleaver",
+      "topic": "florida",
+      "slug": "florida",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IE"
+      ]
+    },
+    {
+      "topic": "aircraft",
+      "slug": "aircraft",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dubai rental dispute rules",
+      "slug": "dubai-rental-dispute-rules",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
       "topic": "fraud",
       "slug": "fraud",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "PH",
         "KE"
       ]
     },
     {
-      "topic": "pope leo",
-      "slug": "pope-leo",
+      "topic": "jb gill",
+      "slug": "jb-gill",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "clarence munyai",
-      "slug": "clarence-munyai",
-      "traffic": 2000,
+      "topic": "victoria secret",
+      "slug": "victoria-secret",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "GB"
       ]
     },
     {
-      "topic": "ci holdings bhd",
-      "slug": "ci-holdings-bhd",
+      "topic": "tnt vs nlex",
+      "slug": "tnt-vs-nlex",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "passenger train toilet",
+      "slug": "passenger-train-toilet",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -108,8 +177,8 @@
       ]
     },
     {
-      "topic": "nothing phone 4c",
-      "slug": "nothing-phone-4c",
+      "topic": "mitchell marsh psl",
+      "slug": "mitchell-marsh-psl",
       "traffic": 2000,
       "geos": [
         "PK"
@@ -124,11 +193,27 @@
       ]
     },
     {
+      "topic": "russia serbia",
+      "slug": "russia-serbia",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "farmers",
       "slug": "farmers",
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "flight to delhi returns changi",
+      "slug": "flight-to-delhi-returns-changi",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -140,109 +225,27 @@
       ]
     },
     {
-      "topic": "florida",
-      "slug": "florida",
+      "topic": "finland",
+      "slug": "finland",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "aircraft",
-      "slug": "aircraft",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "landlord–tenant law",
-      "slug": "landlordtenant-law",
+      "topic": "uae new laws january 2027",
+      "slug": "uae-new-laws-january-2027",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "iraq",
-      "slug": "iraq",
-      "traffic": 700,
-      "geos": [
-        "NG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "jb gill",
-      "slug": "jb-gill",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "victoria secret",
-      "slug": "victoria-secret",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "south africa women's national football team",
-      "slug": "south-africa-women-s-national-football-team",
+      "topic": "lopezes abs-cbn investment commitment",
+      "slug": "lopezes-abs-cbn-investment-commitment",
       "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "passenger train toilet",
-      "slug": "passenger-train-toilet",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bhagwant mann",
-      "slug": "bhagwant-mann",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "julianne moore",
-      "slug": "julianne-moore",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "511",
-      "slug": "511",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "waidi shaibu",
-      "slug": "waidi-shaibu",
-      "traffic": 1000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "murree weather",
-      "slug": "murree-weather",
-      "traffic": 1000,
-      "geos": [
-        "PK"
+        "PH"
       ]
     }
   ]
