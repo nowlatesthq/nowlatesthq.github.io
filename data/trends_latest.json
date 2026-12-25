@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-25T14:01:37+00:00",
+  "updated": "2026-12-25T15:01:25+00:00",
   "items": [
     {
-      "topic": "flash flooding",
-      "slug": "flash-flooding",
+      "topic": "nyc flooding",
+      "slug": "nyc-flooding",
       "traffic": 500000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl games today",
-      "slug": "nfl-games-today",
-      "traffic": 20200,
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 5500,
       "geos": [
-        "US",
-        "CA"
+        "GB",
+        "IE"
       ]
     },
     {
@@ -27,6 +27,14 @@
       ]
     },
     {
+      "topic": "rrb",
+      "slug": "rrb",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "arrival card",
       "slug": "arrival-card",
       "traffic": 5000,
@@ -35,20 +43,19 @@
       ]
     },
     {
-      "topic": "clarence munyai",
-      "slug": "clarence-munyai",
+      "topic": "dubai rental dispute rules",
+      "slug": "dubai-rental-dispute-rules",
       "traffic": 5000,
       "geos": [
-        "ZA"
+        "AE"
       ]
     },
     {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 2200,
+      "topic": "businesstech",
+      "slug": "businesstech",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "IE"
+        "ZA"
       ]
     },
     {
@@ -60,31 +67,22 @@
       ]
     },
     {
-      "topic": "iraq",
-      "slug": "iraq",
-      "traffic": 1100,
+      "topic": "toronto blue jays",
+      "slug": "toronto-blue-jays",
+      "traffic": 1200,
       "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "vladimir putin",
+      "slug": "vladimir-putin",
+      "traffic": 900,
+      "geos": [
+        "US",
         "CA",
-        "NG",
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "hank williams jr fan prayers",
-      "slug": "hank-williams-jr-fan-prayers",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is giant eagle open on christmas",
-      "slug": "is-giant-eagle-open-on-christmas",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IE"
       ]
     },
     {
@@ -96,60 +94,27 @@
       ]
     },
     {
+      "topic": "flight to delhi returns changi",
+      "slug": "flight-to-delhi-returns-changi",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "harry potter tv series",
+      "slug": "harry-potter-tv-series",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "florida",
       "slug": "florida",
       "traffic": 2000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "aircraft",
-      "slug": "aircraft",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "dubai rental dispute rules",
-      "slug": "dubai-rental-dispute-rules",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 2200,
-      "geos": [
-        "PH",
-        "KE"
-      ]
-    },
-    {
-      "topic": "jb gill",
-      "slug": "jb-gill",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "victoria secret",
-      "slug": "victoria-secret",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tnt vs nlex",
-      "slug": "tnt-vs-nlex",
-      "traffic": 2000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -161,11 +126,11 @@
       ]
     },
     {
-      "topic": "cimb default transfer limit change",
-      "slug": "cimb-default-transfer-limit-change",
-      "traffic": 2000,
+      "topic": "boxing day sale deals",
+      "slug": "boxing-day-sale-deals",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
@@ -177,14 +142,6 @@
       ]
     },
     {
-      "topic": "mitchell marsh psl",
-      "slug": "mitchell-marsh-psl",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
       "topic": "gabriel pwamang acting chief justice",
       "slug": "gabriel-pwamang-acting-chief-justice",
       "traffic": 2000,
@@ -193,8 +150,24 @@
       ]
     },
     {
-      "topic": "russia serbia",
-      "slug": "russia-serbia",
+      "topic": "nfl playoff standings week 16",
+      "slug": "nfl-playoff-standings-week-16",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "universal studios",
+      "slug": "universal-studios",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jalen brunson",
+      "slug": "jalen-brunson",
       "traffic": 500,
       "geos": [
         "US"
@@ -209,16 +182,8 @@
       ]
     },
     {
-      "topic": "flight to delhi returns changi",
-      "slug": "flight-to-delhi-returns-changi",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
+      "topic": "malaysia",
+      "slug": "malaysia",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -241,8 +206,45 @@
       ]
     },
     {
-      "topic": "lopezes abs-cbn investment commitment",
-      "slug": "lopezes-abs-cbn-investment-commitment",
+      "topic": "iraq",
+      "slug": "iraq",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "MY",
+        "KE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "israel",
+      "slug": "israel",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "awkwafina",
+      "slug": "awkwafina",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bbc schedule",
+      "slug": "bbc-schedule",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nlex vs tnt",
+      "slug": "nlex-vs-tnt",
       "traffic": 1000,
       "geos": [
         "PH"
