@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:01:24+00:00",
+  "updated": "2026-12-25T05:01:26+00:00",
   "items": [
     {
       "topic": "weather",
@@ -7,6 +7,14 @@
       "traffic": 200000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "sydney flooding",
+      "slug": "sydney-flooding",
+      "traffic": 50000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -20,11 +28,47 @@
       ]
     },
     {
+      "topic": "nfl standings eagles",
+      "slug": "nfl-standings-eagles",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texans nfl standings",
+      "slug": "texans-nfl-standings",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 10100,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
       "topic": "police",
       "slug": "police",
       "traffic": 10000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "eagles vs texans",
+      "slug": "eagles-vs-texans",
+      "traffic": 2800,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH",
+        "IE"
       ]
     },
     {
@@ -37,43 +81,76 @@
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 3500,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "eagles vs texans",
-      "slug": "eagles-vs-texans",
-      "traffic": 1800,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH",
-        "IE"
-      ]
-    },
-    {
       "topic": "coach",
       "slug": "coach",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 1100,
+      "topic": "nfl draft order",
+      "slug": "nfl-draft-order",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "SG",
-        "PH",
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "newsom chiquita canyon state emergency",
+      "slug": "newsom-chiquita-canyon-state-emergency",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "will anderson jr.",
+      "slug": "will-anderson-jr",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "overloaded bus n2",
+      "slug": "overloaded-bus-n2",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "australian snowfall",
+      "slug": "australian-snowfall",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "herbie farnworth",
+      "slug": "herbie-farnworth",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jake paul",
+      "slug": "jake-paul",
+      "traffic": 2500,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "cyber attacks kiwisaver",
+      "slug": "cyber-attacks-kiwisaver",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -93,45 +170,54 @@
       ]
     },
     {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
-      "traffic": 1000,
+      "topic": "gaji",
+      "slug": "gaji",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "overloaded bus n2",
-      "slug": "overloaded-bus-n2",
-      "traffic": 2000,
+      "topic": "rrb ntpc ug exam city intimation slip",
+      "slug": "rrb-ntpc-ug-exam-city-intimation-slip",
+      "traffic": 1000,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 900,
+      "geos": [
+        "SG",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "christmas tree",
+      "slug": "christmas-tree",
+      "traffic": 700,
+      "geos": [
+        "GB",
         "ZA"
       ]
     },
     {
-      "topic": "herbie farnworth",
-      "slug": "herbie-farnworth",
-      "traffic": 1000,
+      "topic": "natasha akpoti-uduaghan interrogated efcc",
+      "slug": "natasha-akpoti-uduaghan-interrogated-efcc",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "NG"
       ]
     },
     {
-      "topic": "iran news",
-      "slug": "iran-news",
-      "traffic": 1000,
+      "topic": "custodian of the two holy mosques",
+      "slug": "custodian-of-the-two-holy-mosques",
+      "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nike",
-      "slug": "nike",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "PH",
-        "HK"
+        "PK"
       ]
     },
     {
@@ -144,40 +230,16 @@
       ]
     },
     {
-      "topic": "sony playstation",
-      "slug": "sony-playstation",
+      "topic": "marshawn lynch",
+      "slug": "marshawn-lynch",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nancy guthrie",
-      "slug": "nancy-guthrie",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robin williams",
-      "slug": "robin-williams",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "los angeles",
-      "slug": "los-angeles",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "musk criticizes panetta over starlink",
-      "slug": "musk-criticizes-panetta-over-starlink",
+      "topic": "tom brady",
+      "slug": "tom-brady",
       "traffic": 500,
       "geos": [
         "US"
@@ -189,71 +251,6 @@
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "sharjah fc vs al ain fc standings",
-      "slug": "sharjah-fc-vs-al-ain-fc-standings",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "harry potter",
-      "slug": "harry-potter",
-      "traffic": 600,
-      "geos": [
-        "IE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "eagles",
-      "slug": "eagles",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "eastenders lauren",
-      "slug": "eastenders-lauren",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tito sotto iii",
-      "slug": "tito-sotto-iii",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "gaji",
-      "slug": "gaji",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "cedric doumbe",
-      "slug": "cedric-doumbe",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "oppo coloros 17",
-      "slug": "oppo-coloros-17",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     }
   ]
