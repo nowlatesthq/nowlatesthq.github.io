@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-25T05:01:26+00:00",
+  "updated": "2026-12-25T06:01:25+00:00",
   "items": [
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "sydney flooding",
-      "slug": "sydney-flooding",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -28,42 +12,42 @@
       ]
     },
     {
-      "topic": "nfl standings eagles",
-      "slug": "nfl-standings-eagles",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "texans nfl standings",
-      "slug": "texans-nfl-standings",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 10100,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
       "topic": "police",
       "slug": "police",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "SG"
       ]
     },
     {
+      "topic": "roblox",
+      "slug": "roblox",
+      "traffic": 5500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "canada cash",
+      "slug": "canada-cash",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hacker",
+      "slug": "hacker",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "eagles vs texans",
       "slug": "eagles-vs-texans",
-      "traffic": 2800,
+      "traffic": 3100,
       "geos": [
         "GB",
         "NZ",
@@ -72,77 +56,79 @@
       ]
     },
     {
-      "topic": "ceramica cleopatra fc vs al ahly sc standings",
-      "slug": "ceramica-cleopatra-fc-vs-al-ahly-sc-standings",
-      "traffic": 7000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
       "geos": [
-        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "mohamed bin zayed al nahyan",
+      "slug": "mohamed-bin-zayed-al-nahyan",
+      "traffic": 5000,
+      "geos": [
         "AE"
       ]
     },
     {
-      "topic": "coach",
-      "slug": "coach",
+      "topic": "eid al fitr 2027 uae",
+      "slug": "eid-al-fitr-2027-uae",
       "traffic": 5000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "SG",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "norad santa tracker christmas eve",
+      "slug": "norad-santa-tracker-christmas-eve",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "nfl draft order",
-      "slug": "nfl-draft-order",
+      "topic": "melanie lynskey",
+      "slug": "melanie-lynskey",
+      "traffic": 2100,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "apple tv shows cancelled",
+      "slug": "apple-tv-shows-cancelled",
       "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "chicago weather",
+      "slug": "chicago-weather",
+      "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "newsom chiquita canyon state emergency",
-      "slug": "newsom-chiquita-canyon-state-emergency",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "will anderson jr.",
-      "slug": "will-anderson-jr",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "overloaded bus n2",
-      "slug": "overloaded-bus-n2",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "australian snowfall",
-      "slug": "australian-snowfall",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "herbie farnworth",
-      "slug": "herbie-farnworth",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "NG"
       ]
     },
     {
@@ -154,19 +140,27 @@
       ]
     },
     {
-      "topic": "mohamed bin zayed al nahyan",
-      "slug": "mohamed-bin-zayed-al-nahyan",
+      "topic": "australia",
+      "slug": "australia",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "ceramica cleopatra fc vs al ahly sc standings",
+      "slug": "ceramica-cleopatra-fc-vs-al-ahly-sc-standings",
       "traffic": 2000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "eid al fitr 2027 uae",
-      "slug": "eid-al-fitr-2027-uae",
-      "traffic": 2000,
+      "topic": "stock market today",
+      "slug": "stock-market-today",
+      "traffic": 1000,
       "geos": [
-        "AE"
+        "GB"
       ]
     },
     {
@@ -178,30 +172,12 @@
       ]
     },
     {
-      "topic": "rrb ntpc ug exam city intimation slip",
-      "slug": "rrb-ntpc-ug-exam-city-intimation-slip",
-      "traffic": 1000,
+      "topic": "elon musk",
+      "slug": "elon-musk",
+      "traffic": 600,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 900,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "christmas tree",
-      "slug": "christmas-tree",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "ZA"
+        "CA",
+        "GB"
       ]
     },
     {
@@ -213,44 +189,67 @@
       ]
     },
     {
-      "topic": "custodian of the two holy mosques",
-      "slug": "custodian-of-the-two-holy-mosques",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "christmas messages",
-      "slug": "christmas-messages",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "marshawn lynch",
-      "slug": "marshawn-lynch",
+      "topic": "miami heat dancer collapse",
+      "slug": "miami-heat-dancer-collapse",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom brady",
-      "slug": "tom-brady",
+      "topic": "countdown to christmas",
+      "slug": "countdown-to-christmas",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "australia",
-      "slug": "australia",
+      "topic": "jonah lomu",
+      "slug": "jonah-lomu",
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "domestic worker",
+      "slug": "domestic-worker",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "uae lottery lucky day postponed",
+      "slug": "uae-lottery-lucky-day-postponed",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "eastenders lauren",
+      "slug": "eastenders-lauren",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cape town",
+      "slug": "cape-town",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
       ]
     }
   ]

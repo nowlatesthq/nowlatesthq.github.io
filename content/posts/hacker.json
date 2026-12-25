@@ -11,6 +11,7 @@
     "tech news"
   ],
   "key_points": [
+    "Supr&eacute; reveals a major breach during the Christmas shopping season may have exposed 32,000 customer credit card details.",
     "Australian government bodies pulled online services offline during the Christmas break due to a cyber-attack crisis.",
     "Dutch prosecutors revealed shocking murder-for-hire allegations against an accused ShinyHunters hacker targeting a Google researcher.",
     "Security experts warn that the digital horse has bolted and attacks could increase in the new year.",
@@ -50,6 +51,21 @@
   "traffic": 5100,
   "sources": [
     {
+      "title": "Supré reveals 32,000 credit card details may have been stolen by hackers",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "Card details stolen in major hack on popular label",
+      "url": "https://www.afr.com/technology/card-details-stolen-in-major-hack-on-popular-label-20261225-p61os7",
+      "source": "AFR"
+    },
+    {
+      "title": "Shoppers’ bank details exposed in major Christmas cyberattack",
+      "url": "https://www.news24.com.au/news/australia/shoppers-bank-details-exposed-as-supr-confirms-major-christmas-cyberattack-affecting-32462-customers/news-story/37d19502fa55439a092d720df8d83a5d",
+      "source": "News24"
+    },
+    {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "source": "The Guardian"
@@ -87,8 +103,13 @@
     "credit_url": "https://www.flickr.com/photos/31797858@N00/8442476626"
   },
   "published": "2026-12-23T03:07:31+00:00",
-  "modified": "2026-12-23T03:07:31+00:00",
+  "modified": "2026-12-25T06:02:07+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-25T06:02:07+00:00",
+      "html": "<p>A fresh cyber security threat has hit the retail sector in Australia. Fashion brand Supr&eacute; disclosed that malicious actors may have accessed as many as 32,000 credit card records. The incident struck during the holiday shopping season, exposing sensitive banking information belonging to customers.</p><p>While authorities previously reported wider government disruptions over the Christmas break, this latest breach zeroes in on commercial retail security. Details are still emerging regarding the full extent of the data compromise and the methods used by the attackers.</p>"
+    }
+  ]
 }
