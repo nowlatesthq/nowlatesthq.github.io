@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-25T09:01:25+00:00",
+  "updated": "2026-12-25T10:01:26+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
+      "topic": "terremoto",
+      "slug": "terremoto",
+      "traffic": 5000,
       "geos": [
-        "KE"
+        "US"
+      ]
+    },
+    {
+      "topic": "colston loveland",
+      "slug": "colston-loveland",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -18,36 +26,36 @@
       ]
     },
     {
+      "topic": "coach",
+      "slug": "coach",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia snowfall",
+      "slug": "australia-snowfall",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "harry potter",
+      "slug": "harry-potter",
+      "traffic": 2500,
+      "geos": [
+        "NZ",
+        "PK"
+      ]
+    },
+    {
       "topic": "roblox",
       "slug": "roblox",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
-      "topic": "terremoto",
-      "slug": "terremoto",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bowl game",
-      "slug": "bowl-game",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nintendo",
-      "slug": "nintendo",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -59,27 +67,35 @@
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
+      "topic": "full moon supermoon tonight",
+      "slug": "full-moon-supermoon-tonight",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "grocery stores open on christmas day",
-      "slug": "grocery-stores-open-on-christmas-day",
+      "topic": "iraq",
+      "slug": "iraq",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "cyber attacks kiwisaver",
-      "slug": "cyber-attacks-kiwisaver",
+      "topic": "meta glasses",
+      "slug": "meta-glasses",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cleaver",
+      "slug": "cleaver",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -88,6 +104,48 @@
       "traffic": 2000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "bel powley",
+      "slug": "bel-powley",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "cain dingle",
+      "slug": "cain-dingle",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "what time is eastenders on christmas day",
+      "slug": "what-time-is-eastenders-on-christmas-day",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nsfas funding shortfall 2027",
+      "slug": "nsfas-funding-shortfall-2027",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "gayton mckenzie lightning strike warning",
+      "slug": "gayton-mckenzie-lightning-strike-warning",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -108,6 +166,15 @@
       ]
     },
     {
+      "topic": "nick frost",
+      "slug": "nick-frost",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
       "topic": "chatgpt",
       "slug": "chatgpt",
       "traffic": 1000,
@@ -116,64 +183,42 @@
       ]
     },
     {
-      "topic": "christmas greetings",
-      "slug": "christmas-greetings",
-      "traffic": 2000,
+      "topic": "nike",
+      "slug": "nike",
+      "traffic": 800,
       "geos": [
-        "NG"
+        "CA",
+        "ZA",
+        "AE"
       ]
     },
     {
-      "topic": "christmas messages",
-      "slug": "christmas-messages",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "meta glasses",
-      "slug": "meta-glasses",
+      "topic": "history",
+      "slug": "history",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris henchy arrested",
-      "slug": "chris-henchy-arrested",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cleaver",
-      "slug": "cleaver",
+      "topic": "foreign visitors digital identity malaysia",
+      "slug": "foreign-visitors-digital-identity-malaysia",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "death notice",
-      "slug": "death-notice",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "ps5",
-      "slug": "ps5",
+      "topic": "ukrainian marine corps",
+      "slug": "ukrainian-marine-corps",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jd",
-      "slug": "jd",
+      "topic": "liverpool transfer news",
+      "slug": "liverpool-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
@@ -182,22 +227,6 @@
     {
       "topic": "south africa",
       "slug": "south-africa",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "nsfas funding shortfall 2027",
-      "slug": "nsfas-funding-shortfall-2027",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "gayton mckenzie lightning strike warning",
-      "slug": "gayton-mckenzie-lightning-strike-warning",
       "traffic": 1000,
       "geos": [
         "ZA"
@@ -217,31 +246,6 @@
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "holiday food hardship after bills",
-      "slug": "holiday-food-hardship-after-bills",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "finnish air force shot down drone",
-      "slug": "finnish-air-force-shot-down-drone",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     }
   ]
