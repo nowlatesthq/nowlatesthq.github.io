@@ -1,20 +1,12 @@
 {
-  "updated": "2026-12-25T12:01:19+00:00",
+  "updated": "2026-12-25T13:01:24+00:00",
   "items": [
     {
-      "topic": "mateta man utd january move",
-      "slug": "mateta-man-utd-january-move",
-      "traffic": 5000,
+      "topic": "apple iphone update security",
+      "slug": "apple-iphone-update-security",
+      "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 5000,
-      "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -23,23 +15,6 @@
       "traffic": 5000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "harry potter",
-      "slug": "harry-potter",
-      "traffic": 3000,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "record warm christmas morning uk",
-      "slug": "record-warm-christmas-morning-uk",
-      "traffic": 2000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -52,20 +27,27 @@
       ]
     },
     {
-      "topic": "kate middleton",
-      "slug": "kate-middleton",
-      "traffic": 1100,
+      "topic": "christmas snowfall in australia",
+      "slug": "christmas-snowfall-in-australia",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "weather in chicago",
-      "slug": "weather-in-chicago",
+      "topic": "christmas day parade",
+      "slug": "christmas-day-parade",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "harry potter",
+      "slug": "harry-potter",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -77,41 +59,25 @@
       ]
     },
     {
-      "topic": "ballinagh",
-      "slug": "ballinagh",
-      "traffic": 2000,
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2100,
       "geos": [
-        "IE"
+        "PH",
+        "KE"
       ]
     },
     {
-      "topic": "nothing phone 4c",
-      "slug": "nothing-phone-4c",
-      "traffic": 2200,
-      "geos": [
-        "NG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "donald trump christmas",
-      "slug": "donald-trump-christmas",
+      "topic": "pope leo",
+      "slug": "pope-leo",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "nsfas funding shortfall 2027",
-      "slug": "nsfas-funding-shortfall-2027",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "south africa",
-      "slug": "south-africa",
+      "topic": "clarence munyai",
+      "slug": "clarence-munyai",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -126,44 +92,35 @@
       ]
     },
     {
-      "topic": "hbo",
-      "slug": "hbo",
+      "topic": "cimb default transfer limit change",
+      "slug": "cimb-default-transfer-limit-change",
       "traffic": 2000,
       "geos": [
-        "HK"
+        "MY"
       ]
     },
     {
-      "topic": "chatgpt",
-      "slug": "chatgpt",
+      "topic": "qantas christmas flight cancellations",
+      "slug": "qantas-christmas-flight-cancellations",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "nike",
-      "slug": "nike",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
+      "topic": "nothing phone 4c",
+      "slug": "nothing-phone-4c",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "PK"
       ]
     },
     {
-      "topic": "buffalo weather",
-      "slug": "buffalo-weather",
-      "traffic": 500,
+      "topic": "gabriel pwamang acting chief justice",
+      "slug": "gabriel-pwamang-acting-chief-justice",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "GH"
       ]
     },
     {
@@ -183,60 +140,53 @@
       ]
     },
     {
-      "topic": "harry potter series",
-      "slug": "harry-potter-series",
+      "topic": "florida",
+      "slug": "florida",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "aircraft",
+      "slug": "aircraft",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "landlord–tenant law",
+      "slug": "landlordtenant-law",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "irandu vaanam movie",
-      "slug": "irandu-vaanam-movie",
+      "topic": "iraq",
+      "slug": "iraq",
       "traffic": 700,
       "geos": [
-        "MY",
+        "NG",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "tyson fury 34m loss",
-      "slug": "tyson-fury-34m-loss",
+      "topic": "jb gill",
+      "slug": "jb-gill",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "full moon supermoon 2026",
-      "slug": "full-moon-supermoon-2026",
+      "topic": "victoria secret",
+      "slug": "victoria-secret",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "playstation 5",
-      "slug": "playstation-5",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "homelessness",
-      "slug": "homelessness",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "clarence munyai",
-      "slug": "clarence-munyai",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
       ]
     },
     {
@@ -245,6 +195,54 @@
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "passenger train toilet",
+      "slug": "passenger-train-toilet",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bhagwant mann",
+      "slug": "bhagwant-mann",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "julianne moore",
+      "slug": "julianne-moore",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "511",
+      "slug": "511",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "waidi shaibu",
+      "slug": "waidi-shaibu",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "murree weather",
+      "slug": "murree-weather",
+      "traffic": 1000,
+      "geos": [
+        "PK"
       ]
     }
   ]

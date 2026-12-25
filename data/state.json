@@ -1,9 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/bank/",
-    "https://nowlatesthq.github.io/tnt-katropa-vs-road-warriors/",
-    "https://nowlatesthq.github.io/weather-in-chicago/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2026-12-25": 40
   },
