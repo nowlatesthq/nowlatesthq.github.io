@@ -1,47 +1,6 @@
 {
-  "updated": "2026-12-25T08:01:48+00:00",
+  "updated": "2026-12-25T09:01:25+00:00",
   "items": [
-    {
-      "topic": "rain",
-      "slug": "rain",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "snow ontario",
-      "slug": "snow-ontario",
-      "traffic": 20000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 30000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 20000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "canada banks",
-      "slug": "canada-banks",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "weather",
       "slug": "weather",
@@ -51,32 +10,28 @@
       ]
     },
     {
-      "topic": "uzbekistan vs thailand",
-      "slug": "uzbekistan-vs-thailand",
-      "traffic": 5500,
+      "topic": "canada banks",
+      "slug": "canada-banks",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 3600,
-      "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "PK"
+        "CA"
       ]
     },
     {
       "topic": "roblox",
       "slug": "roblox",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "CA",
         "IE"
+      ]
+    },
+    {
+      "topic": "terremoto",
+      "slug": "terremoto",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -88,28 +43,11 @@
       ]
     },
     {
-      "topic": "cape town",
-      "slug": "cape-town",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
       "topic": "nintendo",
       "slug": "nintendo",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "mo salah",
-      "slug": "mo-salah",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
@@ -118,6 +56,14 @@
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "nbl",
+      "slug": "nbl",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -145,14 +91,6 @@
       ]
     },
     {
-      "topic": "toyota solid state battery car",
-      "slug": "toyota-solid-state-battery-car",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
       "topic": "gaji",
       "slug": "gaji",
       "traffic": 2000,
@@ -161,11 +99,28 @@
       ]
     },
     {
-      "topic": "frank ocean",
-      "slug": "frank-ocean",
+      "topic": "tasmania",
+      "slug": "tasmania",
+      "traffic": 1100,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "chatgpt",
+      "slug": "chatgpt",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "christmas greetings",
+      "slug": "christmas-greetings",
+      "traffic": 2000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -177,19 +132,19 @@
       ]
     },
     {
-      "topic": "merry xmas",
-      "slug": "merry-xmas",
+      "topic": "meta glasses",
+      "slug": "meta-glasses",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonah lomu",
-      "slug": "jonah-lomu",
-      "traffic": 1000,
+      "topic": "chris henchy arrested",
+      "slug": "chris-henchy-arrested",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -201,11 +156,59 @@
       ]
     },
     {
-      "topic": "celtic f.c.",
-      "slug": "celtic-f-c",
+      "topic": "death notice",
+      "slug": "death-notice",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "ps5",
+      "slug": "ps5",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "jd",
+      "slug": "jd",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "south africa",
+      "slug": "south-africa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "nsfas funding shortfall 2027",
+      "slug": "nsfas-funding-shortfall-2027",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "gayton mckenzie lightning strike warning",
+      "slug": "gayton-mckenzie-lightning-strike-warning",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "lebuh raya",
+      "slug": "lebuh-raya",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -217,6 +220,15 @@
       ]
     },
     {
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
       "topic": "holiday food hardship after bills",
       "slug": "holiday-food-hardship-after-bills",
       "traffic": 500,
@@ -225,28 +237,11 @@
       ]
     },
     {
-      "topic": "boxing day test start time",
-      "slug": "boxing-day-test-start-time",
+      "topic": "finnish air force shot down drone",
+      "slug": "finnish-air-force-shot-down-drone",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "christmas greetings",
-      "slug": "christmas-greetings",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "sunday igboho seyi makinde dispute",
-      "slug": "sunday-igboho-seyi-makinde-dispute",
-      "traffic": 1000,
-      "geos": [
-        "NG"
       ]
     }
   ]

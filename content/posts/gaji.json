@@ -11,6 +11,7 @@
     "world"
   ],
   "key_points": [
+    "Malaysian online discussions focus on civil servant payment schedules, cost of living pressures, and minimum wage proposals.",
     "A Malaysian father called an HR department to complain about his child's salary, only to receive shocking news about warning letters.",
     "An Indonesian man fell into a war trap after being promised lucrative work wages abroad.",
     "Forty-six Indonesian citizens reportedly joined Russian forces as mercenary soldiers.",
@@ -44,6 +45,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Penjawat awam perlu tunggu 35 hari untuk gaji seterusnya",
+      "url": "https://www.utusan.com.my/nasional/2026/12/penjawat-awam-perlu-tunggu-35-hari-untuk-gaji-seterusnya/",
+      "source": "Utusan Malaysia"
+    },
+    {
+      "title": "Harga barang dan sewa rumah meningkat, adakah gaji rakyat Malaysia masih mencukupi?",
+      "url": "https://newswav.com/article/harga-barang-dan-sewa-rumah-meningkat-adakah-gaji-rakyat-malaysia-masih-men-A2612_hdm0MI",
+      "source": "Newswav"
+    },
+    {
+      "title": "Kenaikan gaji minimum RM2,000 rangsang kuasa beli luar bandar",
+      "url": "https://newswav.com/article/kenaikan-gaji-minimum-rm2-000-rangsang-kuasa-beli-luar-bandar-A2612_b8u3uF",
+      "source": "Newswav"
+    },
+    {
       "title": "Bapa telefon HR persoal gaji anak tak naik, terus terkedu saat diberitahu tentang dua surat amaran!",
       "url": "https://suria.my/terkini/viral/bapa-telefon-hr-persoal-gaji-anak-tak-naik-terus-terkedu-saat-diberitahu-tentang-dua-surat-amaran/",
       "source": "Suria FM"
@@ -71,8 +87,13 @@
     "credit_url": ""
   },
   "published": "2026-12-21T02:04:34+00:00",
-  "modified": "2026-12-21T02:04:34+00:00",
+  "modified": "2026-12-25T09:04:16+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-25T09:04:16+00:00",
+      "html": "<p>Online discussions regarding compensation across Malaysia have shifted toward broader economic realities.</p><p>Civil servants face an unusual wait of thirty-five days before receiving their next payment, sparking widespread online conversation. Meanwhile, rising costs for rent and everyday goods have intensified public debate over whether current earnings remain adequate for households. On a different note, proposals for a higher minimum wage of two thousand ringgit are drawing attention for their potential to boost purchasing power in rural areas. As financial pressures mount, digital platforms continue to buzz with questions about livelihood sustainability.</p>"
+    }
+  ]
 }
