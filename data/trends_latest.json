@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:01:22+00:00",
+  "updated": "2026-12-25T20:01:23+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -13,16 +13,13 @@
     {
       "topic": "knicks vs spurs",
       "slug": "knicks-vs-spurs",
-      "traffic": 9900,
+      "traffic": 13400,
       "geos": [
-        "AU",
         "NZ",
         "SG",
         "PH",
-        "IE",
         "ZA",
         "MY",
-        "NG",
         "KE",
         "AE",
         "GH"
@@ -31,136 +28,124 @@
     {
       "topic": "nba",
       "slug": "nba",
-      "traffic": 8400,
+      "traffic": 2400,
       "geos": [
-        "AU",
         "NZ",
         "SG",
-        "PH",
-        "IE",
         "ZA",
         "MY",
+        "NG",
         "HK"
       ]
     },
     {
-      "topic": "heat vs celtics",
-      "slug": "heat-vs-celtics",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "plymouth nh flooding today",
-      "slug": "plymouth-nh-flooding-today",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arrival card",
-      "slug": "arrival-card",
-      "traffic": 10000,
+      "topic": "myniise app foreigners digital id",
+      "slug": "myniise-app-foreigners-digital-id",
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "rome odunze",
-      "slug": "rome-odunze",
+      "topic": "nfl",
+      "slug": "nfl",
       "traffic": 2100,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "siya kolisi",
-      "slug": "siya-kolisi",
-      "traffic": 5000,
-      "geos": [
+        "AU",
         "ZA"
       ]
     },
     {
-      "topic": "delta goodrem",
-      "slug": "delta-goodrem",
+      "topic": "manti te'o",
+      "slug": "manti-te-o",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "flights diverted lanzarote",
-      "slug": "flights-diverted-lanzarote",
+      "topic": "ryan clark",
+      "slug": "ryan-clark",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "freddie flintoff",
-      "slug": "freddie-flintoff",
+      "topic": "movies",
+      "slug": "movies",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "king charles christmas",
-      "slug": "king-charles-christmas",
-      "traffic": 2000,
+      "topic": "bears vs packers",
+      "slug": "bears-vs-packers",
+      "traffic": 1400,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "apple",
-      "slug": "apple",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 1500,
-      "geos": [
+        "IN",
         "AU",
-        "IE"
+        "NZ",
+        "ZA"
       ]
     },
     {
-      "topic": "xavier mckinney",
-      "slug": "xavier-mckinney",
+      "topic": "celtics vs heat",
+      "slug": "celtics-vs-heat",
+      "traffic": 1300,
+      "geos": [
+        "IN",
+        "AU",
+        "PH",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "hilary swank",
+      "slug": "hilary-swank",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "russian cruise missiles",
+      "slug": "russian-cruise-missiles",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "china",
+      "slug": "china",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "detención",
+      "slug": "detencion",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ben johnson",
-      "slug": "ben-johnson",
+      "topic": "kay adams",
+      "slug": "kay-adams",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "playstation security warning ps5",
-      "slug": "playstation-security-warning-ps5",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bears roster",
-      "slug": "bears-roster",
+      "topic": "chad ochocinco",
+      "slug": "chad-ochocinco",
       "traffic": 1000,
       "geos": [
         "US"
@@ -175,58 +160,40 @@
       ]
     },
     {
-      "topic": "flight to delhi returns changi",
-      "slug": "flight-to-delhi-returns-changi",
+      "topic": "malaysia",
+      "slug": "malaysia",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "bears vs packers",
-      "slug": "bears-vs-packers",
-      "traffic": 900,
-      "geos": [
-        "AU",
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "trent alexander-arnold",
-      "slug": "trent-alexander-arnold",
+      "topic": "the beast the chase",
+      "slug": "the-beast-the-chase",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "h&m",
-      "slug": "h-m",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mandla ncikazi premier soccer league",
-      "slug": "mandla-ncikazi-premier-soccer-league",
+      "topic": "nba games today",
+      "slug": "nba-games-today",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
-      "topic": "punjab election congress candidate list",
-      "slug": "punjab-election-congress-candidate-list",
+      "topic": "epfo provident fund amnesty extension",
+      "slug": "epfo-provident-fund-amnesty-extension",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "pj 2.1 covid variant australia",
-      "slug": "pj-2-1-covid-variant-australia",
+      "topic": "football scores",
+      "slug": "football-scores",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -249,19 +216,54 @@
       ]
     },
     {
-      "topic": "montez sweat",
-      "slug": "montez-sweat",
+      "topic": "eden hazard",
+      "slug": "eden-hazard",
+      "traffic": 1200,
+      "geos": [
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "wednesday season 3",
+      "slug": "wednesday-season-3",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "farmers",
-      "slug": "farmers",
-      "traffic": 1000,
+      "topic": "mr. irrelevant",
+      "slug": "mr-irrelevant",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "jumanji",
+      "slug": "jumanji",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "IE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "michael aspel",
+      "slug": "michael-aspel",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "euro millions",
+      "slug": "euro-millions",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
