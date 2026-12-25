@@ -12,6 +12,7 @@
     "cybersecurity"
   ],
   "key_points": [
+    "Canadian financial authorities report holiday cash withdrawals surging above normal seasonal levels amidst broader debates over cashless commerce.",
     "Banking stocks dropped during early morning trading sessions.",
     "The market shift followed an official cybersecurity warning from Bank Negara.",
     "Banking associations confirmed that public deposits and funds remain secure.",
@@ -43,6 +44,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Here’s what Canada’s big banks say after reports of banks running low on cash",
+      "url": "https://www.ctvnews.ca/business/article/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
+      "source": "CTV News"
+    },
+    {
+      "title": "Are cashless businesses going out of style? What experts think",
+      "url": "https://www.thestar.com/business/cashless-businesses-need-to-rethink-payment-model-amid-ai-enabled-cyberattacks-experts-say/article_39712109-0f02-4c72-ab06-bf4de4fb0260.html",
+      "source": "Toronto Star"
+    },
+    {
+      "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+      "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
+      "source": "Global News"
+    },
+    {
       "title": "Banking stocks slide in early trade after Bank Negara's cybersecurity warning",
       "url": "https://www.nst.com.my/business/corporate/2026/12/1603287/banking-stocks-slide-early-trade-after-bank-negaras",
       "source": "NST Online"
@@ -70,8 +86,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Bank"
   },
   "published": "2026-12-21T05:05:47+00:00",
-  "modified": "2026-12-21T05:05:47+00:00",
+  "modified": "2026-12-25T12:01:34+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-25T12:01:34+00:00",
+      "html": "<p>Fresh developments reveal that financial institutions are facing heavy strain regarding physical currency. Recent reports highlight concerns surrounding financial hubs running short on actual funds. Meanwhile, officials at the Bank of Canada noted that public currency withdrawals have surged well past typical holiday seasonal patterns.</p><p>As these liquidity and physical currency pressures mount, industry watchers are also debating the broader future of entirely paperless transactions. Experts continue to weigh whether operations relying solely on digital payments might be falling out of favor. At this stage, comprehensive details regarding the exact regional impacts are still emerging.</p>"
+    }
+  ]
 }
