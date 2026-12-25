@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T02:01:40+00:00",
+  "updated": "2026-12-25T03:01:35+00:00",
   "items": [
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 200000,
+      "geos": [
+        "PK"
+      ]
+    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -12,19 +20,22 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 50000,
+      "topic": "coach",
+      "slug": "coach",
+      "traffic": 5000,
       "geos": [
-        "PK"
+        "GB"
       ]
     },
     {
-      "topic": "stock market holidays",
-      "slug": "stock-market-holidays",
-      "traffic": 5000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2500,
       "geos": [
-        "IN"
+        "AU",
+        "SG",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -36,35 +47,22 @@
       ]
     },
     {
-      "topic": "the rookie north",
-      "slug": "the-rookie-north",
-      "traffic": 2000,
+      "topic": "cedric doumbe",
+      "slug": "cedric-doumbe",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "the rookie season 9 return",
-      "slug": "the-rookie-season-9-return",
-      "traffic": 2000,
+      "topic": "eagles vs texans",
+      "slug": "eagles-vs-texans",
+      "traffic": 1300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "overloaded bus n2",
-      "slug": "overloaded-bus-n2",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "christmas tv christmas eve",
-      "slug": "christmas-tv-christmas-eve",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "GB",
+        "NZ",
+        "PH"
       ]
     },
     {
@@ -77,29 +75,11 @@
       ]
     },
     {
-      "topic": "banking cyber attack",
-      "slug": "banking-cyber-attack",
+      "topic": "iran news",
+      "slug": "iran-news",
       "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "eagles vs texans",
-      "slug": "eagles-vs-texans",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 2100,
-      "geos": [
-        "SG",
-        "PH"
+        "AU"
       ]
     },
     {
@@ -112,25 +92,65 @@
       ]
     },
     {
-      "topic": "cedric doumbe",
-      "slug": "cedric-doumbe",
+      "topic": "jude law",
+      "slug": "jude-law",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mike mcdaniel",
+      "slug": "mike-mcdaniel",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pak'nsave",
+      "slug": "pak-nsave",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "eid al fitr 2027 uae",
+      "slug": "eid-al-fitr-2027-uae",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
       "topic": "artificial intelligence",
       "slug": "artificial-intelligence",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "NZ",
         "IE"
       ]
     },
     {
-      "topic": "kings",
-      "slug": "kings",
+      "topic": "overloaded bus n2",
+      "slug": "overloaded-bus-n2",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bus",
+      "slug": "bus",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "artificial intelligence cyber threats australia",
+      "slug": "artificial-intelligence-cyber-threats-australia",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -146,15 +166,6 @@
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
       "topic": "natasha akpoti-uduaghan interrogated efcc",
       "slug": "natasha-akpoti-uduaghan-interrogated-efcc",
       "traffic": 2000,
@@ -163,67 +174,61 @@
       ]
     },
     {
-      "topic": "greenland",
-      "slug": "greenland",
+      "topic": "nike",
+      "slug": "nike",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "PH",
+        "HK"
+      ]
+    },
+    {
+      "topic": "zach ertz",
+      "slug": "zach-ertz",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "foxnews",
-      "slug": "foxnews",
+      "topic": "chiquita canyon landfill",
+      "slug": "chiquita-canyon-landfill",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cooper dejean",
-      "slug": "cooper-dejean",
+      "topic": "kaimi fairbairn",
+      "slug": "kaimi-fairbairn",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "texans score",
-      "slug": "texans-score",
+      "topic": "pro bowl voting",
+      "slug": "pro-bowl-voting",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom welling",
-      "slug": "tom-welling",
+      "topic": "jean smart",
+      "slug": "jean-smart",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pak'nsave",
-      "slug": "pak-nsave",
-      "traffic": 1000,
+      "topic": "waffle house near me",
+      "slug": "waffle-house-near-me",
+      "traffic": 500,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "planet rugby",
-      "slug": "planet-rugby",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -235,19 +240,20 @@
       ]
     },
     {
-      "topic": "eid al fitr 2027 uae",
-      "slug": "eid-al-fitr-2027-uae",
+      "topic": "sharjah fc vs al ain fc standings",
+      "slug": "sharjah-fc-vs-al-ain-fc-standings",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "sharjah fc vs al ain fc standings",
-      "slug": "sharjah-fc-vs-al-ain-fc-standings",
-      "traffic": 1000,
+      "topic": "galaxy s27 pro specs leak",
+      "slug": "galaxy-s27-pro-specs-leak",
+      "traffic": 400,
       "geos": [
-        "AE"
+        "US",
+        "IN"
       ]
     }
   ]
