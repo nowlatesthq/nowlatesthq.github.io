@@ -1,37 +1,29 @@
 {
-  "updated": "2026-12-25T15:01:25+00:00",
+  "updated": "2026-12-25T16:01:23+00:00",
   "items": [
     {
-      "topic": "nyc flooding",
-      "slug": "nyc-flooding",
-      "traffic": 500000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 300000,
       "geos": [
-        "US"
+        "IN",
+        "PK"
       ]
     },
     {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 5500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "tnt katropa vs road warriors",
-      "slug": "tnt-katropa-vs-road-warriors",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "rrb",
-      "slug": "rrb",
-      "traffic": 5000,
+      "topic": "lottery sambad night",
+      "slug": "lottery-sambad-night",
+      "traffic": 50000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -43,19 +35,12 @@
       ]
     },
     {
-      "topic": "dubai rental dispute rules",
-      "slug": "dubai-rental-dispute-rules",
-      "traffic": 5000,
+      "topic": "harry potter tv series",
+      "slug": "harry-potter-tv-series",
+      "traffic": 2100,
       "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "businesstech",
-      "slug": "businesstech",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
+        "SG",
+        "NG"
       ]
     },
     {
@@ -67,22 +52,36 @@
       ]
     },
     {
-      "topic": "toronto blue jays",
-      "slug": "toronto-blue-jays",
-      "traffic": 1200,
+      "topic": "singer",
+      "slug": "singer",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "vladimir putin",
-      "slug": "vladimir-putin",
-      "traffic": 900,
+      "topic": "nieve",
+      "slug": "nieve",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA",
-        "IE"
+        "US"
+      ]
+    },
+    {
+      "topic": "robert irwin",
+      "slug": "robert-irwin",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "toronto blue jays",
+      "slug": "toronto-blue-jays",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -96,14 +95,6 @@
     {
       "topic": "flight to delhi returns changi",
       "slug": "flight-to-delhi-returns-changi",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -126,48 +117,59 @@
       ]
     },
     {
-      "topic": "boxing day sale deals",
-      "slug": "boxing-day-sale-deals",
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "IE"
+      ]
+    },
+    {
+      "topic": "trump canada auto tariffs deadline",
+      "slug": "trump-canada-auto-tariffs-deadline",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "russian cruise missile",
+      "slug": "russian-cruise-missile",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "queen camilla seasonal flu",
+      "slug": "queen-camilla-seasonal-flu",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "qantas christmas flight cancellations",
-      "slug": "qantas-christmas-flight-cancellations",
-      "traffic": 1000,
+      "topic": "israel",
+      "slug": "israel",
+      "traffic": 700,
       "geos": [
-        "AU"
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "gabriel pwamang acting chief justice",
-      "slug": "gabriel-pwamang-acting-chief-justice",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "nfl playoff standings week 16",
-      "slug": "nfl-playoff-standings-week-16",
+      "topic": "mookie betts",
+      "slug": "mookie-betts",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "universal studios",
-      "slug": "universal-studios",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jalen brunson",
-      "slug": "jalen-brunson",
+      "topic": "iphone 15",
+      "slug": "iphone-15",
       "traffic": 500,
       "geos": [
         "US"
@@ -190,61 +192,56 @@
       ]
     },
     {
-      "topic": "finland",
-      "slug": "finland",
+      "topic": "boreen ie",
+      "slug": "boreen-ie",
       "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "uae new laws january 2027",
-      "slug": "uae-new-laws-january-2027",
+      "topic": "jennifer grey",
+      "slug": "jennifer-grey",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "david attenborough",
+      "slug": "david-attenborough",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "daniel radcliffe",
+      "slug": "daniel-radcliffe",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "full moon supermoon 2026",
+      "slug": "full-moon-supermoon-2026",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "PH"
       ]
     },
     {
-      "topic": "iraq",
-      "slug": "iraq",
-      "traffic": 600,
-      "geos": [
-        "ZA",
-        "MY",
-        "KE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "israel",
-      "slug": "israel",
-      "traffic": 600,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "awkwafina",
-      "slug": "awkwafina",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bbc schedule",
-      "slug": "bbc-schedule",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nlex vs tnt",
-      "slug": "nlex-vs-tnt",
+      "topic": "lotto result december 25 2026",
+      "slug": "lotto-result-december-25-2026",
       "traffic": 1000,
       "geos": [
         "PH"
