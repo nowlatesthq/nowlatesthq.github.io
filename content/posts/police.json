@@ -11,6 +11,7 @@
     "australia"
   ],
   "key_points": [
+    "New reporting highlights an unrelated bus rampage and insurance claims, while no fresh operational updates have emerged regarding the New South Wales police cyber attacks.",
     "NSW police, Legal Aid, and TAFE have been targeted in a series of cyber attacks.",
     "Investigators blame unsophisticated hackers for the widespread security breaches.",
     "The Prime Minister has made a major call to shut down vulnerable systems."
@@ -33,6 +34,21 @@
   ],
   "traffic": 2000,
   "sources": [
+    {
+      "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
+      "url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
+      "source": "CNA"
+    },
+    {
+      "title": "Bus rampage on Dec 23: GTA-like incident has netizens asking questions, here are some answers",
+      "url": "https://www.asiaone.com/singapore/police-chase-bus-rampage-questions-answers",
+      "source": "AsiaOne.com"
+    },
+    {
+      "title": "Bus hits 45 vehicles: Owners can claim from their own insurers first, says broker",
+      "url": "https://www.zaobao.com.sg/en/news/singapore/bus-hits-45-vehicles-owners-can-claim-their-own-insurers-first-says-broker",
+      "source": "联合早报"
+    },
     {
       "title": "‘SHUT DOWN’: PM’s major call as energy giant and legal aid hit by hacks",
       "url": "https://www.news.com.au/finance/cyberattacks-live/live-coverage/27588df9df472d3a9f3eb60bb3954360",
@@ -61,8 +77,13 @@
     "credit_url": "https://www.flickr.com/photos/8764442@N07/2933565129"
   },
   "published": "2026-12-16T04:05:18+00:00",
-  "modified": "2026-12-16T04:05:18+00:00",
+  "modified": "2026-12-25T02:02:08+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-25T02:02:08+00:00",
+      "html": "<p>Recent reports focus heavily on unrelated transit incidents, specifically a bus rampage on December 23 where a driver was shot. Experts have analyzed that shooting as effective and proportionate, while insurance brokers note that owners of the forty-five vehicles struck during the chaos can initially claim through their own insurers. These transportation events have sparked online discussions comparing the episode to Grand Theft Auto.</p><p>Regarding the major cyber security breaches that previously targeted New South Wales police, Legal Aid, and TAFE institutions, no fresh operational details have emerged in the latest briefings. Investigations continue into the unsophisticated hackers behind the widespread network intrusions, and officials are assessing the fallout following the Prime Minister's directive to take vulnerable systems offline. Specific updates on the restoration of these targeted government and educational databases remain limited as authorities work to secure compromised digital infrastructure.</p>"
+    }
+  ]
 }

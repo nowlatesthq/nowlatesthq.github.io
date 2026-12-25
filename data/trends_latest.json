@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:01:22+00:00",
+  "updated": "2026-12-25T02:01:40+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -12,20 +12,51 @@
       ]
     },
     {
-      "topic": "holiday winter storm blackouts america",
-      "slug": "holiday-winter-storm-blackouts-america",
-      "traffic": 5000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 50000,
       "geos": [
-        "AU"
+        "PK"
       ]
     },
     {
-      "topic": "ryan seacrest",
-      "slug": "ryan-seacrest",
-      "traffic": 2200,
+      "topic": "stock market holidays",
+      "slug": "stock-market-holidays",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "the rookie north",
+      "slug": "the-rookie-north",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the rookie season 9 return",
+      "slug": "the-rookie-season-9-return",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "overloaded bus n2",
+      "slug": "overloaded-bus-n2",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -46,11 +77,29 @@
       ]
     },
     {
-      "topic": "texans vs eagles",
-      "slug": "texans-vs-eagles",
+      "topic": "banking cyber attack",
+      "slug": "banking-cyber-attack",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "eagles vs texans",
+      "slug": "eagles-vs-texans",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "PH"
       ]
     },
     {
@@ -63,61 +112,46 @@
       ]
     },
     {
-      "topic": "cédric doumbé",
+      "topic": "cedric doumbe",
       "slug": "cedric-doumbe",
-      "traffic": 1500,
+      "traffic": 2000,
       "geos": [
-        "CA",
         "PH"
       ]
     },
     {
-      "topic": "overloaded bus n2",
-      "slug": "overloaded-bus-n2",
-      "traffic": 2000,
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 1100,
       "geos": [
-        "ZA"
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "bus",
-      "slug": "bus",
-      "traffic": 2000,
+      "topic": "kings",
+      "slug": "kings",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "eagles vs texans",
-      "slug": "eagles-vs-texans",
+      "topic": "christmas tree",
+      "slug": "christmas-tree",
       "traffic": 700,
       "geos": [
-        "AU",
-        "GB"
+        "GB",
+        "ZA"
       ]
     },
     {
-      "topic": "netflix cancelled xo kitty",
-      "slug": "netflix-cancelled-xo-kitty",
+      "topic": "jake paul",
+      "slug": "jake-paul",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "arnold schwarzenegger",
-      "slug": "arnold-schwarzenegger",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -129,27 +163,75 @@
       ]
     },
     {
-      "topic": "givespree lucy guo",
-      "slug": "givespree-lucy-guo",
+      "topic": "greenland",
+      "slug": "greenland",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jayson herewini money laundering verdict",
-      "slug": "jayson-herewini-money-laundering-verdict",
+      "topic": "foxnews",
+      "slug": "foxnews",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cooper dejean",
+      "slug": "cooper-dejean",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texans score",
+      "slug": "texans-score",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tom welling",
+      "slug": "tom-welling",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pak'nsave",
+      "slug": "pak-nsave",
       "traffic": 1000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "mothership",
-      "slug": "mothership",
+      "topic": "liam lawson",
+      "slug": "liam-lawson",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "planet rugby",
+      "slug": "planet-rugby",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "mohamed bin zayed al nahyan",
+      "slug": "mohamed-bin-zayed-al-nahyan",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -161,96 +243,11 @@
       ]
     },
     {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 1100,
+      "topic": "sharjah fc vs al ain fc standings",
+      "slug": "sharjah-fc-vs-al-ain-fc-standings",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "weather amritsar",
-      "slug": "weather-amritsar",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "air canada",
-      "slug": "air-canada",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sydney to hobart",
-      "slug": "sydney-to-hobart",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adhure hum adhure tum",
-      "slug": "adhure-hum-adhure-tum",
-      "traffic": 700,
-      "geos": [
-        "PK",
         "AE"
-      ]
-    },
-    {
-      "topic": "christmas tree",
-      "slug": "christmas-tree",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "merry christmas",
-      "slug": "merry-christmas",
-      "traffic": 1000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "nothing phone 4c price",
-      "slug": "nothing-phone-4c-price",
-      "traffic": 1000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "justice pwamang replaces baffoe-bonnie",
-      "slug": "justice-pwamang-replaces-baffoe-bonnie",
-      "traffic": 1000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "christmas messages",
-      "slug": "christmas-messages",
-      "traffic": 600,
-      "geos": [
-        "NG",
-        "GH"
       ]
     }
   ]
