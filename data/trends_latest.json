@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T00:01:24+00:00",
+  "updated": "2026-12-26T01:01:24+00:00",
   "items": [
     {
-      "topic": "flights canceled",
-      "slug": "flights-canceled",
-      "traffic": 500000,
+      "topic": "afc standings",
+      "slug": "afc-standings",
+      "traffic": 100000,
       "geos": [
         "US"
       ]
@@ -12,81 +12,70 @@
     {
       "topic": "aus vs nz",
       "slug": "aus-vs-nz",
-      "traffic": 60800,
+      "traffic": 21200,
       "geos": [
-        "AU",
         "NZ",
         "IE",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 23000,
-      "geos": [
-        "IN",
-        "SG",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 5600,
-      "geos": [
-        "IN",
-        "NZ",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "kerala lottery results suvarna keralam",
-      "slug": "kerala-lottery-results-suvarna-keralam",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nba",
-      "slug": "nba",
-      "traffic": 4400,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "HK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "jake weatherald",
-      "slug": "jake-weatherald",
-      "traffic": 7000,
-      "geos": [
-        "IN",
-        "AU"
+        "ZA"
       ]
     },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 50000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 15000,
+      "geos": [
+        "SG",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
+      "traffic": 6300,
+      "geos": [
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "coach",
+      "slug": "coach",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rams vs seahawks",
+      "slug": "rams-vs-seahawks",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "elon musk",
+      "slug": "elon-musk",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -100,7 +89,7 @@
     {
       "topic": "celtics vs heat",
       "slug": "celtics-vs-heat",
-      "traffic": 2600,
+      "traffic": 3600,
       "geos": [
         "ZA",
         "NG",
@@ -110,11 +99,11 @@
       ]
     },
     {
-      "topic": "ahmad zahid hamidi",
-      "slug": "ahmad-zahid-hamidi",
-      "traffic": 5000,
+      "topic": "martha stewart",
+      "slug": "martha-stewart",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
@@ -126,20 +115,31 @@
       ]
     },
     {
-      "topic": "tyrese maxey",
-      "slug": "tyrese-maxey",
-      "traffic": 1100,
+      "topic": "timberwolves vs thunder",
+      "slug": "timberwolves-vs-thunder",
+      "traffic": 1200,
       "geos": [
-        "US",
-        "CA"
+        "AU",
+        "GB",
+        "PH"
       ]
     },
     {
-      "topic": "missile",
-      "slug": "missile",
+      "topic": "knicks vs spurs",
+      "slug": "knicks-vs-spurs",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "bryce james",
+      "slug": "bryce-james",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -151,60 +151,36 @@
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "quentin grimes",
-      "slug": "quentin-grimes",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 800,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "hola",
-      "slug": "hola",
+      "topic": "steve smith",
+      "slug": "steve-smith",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "adem bona",
-      "slug": "adem-bona",
-      "traffic": 500,
+      "topic": "lakers",
+      "slug": "lakers",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA",
-        "PH"
+        "CA"
       ]
     },
     {
-      "topic": "knicks vs spurs",
-      "slug": "knicks-vs-spurs",
-      "traffic": 1500,
+      "topic": "nfl score",
+      "slug": "nfl-score",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "nba",
+      "slug": "nba",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "PK"
       ]
     },
     {
@@ -216,70 +192,78 @@
       ]
     },
     {
-      "topic": "tacko fall",
-      "slug": "tacko-fall",
+      "topic": "nfl",
+      "slug": "nfl",
+      "traffic": 700,
+      "geos": [
+        "ZA",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "retirement benefits social security",
+      "slug": "retirement-benefits-social-security",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kevin hart",
-      "slug": "kevin-hart",
+      "topic": "emanuel wilson",
+      "slug": "emanuel-wilson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jaylen brown",
-      "slug": "jaylen-brown",
-      "traffic": 400,
+      "topic": "hamlin",
+      "slug": "hamlin",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB",
-        "PH"
+        "US"
+      ]
+    },
+    {
+      "topic": "davante adams",
+      "slug": "davante-adams",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "black caps",
+      "slug": "black-caps",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "accessibility",
+      "slug": "accessibility",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore weather",
+      "slug": "singapore-weather",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
       "topic": "broncos vs bills",
       "slug": "broncos-vs-bills",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "NZ",
         "PH"
-      ]
-    },
-    {
-      "topic": "dj moore",
-      "slug": "dj-moore",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nba standings",
-      "slug": "nba-standings",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "sia delhi flight return",
-      "slug": "sia-delhi-flight-return",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "joe brady",
-      "slug": "joe-brady",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
