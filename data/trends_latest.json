@@ -1,38 +1,41 @@
 {
-  "updated": "2026-12-26T04:01:20+00:00",
+  "updated": "2026-12-26T05:01:26+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
+      "topic": "melbourne to hobart weather cancellation",
+      "slug": "melbourne-to-hobart-weather-cancellation",
+      "traffic": 20000,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "warriors vs nuggets",
-      "slug": "warriors-vs-nuggets",
-      "traffic": 8100,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ",
-        "SG",
-        "PH",
-        "MY"
+        "AU"
       ]
     },
     {
       "topic": "lakers vs 76ers",
       "slug": "lakers-vs-76ers",
-      "traffic": 5700,
+      "traffic": 6500,
       "geos": [
+        "IE",
         "ZA",
         "NG",
         "KE",
         "AE",
-        "HK",
         "GH"
+      ]
+    },
+    {
+      "topic": "warriors vs nuggets",
+      "slug": "warriors-vs-nuggets",
+      "traffic": 3300,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
       ]
     },
     {
@@ -54,10 +57,9 @@
     {
       "topic": "timberwolves vs thunder",
       "slug": "timberwolves-vs-thunder",
-      "traffic": 2500,
+      "traffic": 2100,
       "geos": [
         "GB",
-        "NZ",
         "SG",
         "ZA",
         "MY",
@@ -65,23 +67,12 @@
       ]
     },
     {
-      "topic": "news cyber attack",
-      "slug": "news-cyber-attack",
-      "traffic": 5000,
+      "topic": "aus vs nz",
+      "slug": "aus-vs-nz",
+      "traffic": 5200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "celtics vs heat",
-      "slug": "celtics-vs-heat",
-      "traffic": 2900,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -93,19 +84,19 @@
       ]
     },
     {
-      "topic": "russia",
-      "slug": "russia",
+      "topic": "marvin bagley",
+      "slug": "marvin-bagley",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 5000,
+      "topic": "nikola jokic",
+      "slug": "nikola-jokic",
+      "traffic": 2000,
       "geos": [
-        "PK"
+        "US"
       ]
     },
     {
@@ -117,17 +108,16 @@
       ]
     },
     {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
-      "traffic": 2200,
+      "topic": "meghan markle news",
+      "slug": "meghan-markle-news",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "danny green",
-      "slug": "danny-green",
+      "topic": "yaxel lendeborg",
+      "slug": "yaxel-lendeborg",
       "traffic": 1000,
       "geos": [
         "US"
@@ -148,31 +138,48 @@
       "geos": [
         "NZ",
         "SG",
-        "PH",
+        "NG",
         "GH"
       ]
     },
     {
-      "topic": "harry potter tv series hermione",
-      "slug": "harry-potter-tv-series-hermione",
+      "topic": "celtics vs heat",
+      "slug": "celtics-vs-heat",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "pasukan bola sepak kebangsaan afrika selatan",
+      "slug": "pasukan-bola-sepak-kebangsaan-afrika-selatan",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "aday mara",
-      "slug": "aday-mara",
-      "traffic": 800,
+      "topic": "christian braun",
+      "slug": "christian-braun",
+      "traffic": 600,
       "geos": [
-        "CA",
-        "AU",
+        "US",
         "PH"
       ]
     },
     {
-      "topic": "royal christmas message",
-      "slug": "royal-christmas-message",
+      "topic": "chandigarh mc election result 2026",
+      "slug": "chandigarh-mc-election-result-2026",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "clint eastwood funeral",
+      "slug": "clint-eastwood-funeral",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -196,77 +203,68 @@
       ]
     },
     {
-      "topic": "from season 5",
-      "slug": "from-season-5",
+      "topic": "paddy pimblett",
+      "slug": "paddy-pimblett",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "calvin johnson record",
-      "slug": "calvin-johnson-record",
+      "topic": "masked singer",
+      "slug": "masked-singer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jackie chan",
-      "slug": "jackie-chan",
-      "traffic": 1000,
+      "topic": "masked singer season 15",
+      "slug": "masked-singer-season-15",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "jokic",
+      "slug": "jokic",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jenny mccarthy",
+      "slug": "jenny-mccarthy",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "seahawks vs rams",
       "slug": "seahawks-vs-rams",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "white",
-      "slug": "white",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "usm alger vs mc alger standings",
-      "slug": "usm-alger-vs-mc-alger-standings",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "NZ"
       ]
     },
     {
-      "topic": "pasukan bola sepak kebangsaan afrika selatan",
-      "slug": "pasukan-bola-sepak-kebangsaan-afrika-selatan",
+      "topic": "pakistan",
+      "slug": "pakistan",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "AE"
       ]
     },
     {
-      "topic": "gui santos",
-      "slug": "gui-santos",
-      "traffic": 400,
+      "topic": "nfl",
+      "slug": "nfl",
+      "traffic": 700,
       "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "a child called stay",
-      "slug": "a-child-called-stay",
-      "traffic": 1000,
-      "geos": [
-        "NG"
+        "ZA",
+        "AE"
       ]
     }
   ]
