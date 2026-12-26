@@ -1,14 +1,12 @@
 {
-  "updated": "2026-12-26T09:01:27+00:00",
+  "updated": "2026-12-26T10:01:21+00:00",
   "items": [
     {
       "topic": "south africa vs england",
       "slug": "south-africa-vs-england",
-      "traffic": 62500,
+      "traffic": 63000,
       "geos": [
-        "AU",
         "SG",
-        "ZA",
         "MY",
         "PK",
         "AE"
@@ -17,21 +15,23 @@
     {
       "topic": "sa vs eng",
       "slug": "sa-vs-eng",
-      "traffic": 4000,
+      "traffic": 5200,
       "geos": [
         "US",
         "CA",
-        "NZ"
+        "NZ",
+        "IE"
       ]
     },
     {
       "topic": "artificial intelligence",
       "slug": "artificial-intelligence",
-      "traffic": 2000,
+      "traffic": 3300,
       "geos": [
         "US",
         "SG",
         "PH",
+        "ZA",
         "MY",
         "NG",
         "KE",
@@ -42,30 +42,17 @@
     {
       "topic": "weather",
       "slug": "weather",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "boreen game ireland",
+      "slug": "boreen-game-ireland",
       "traffic": 10000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "western sydney wanderers fc vs newcastle jets",
-      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "warriors vs nuggets",
-      "slug": "warriors-vs-nuggets",
-      "traffic": 2700,
-      "geos": [
-        "NZ",
-        "SG",
-        "HK",
-        "GH"
+        "IE"
       ]
     },
     {
@@ -77,6 +64,14 @@
       ]
     },
     {
+      "topic": "mount alvernia hospital",
+      "slug": "mount-alvernia-hospital",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "rsaf maritime medevac december 25",
       "slug": "rsaf-maritime-medevac-december-25",
       "traffic": 5000,
@@ -85,41 +80,11 @@
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 1900,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "gus atkinson",
-      "slug": "gus-atkinson",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "kick",
-      "slug": "kick",
+      "topic": "nor easter bomb cyclone",
+      "slug": "nor-easter-bomb-cyclone",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "fuel prices",
-      "slug": "fuel-prices",
-      "traffic": 5000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -131,11 +96,32 @@
       ]
     },
     {
-      "topic": "dvla new rfid number plates",
-      "slug": "dvla-new-rfid-number-plates",
-      "traffic": 5000,
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 1500,
       "geos": [
-        "GH"
+        "NZ",
+        "SG",
+        "PH",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "rightmove",
+      "slug": "rightmove",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ceasefire ukraine",
+      "slug": "ceasefire-ukraine",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -155,45 +141,11 @@
       ]
     },
     {
-      "topic": "qantas flights",
-      "slug": "qantas-flights",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "clint eastwood actor",
-      "slug": "clint-eastwood-actor",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "shane van gisbergen",
-      "slug": "shane-van-gisbergen",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "jofra archer",
-      "slug": "jofra-archer",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
       "topic": "ollie robinson",
       "slug": "ollie-robinson",
-      "traffic": 1400,
+      "traffic": 1600,
       "geos": [
-        "GB",
+        "AU",
         "PK",
         "AE"
       ]
@@ -207,14 +159,6 @@
       ]
     },
     {
-      "topic": "mount alvernia hospital",
-      "slug": "mount-alvernia-hospital",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "uae january 2027 fuel forecast",
       "slug": "uae-january-2027-fuel-forecast",
       "traffic": 2000,
@@ -223,20 +167,62 @@
       ]
     },
     {
-      "topic": "sone aluko",
-      "slug": "sone-aluko",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
+      "topic": "boxing day tv",
+      "slug": "boxing-day-tv",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs newcastle jets",
+      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "NZ",
+        "SG"
+      ]
+    },
+    {
       "topic": "passport fraud",
       "slug": "passport-fraud",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "PK",
         "AE"
+      ]
+    },
+    {
+      "topic": "oppo a7 ultra battery specs",
+      "slug": "oppo-a7-ultra-battery-specs",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "india women's national cricket team",
+      "slug": "india-women-s-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "flights canceled",
+      "slug": "flights-canceled",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -248,13 +234,28 @@
       ]
     },
     {
-      "topic": "coronation street",
-      "slug": "coronation-street",
+      "topic": "cody walker",
+      "slug": "cody-walker",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sta vs sco",
+      "slug": "sta-vs-sco",
       "traffic": 700,
       "geos": [
-        "AU",
-        "NZ",
-        "IE"
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "peter kigia",
+      "slug": "peter-kigia",
+      "traffic": 2000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -263,14 +264,6 @@
       "traffic": 1000,
       "geos": [
         "AE"
-      ]
-    },
-    {
-      "topic": "football games today",
-      "slug": "football-games-today",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
