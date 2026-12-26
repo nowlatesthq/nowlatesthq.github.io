@@ -1,17 +1,15 @@
 {
-  "updated": "2026-12-26T12:01:21+00:00",
+  "updated": "2026-12-26T13:01:19+00:00",
   "items": [
     {
       "topic": "aston villa vs leeds",
       "slug": "aston-villa-vs-leeds",
-      "traffic": 17400,
+      "traffic": 40200,
       "geos": [
-        "US",
-        "IN",
         "CA",
         "AU",
-        "GB",
         "SG",
+        "PH",
         "IE",
         "MY",
         "NG",
@@ -21,138 +19,84 @@
       ]
     },
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 21000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
       "geos": [
-        "SG",
-        "AE"
+        "GH"
       ]
     },
     {
       "topic": "artificial intelligence",
       "slug": "artificial-intelligence",
-      "traffic": 4900,
+      "traffic": 3200,
       "geos": [
-        "CA",
         "SG",
         "PH",
-        "KE",
-        "HK",
         "GH"
       ]
     },
     {
-      "topic": "sydney sixers vs brisbane heat standings",
-      "slug": "sydney-sixers-vs-brisbane-heat-standings",
-      "traffic": 7200,
+      "topic": "sheffield united vs middlesbrough",
+      "slug": "sheffield-united-vs-middlesbrough",
+      "traffic": 1400,
       "geos": [
+        "US",
         "AU",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "club brugge vs charleroi",
+      "slug": "club-brugge-vs-charleroi",
+      "traffic": 2100,
+      "geos": [
+        "IN",
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 3000,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "sydney sixers vs brisbane heat",
+      "slug": "sydney-sixers-vs-brisbane-heat",
+      "traffic": 2500,
+      "geos": [
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "donald trump cuba",
-      "slug": "donald-trump-cuba",
-      "traffic": 5200,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "boreen game ireland",
-      "slug": "boreen-game-ireland",
-      "traffic": 10000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "aj odudu mariella frostrup",
-      "slug": "aj-odudu-mariella-frostrup",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 2700,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "cyberattack on new world pak nsave",
-      "slug": "cyberattack-on-new-world-pak-nsave",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "mount alvernia hospital",
-      "slug": "mount-alvernia-hospital",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mahli beardman",
-      "slug": "mahli-beardman",
-      "traffic": 2200,
+      "topic": "lance morris",
+      "slug": "lance-morris",
+      "traffic": 1200,
       "geos": [
         "IN",
         "AU"
       ]
     },
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 2500,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "tom rogers",
-      "slug": "tom-rogers",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "bolton vs burnley",
       "slug": "bolton-vs-burnley",
-      "traffic": 1200,
+      "traffic": 1400,
       "geos": [
-        "GB",
+        "IN",
+        "ZA",
+        "NG",
         "KE"
       ]
     },
@@ -165,8 +109,33 @@
       ]
     },
     {
-      "topic": "sheffield united vs middlesbrough",
-      "slug": "sheffield-united-vs-middlesbrough",
+      "topic": "j. k. rowling",
+      "slug": "j-k-rowling",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "daily express",
+      "slug": "daily-express",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "racing results",
+      "slug": "racing-results",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "sky bet",
+      "slug": "sky-bet",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -181,32 +150,85 @@
       ]
     },
     {
-      "topic": "mawi",
-      "slug": "mawi",
+      "topic": "2026 fuel price hikes philippines",
+      "slug": "2026-fuel-price-hikes-philippines",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "malaysia immigration system outage",
+      "slug": "malaysia-immigration-system-outage",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "peter kigia",
-      "slug": "peter-kigia",
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "HK"
       ]
     },
     {
-      "topic": "illinois football",
-      "slug": "illinois-football",
-      "traffic": 500,
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "NZ",
+        "GH"
       ]
     },
     {
-      "topic": "pointclickcare outage",
-      "slug": "pointclickcare-outage",
+      "topic": "warriors vs nuggets",
+      "slug": "warriors-vs-nuggets",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
+        "GH"
+      ]
+    },
+    {
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 800,
+      "geos": [
+        "SG",
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "neet pg",
+      "slug": "neet-pg",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nuclear test",
+      "slug": "nuclear-test",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sydney sixers vs brisbane heat standings",
+      "slug": "sydney-sixers-vs-brisbane-heat-standings",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "aston villa",
+      "slug": "aston-villa",
       "traffic": 500,
       "geos": [
         "US"
@@ -222,51 +244,36 @@
       ]
     },
     {
-      "topic": "2026 fuel price hikes philippines",
-      "slug": "2026-fuel-price-hikes-philippines",
+      "topic": "coronation street",
+      "slug": "coronation-street",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "manzambi",
+      "slug": "manzambi",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "david strelec",
+      "slug": "david-strelec",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "coach",
+      "slug": "coach",
       "traffic": 1000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "kagisho dikgacoi hardrock appointment",
-      "slug": "kagisho-dikgacoi-hardrock-appointment",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ruminah sidek",
-      "slug": "ruminah-sidek",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "el niño–southern oscillation",
-      "slug": "el-ninosouthern-oscillation",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nuclear test",
-      "slug": "nuclear-test",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jafer chohan",
-      "slug": "jafer-chohan",
-      "traffic": 1000,
-      "geos": [
-        "PK"
       ]
     }
   ]
