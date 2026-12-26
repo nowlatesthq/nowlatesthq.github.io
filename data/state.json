@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/lakers-vs-76ers/",
+    "https://nowlatesthq.github.io/weather-tomorrow/"
+  ],
   "daily": {
-    "2026-12-25": 40
+    "2026-12-26": 2
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
