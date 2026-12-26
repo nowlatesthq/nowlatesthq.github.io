@@ -1,16 +1,15 @@
 {
-  "updated": "2026-12-26T19:01:26+00:00",
+  "updated": "2026-12-26T20:01:37+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 80400,
+      "traffic": 104700,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "PH",
-        "IE",
         "MY",
         "KE",
         "PK",
@@ -20,24 +19,57 @@
       ]
     },
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 31400,
+      "topic": "newcastle vs man city",
+      "slug": "newcastle-vs-man-city",
+      "traffic": 44200,
       "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
+        "NZ",
         "SG",
+        "IE",
         "MY",
         "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 21900,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG",
+        "MY",
         "AE"
+      ]
+    },
+    {
+      "topic": "illinois vs unc",
+      "slug": "illinois-vs-unc",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "harry potter series hbo",
+      "slug": "harry-potter-series-hbo",
+      "traffic": 10000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 15000,
+      "traffic": 20000,
       "geos": [
-        "KE",
-        "HK"
+        "KE"
       ]
     },
     {
@@ -49,61 +81,64 @@
       ]
     },
     {
-      "topic": "everton vs sunderland",
-      "slug": "everton-vs-sunderland",
-      "traffic": 4000,
+      "topic": "wizards vs trail blazers",
+      "slug": "wizards-vs-trail-blazers",
+      "traffic": 2700,
       "geos": [
+        "IN",
         "AU",
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "fulham vs brighton",
-      "slug": "fulham-vs-brighton",
-      "traffic": 3500,
-      "geos": [
-        "AU",
-        "SG",
-        "GH"
+        "PH",
+        "ZA",
+        "NG"
       ]
     },
     {
       "topic": "tottenham vs afc bournemouth standings",
       "slug": "tottenham-vs-afc-bournemouth-standings",
-      "traffic": 4000,
+      "traffic": 4200,
       "geos": [
+        "NZ",
         "SG",
         "PK"
       ]
     },
     {
-      "topic": "retirement benefits social security",
-      "slug": "retirement-benefits-social-security",
+      "topic": "harmanpreet kaur",
+      "slug": "harmanpreet-kaur",
+      "traffic": 2400,
+      "geos": [
+        "IN",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "hornets vs hawks",
+      "slug": "hornets-vs-hawks",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jessica biel",
-      "slug": "jessica-biel",
+      "topic": "nascar",
+      "slug": "nascar",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walter payton",
-      "slug": "walter-payton",
+      "topic": "wasabi fenway bowl",
+      "slug": "wasabi-fenway-bowl",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "impuesto",
-      "slug": "impuesto",
+      "topic": "anthropic claude biological hypotheses flaws",
+      "slug": "anthropic-claude-biological-hypotheses-flaws",
       "traffic": 2000,
       "geos": [
         "US"
@@ -112,86 +147,51 @@
     {
       "topic": "kilmarnock vs rangers",
       "slug": "kilmarnock-vs-rangers",
-      "traffic": 1800,
+      "traffic": 1700,
       "geos": [
-        "CA",
+        "AU",
         "IE",
-        "ZA",
         "KE"
       ]
     },
     {
-      "topic": "ipswich town vs brentford",
-      "slug": "ipswich-town-vs-brentford",
-      "traffic": 1800,
-      "geos": [
-        "AU",
-        "SG",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "wizards vs trail blazers",
-      "slug": "wizards-vs-trail-blazers",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "AU",
-        "PH",
-        "NG"
-      ]
-    },
-    {
-      "topic": "west ham vs norwich city",
-      "slug": "west-ham-vs-norwich-city",
-      "traffic": 1100,
-      "geos": [
-        "AU",
-        "MY",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
+      "topic": "luton town f.c. vs bromley f.c.",
+      "slug": "luton-town-f-c-vs-bromley-f-c",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "GB"
       ]
     },
     {
-      "topic": "alexis mac allister",
-      "slug": "alexis-mac-allister",
-      "traffic": 700,
+      "topic": "hull city owner",
+      "slug": "hull-city-owner",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "king movie time",
+      "slug": "king-movie-time",
+      "traffic": 2000,
+      "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jude law",
-      "slug": "jude-law",
+      "topic": "prince william",
+      "slug": "prince-william",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "masked singer christmas special 2026",
-      "slug": "masked-singer-christmas-special-2026",
-      "traffic": 1000,
+      "topic": "standard vs union",
+      "slug": "standard-vs-union",
+      "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "eastenders boxing day",
-      "slug": "eastenders-boxing-day",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
@@ -203,52 +203,35 @@
       ]
     },
     {
-      "topic": "live cricket match sri lanka",
-      "slug": "live-cricket-match-sri-lanka",
-      "traffic": 1000,
+      "topic": "dominik szoboszlai",
+      "slug": "dominik-szoboszlai",
+      "traffic": 700,
       "geos": [
-        "IN"
+        "IN",
+        "GB"
       ]
     },
     {
-      "topic": "sheheryar munawar",
-      "slug": "sheheryar-munawar",
-      "traffic": 1000,
+      "topic": "zac efron",
+      "slug": "zac-efron",
+      "traffic": 700,
       "geos": [
-        "IN"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "2026 world juniors",
-      "slug": "2026-world-juniors",
-      "traffic": 1000,
+      "topic": "ipswich town vs brentford f.c. standings",
+      "slug": "ipswich-town-vs-brentford-f-c-standings",
+      "traffic": 1200,
       "geos": [
-        "CA"
+        "MY",
+        "AE"
       ]
     },
     {
-      "topic": "spurs vs bournemouth",
-      "slug": "spurs-vs-bournemouth",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "PH",
-        "HK"
-      ]
-    },
-    {
-      "topic": "aston villa vs leeds",
-      "slug": "aston-villa-vs-leeds",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "PH",
-        "HK"
-      ]
-    },
-    {
-      "topic": "pakistan al jazeera",
-      "slug": "pakistan-al-jazeera",
+      "topic": "peshawar panthers vs peshawar markhors",
+      "slug": "peshawar-panthers-vs-peshawar-markhors",
       "traffic": 2000,
       "geos": [
         "PK"
@@ -263,16 +246,32 @@
       ]
     },
     {
-      "topic": "submarine",
-      "slug": "submarine",
+      "topic": "trae young",
+      "slug": "trae-young",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "deportation",
-      "slug": "deportation",
+      "topic": "jevon kearse",
+      "slug": "jevon-kearse",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chiquita canyon landfill state emergency",
+      "slug": "chiquita-canyon-landfill-state-emergency",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "walter payton man of the year",
+      "slug": "walter-payton-man-of-the-year",
       "traffic": 500,
       "geos": [
         "US"
