@@ -1,47 +1,43 @@
 {
-  "updated": "2026-12-26T07:01:27+00:00",
+  "updated": "2026-12-26T08:01:36+00:00",
   "items": [
     {
-      "topic": "stephen curry",
-      "slug": "stephen-curry",
-      "traffic": 5600,
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 36100,
       "geos": [
         "US",
+        "IN",
         "CA",
         "AU",
-        "PH"
+        "GB",
+        "NZ",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 55000,
+      "geos": [
+        "GB",
+        "GH"
       ]
     },
     {
       "topic": "warriors vs nuggets",
       "slug": "warriors-vs-nuggets",
-      "traffic": 5600,
+      "traffic": 3700,
       "geos": [
-        "GB",
         "NZ",
         "SG",
-        "ZA",
         "NG",
         "KE",
-        "AE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "golden state warriors vs denver nuggets",
-      "slug": "golden-state-warriors-vs-denver-nuggets",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "new world pak'nsave hellofresh hack",
-      "slug": "new-world-pak-nsave-hellofresh-hack",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -53,6 +49,15 @@
       ]
     },
     {
+      "topic": "six vs hea",
+      "slug": "six-vs-hea",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
       "topic": "anya taylor-joy",
       "slug": "anya-taylor-joy",
       "traffic": 2000,
@@ -61,11 +66,18 @@
       ]
     },
     {
+      "topic": "fuel prices",
+      "slug": "fuel-prices",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 1100,
+      "traffic": 1300,
       "geos": [
-        "GB",
         "NZ",
         "SG",
         "PH",
@@ -83,11 +95,41 @@
       ]
     },
     {
-      "topic": "electrolux australian websites payment breach",
-      "slug": "electrolux-australian-websites-payment-breach",
+      "topic": "indigo",
+      "slug": "indigo",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "qantas flights",
+      "slug": "qantas-flights",
       "traffic": 2000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 1000,
+      "geos": [
+        "SG",
+        "PH",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "kick",
+      "slug": "kick",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -116,20 +158,11 @@
       ]
     },
     {
-      "topic": "six vs hea",
-      "slug": "six-vs-hea",
+      "topic": "is aldi open today",
+      "slug": "is-aldi-open-today",
       "traffic": 1000,
       "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "fuel prices",
-      "slug": "fuel-prices",
-      "traffic": 2000,
-      "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -141,82 +174,57 @@
       ]
     },
     {
-      "topic": "indigo",
-      "slug": "indigo",
+      "topic": "cyber attacks",
+      "slug": "cyber-attacks",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 1500,
+      "topic": "jockey",
+      "slug": "jockey",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "AU"
       ]
     },
     {
-      "topic": "traffic congestion",
-      "slug": "traffic-congestion",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "warriors game today",
-      "slug": "warriors-game-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "paddy pimblett",
-      "slug": "paddy-pimblett",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stephen amell",
-      "slug": "stephen-amell",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chelsy davy",
-      "slug": "chelsy-davy",
+      "topic": "shane van gisbergen",
+      "slug": "shane-van-gisbergen",
       "traffic": 700,
       "geos": [
-        "NZ",
-        "ZA"
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "uae january 2027 fuel forecast",
+      "slug": "uae-january-2027-fuel-forecast",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "lottery",
+      "slug": "lottery",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "is next open on boxing day",
+      "slug": "is-next-open-on-boxing-day",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
+      "topic": "berita",
+      "slug": "berita",
       "traffic": 1000,
       "geos": [
         "MY"
@@ -231,11 +239,28 @@
       ]
     },
     {
-      "topic": "jockey",
-      "slug": "jockey",
+      "topic": "jamie smith",
+      "slug": "jamie-smith",
       "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "stephen curry",
+      "slug": "stephen-curry",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
+      "traffic": 1000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -244,23 +269,6 @@
       "traffic": 1000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "celtics vs heat",
-      "slug": "celtics-vs-heat",
-      "traffic": 700,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "coronation street",
-      "slug": "coronation-street",
-      "traffic": 500,
-      "geos": [
-        "NZ"
       ]
     }
   ]

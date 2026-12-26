@@ -12,6 +12,7 @@
     "south africa"
   ],
   "key_points": [
+    "The Test series moves to Centurion with South Africa fighting to stay alive on a suspected green mamba pitch.",
     "The first men's cricket Test between South Africa and England has officially begun with day one in Johannesburg.",
     "Stephen Fleming and Joe Root mark the start of a brand-new leadership era for England.",
     "South Africa enters the contest holding the No. 1 ranking in Test cricket.",
@@ -62,6 +63,21 @@
   "traffic": 3000,
   "sources": [
     {
+      "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+      "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "South Africa v England: second men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+      "source": "The Guardian"
+    },
+    {
+      "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+      "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
+      "source": "Yahoo Sports"
+    },
+    {
       "title": "South Africa v England: first men’s cricket Test, day one – live",
       "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
       "source": "The Guardian"
@@ -84,8 +100,13 @@
     "credit_url": ""
   },
   "published": "2026-12-17T11:08:32+00:00",
-  "modified": "2026-12-17T11:08:32+00:00",
+  "modified": "2026-12-26T08:01:37+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-26T08:01:37+00:00",
+      "html": "<p>Action has shifted to Centurion for the second men's cricket Test as South Africa attempts to keep the series alive on home soil. Captain Temba Bavuma anticipated a treacherous green pitch, often called a green mamba, setting up a fierce battle against a confident English side.</p><p>Joe Root urged his squad to remain adaptable as the hosts mount a determined fightback. Meanwhile, live scorecards and match highlights are tracking every pivotal moment of the day's play. Details are still emerging from the field as both teams scrap for supremacy in this high-stakes clash.</p>"
+    }
+  ]
 }
