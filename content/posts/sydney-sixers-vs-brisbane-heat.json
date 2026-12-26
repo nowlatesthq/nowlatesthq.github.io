@@ -11,6 +11,7 @@
     "bbl"
   ],
   "key_points": [
+    "English import Jafer Chohan hospitalized after a terrifying outfield collision during the Sydney Sixers and Brisbane Heat clash.",
     "The Sydney Sixers face the Brisbane Heat at the Gabba in the Big Bash League.",
     "Gurinder Sandhu joins the Brisbane squad ahead of the opening match against the Sixers.",
     "Fans can catch live updates, scores, and commentary across multiple broadcast platforms."
@@ -39,6 +40,21 @@
   ],
   "traffic": 5500,
   "sources": [
+    {
+      "title": "Terrifying collision leaves SCG silent; bizarre Marnus antics as Sixers claim crucial win",
+      "url": "https://www.foxsports.com.au/en-AU/news/cricket/sixers-v-heat-bbl-live/1qqvg2j2xkhji1k9dgr0dbnihv",
+      "source": "Fox Sports"
+    },
+    {
+      "title": "Terrifying collision, star leaves in ambulance",
+      "url": "https://www.news.com.au/sport/cricket/terrifying-collision-in-bbl-clash-as-sydney-sixers-star-jafer-chohan-taken-off-the-field-in-an-ambulance/news-story/1549aac69484515774927e50deeaf119",
+      "source": "News.com.au"
+    },
+    {
+      "title": "Big Bash League: English import Jafer Chohan put in ambulance after sickening outfield collision",
+      "url": "https://thewest.com.au/sport/big-bash-league/big-bash-league-english-import-jafer-chohan-put-in-ambulance-after-sickening-outfield-collision-c-23342697",
+      "source": "The West Australian"
+    },
     {
       "title": "The Sixers ended Brisbane Heat’s last season at the Gabba, and the two meet there again in the Big Bash today",
       "url": "https://www.sportsadda.asia/cricket/news/the-sixers-ended-brisbane-heats-last-season-at-the-gabba-and-the-two-meet-there-again-in-the-big-bash-today/",
@@ -72,8 +88,13 @@
     "credit_url": ""
   },
   "published": "2026-12-15T10:05:32+00:00",
-  "modified": "2026-12-15T10:05:32+00:00",
+  "modified": "2026-12-26T11:02:09+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-26T11:02:09+00:00",
+      "html": "<p>A frightening outfield collision at the Sydney Cricket Ground has overshadowed the latest Big Bash League showdown between the Sydney Sixers and Brisbane Heat, leaving fans stunned and a player hospitalized.</p><p>English import Jafer Chohan suffered a sickening impact during the match, requiring emergency medical attention. The terrifying incident silenced the venue as medical staff rushed to his aid before he was loaded into an ambulance.</p><p>Amidst the shocking scenes and bizarre on-field antics from Marnus Labuschagne, the Sixers ultimately secured a vital victory. Broadcasters noted that details are still emerging regarding Chohan's exact condition following the incident.</p>"
+    }
+  ]
 }

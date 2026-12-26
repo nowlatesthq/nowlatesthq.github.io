@@ -1,42 +1,48 @@
 {
-  "updated": "2026-12-26T10:01:21+00:00",
+  "updated": "2026-12-26T11:01:28+00:00",
   "items": [
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 63000,
+      "topic": "what time does walmart open today",
+      "slug": "what-time-does-walmart-open-today",
+      "traffic": 200000,
       "geos": [
-        "SG",
-        "MY",
-        "PK",
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 5200,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 25000,
       "geos": [
-        "US",
-        "CA",
         "NZ",
-        "IE"
+        "SG",
+        "MY",
+        "AE"
       ]
     },
     {
       "topic": "artificial intelligence",
       "slug": "artificial-intelligence",
-      "traffic": 3300,
+      "traffic": 5500,
       "geos": [
-        "US",
+        "CA",
         "SG",
         "PH",
-        "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
-        "HK"
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sta vs sco",
+      "slug": "sta-vs-sco",
+      "traffic": 7200,
+      "geos": [
+        "IN",
+        "AU",
+        "PK"
       ]
     },
     {
@@ -48,11 +54,29 @@
       ]
     },
     {
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 3500,
+      "geos": [
+        "US",
+        "CA",
+        "IE"
+      ]
+    },
+    {
       "topic": "boreen game ireland",
       "slug": "boreen-game-ireland",
       "traffic": 10000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "sydney sixers vs brisbane heat",
+      "slug": "sydney-sixers-vs-brisbane-heat",
+      "traffic": 5000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -72,11 +96,25 @@
       ]
     },
     {
-      "topic": "rsaf maritime medevac december 25",
-      "slug": "rsaf-maritime-medevac-december-25",
-      "traffic": 5000,
+      "topic": "daily express",
+      "slug": "daily-express",
+      "traffic": 2200,
       "geos": [
-        "SG"
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 1600,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "ZA",
+        "KE",
+        "PK"
       ]
     },
     {
@@ -88,45 +126,17 @@
       ]
     },
     {
-      "topic": "golden state warriors vs denver nuggets",
-      "slug": "golden-state-warriors-vs-denver-nuggets",
-      "traffic": 5000,
+      "topic": "passport fraud",
+      "slug": "passport-fraud",
+      "traffic": 2200,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "KE",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "rightmove",
-      "slug": "rightmove",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ceasefire ukraine",
-      "slug": "ceasefire-ukraine",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "donald trump cuba",
-      "slug": "donald-trump-cuba",
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -141,13 +151,29 @@
       ]
     },
     {
-      "topic": "ollie robinson",
-      "slug": "ollie-robinson",
-      "traffic": 1600,
+      "topic": "cody walker",
+      "slug": "cody-walker",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK",
-        "AE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "hbo harry potter series",
+      "slug": "hbo-harry-potter-series",
+      "traffic": 2500,
+      "geos": [
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chelsea transfer news",
+      "slug": "chelsea-transfer-news",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "NG"
       ]
     },
     {
@@ -167,54 +193,11 @@
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
+      "topic": "beau greaves luke littler alexandra palace",
+      "slug": "beau-greaves-luke-littler-alexandra-palace",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "boxing day tv",
-      "slug": "boxing-day-tv",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "western sydney wanderers fc vs newcastle jets",
-      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
-      "traffic": 800,
-      "geos": [
-        "IN",
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "passport fraud",
-      "slug": "passport-fraud",
-      "traffic": 1200,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "oppo a7 ultra battery specs",
-      "slug": "oppo-a7-ultra-battery-specs",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india women's national cricket team",
-      "slug": "india-women-s-national-cricket-team",
-      "traffic": 1000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -223,31 +206,6 @@
       "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "cyber attacks",
-      "slug": "cyber-attacks",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cody walker",
-      "slug": "cody-walker",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sta vs sco",
-      "slug": "sta-vs-sco",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "AU"
       ]
     },
     {
@@ -264,6 +222,48 @@
       "traffic": 1000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs newcastle jets",
+      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "fuel prices",
+      "slug": "fuel-prices",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "mawi",
+      "slug": "mawi",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "norman hakim",
+      "slug": "norman-hakim",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tony de zorzi",
+      "slug": "tony-de-zorzi",
+      "traffic": 700,
+      "geos": [
+        "ZA",
+        "PK"
       ]
     }
   ]
