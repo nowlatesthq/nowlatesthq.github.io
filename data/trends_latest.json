@@ -1,34 +1,16 @@
 {
-  "updated": "2026-12-26T20:01:37+00:00",
+  "updated": "2026-12-26T21:01:37+00:00",
   "items": [
     {
-      "topic": "hull vs liverpool",
-      "slug": "hull-vs-liverpool",
-      "traffic": 104700,
+      "topic": "newcastle vs man city",
+      "slug": "newcastle-vs-man-city",
+      "traffic": 61100,
       "geos": [
+        "IN",
         "AU",
         "NZ",
         "SG",
         "PH",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "newcastle vs man city",
-      "slug": "newcastle-vs-man-city",
-      "traffic": 44200,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "NZ",
-        "SG",
         "IE",
         "MY",
         "PK",
@@ -37,39 +19,35 @@
       ]
     },
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 21900,
+      "topic": "hull vs liverpool",
+      "slug": "hull-vs-liverpool",
+      "traffic": 97700,
       "geos": [
-        "AU",
         "NZ",
         "SG",
+        "PH",
         "MY",
-        "AE"
+        "KE",
+        "AE",
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "illinois vs unc",
-      "slug": "illinois-vs-unc",
-      "traffic": 20000,
+      "topic": "bengals schedule",
+      "slug": "bengals-schedule",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "harry potter series hbo",
-      "slug": "harry-potter-series-hbo",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 22000,
       "geos": [
-        "KE"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -83,198 +61,218 @@
     {
       "topic": "wizards vs trail blazers",
       "slug": "wizards-vs-trail-blazers",
-      "traffic": 2700,
+      "traffic": 3300,
       "geos": [
-        "IN",
         "AU",
+        "NZ",
         "PH",
         "ZA",
         "NG"
       ]
     },
     {
-      "topic": "tottenham vs afc bournemouth standings",
-      "slug": "tottenham-vs-afc-bournemouth-standings",
-      "traffic": 4200,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "harmanpreet kaur",
-      "slug": "harmanpreet-kaur",
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
       "traffic": 2400,
       "geos": [
-        "IN",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "hornets vs hawks",
-      "slug": "hornets-vs-hawks",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nascar",
-      "slug": "nascar",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wasabi fenway bowl",
-      "slug": "wasabi-fenway-bowl",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anthropic claude biological hypotheses flaws",
-      "slug": "anthropic-claude-biological-hypotheses-flaws",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kilmarnock vs rangers",
-      "slug": "kilmarnock-vs-rangers",
-      "traffic": 1700,
-      "geos": [
         "AU",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "standard vs union",
+      "slug": "standard-vs-union",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "tottenham vs afc bournemouth standings",
+      "slug": "tottenham-vs-afc-bournemouth-standings",
+      "traffic": 2500,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 1100,
+      "geos": [
+        "US",
         "IE",
-        "KE"
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "luton town f.c. vs bromley f.c.",
-      "slug": "luton-town-f-c-vs-bromley-f-c",
+      "topic": "auckland airport",
+      "slug": "auckland-airport",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "NZ"
       ]
     },
     {
-      "topic": "hull city owner",
-      "slug": "hull-city-owner",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "king movie time",
-      "slug": "king-movie-time",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "prince william",
-      "slug": "prince-william",
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "standard vs union",
-      "slug": "standard-vs-union",
-      "traffic": 2000,
+      "topic": "amitabh bachchan",
+      "slug": "amitabh-bachchan",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "IN"
       ]
     },
     {
-      "topic": "cuaca besok",
-      "slug": "cuaca-besok",
-      "traffic": 2000,
+      "topic": "retail",
+      "slug": "retail",
+      "traffic": 1000,
       "geos": [
-        "HK"
+        "AU"
       ]
     },
     {
-      "topic": "dominik szoboszlai",
-      "slug": "dominik-szoboszlai",
+      "topic": "jk rowling",
+      "slug": "jk-rowling",
       "traffic": 700,
       "geos": [
         "IN",
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "zac efron",
-      "slug": "zac-efron",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "ipswich town vs brentford f.c. standings",
-      "slug": "ipswich-town-vs-brentford-f-c-standings",
-      "traffic": 1200,
-      "geos": [
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "peshawar panthers vs peshawar markhors",
-      "slug": "peshawar-panthers-vs-peshawar-markhors",
+      "topic": "pcb",
+      "slug": "pcb",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "vision vs asante kotoko",
-      "slug": "vision-vs-asante-kotoko",
-      "traffic": 2000,
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 700,
       "geos": [
-        "GH"
+        "IN",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "trae young",
-      "slug": "trae-young",
+      "topic": "kilmarnock vs rangers",
+      "slug": "kilmarnock-vs-rangers",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "KE"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "jonathan taylor",
+      "slug": "jonathan-taylor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jevon kearse",
-      "slug": "jevon-kearse",
+      "topic": "nascar race",
+      "slug": "nascar-race",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chiquita canyon landfill state emergency",
-      "slug": "chiquita-canyon-landfill-state-emergency",
+      "topic": "jordan shipp",
+      "slug": "jordan-shipp",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walter payton man of the year",
-      "slug": "walter-payton-man-of-the-year",
+      "topic": "david braun",
+      "slug": "david-braun",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "fulham vs brighton",
+      "slug": "fulham-vs-brighton",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "everton vs sunderland",
+      "slug": "everton-vs-sunderland",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jacob murphy",
+      "slug": "jacob-murphy",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ipswich town vs brentford f.c. standings",
+      "slug": "ipswich-town-vs-brentford-f-c-standings",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bengals vs colts",
+      "slug": "bengals-vs-colts",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hornets vs hawks",
+      "slug": "hornets-vs-hawks",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "celtic",
+      "slug": "celtic",
+      "traffic": 1000,
+      "geos": [
+        "KE"
       ]
     }
   ]
