@@ -1,12 +1,15 @@
 {
-  "updated": "2026-12-26T16:01:22+00:00",
+  "updated": "2026-12-26T17:01:36+00:00",
   "items": [
     {
-      "topic": "south africa women's national cricket team vs india women's national cricket team match scorecard",
-      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
-      "traffic": 56200,
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 229700,
       "geos": [
+        "US",
         "IN",
+        "CA",
+        "SG",
         "ZA",
         "MY",
         "PK",
@@ -14,97 +17,65 @@
       ]
     },
     {
-      "topic": "spurs vs bournemouth",
-      "slug": "spurs-vs-bournemouth",
-      "traffic": 25300,
+      "topic": "hull vs liverpool",
+      "slug": "hull-vs-liverpool",
+      "traffic": 25200,
       "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
         "SG",
-        "PH",
-        "ZA",
+        "IE",
+        "MY",
+        "NG",
         "KE",
-        "HK",
+        "PK",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "bill parcells",
-      "slug": "bill-parcells",
+      "topic": "virginia vs northwestern",
+      "slug": "virginia-vs-northwestern",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "melbourne stars vs perth scorchers standings",
-      "slug": "melbourne-stars-vs-perth-scorchers-standings",
-      "traffic": 20200,
+      "topic": "spurs vs bournemouth",
+      "slug": "spurs-vs-bournemouth",
+      "traffic": 9500,
       "geos": [
         "AU",
-        "AE"
+        "NZ",
+        "SG",
+        "PH",
+        "HK",
+        "GH"
       ]
     },
     {
       "topic": "fulham vs brighton",
       "slug": "fulham-vs-brighton",
-      "traffic": 5900,
+      "traffic": 4700,
       "geos": [
         "AU",
         "SG",
-        "IE",
-        "MY",
         "PK",
         "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "dan lawrence",
-      "slug": "dan-lawrence",
-      "traffic": 5700,
-      "geos": [
-        "IN",
-        "ZA",
-        "PK",
-        "AE"
       ]
     },
     {
       "topic": "everton vs sunderland",
       "slug": "everton-vs-sunderland",
-      "traffic": 5700,
+      "traffic": 4700,
       "geos": [
         "AU",
         "SG",
-        "MY",
         "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "celtic vs motherwell",
-      "slug": "celtic-vs-motherwell",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "CA",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "ipswich town vs brentford",
-      "slug": "ipswich-town-vs-brentford",
-      "traffic": 4000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY",
-        "KE",
         "AE",
         "GH"
       ]
@@ -117,12 +88,18 @@
         "CA",
         "AU",
         "IE",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "ind vs sa w",
+      "slug": "ind-vs-sa-w",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -134,13 +111,21 @@
       ]
     },
     {
-      "topic": "sa-w vs indw",
-      "slug": "sa-w-vs-indw",
-      "traffic": 1500,
+      "topic": "celtic vs motherwell",
+      "slug": "celtic-vs-motherwell",
+      "traffic": 2600,
       "geos": [
-        "US",
-        "CA",
-        "GB"
+        "AU",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "anthropic ai biology hypotheses criticism",
+      "slug": "anthropic-ai-biology-hypotheses-criticism",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -160,41 +145,49 @@
       ]
     },
     {
-      "topic": "ipswich town",
-      "slug": "ipswich-town",
+      "topic": "tribute",
+      "slug": "tribute",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cuaca besok",
-      "slug": "cuaca-besok",
-      "traffic": 2100,
-      "geos": [
-        "SG",
-        "HK"
-      ]
-    },
-    {
-      "topic": "anthropic ai biology hypotheses criticism",
-      "slug": "anthropic-ai-biology-hypotheses-criticism",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
+      "topic": "salman khan",
+      "slug": "salman-khan",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "IN"
       ]
     },
     {
-      "topic": "aircraft",
-      "slug": "aircraft",
+      "topic": "prema rawat",
+      "slug": "prema-rawat",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "marizanne kapp",
+      "slug": "marizanne-kapp",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "melbourne stars vs perth scorchers standings",
+      "slug": "melbourne-stars-vs-perth-scorchers-standings",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "AE"
+      ]
+    },
+    {
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -209,13 +202,19 @@
       ]
     },
     {
-      "topic": "wolves vs swansea",
-      "slug": "wolves-vs-swansea",
-      "traffic": 1100,
+      "topic": "luton town fc",
+      "slug": "luton-town-fc",
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA",
-        "KE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "cuaca besok",
+      "slug": "cuaca-besok",
+      "traffic": 2000,
+      "geos": [
+        "HK"
       ]
     },
     {
@@ -231,50 +230,41 @@
     {
       "topic": "stoke city vs wrexham",
       "slug": "stoke-city-vs-wrexham",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
-      "topic": "dubai international airport",
-      "slug": "dubai-international-airport",
-      "traffic": 1000,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "leicester city vs afc wimbledon",
-      "slug": "leicester-city-vs-afc-wimbledon",
       "traffic": 600,
       "geos": [
-        "US",
-        "NG",
-        "KE"
+        "AU",
+        "IE",
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "sports today",
-      "slug": "sports-today",
+      "topic": "vision vs asante kotoko",
+      "slug": "vision-vs-asante-kotoko",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "jon gruden",
+      "slug": "jon-gruden",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "simple flying",
-      "slug": "simple-flying",
+      "topic": "kaley cuoco",
+      "slug": "kaley-cuoco",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ted danson",
-      "slug": "ted-danson",
+      "topic": "is chase brown playing today",
+      "slug": "is-chase-brown-playing-today",
       "traffic": 500,
       "geos": [
         "US"
@@ -289,8 +279,8 @@
       ]
     },
     {
-      "topic": "king george vi chase",
-      "slug": "king-george-vi-chase",
+      "topic": "dubai international airport",
+      "slug": "dubai-international-airport",
       "traffic": 1000,
       "geos": [
         "IE"
