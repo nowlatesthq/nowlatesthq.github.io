@@ -1,28 +1,39 @@
 {
-  "updated": "2026-12-26T06:01:27+00:00",
+  "updated": "2026-12-26T07:01:27+00:00",
   "items": [
+    {
+      "topic": "stephen curry",
+      "slug": "stephen-curry",
+      "traffic": 5600,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "PH"
+      ]
+    },
     {
       "topic": "warriors vs nuggets",
       "slug": "warriors-vs-nuggets",
-      "traffic": 4300,
+      "traffic": 5600,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
-        "HK"
+        "HK",
+        "GH"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "topic": "golden state warriors vs denver nuggets",
+      "slug": "golden-state-warriors-vs-denver-nuggets",
+      "traffic": 10000,
       "geos": [
-        "KE"
+        "PH"
       ]
     },
     {
@@ -31,6 +42,14 @@
       "traffic": 5000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "rsaf maritime medevac december 25",
+      "slug": "rsaf-maritime-medevac-december-25",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -44,58 +63,81 @@
     {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 1200,
+      "traffic": 1100,
       "geos": [
-        "AU",
         "GB",
         "NZ",
+        "SG",
         "PH",
-        "NG"
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 2500,
+      "topic": "dvla new rfid number plates",
+      "slug": "dvla-new-rfid-number-plates",
+      "traffic": 5000,
       "geos": [
-        "NG",
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "jokic",
-      "slug": "jokic",
-      "traffic": 1000,
+      "topic": "electrolux australian websites payment breach",
+      "slug": "electrolux-australian-websites-payment-breach",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "masked singer",
-      "slug": "masked-singer",
-      "traffic": 1000,
+      "topic": "aircraft",
+      "slug": "aircraft",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "rsaf maritime medevac december 25",
-      "slug": "rsaf-maritime-medevac-december-25",
+      "topic": "mount alvernia hospital",
+      "slug": "mount-alvernia-hospital",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "cargo ship",
-      "slug": "cargo-ship",
-      "traffic": 900,
+      "topic": "julian strawther",
+      "slug": "julian-strawther",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "NG",
-        "AE",
-        "GH"
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "six vs hea",
+      "slug": "six-vs-hea",
+      "traffic": 1000,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "fuel prices",
+      "slug": "fuel-prices",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "malaysia",
+      "slug": "malaysia",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -107,36 +149,36 @@
       ]
     },
     {
-      "topic": "electrolux australian websites payment breach",
-      "slug": "electrolux-australian-websites-payment-breach",
-      "traffic": 1000,
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
+      "traffic": 1500,
       "geos": [
-        "AU"
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "scott eastwood remembers father clint",
-      "slug": "scott-eastwood-remembers-father-clint",
-      "traffic": 1000,
+      "topic": "traffic congestion",
+      "slug": "traffic-congestion",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "KE"
       ]
     },
     {
-      "topic": "dvla new rfid number plates",
-      "slug": "dvla-new-rfid-number-plates",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "julian strawther",
-      "slug": "julian-strawther",
-      "traffic": 700,
+      "topic": "warriors game today",
+      "slug": "warriors-game-today",
+      "traffic": 500,
       "geos": [
-        "US",
-        "PH"
+        "US"
       ]
     },
     {
@@ -156,29 +198,12 @@
       ]
     },
     {
-      "topic": "aircraft",
-      "slug": "aircraft",
-      "traffic": 1000,
+      "topic": "chelsy davy",
+      "slug": "chelsy-davy",
+      "traffic": 700,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "mount alvernia hospital",
-      "slug": "mount-alvernia-hospital",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "timberwolves vs thunder",
-      "slug": "timberwolves-vs-thunder",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "ZA",
-        "NG"
+        "NZ",
+        "ZA"
       ]
     },
     {
@@ -190,45 +215,27 @@
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "draymond green",
-      "slug": "draymond-green",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "golden state warriors",
-      "slug": "golden-state-warriors",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kyle jamieson",
-      "slug": "kyle-jamieson",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "knicks vs spurs",
-      "slug": "knicks-vs-spurs",
+      "topic": "hkjc",
+      "slug": "hkjc",
       "traffic": 1000,
       "geos": [
-        "KE"
+        "HK"
+      ]
+    },
+    {
+      "topic": "jockey",
+      "slug": "jockey",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -249,20 +256,11 @@
       ]
     },
     {
-      "topic": "chelsy davy",
-      "slug": "chelsy-davy",
-      "traffic": 400,
-      "geos": [
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "data breach",
-      "slug": "data-breach",
+      "topic": "coronation street",
+      "slug": "coronation-street",
       "traffic": 500,
       "geos": [
-        "IE"
+        "NZ"
       ]
     }
   ]
