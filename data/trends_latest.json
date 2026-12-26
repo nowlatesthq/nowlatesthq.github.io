@@ -1,30 +1,18 @@
 {
-  "updated": "2026-12-26T02:01:25+00:00",
+  "updated": "2026-12-26T03:01:39+00:00",
   "items": [
     {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 60000,
+      "traffic": 200000,
       "geos": [
-        "SG",
         "PK"
-      ]
-    },
-    {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
-      "traffic": 22200,
-      "geos": [
-        "NZ",
-        "SG",
-        "IE",
-        "ZA"
       ]
     },
     {
       "topic": "lakers vs 76ers",
       "slug": "lakers-vs-76ers",
-      "traffic": 8500,
+      "traffic": 12000,
       "geos": [
         "SG",
         "IE",
@@ -32,14 +20,16 @@
         "NG",
         "KE",
         "AE",
+        "HK",
         "GH"
       ]
     },
     {
       "topic": "australia vs new zealand",
       "slug": "australia-vs-new-zealand",
-      "traffic": 15000,
+      "traffic": 26000,
       "geos": [
+        "SG",
         "PK",
         "AE"
       ]
@@ -53,29 +43,33 @@
       ]
     },
     {
-      "topic": "heat",
-      "slug": "heat",
+      "topic": "mixon",
+      "slug": "mixon",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "alapag nlex pba finals loss",
-      "slug": "alapag-nlex-pba-finals-loss",
-      "traffic": 10000,
+      "topic": "australia national cricket team vs new zealand national cricket team match scorecard",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team-m",
+      "traffic": 4500,
       "geos": [
-        "PH"
+        "NZ",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 2300,
+      "topic": "timberwolves vs thunder",
+      "slug": "timberwolves-vs-thunder",
+      "traffic": 1900,
       "geos": [
-        "US",
-        "CA",
-        "PH"
+        "GB",
+        "NZ",
+        "SG",
+        "MY",
+        "NG"
       ]
     },
     {
@@ -91,46 +85,52 @@
       ]
     },
     {
-      "topic": "myles garrett",
-      "slug": "myles-garrett",
+      "topic": "accessibility",
+      "slug": "accessibility",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ty okada",
+      "slug": "ty-okada",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jaxon smith njigba",
-      "slug": "jaxon-smith-njigba",
+      "topic": "chris shula",
+      "slug": "chris-shula",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sean mcvay",
-      "slug": "sean-mcvay",
+      "topic": "peso mexicano",
+      "slug": "peso-mexicano",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "seahawks vs rams",
-      "slug": "seahawks-vs-rams",
+      "topic": "robotaxi",
+      "slug": "robotaxi",
       "traffic": 2000,
       "geos": [
-        "AU",
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "timberwolves vs thunder",
-      "slug": "timberwolves-vs-thunder",
-      "traffic": 1100,
+      "topic": "aus vs nz",
+      "slug": "aus-vs-nz",
+      "traffic": 2700,
       "geos": [
-        "IN",
-        "GB",
-        "NZ",
+        "IE",
+        "ZA",
         "MY"
       ]
     },
@@ -143,73 +143,68 @@
       ]
     },
     {
-      "topic": "president trump",
-      "slug": "president-trump",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "andrew tate",
+      "slug": "andrew-tate",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "doj epstein files",
-      "slug": "doj-epstein-files",
+      "topic": "cam skattebo",
+      "slug": "cam-skattebo",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "accessibility",
-      "slug": "accessibility",
+      "topic": "entertainment",
+      "slug": "entertainment",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 900,
+      "topic": "warriors vs nuggets",
+      "slug": "warriors-vs-nuggets",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "MY",
-        "NG",
-        "AE",
-        "HK"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "cuaca hari ini",
-      "slug": "cuaca-hari-ini",
+      "topic": "cm kamal.up",
+      "slug": "cm-kamal-up",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "coinbase hacked",
+      "slug": "coinbase-hacked",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "royal christmas message",
+      "slug": "royal-christmas-message",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
       "traffic": 2000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "knicks vs spurs",
-      "slug": "knicks-vs-spurs",
-      "traffic": 1500,
-      "geos": [
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "aday mara",
-      "slug": "aday-mara",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "PH"
+        "PK"
       ]
     },
     {
@@ -221,24 +216,34 @@
       ]
     },
     {
-      "topic": "rudy gobert",
-      "slug": "rudy-gobert",
+      "topic": "jack clayton",
+      "slug": "jack-clayton",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "scott caan",
+      "slug": "scott-caan",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "entertainment",
-      "slug": "entertainment",
+      "topic": "jackie chan",
+      "slug": "jackie-chan",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "donte divincenzo",
-      "slug": "donte-divincenzo",
+      "topic": "jared mccain",
+      "slug": "jared-mccain",
       "traffic": 700,
       "geos": [
         "CA",
@@ -246,27 +251,19 @@
       ]
     },
     {
-      "topic": "hm",
-      "slug": "hm",
+      "topic": "white",
+      "slug": "white",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "iran news al jazeera",
-      "slug": "iran-news-al-jazeera",
+      "topic": "boxing day snowfall regions uk",
+      "slug": "boxing-day-snowfall-regions-uk",
       "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "a child called stay",
-      "slug": "a-child-called-stay",
-      "traffic": 1000,
-      "geos": [
-        "NG"
+        "GB"
       ]
     }
   ]
