@@ -1,26 +1,31 @@
 {
-  "updated": "2026-12-26T14:01:43+00:00",
+  "updated": "2026-12-26T15:01:24+00:00",
   "items": [
     {
-      "topic": "aston villa vs leeds",
-      "slug": "aston-villa-vs-leeds",
-      "traffic": 27300,
+      "topic": "spurs vs bournemouth",
+      "slug": "spurs-vs-bournemouth",
+      "traffic": 22500,
       "geos": [
+        "CA",
         "AU",
-        "NZ",
         "SG",
-        "PH",
+        "IE",
+        "ZA",
         "MY",
+        "NG",
+        "KE",
+        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "sheffield united vs middlesbrough",
-      "slug": "sheffield-united-vs-middlesbrough",
-      "traffic": 3400,
+      "topic": "ipswich town vs brentford",
+      "slug": "ipswich-town-vs-brentford",
+      "traffic": 9400,
       "geos": [
-        "AU",
+        "US",
+        "IN",
         "SG",
         "IE",
         "ZA",
@@ -32,32 +37,85 @@
       ]
     },
     {
-      "topic": "is walmart open today",
-      "slug": "is-walmart-open-today",
+      "topic": "telstra nsw act data issue",
+      "slug": "telstra-nsw-act-data-issue",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "everton vs sunderland",
+      "slug": "everton-vs-sunderland",
+      "traffic": 5100,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "IE",
+        "MY",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jk rowling harry potter series",
+      "slug": "jk-rowling-harry-potter-series",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "aston villa vs leeds",
+      "slug": "aston-villa-vs-leeds",
+      "traffic": 5400,
+      "geos": [
+        "AU",
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "fulham vs brighton",
+      "slug": "fulham-vs-brighton",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "CA",
+        "SG",
+        "IE",
+        "MY",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "marco jansen",
+      "slug": "marco-jansen",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cte bus rampage driver father",
+      "slug": "cte-bus-rampage-driver-father",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
-      "traffic": 3500,
+      "topic": "king charles prince louis christmas",
+      "slug": "king-charles-prince-louis-christmas",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "PH",
-        "GH"
-      ]
-    },
-    {
-      "topic": "club brugge vs charleroi",
-      "slug": "club-brugge-vs-charleroi",
-      "traffic": 3300,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE",
-        "GH"
+        "US"
       ]
     },
     {
@@ -69,34 +127,52 @@
       ]
     },
     {
-      "topic": "bolton vs burnley",
-      "slug": "bolton-vs-burnley",
-      "traffic": 2200,
-      "geos": [
-        "MY",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "shooting",
-      "slug": "shooting",
-      "traffic": 1500,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "club brugge",
-      "slug": "club-brugge",
+      "topic": "west ham vs norwich city",
+      "slug": "west-ham-vs-norwich-city",
       "traffic": 1200,
       "geos": [
         "US",
+        "IN",
+        "IE",
         "ZA",
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "celtic vs motherwell",
+      "slug": "celtic-vs-motherwell",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "cuaca besok",
+      "slug": "cuaca-besok",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "HK"
+      ]
+    },
+    {
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stoke city vs wrexham",
+      "slug": "stoke-city-vs-wrexham",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -116,11 +192,23 @@
       ]
     },
     {
-      "topic": "film",
-      "slug": "film",
-      "traffic": 2000,
+      "topic": "melbourne stars vs perth scorchers standings",
+      "slug": "melbourne-stars-vs-perth-scorchers-standings",
+      "traffic": 2200,
       "geos": [
-        "IE"
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "wolves vs swansea",
+      "slug": "wolves-vs-swansea",
+      "traffic": 800,
+      "geos": [
+        "US",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -132,53 +220,14 @@
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 1200,
+      "topic": "sheffield united vs middlesbrough",
+      "slug": "sheffield-united-vs-middlesbrough",
+      "traffic": 700,
       "geos": [
-        "NZ",
-        "GH"
-      ]
-    },
-    {
-      "topic": "8th pay commission",
-      "slug": "8th-pay-commission",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sikkim state lottery",
-      "slug": "sikkim-state-lottery",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lotto max jackpot",
-      "slug": "lotto-max-jackpot",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cuaca besok",
-      "slug": "cuaca-besok",
-      "traffic": 1100,
-      "geos": [
+        "AU",
         "SG",
-        "HK"
-      ]
-    },
-    {
-      "topic": "sydney sixers vs brisbane heat",
-      "slug": "sydney-sixers-vs-brisbane-heat",
-      "traffic": 2000,
-      "geos": [
-        "PK"
+        "MY",
+        "GH"
       ]
     },
     {
@@ -191,45 +240,46 @@
       ]
     },
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
+      "topic": "bolton vs burnley",
+      "slug": "bolton-vs-burnley",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "IE",
+        "MY",
+        "GH"
+      ]
+    },
+    {
+      "topic": "is the stock market open today",
+      "slug": "is-the-stock-market-open-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rasean dinkins",
+      "slug": "rasean-dinkins",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
-      "topic": "western sydney wanderers fc vs newcastle jets",
-      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
-      "traffic": 700,
+      "topic": "lotto result december 26 2026",
+      "slug": "lotto-result-december-26-2026",
+      "traffic": 1000,
       "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "lance morris",
-      "slug": "lance-morris",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "tesla uk home energy launch",
-      "slug": "tesla-uk-home-energy-launch",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "unai emery",
-      "slug": "unai-emery",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
@@ -241,35 +291,11 @@
       ]
     },
     {
-      "topic": "hbo harry potter series",
-      "slug": "hbo-harry-potter-series",
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
       "traffic": 1000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "airport",
-      "slug": "airport",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "pengantin",
-      "slug": "pengantin",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "rob manfred",
-      "slug": "rob-manfred",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
