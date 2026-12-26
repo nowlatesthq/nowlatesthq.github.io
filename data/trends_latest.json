@@ -1,30 +1,14 @@
 {
-  "updated": "2026-12-26T22:01:20+00:00",
+  "updated": "2026-12-26T23:01:28+00:00",
   "items": [
-    {
-      "topic": "hull vs liverpool",
-      "slug": "hull-vs-liverpool",
-      "traffic": 97500,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY",
-        "KE",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
     {
       "topic": "newcastle vs man city",
       "slug": "newcastle-vs-man-city",
-      "traffic": 49300,
+      "traffic": 69200,
       "geos": [
-        "AU",
+        "IN",
         "NZ",
         "SG",
-        "PH",
-        "IE",
         "MY",
         "PK",
         "AE",
@@ -33,19 +17,42 @@
       ]
     },
     {
-      "topic": "nfl plus",
-      "slug": "nfl-plus",
-      "traffic": 10000,
+      "topic": "hull vs liverpool",
+      "slug": "hull-vs-liverpool",
+      "traffic": 87500,
       "geos": [
-        "US"
+        "NZ",
+        "SG",
+        "MY",
+        "KE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "cricket start time today",
+      "slug": "cricket-start-time-today",
+      "traffic": 100000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pelicans vs nets",
+      "slug": "pelicans-vs-nets",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 25000,
       "geos": [
-        "KE"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -65,38 +72,36 @@
       ]
     },
     {
-      "topic": "auckland airport",
-      "slug": "auckland-airport",
-      "traffic": 5200,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "bengals vs colts",
-      "slug": "bengals-vs-colts",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "anthony richardson",
-      "slug": "anthony-richardson",
-      "traffic": 2200,
+      "topic": "lightning vs panthers",
+      "slug": "lightning-vs-panthers",
+      "traffic": 3000,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "ipswich town vs brentford f.c. standings",
-      "slug": "ipswich-town-vs-brentford-f-c-standings",
-      "traffic": 6000,
+      "topic": "hellofresh hacked",
+      "slug": "hellofresh-hacked",
+      "traffic": 5000,
       "geos": [
-        "MY",
-        "KE"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "auckland airport",
+      "slug": "auckland-airport",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "nick sirianni",
+      "slug": "nick-sirianni",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -117,37 +122,27 @@
       ]
     },
     {
-      "topic": "hawks vs hornets",
-      "slug": "hawks-vs-hornets",
-      "traffic": 2300,
+      "topic": "national lottery lotto results",
+      "slug": "national-lottery-lotto-results",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PH",
-        "NG"
+        "GB"
       ]
     },
     {
-      "topic": "banks cyber attacks",
-      "slug": "banks-cyber-attacks",
+      "topic": "dare nijaat drama episode 42 ary digital",
+      "slug": "dare-nijaat-drama-episode-42-ary-digital",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "banking cyber attacks",
+      "slug": "banking-cyber-attacks",
       "traffic": 2000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "norway world junior hockey",
-      "slug": "norway-world-junior-hockey",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "retail",
-      "slug": "retail",
-      "traffic": 2000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -161,84 +156,46 @@
       ]
     },
     {
-      "topic": "liz hurley",
-      "slug": "liz-hurley",
-      "traffic": 1000,
+      "topic": "jazz vs pacers",
+      "slug": "jazz-vs-pacers",
+      "traffic": 1400,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ted lasso",
-      "slug": "ted-lasso",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "AU",
+        "GB",
+        "PH"
       ]
     },
     {
       "topic": "amitabh bachchan",
       "slug": "amitabh-bachchan",
-      "traffic": 1000,
+      "traffic": 1100,
       "geos": [
-        "IN"
+        "IN",
+        "GB"
       ]
     },
     {
-      "topic": "robert eggers werwulf review",
-      "slug": "robert-eggers-werwulf-review",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "2027",
-      "slug": "2027",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "man city",
-      "slug": "man-city",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nathan cleary",
-      "slug": "nathan-cleary",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "colts vs bengals",
-      "slug": "colts-vs-bengals",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "IE"
-      ]
-    },
-    {
-      "topic": "pcb",
-      "slug": "pcb",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "SG"
       ]
     },
     {
-      "topic": "vision vs asante kotoko",
-      "slug": "vision-vs-asante-kotoko",
-      "traffic": 2000,
+      "topic": "air france boeing 777",
+      "slug": "air-france-boeing-777",
+      "traffic": 1000,
       "geos": [
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -263,12 +220,52 @@
       ]
     },
     {
-      "topic": "kilmarnock vs rangers",
-      "slug": "kilmarnock-vs-rangers",
-      "traffic": 700,
+      "topic": "streaming movies",
+      "slug": "streaming-movies",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "KE"
+        "US"
+      ]
+    },
+    {
+      "topic": "boye mafe",
+      "slug": "boye-mafe",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "steelers lineup changes before panthers",
+      "slug": "steelers-lineup-changes-before-panthers",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fulham vs brighton",
+      "slug": "fulham-vs-brighton",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "everton vs sunderland",
+      "slug": "everton-vs-sunderland",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 1000,
+      "geos": [
+        "ZA",
+        "NG"
       ]
     }
   ]
