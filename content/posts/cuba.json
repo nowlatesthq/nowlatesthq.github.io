@@ -11,6 +11,7 @@
     "world news"
   ],
   "key_points": [
+    "US military exercises and preparations for potential strikes in Cuba heighten regional tensions.",
     "A Canadian pilot who reportedly dropped anti-regime leaflets over Havana was arrested in Florida.",
     "The arrest occurred on an unrelated charge while the pilot was walking a dog along a highway.",
     "Federal authorities have impounded the aircraft used in the leafleting flight over Cuba."
@@ -40,6 +41,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+      "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "Watch 9News Latest Stories - Season 2026 - Cuba campaign intensifies",
+      "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy3j2rue001d0htcwwst5a5z",
+      "source": "9Now"
+    },
+    {
+      "title": "Cuba braces for possible US strike with air-raid sirens and school drills",
+      "url": "https://www.theaustralian.com.au/world/cuba-braces-for-possible-us-strike-with-airraid-sirens-and-school-drills/news-story/7aa96baa512b460a5c3fda8b341e5fab",
+      "source": "The Australian"
+    },
+    {
       "title": "Canadian pilot who reportedly dropped leaflets over Havana arrested in Florida on unrelated charge",
       "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-flight-arrested-florida-9.7460788",
       "source": "CBC"
@@ -67,8 +83,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Cuba"
   },
   "published": "2026-12-15T02:05:16+00:00",
-  "modified": "2026-12-15T02:05:16+00:00",
+  "modified": "2026-12-26T06:02:12+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-26T06:02:12+00:00",
+      "html": "<p>Tensions between Washington and Havana are escalating sharply. Reports indicate that American military exercises have commenced following previous threats from Donald Trump regarding potential action against the Cuban regime. Air-raid sirens and school drills are currently underway in Cuba as the nation prepares for a possible United States strike.</p><p>Observers suggest the campaign against the government in Havana is intensifying. Discussions regarding prospective military intervention continue to grow across international media. Analysts note that a confrontation could unfold soon, though the situation remains volatile and details are still emerging.</p>"
+    }
+  ]
 }

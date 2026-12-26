@@ -1,0 +1,97 @@
+{
+  "title": "Coinbase Exploit on Christmas Day Shakes Crypto Markets",
+  "meta_description": "Coinbase suffers a massive Christmas Day exploit draining over $80 million through a deposit-processing bug. Read the latest breaking news.",
+  "focus_keyword": "coinbase",
+  "category": "Tech",
+  "tags": [
+    "coinbase",
+    "crypto",
+    "hack",
+    "technology",
+    "finance",
+    "security"
+  ],
+  "key_points": [
+    "Coinbase was hit by a major exploit on Christmas Day.",
+    "Attackers drained corporate funds through a deposit-processing bug.",
+    "Estimated losses range from $80 million to over $86 million.",
+    "The incident has sparked widespread searches for coinbase news today."
+  ],
+  "body_html": "<p>While celebrations unfolded around the world on Christmas Day, a digital heist quietly drained tens of millions of dollars from one of the industry's biggest crypto giants. Security alarms blared as an alarming amount of assets vanished from the platform, leaving experts scrambling to untangle how a critical vulnerability allowed unauthorized withdrawals to siphon corporate funds in a matter of hours.</p>\n\n<h2>What happened: the full coinbase exploit story so far</h2>\n<p>The security breach hit the platform hard on December 25, sending shockwaves through the digital asset community as analysts reported massive unauthorized outflows. According to various reports from security experts and tracking firms like CryptoSlate and CoinDesk, the malicious actors exploited a deposit-processing bug to pull anywhere from $80 million to over $86 million out of the exchange. Some financial observers noted that the method used in this attack bore similarities to an earlier French bank hack. The staggering financial blow is so severe that industry watchers suggest the total loss could potentially exceed the company's entire third-quarter profit, pushing total crypto thefts even closer to the grim milestone of $9 billion for the year 2026. Naturally, this dramatic development has dominated coinbase news today as users look for live updates.</p>\n\n<h2>Who and what is coinbase: background and history</h2>\n<p>To understand the weight of this security incident, it helps to look at the scale of the company involved. Founded back in 2012 by visionaries Brian Armstrong and Fred Ehrsam, Coinbase Global, Inc. has grown into a titan of digital finance. It operates as an American cryptocurrency exchange serving over 100 million users across more than 100 countries. As the largest U.S.-based cryptocurrency exchange and the world's biggest bitcoin custodian, the firm commands massive influence. By 2024, its vaults held nearly $516 billion in assets, accounting for nearly 12 percent of all bitcoin in existence and 11 percent of all staked Ether. This deep market footprint is precisely why any disruption triggers panic, prompting many to wonder why coinbase stock is down as markets react to the breach.</p>\n\n<h2>Why everyone is searching for coinbase news right now</h2>\n<p>Online search traffic spiked dramatically across regions like Ireland and Singapore as word of the breach spread. Users and investors flooded search engines looking to verify if coinbase got hacked and whether their personal funds were at risk. Because the attack targeted corporate funds through a deposit-processing glitch rather than individual user accounts, public confusion has run rampant. People are frantically searching for coinbase news to understand the full extent of the vulnerability, the exact amount stolen, and how the company plans to respond to a disaster that threatens to eclipse its quarterly earnings.</p>\n\n<h2>What happens next and what to watch</h2>\n<p>As investigators pore over blockchain data and security teams patch the deposit-processing bug, details are still emerging about how the vulnerability was bypassed in the first place. Observers will be closely monitoring official company disclosures to see how the exchange plans to absorb the financial hit and whether tighter compliance or infrastructure upgrades will follow. For now, the crypto sector remains on high alert, watching for any further developments regarding this unprecedented holiday breach.</p>",
+  "secondary_keywords": [
+    "coinbase got hacked",
+    "coinbase exploited",
+    "coinbase news today",
+    "coinbase news",
+    "why coinbase stock is down",
+    "what is coinbase"
+  ],
+  "faq": [
+    {
+      "q": "Who is Coinbase?",
+      "a": "Coinbase is an American cryptocurrency exchange company that was founded in 2012 by Brian Armstrong and Fred Ehrsam. It has grown into the largest U.S.-based crypto exchange and the world's biggest bitcoin custodian."
+    },
+    {
+      "q": "When did Coinbase start?",
+      "a": "The company was established in 2012 by its co-founders, Brian Armstrong and Fred Ehrsam, operating as a platform for buying and storing digital assets."
+    },
+    {
+      "q": "Who is Coinbase owned by?",
+      "a": "Coinbase Global, Inc. is a publicly traded corporation with shares held by institutional investors, individual stockholders, and its founders, rather than being owned by a single private entity."
+    },
+    {
+      "q": "Why is Coinbase stock down?",
+      "a": "Market reactions to major security incidents, such as the recent Christmas Day exploit that drained over $80 million in corporate funds, often put downward pressure on the company's stock price."
+    }
+  ],
+  "type": "trend",
+  "topic": "coinbase",
+  "geos": [
+    "SG",
+    "IE"
+  ],
+  "traffic": 300,
+  "sources": [
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+      "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Experts Suspect a Hack After More Than $86 Million Was Withdrawn From Coinbase",
+      "url": "https://incrypted.com/en/experts-suspected-a-hack-after-more-than-86-million-was-withdrawn-from-coinbase/",
+      "source": "Incrypted"
+    },
+    {
+      "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hacked-christmas-day-loss-160237940.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Coinbase",
+      "url": "https://en.wikipedia.org/wiki/Coinbase",
+      "source": "Wikipedia"
+    }
+  ],
+  "slug": "coinbase",
+  "image": {
+    "file": "coinbase.webp",
+    "credit": "Photo: jonrussell (BY 2.0)",
+    "credit_url": "https://www.flickr.com/photos/13087003@N02/40235964112"
+  },
+  "published": "2026-12-26T06:14:43+00:00",
+  "modified": "2026-12-26T06:14:43+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}
