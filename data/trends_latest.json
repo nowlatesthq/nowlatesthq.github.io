@@ -1,17 +1,13 @@
 {
-  "updated": "2026-12-26T08:01:36+00:00",
+  "updated": "2026-12-26T09:01:27+00:00",
   "items": [
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 36100,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 62500,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "AU",
-        "GB",
-        "NZ",
+        "SG",
         "ZA",
         "MY",
         "PK",
@@ -19,25 +15,65 @@
       ]
     },
     {
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 4000,
+      "geos": [
+        "US",
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 2000,
+      "geos": [
+        "US",
+        "SG",
+        "PH",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "HK"
+      ]
+    },
+    {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 55000,
+      "traffic": 10000,
       "geos": [
-        "GB",
         "GH"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs newcastle jets",
+      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
+      "traffic": 2400,
+      "geos": [
+        "IN",
+        "AU",
+        "NZ"
       ]
     },
     {
       "topic": "warriors vs nuggets",
       "slug": "warriors-vs-nuggets",
-      "traffic": 3700,
+      "traffic": 2700,
       "geos": [
         "NZ",
         "SG",
-        "NG",
-        "KE",
         "HK",
         "GH"
+      ]
+    },
+    {
+      "topic": "cyberattack on new world pak nsave",
+      "slug": "cyberattack-on-new-world-pak-nsave",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -49,17 +85,30 @@
       ]
     },
     {
-      "topic": "six vs hea",
-      "slug": "six-vs-hea",
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 1900,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "NG",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "gus atkinson",
+      "slug": "gus-atkinson",
       "traffic": 2200,
       "geos": [
-        "AU",
+        "IN",
         "PK"
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
+      "topic": "kick",
+      "slug": "kick",
       "traffic": 2000,
       "geos": [
         "US"
@@ -74,16 +123,11 @@
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 1300,
+      "topic": "golden state warriors vs denver nuggets",
+      "slug": "golden-state-warriors-vs-denver-nuggets",
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "NG",
-        "KE",
-        "AE"
+        "PH"
       ]
     },
     {
@@ -92,6 +136,14 @@
       "traffic": 5000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "donald trump cuba",
+      "slug": "donald-trump-cuba",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -111,25 +163,39 @@
       ]
     },
     {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
-      "traffic": 1000,
+      "topic": "clint eastwood actor",
+      "slug": "clint-eastwood-actor",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "PH",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE"
+        "AU"
       ]
     },
     {
-      "topic": "kick",
-      "slug": "kick",
-      "traffic": 1000,
+      "topic": "shane van gisbergen",
+      "slug": "shane-van-gisbergen",
+      "traffic": 1500,
       "geos": [
-        "US"
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "jofra archer",
+      "slug": "jofra-archer",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ollie robinson",
+      "slug": "ollie-robinson",
+      "traffic": 1400,
+      "geos": [
+        "GB",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -149,28 +215,28 @@
       ]
     },
     {
-      "topic": "julian strawther",
-      "slug": "julian-strawther",
-      "traffic": 1000,
+      "topic": "uae january 2027 fuel forecast",
+      "slug": "uae-january-2027-fuel-forecast",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "PH"
+        "AE"
       ]
     },
     {
-      "topic": "is aldi open today",
-      "slug": "is-aldi-open-today",
+      "topic": "sone aluko",
+      "slug": "sone-aluko",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 2000,
+      "topic": "passport fraud",
+      "slug": "passport-fraud",
+      "traffic": 1100,
       "geos": [
-        "MY"
+        "PK",
+        "AE"
       ]
     },
     {
@@ -182,28 +248,13 @@
       ]
     },
     {
-      "topic": "jockey",
-      "slug": "jockey",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "shane van gisbergen",
-      "slug": "shane-van-gisbergen",
+      "topic": "coronation street",
+      "slug": "coronation-street",
       "traffic": 700,
       "geos": [
         "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "uae january 2027 fuel forecast",
-      "slug": "uae-january-2027-fuel-forecast",
-      "traffic": 1000,
-      "geos": [
-        "AE"
+        "NZ",
+        "IE"
       ]
     },
     {
@@ -215,60 +266,11 @@
       ]
     },
     {
-      "topic": "is next open on boxing day",
-      "slug": "is-next-open-on-boxing-day",
+      "topic": "football games today",
+      "slug": "football-games-today",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "berita",
-      "slug": "berita",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "hkjc",
-      "slug": "hkjc",
-      "traffic": 1000,
-      "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "stephen curry",
-      "slug": "stephen-curry",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 1000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "eden hazard",
-      "slug": "eden-hazard",
-      "traffic": 1000,
-      "geos": [
-        "GH"
       ]
     }
   ]
