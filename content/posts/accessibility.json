@@ -1,0 +1,72 @@
+{
+  "title": "Accessibility Updates: Why Getting Around Is Still Tough",
+  "meta_description": "Discover the latest accessibility news and why people are searching for digital design updates, physical travel struggles, and tools right now.",
+  "focus_keyword": "accessibility",
+  "category": "Tech",
+  "tags": [
+    "accessibility",
+    "digital accessibility",
+    "singapore",
+    "tech news",
+    "inclusion"
+  ],
+  "key_points": [
+    "Getting around remains a major struggle for people with disabilities, with ride-hailing cancellations being a common issue.",
+    "Accessibility debt continues to grow across digital teams, prompting new ways to build inclusive practices into workflows.",
+    "Web concepts like the accessibility tree help bridge the gap between platforms and assistive tech."
+  ],
+  "body_html": "<p>If you have ever tried booking a ride or navigating a crowded city with a disability, you already know that everyday travel can still turn into a frustrating maze. Right now, thousands of people are searching for news on accessibility to understand why navigating both physical streets and digital spaces remains such an uphill battle. Let us dive into what is happening and why this topic is taking over search trends.</p>\n\n<h2>The full story on accessibility struggles today</h2>\n<p>Recent reports highlight a very real human cost when public and private networks fail. In Singapore, getting around town is still a daily struggle for individuals living with disabilities. Stories have surfaced of drivers hanging up and canceling rides when they realize a passenger requires extra assistance. It is a stark reminder that physical barriers and attitudinal roadblocks go hand in hand, leaving many stranded or discouraged from traveling independently.</p>\n\n<h2>What is accessibility and why does it matter?</h2>\n<p>At its core, accessibility is the deliberate design of products, devices, services, vehicles, and environments so that disabled people can actually use them. This concept relies on both direct access and indirect access, which means ensuring compatibility with a person's assistive technology. Historically, this meant physical ramps and elevators, but today it heavily encompasses digital environments. Concepts like the accessibility tree play a massive role here, acting as a bridge between the underlying structure of software and the tools people rely on to navigate the web.</p>\n\n<h2>Why everyone is searching for accessibility right now</h2>\n<p>Interest in digital accessibility news has spiked as organizations grapple with mounting accessibility debt. Many teams find that fixing access issues after a product is built takes far too long and costs too much. Companies like accessiBe are trying to change that narrative by building inclusive design directly into the way tech teams already work, shifting the focus from retroactive fixes to proactive inclusion. Combined with ongoing everyday frustrations over public transport and ride cancellations, people are looking for better tools, software updates, and systemic changes.</p>\n\n<h2>What happens next and what to watch</h2>\n<p>As digital platforms evolve and public awareness grows, the pressure is on for both transportation providers and tech developers to do better. Teams are looking for ways to streamline digital workflows so that inclusivity is never an afterthought. Meanwhile, details are still emerging on how local transport networks plan to address rider complaints. Keep an eye on how tech companies integrate automated testing and how communities push for stricter accountability in public transit.</p>\n\n<h2>Frequently Asked Questions</h2>\n<h3>What is accessibility testing?</h3>\n<p>Accessibility testing is the practice of ensuring that digital products, websites, and services are usable by people with disabilities and fully compatible with their assistive technology.</p>\n\n<h3>Why accessibility is important</h3>\n<p>Accessibility is important because it ensures that everyone, regardless of physical or cognitive ability, has equal direct and indirect access to essential services, transportation, products, and information.</p>",
+  "secondary_keywords": [
+    "accessibility tree",
+    "digital accessibility news"
+  ],
+  "faq": [
+    {
+      "q": "What is accessibility testing?",
+      "a": "Accessibility testing is the practice of ensuring that digital products, websites, and services are usable by people with disabilities and fully compatible with their assistive technology."
+    },
+    {
+      "q": "Why accessibility is important",
+      "a": "Accessibility is important because it ensures that everyone, regardless of physical or cognitive ability, has equal direct and indirect access to essential services, transportation, products, and information."
+    }
+  ],
+  "type": "trend",
+  "topic": "accessibility",
+  "geos": [
+    "SG"
+  ],
+  "traffic": 5000,
+  "sources": [
+    {
+      "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+      "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+      "source": "CNA"
+    },
+    {
+      "title": "Accessibility tree",
+      "url": "https://ppc.land/accessibility-tree/",
+      "source": "PPC Land"
+    },
+    {
+      "title": "Why accessibility debt keeps growing, and how accessiBe is building accessibility into the way teams already work",
+      "url": "https://dataconomy.com/2026/12/25/why-accessibility-debt-keeps-growing-and-how-accessibe-is/",
+      "source": "Dataconomy"
+    },
+    {
+      "title": "Accessibility",
+      "url": "https://en.wikipedia.org/wiki/Accessibility",
+      "source": "Wikipedia"
+    }
+  ],
+  "slug": "accessibility",
+  "image": {
+    "file": "accessibility.webp",
+    "credit": "",
+    "credit_url": ""
+  },
+  "published": "2026-12-26T04:03:22+00:00",
+  "modified": "2026-12-26T04:03:22+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}
