@@ -1,20 +1,70 @@
 {
-  "updated": "2026-12-27T13:01:23+00:00",
+  "updated": "2026-12-27T14:01:19+00:00",
   "items": [
     {
-      "topic": "resident loses suit against mcst",
-      "slug": "resident-loses-suit-against-mcst",
-      "traffic": 20000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 100200,
       "geos": [
-        "SG"
+        "NG",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "newcastle vs man city",
-      "slug": "newcastle-vs-man-city",
-      "traffic": 20000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 26700,
       "geos": [
+        "US",
+        "CA",
+        "GB",
+        "NZ",
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "coventry vs chelsea",
+      "slug": "coventry-vs-chelsea",
+      "traffic": 20200,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "HK",
         "GH"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 14000,
+      "geos": [
+        "AU",
+        "SG",
+        "ZA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nuwan thushara",
+      "slug": "nuwan-thushara",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hotstar",
+      "slug": "hotstar",
+      "traffic": 10000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -26,66 +76,71 @@
       ]
     },
     {
-      "topic": "hearts vs hibernian",
-      "slug": "hearts-vs-hibernian",
-      "traffic": 2100,
+      "topic": "india national cricket team",
+      "slug": "india-national-cricket-team",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "winter storm warnings snow gusts",
-      "slug": "winter-storm-warnings-snow-gusts",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stabbing",
-      "slug": "stabbing",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gus atkinson",
-      "slug": "gus-atkinson",
-      "traffic": 2700,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "areas facing snow tuesday",
-      "slug": "areas-facing-snow-tuesday",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mohamed mounir",
-      "slug": "mohamed-mounir",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "PH"
+        "IN"
       ]
     },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 5000,
+      "traffic": 7000,
       "geos": [
+        "HK",
         "GH"
+      ]
+    },
+    {
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 3400,
+      "geos": [
+        "GB",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "winter storm warning",
+      "slug": "winter-storm-warning",
+      "traffic": 2500,
+      "geos": [
+        "CA",
+        "IE"
+      ]
+    },
+    {
+      "topic": "hearts vs hibernian",
+      "slug": "hearts-vs-hibernian",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "IE",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "car",
+      "slug": "car",
+      "traffic": 1800,
+      "geos": [
+        "SG",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "SG"
       ]
     },
     {
@@ -106,13 +161,11 @@
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 1300,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "NG",
-        "KE"
+        "NZ"
       ]
     },
     {
@@ -124,27 +177,20 @@
       ]
     },
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
+      "topic": "temperature",
+      "slug": "temperature",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 1000,
+      "topic": "gus atkinson",
+      "slug": "gus-atkinson",
+      "traffic": 1200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mary berry",
-      "slug": "mary-berry",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "AU",
+        "AE"
       ]
     },
     {
@@ -156,14 +202,6 @@
       ]
     },
     {
-      "topic": "bn ministers resume government duties",
-      "slug": "bn-ministers-resume-government-duties",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "新城勁爆頒獎禮 2026",
       "slug": "2026",
       "traffic": 2000,
@@ -172,58 +210,41 @@
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
+      "topic": "vaibhav suryavanshi",
+      "slug": "vaibhav-suryavanshi",
       "traffic": 1000,
       "geos": [
-        "IN",
-        "PK"
+        "IN"
       ]
     },
     {
-      "topic": "snowbirds",
-      "slug": "snowbirds",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "harry potter and the philosopher's stone",
-      "slug": "harry-potter-and-the-philosopher-s-stone",
+      "topic": "dominic mclaughlin",
+      "slug": "dominic-mclaughlin",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "fraser mcgurk",
-      "slug": "fraser-mcgurk",
+      "topic": "electrolux",
+      "slug": "electrolux",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 700,
+      "topic": "singapore",
+      "slug": "singapore",
+      "traffic": 1200,
       "geos": [
-        "US",
-        "SG"
+        "PH",
+        "AE"
       ]
     },
     {
-      "topic": "kenya meteorological department",
-      "slug": "kenya-meteorological-department",
+      "topic": "president of the democratic republic of the congo",
+      "slug": "president-of-the-democratic-republic-of-the-congo",
       "traffic": 2000,
       "geos": [
         "KE"
@@ -238,20 +259,19 @@
       ]
     },
     {
-      "topic": "covid symptoms",
-      "slug": "covid-symptoms",
+      "topic": "espncricinfo",
+      "slug": "espncricinfo",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ollie robinson",
-      "slug": "ollie-robinson",
-      "traffic": 1100,
+      "topic": "kate garraway",
+      "slug": "kate-garraway",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "PK"
+        "IE"
       ]
     }
   ]
