@@ -1,22 +1,24 @@
 {
-  "updated": "2026-12-27T07:01:24+00:00",
+  "updated": "2026-12-27T08:01:39+00:00",
   "items": [
     {
       "topic": "australia national cricket team vs new zealand national cricket team",
       "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 45000,
+      "traffic": 48000,
       "geos": [
-        "IN",
         "AU",
+        "ZA",
+        "MY",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "hull vs liverpool",
-      "slug": "hull-vs-liverpool",
-      "traffic": 50000,
+      "topic": "nfl football playoff picture",
+      "slug": "nfl-football-playoff-picture",
+      "traffic": 20000,
       "geos": [
-        "KE"
+        "US"
       ]
     },
     {
@@ -29,20 +31,11 @@
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 20500,
+      "topic": "newcastle united f.c. vs man city standings",
+      "slug": "newcastle-united-f-c-vs-man-city-standings",
+      "traffic": 20000,
       "geos": [
-        "GB",
-        "PK"
-      ]
-    },
-    {
-      "topic": "david suchet ludwig christmas special",
-      "slug": "david-suchet-ludwig-christmas-special",
-      "traffic": 10000,
-      "geos": [
-        "GB"
+        "KE"
       ]
     },
     {
@@ -54,61 +47,103 @@
       ]
     },
     {
-      "topic": "lotto results national lottery results",
-      "slug": "lotto-results-national-lottery-results",
+      "topic": "lewis hamilton",
+      "slug": "lewis-hamilton",
       "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "shah rukh khan",
-      "slug": "shah-rukh-khan",
-      "traffic": 2500,
+      "topic": "melbourne city fc vs auckland fc",
+      "slug": "melbourne-city-fc-vs-auckland-fc",
+      "traffic": 4000,
       "geos": [
-        "US",
-        "PK"
-      ]
-    },
-    {
-      "topic": "winning lotto ticket boxing day",
-      "slug": "winning-lotto-ticket-boxing-day",
-      "traffic": 5000,
-      "geos": [
+        "AU",
         "NZ"
       ]
     },
     {
-      "topic": "cuban military",
-      "slug": "cuban-military",
+      "topic": "hull vs liverpool",
+      "slug": "hull-vs-liverpool",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "us storms",
+      "slug": "us-storms",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mount warren park",
-      "slug": "mount-warren-park",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "kangaroo lake",
-      "slug": "kangaroo-lake",
+      "topic": "lotto results national lottery results",
+      "slug": "lotto-results-national-lottery-results",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
       "topic": "arrest",
       "slug": "arrest",
-      "traffic": 2500,
+      "traffic": 3000,
       "geos": [
         "MY",
         "GH"
+      ]
+    },
+    {
+      "topic": "south africa cricket",
+      "slug": "south-africa-cricket",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "இருபது20",
+      "slug": "20",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jelena dokic engaged",
+      "slug": "jelena-dokic-engaged",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jorge jesus",
+      "slug": "jorge-jesus",
+      "traffic": 2300,
+      "geos": [
+        "ZA",
+        "MY",
+        "NG"
       ]
     },
     {
@@ -136,53 +171,53 @@
       ]
     },
     {
-      "topic": "jorge jesus",
-      "slug": "jorge-jesus",
-      "traffic": 2200,
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2000,
       "geos": [
-        "ZA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "certificate of entitlement",
+      "slug": "certificate-of-entitlement",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ibps clerk mains exam",
+      "slug": "ibps-clerk-mains-exam",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "canada firm challenges peter obi",
+      "slug": "canada-firm-challenges-peter-obi",
+      "traffic": 2000,
+      "geos": [
         "NG"
       ]
     },
     {
-      "topic": "melbourne city fc vs auckland fc",
-      "slug": "melbourne-city-fc-vs-auckland-fc",
-      "traffic": 1000,
+      "topic": "michael rae",
+      "slug": "michael-rae",
+      "traffic": 1100,
       "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "man city punishment",
-      "slug": "man-city-punishment",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fulham f.c. vs brighton & hove albion f.c.",
-      "slug": "fulham-f-c-vs-brighton-hove-albion-f-c",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "man city",
-      "slug": "man-city",
-      "traffic": 2000,
-      "geos": [
-        "GH"
+        "GB",
+        "PK"
       ]
     },
     {
@@ -193,30 +228,6 @@
         "NZ",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "ben stiller",
-      "slug": "ben-stiller",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "certificate of entitlement",
-      "slug": "certificate-of-entitlement",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -237,16 +248,8 @@
       ]
     },
     {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "detroit pistons",
-      "slug": "detroit-pistons",
+      "topic": "cameron boozer",
+      "slug": "cameron-boozer",
       "traffic": 1000,
       "geos": [
         "PH"
