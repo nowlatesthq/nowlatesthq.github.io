@@ -1,12 +1,10 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/weather/",
-    "https://nowlatesthq.github.io/michael-rae/",
-    "https://nowlatesthq.github.io/the-chase-died/",
-    "https://nowlatesthq.github.io/is-chase-dead/"
+    "https://nowlatesthq.github.io/hull-vs-liverpool/",
+    "https://nowlatesthq.github.io/mavericks-vs-suns/"
   ],
   "daily": {
-    "2026-12-27": 6
+    "2026-12-27": 8
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

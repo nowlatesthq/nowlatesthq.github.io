@@ -1,23 +1,21 @@
 {
-  "updated": "2026-12-27T01:01:26+00:00",
+  "updated": "2026-12-27T02:01:18+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 70000,
+      "traffic": 60000,
       "geos": [
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
       "topic": "newcastle vs man city",
       "slug": "newcastle-vs-man-city",
-      "traffic": 30200,
+      "traffic": 30000,
       "geos": [
         "AE",
-        "HK",
         "GH"
       ]
     },
@@ -31,38 +29,19 @@
       ]
     },
     {
-      "topic": "colts nfl standings",
-      "slug": "colts-nfl-standings",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "newcastle united f.c. vs man city standings",
-      "slug": "newcastle-united-f-c-vs-man-city-standings",
-      "traffic": 12000,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "alex carey",
-      "slug": "alex-carey",
-      "traffic": 5200,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "tottenham vs afc bournemouth standings",
+      "slug": "tottenham-vs-afc-bournemouth-standings",
+      "traffic": 20000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -74,6 +53,15 @@
       ]
     },
     {
+      "topic": "newcastle united f.c. vs man city standings",
+      "slug": "newcastle-united-f-c-vs-man-city-standings",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "HK"
+      ]
+    },
+    {
       "topic": "aus vs nz",
       "slug": "aus-vs-nz",
       "traffic": 5000,
@@ -82,53 +70,64 @@
       ]
     },
     {
-      "topic": "avión cisterna",
-      "slug": "avion-cisterna",
+      "topic": "mavericks vs suns",
+      "slug": "mavericks-vs-suns",
+      "traffic": 2600,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "bulls vs pistons",
+      "slug": "bulls-vs-pistons",
+      "traffic": 2100,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "vikings vs commanders",
+      "slug": "vikings-vs-commanders",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "dare nijaat drama episode 42 ary digital",
-      "slug": "dare-nijaat-drama-episode-42-ary-digital",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "neet",
-      "slug": "neet",
+      "topic": "today weather",
+      "slug": "today-weather",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "michael rae",
-      "slug": "michael-rae",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "dubai international airport",
-      "slug": "dubai-international-airport",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "AE"
-      ]
-    },
-    {
-      "topic": "tottenham vs afc bournemouth standings",
-      "slug": "tottenham-vs-afc-bournemouth-standings",
+      "topic": "j. k. rowling",
+      "slug": "j-k-rowling",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "CA"
+      ]
+    },
+    {
+      "topic": "auckland airport security incident",
+      "slug": "auckland-airport-security-incident",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kevin o'connell",
+      "slug": "kevin-o-connell",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -140,29 +139,12 @@
       ]
     },
     {
-      "topic": "jacob elordi",
-      "slug": "jacob-elordi",
+      "topic": "magic vs raptors",
+      "slug": "magic-vs-raptors",
       "traffic": 700,
       "geos": [
         "US",
         "GB"
-      ]
-    },
-    {
-      "topic": "noah gregor",
-      "slug": "noah-gregor",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "magic vs raptors",
-      "slug": "magic-vs-raptors",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "PH"
       ]
     },
     {
@@ -176,60 +158,59 @@
       ]
     },
     {
-      "topic": "aaron jones",
-      "slug": "aaron-jones",
+      "topic": "dare nijaat drama episode 42 ary digital",
+      "slug": "dare-nijaat-drama-episode-42-ary-digital",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "john collins",
+      "slug": "john-collins",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "redskins",
-      "slug": "redskins",
+      "topic": "brian flores",
+      "slug": "brian-flores",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kendall milton",
-      "slug": "kendall-milton",
+      "topic": "austin ekeler",
+      "slug": "austin-ekeler",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonathan owens",
-      "slug": "jonathan-owens",
+      "topic": "jaden daniels",
+      "slug": "jaden-daniels",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "antonio williams",
-      "slug": "antonio-williams",
+      "topic": "the office",
+      "slug": "the-office",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "harry potter series cast",
-      "slug": "harry-potter-series-cast",
+      "topic": "weather singapore",
+      "slug": "weather-singapore",
       "traffic": 1000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "vikings vs commanders",
-      "slug": "vikings-vs-commanders",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
+        "SG"
       ]
     },
     {
@@ -251,11 +232,29 @@
       ]
     },
     {
-      "topic": "bristol harbourside marquee",
-      "slug": "bristol-harbourside-marquee",
-      "traffic": 500,
+      "topic": "union saint gilloise",
+      "slug": "union-saint-gilloise",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "singapore",
+      "slug": "singapore",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 600,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
       ]
     }
   ]
