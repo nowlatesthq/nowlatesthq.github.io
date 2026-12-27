@@ -1,16 +1,29 @@
 {
-  "updated": "2026-12-27T16:01:22+00:00",
+  "updated": "2026-12-27T17:01:22+00:00",
   "items": [
     {
-      "topic": "man utd vs nottm forest",
-      "slug": "man-utd-vs-nottm-forest",
-      "traffic": 57500,
+      "topic": "dasun shanaka",
+      "slug": "dasun-shanaka",
+      "traffic": 1005400,
       "geos": [
         "US",
         "IN",
         "CA",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "man utd vs nottm forest",
+      "slug": "man-utd-vs-nottm-forest",
+      "traffic": 206000,
+      "geos": [
+        "CA",
         "AU",
+        "NZ",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
@@ -18,26 +31,18 @@
         "KE",
         "PK",
         "AE",
+        "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 200000,
-      "geos": [
-        "IN"
       ]
     },
     {
       "topic": "al-nassr vs al wasl",
       "slug": "al-nassr-vs-al-wasl",
-      "traffic": 40200,
+      "traffic": 59600,
       "geos": [
-        "US",
-        "CA",
         "AU",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
@@ -51,103 +56,144 @@
     {
       "topic": "coventry vs chelsea",
       "slug": "coventry-vs-chelsea",
-      "traffic": 51700,
+      "traffic": 45700,
       "geos": [
         "AU",
         "NZ",
-        "SG",
         "PH",
         "MY",
-        "HK",
         "GH"
       ]
     },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 11900,
+      "traffic": 15900,
       "geos": [
         "NZ",
+        "SG",
         "PH",
         "MY",
-        "NG",
-        "KE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 10000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
+      "topic": "sunday football games",
+      "slug": "sunday-football-games",
       "traffic": 20000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "rob cross",
-      "slug": "rob-cross",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 3700,
-      "geos": [
-        "AU",
-        "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "william shatner",
-      "slug": "william-shatner",
-      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joão pedro",
-      "slug": "joao-pedro",
-      "traffic": 1800,
+      "topic": "janith liyanage",
+      "slug": "janith-liyanage",
+      "traffic": 10400,
       "geos": [
-        "CA",
-        "ZA",
-        "MY",
-        "KE",
+        "IN",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "heart of midlothian f.c. vs hibernian f.c. standings",
-      "slug": "heart-of-midlothian-f-c-vs-hibernian-f-c-standings",
-      "traffic": 3000,
+      "topic": "varun chakaravarthy",
+      "slug": "varun-chakaravarthy",
+      "traffic": 5200,
       "geos": [
-        "IE",
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "joão pedro",
+      "slug": "joao-pedro",
+      "traffic": 3600,
+      "geos": [
+        "CA",
+        "SG",
+        "ZA",
+        "MY",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "david bedingham",
+      "slug": "david-bedingham",
+      "traffic": 10000,
+      "geos": [
         "ZA"
       ]
     },
     {
       "topic": "mmff 2026 winners",
       "slug": "mmff-2026-winners",
-      "traffic": 2100,
+      "traffic": 5200,
       "geos": [
         "CA",
         "PH"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 4000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chicago bears football",
+      "slug": "chicago-bears-football",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "chamindu wickramasinghe",
+      "slug": "chamindu-wickramasinghe",
+      "traffic": 1700,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "casper kjølmoen injury",
+      "slug": "casper-kjlmoen-injury",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "coventry city fc vs chelsea f.c. standings",
+      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "PK"
       ]
     },
     {
@@ -167,28 +213,19 @@
       ]
     },
     {
-      "topic": "david bedingham",
-      "slug": "david-bedingham",
-      "traffic": 2000,
-      "geos": [
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "eddie howe",
-      "slug": "eddie-howe",
+      "topic": "bath vs leicester",
+      "slug": "bath-vs-leicester",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
+      "topic": "argus aspiras",
+      "slug": "argus-aspiras",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
@@ -200,28 +237,35 @@
       ]
     },
     {
-      "topic": "neelofa",
-      "slug": "neelofa",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "tilak varma",
-      "slug": "tilak-varma",
-      "traffic": 1500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "autoroute laurentienne",
-      "slug": "autoroute-laurentienne",
+      "topic": "ahmedabad weather",
+      "slug": "ahmedabad-weather",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "serginho",
+      "slug": "serginho",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "who won indian idol legends return",
+      "slug": "who-won-indian-idol-legends-return",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "varun chakravarthy",
+      "slug": "varun-chakravarthy",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -233,60 +277,21 @@
       ]
     },
     {
-      "topic": "joao pedro injury",
-      "slug": "joao-pedro-injury",
-      "traffic": 400,
+      "topic": "frank ocean",
+      "slug": "frank-ocean",
+      "traffic": 1100,
       "geos": [
-        "US",
-        "GB"
+        "PH",
+        "PK"
       ]
     },
     {
-      "topic": "dave canales",
-      "slug": "dave-canales",
-      "traffic": 500,
+      "topic": "ulster vs connacht",
+      "slug": "ulster-vs-connacht",
+      "traffic": 700,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "100 million credit score settlement",
-      "slug": "100-million-credit-score-settlement",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "taraji p henson",
-      "slug": "taraji-p-henson",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "boxing day sales nintendo switch games",
-      "slug": "boxing-day-sales-nintendo-switch-games",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wesley fofana",
-      "slug": "wesley-fofana",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "harry potter series voldemort actor",
-      "slug": "harry-potter-series-voldemort-actor",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "GB",
+        "IE"
       ]
     }
   ]
