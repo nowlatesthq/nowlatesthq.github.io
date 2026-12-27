@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-27T19:01:22+00:00",
+  "updated": "2026-12-27T20:01:20+00:00",
   "items": [
     {
       "topic": "man utd vs nottm forest",
       "slug": "man-utd-vs-nottm-forest",
-      "traffic": 325000,
+      "traffic": 323000,
       "geos": [
         "AU",
-        "NZ",
         "SG",
         "PH",
         "MY",
@@ -21,104 +20,94 @@
     {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 121500,
+      "traffic": 182300,
       "geos": [
         "IN",
-        "CA",
         "AU",
         "NZ",
         "SG",
+        "PH",
         "IE",
         "ZA",
         "MY",
         "NG",
         "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al wasl",
-      "slug": "al-nassr-vs-al-wasl",
-      "traffic": 53300,
-      "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH",
-        "MY",
-        "KE",
         "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 12400,
-      "geos": [
-        "AU",
-        "NZ",
-        "SG",
-        "PH",
+        "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 25000,
+      "topic": "patriots",
+      "slug": "patriots",
+      "traffic": 50000,
       "geos": [
-        "AU",
+        "US"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al wasl",
+      "slug": "al-nassr-vs-al-wasl",
+      "traffic": 41300,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "MY",
+        "PK",
         "GH"
       ]
     },
     {
-      "topic": "geno smith",
-      "slug": "geno-smith",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pba live nlex vs tnt",
-      "slug": "pba-live-nlex-vs-tnt",
+      "topic": "will howard",
+      "slug": "will-howard",
       "traffic": 20000,
       "geos": [
-        "PH"
+        "US"
       ]
     },
     {
-      "topic": "cade klubnik",
-      "slug": "cade-klubnik",
-      "traffic": 5000,
+      "topic": "coventry vs chelsea",
+      "slug": "coventry-vs-chelsea",
+      "traffic": 20500,
       "geos": [
-        "US"
+        "PH",
+        "GH"
       ]
     },
     {
       "topic": "coventry city fc vs chelsea f.c. standings",
       "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
-      "traffic": 5500,
+      "traffic": 11000,
       "geos": [
         "NZ",
-        "SG"
+        "SG",
+        "PK"
       ]
     },
     {
-      "topic": "derrick henry",
-      "slug": "derrick-henry",
-      "traffic": 2000,
+      "topic": "thunder vs rockets",
+      "slug": "thunder-vs-rockets",
+      "traffic": 5500,
       "geos": [
-        "US"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al wasl f.c. standings",
+      "slug": "al-nassr-vs-al-wasl-f-c-standings",
+      "traffic": 12000,
+      "geos": [
+        "AU",
+        "KE"
       ]
     },
     {
       "topic": "pyramids vs zamalek",
       "slug": "pyramids-vs-zamalek",
-      "traffic": 2600,
+      "traffic": 6200,
       "geos": [
         "ZA",
         "KE",
@@ -126,68 +115,100 @@
       ]
     },
     {
-      "topic": "prem table",
-      "slug": "prem-table",
+      "topic": "price",
+      "slug": "price",
+      "traffic": 10000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ratajski",
+      "slug": "ratajski",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "news today",
-      "slug": "news-today",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "zion young",
-      "slug": "zion-young",
+      "topic": "russia ukraine war",
+      "slug": "russia-ukraine-war",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kate garraway liam halligan",
-      "slug": "kate-garraway-liam-halligan",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "fabrizio romano man utd transfer news",
-      "slug": "fabrizio-romano-man-utd-transfer-news",
+      "topic": "jake moody",
+      "slug": "jake-moody",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
+      "topic": "maybank cyber attack",
+      "slug": "maybank-cyber-attack",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "SG"
       ]
     },
     {
-      "topic": "premier league stats",
-      "slug": "premier-league-stats",
-      "traffic": 1100,
+      "topic": "argus aspiras",
+      "slug": "argus-aspiras",
+      "traffic": 2000,
       "geos": [
-        "MY",
+        "PH"
+      ]
+    },
+    {
+      "topic": "japan smfg yes bank",
+      "slug": "japan-smfg-yes-bank",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mmff awards",
+      "slug": "mmff-awards",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "flyers vs blackhawks",
+      "slug": "flyers-vs-blackhawks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ukraine ballistic missile",
+      "slug": "ukraine-ballistic-missile",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "weather forecasting",
+      "slug": "weather-forecasting",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "manu",
+      "slug": "manu",
+      "traffic": 1500,
+      "geos": [
+        "NG",
         "KE"
-      ]
-    },
-    {
-      "topic": "manchester united f.c. vs nottingham forest standings",
-      "slug": "manchester-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 2000,
-      "geos": [
-        "PK"
       ]
     },
     {
@@ -207,78 +228,53 @@
       ]
     },
     {
-      "topic": "breece hall",
-      "slug": "breece-hall",
+      "topic": "darío osorio",
+      "slug": "dario-osorio",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "maybank cyber attack",
-      "slug": "maybank-cyber-attack",
-      "traffic": 1000,
+      "topic": "germie bernard",
+      "slug": "germie-bernard",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "manu",
-      "slug": "manu",
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
       "traffic": 1000,
       "geos": [
-        "NG",
+        "IE"
+      ]
+    },
+    {
+      "topic": "ireland",
+      "slug": "ireland",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "premier league stats",
+      "slug": "premier-league-stats",
+      "traffic": 500,
+      "geos": [
+        "IN",
+        "MY",
         "KE"
       ]
     },
     {
-      "topic": "tom holland",
-      "slug": "tom-holland",
+      "topic": "princess eugenie",
+      "slug": "princess-eugenie",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "shea lacey",
-      "slug": "shea-lacey",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "argus aspiras",
-      "slug": "argus-aspiras",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "joão pedro",
-      "slug": "joao-pedro",
-      "traffic": 500,
-      "geos": [
-        "SG",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "asiya firdose",
-      "slug": "asiya-firdose",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cardinals vs saints",
-      "slug": "cardinals-vs-saints",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
