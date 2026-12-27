@@ -1,47 +1,24 @@
 {
-  "updated": "2026-12-27T00:01:44+00:00",
+  "updated": "2026-12-27T01:01:26+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 75500,
+      "traffic": 70000,
       "geos": [
-        "SG",
         "KE",
         "AE",
-        "HK",
         "GH"
       ]
     },
     {
       "topic": "newcastle vs man city",
       "slug": "newcastle-vs-man-city",
-      "traffic": 35200,
+      "traffic": 30200,
       "geos": [
-        "PK",
         "AE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 20300,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "newcastle united f.c. vs man city standings",
-      "slug": "newcastle-united-f-c-vs-man-city-standings",
-      "traffic": 14000,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
       ]
     },
     {
@@ -54,43 +31,30 @@
       ]
     },
     {
-      "topic": "minnesota vs ucf",
-      "slug": "minnesota-vs-ucf",
+      "topic": "colts nfl standings",
+      "slug": "colts-nfl-standings",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 10000,
+      "topic": "newcastle united f.c. vs man city standings",
+      "slug": "newcastle-united-f-c-vs-man-city-standings",
+      "traffic": 12000,
       "geos": [
-        "US"
+        "NZ",
+        "SG",
+        "PK"
       ]
     },
     {
-      "topic": "rain",
-      "slug": "rain",
-      "traffic": 20000,
+      "topic": "alex carey",
+      "slug": "alex-carey",
+      "traffic": 5200,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "harry potter series jk rowling",
-      "slug": "harry-potter-series-jk-rowling",
-      "traffic": 10000,
-      "geos": [
+        "IN",
         "AU"
-      ]
-    },
-    {
-      "topic": "flight disruption auckland",
-      "slug": "flight-disruption-auckland",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -102,37 +66,11 @@
       ]
     },
     {
-      "topic": "mark labbett",
-      "slug": "mark-labbett",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "standard vs union",
       "slug": "standard-vs-union",
       "traffic": 10000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "jets vs wild",
-      "slug": "jets-vs-wild",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "islanders vs bruins",
-      "slug": "islanders-vs-bruins",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -144,8 +82,8 @@
       ]
     },
     {
-      "topic": "lioness netflix",
-      "slug": "lioness-netflix",
+      "topic": "avión cisterna",
+      "slug": "avion-cisterna",
       "traffic": 2000,
       "geos": [
         "US"
@@ -160,56 +98,29 @@
       ]
     },
     {
-      "topic": "wimmera",
-      "slug": "wimmera",
+      "topic": "neet",
+      "slug": "neet",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "kyle jamieson",
-      "slug": "kyle-jamieson",
+      "topic": "michael rae",
+      "slug": "michael-rae",
       "traffic": 1200,
       "geos": [
         "IN",
-        "AU"
+        "NZ"
       ]
     },
     {
-      "topic": "nets vs pelicans",
-      "slug": "nets-vs-pelicans",
-      "traffic": 1300,
+      "topic": "dubai international airport",
+      "slug": "dubai-international-airport",
+      "traffic": 1200,
       "geos": [
         "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "donnarumma",
-      "slug": "donnarumma",
-      "traffic": 1700,
-      "geos": [
-        "IE",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "denny hamlin",
-      "slug": "denny-hamlin",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dexter lawrence",
-      "slug": "dexter-lawrence",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "AE"
       ]
     },
     {
@@ -229,36 +140,122 @@
       ]
     },
     {
-      "topic": "dubai international airport",
-      "slug": "dubai-international-airport",
-      "traffic": 1200,
+      "topic": "jacob elordi",
+      "slug": "jacob-elordi",
+      "traffic": 700,
       "geos": [
-        "NZ",
-        "AE"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "kedudukan everton f.c. lwn sunderland a.f.c.",
-      "slug": "kedudukan-everton-f-c-lwn-sunderland-a-f-c",
-      "traffic": 2000,
+      "topic": "noah gregor",
+      "slug": "noah-gregor",
+      "traffic": 1000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "magic vs raptors",
+      "slug": "magic-vs-raptors",
+      "traffic": 1100,
+      "geos": [
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "woman",
+      "slug": "woman",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "aaron jones",
+      "slug": "aaron-jones",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "redskins",
+      "slug": "redskins",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kendall milton",
+      "slug": "kendall-milton",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jonathan owens",
+      "slug": "jonathan-owens",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "antonio williams",
+      "slug": "antonio-williams",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "harry potter series cast",
+      "slug": "harry-potter-series-cast",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "vikings vs commanders",
+      "slug": "vikings-vs-commanders",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 700,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "man city",
-      "slug": "man-city",
-      "traffic": 1000,
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 700,
       "geos": [
-        "IN"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "cameron green",
-      "slug": "cameron-green",
-      "traffic": 1000,
+      "topic": "bristol harbourside marquee",
+      "slug": "bristol-harbourside-marquee",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "GB"
       ]
     }
   ]
