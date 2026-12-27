@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T10:01:21+00:00",
+  "updated": "2026-12-27T11:01:36+00:00",
   "items": [
     {
       "topic": "australia national cricket team vs new zealand national cricket team",
       "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 21000,
+      "traffic": 31000,
       "geos": [
         "NZ",
         "MY",
@@ -12,11 +12,11 @@
       ]
     },
     {
-      "topic": "newcastle united f.c. vs man city standings",
-      "slug": "newcastle-united-f-c-vs-man-city-standings",
+      "topic": "resident loses suit against mcst",
+      "slug": "resident-loses-suit-against-mcst",
       "traffic": 20000,
       "geos": [
-        "KE"
+        "SG"
       ]
     },
     {
@@ -28,54 +28,9 @@
       ]
     },
     {
-      "topic": "resident loses suit against mcst",
-      "slug": "resident-loses-suit-against-mcst",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "adelaide united vs central coast mariners",
-      "slug": "adelaide-united-vs-central-coast-mariners",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "kerala jackpot result",
-      "slug": "kerala-jackpot-result",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mohamed mounir",
-      "slug": "mohamed-mounir",
-      "traffic": 3000,
-      "geos": [
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs renegades",
-      "slug": "sydney-thunder-vs-renegades",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
       "topic": "sa vs eng",
       "slug": "sa-vs-eng",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "ZA"
       ]
@@ -83,10 +38,29 @@
     {
       "topic": "lawsuit",
       "slug": "lawsuit",
-      "traffic": 3000,
+      "traffic": 4000,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "mohamed mounir",
+      "slug": "mohamed-mounir",
+      "traffic": 2600,
+      "geos": [
+        "NZ",
+        "PH",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "will sutherland",
+      "slug": "will-sutherland",
+      "traffic": 2100,
+      "geos": [
+        "IN",
+        "AU"
       ]
     },
     {
@@ -98,30 +72,12 @@
       ]
     },
     {
-      "topic": "exam city intimation slip rrb ntpc ug",
-      "slug": "exam-city-intimation-slip-rrb-ntpc-ug",
-      "traffic": 2000,
+      "topic": "frank ocean",
+      "slug": "frank-ocean",
+      "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "AU"
-      ]
-    },
-    {
-      "topic": "hezbollah",
-      "slug": "hezbollah",
-      "traffic": 1300,
-      "geos": [
-        "PH",
-        "KE",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -141,84 +97,99 @@
       ]
     },
     {
-      "topic": "kagiso rabada",
-      "slug": "kagiso-rabada",
-      "traffic": 2100,
+      "topic": "yakuza",
+      "slug": "yakuza",
+      "traffic": 1100,
       "geos": [
-        "ZA",
-        "PK"
+        "GB",
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "train",
-      "slug": "train",
+      "topic": "india vs sri lanka (dec 27, 2026) international cricket council pre match breakdown and analysis",
+      "slug": "india-vs-sri-lanka-dec-27-2026-international-cricket-council-pre-match",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "train disruption northern england scotland",
-      "slug": "train-disruption-northern-england-scotland",
+      "topic": "nikin jose",
+      "slug": "nikin-jose",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "jessica biel and justin timberlake",
-      "slug": "jessica-biel-and-justin-timberlake",
+      "topic": "snow storm montreal",
+      "slug": "snow-storm-montreal",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "a league",
-      "slug": "a-league",
+      "topic": "harry potter and the philosopher's stone",
+      "slug": "harry-potter-and-the-philosopher-s-stone",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "cameron bancroft",
-      "slug": "cameron-bancroft",
+      "topic": "cliff booth movie",
+      "slug": "cliff-booth-movie",
       "traffic": 1000,
       "geos": [
-        "AU",
-        "PK"
+        "AU"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "kenya meteorological department",
+      "slug": "kenya-meteorological-department",
       "traffic": 2000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
+      "topic": "asante kotoko",
+      "slug": "asante-kotoko",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 500,
+      "topic": "josh brown",
+      "slug": "josh-brown",
+      "traffic": 700,
       "geos": [
         "AU",
-        "SG",
-        "PH"
+        "PK"
       ]
     },
     {
-      "topic": "dubai",
-      "slug": "dubai",
+      "topic": "nvidia stocks",
+      "slug": "nvidia-stocks",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "television",
+      "slug": "television",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dane paterson",
+      "slug": "dane-paterson",
       "traffic": 1000,
       "geos": [
         "AE"
@@ -234,20 +205,45 @@
       ]
     },
     {
-      "topic": "cardiovascular disease",
-      "slug": "cardiovascular-disease",
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
       "traffic": 700,
       "geos": [
-        "IE",
-        "PK"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "russian il-20 baltic sea interception",
-      "slug": "russian-il-20-baltic-sea-interception",
+      "topic": "man utd transfer news",
+      "slug": "man-utd-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "emmerdale spoilers",
+      "slug": "emmerdale-spoilers",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "paul townend",
+      "slug": "paul-townend",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "weather varanasi",
+      "slug": "weather-varanasi",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
