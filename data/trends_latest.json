@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:01:18+00:00",
+  "updated": "2026-12-27T03:01:23+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
@@ -20,6 +20,27 @@
       ]
     },
     {
+      "topic": "vikings vs commanders",
+      "slug": "vikings-vs-commanders",
+      "traffic": 10200,
+      "geos": [
+        "GB",
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 13200,
+      "geos": [
+        "NZ",
+        "SG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
       "traffic": 25000,
@@ -37,14 +58,6 @@
       ]
     },
     {
-      "topic": "tottenham vs afc bournemouth standings",
-      "slug": "tottenham-vs-afc-bournemouth-standings",
-      "traffic": 20000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
       "topic": "standard vs union",
       "slug": "standard-vs-union",
       "traffic": 10000,
@@ -53,98 +66,60 @@
       ]
     },
     {
-      "topic": "newcastle united f.c. vs man city standings",
-      "slug": "newcastle-united-f-c-vs-man-city-standings",
-      "traffic": 5500,
+      "topic": "grizzlies vs clippers",
+      "slug": "grizzlies-vs-clippers",
+      "traffic": 2200,
       "geos": [
-        "SG",
-        "HK"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
+      "topic": "goldie hawn",
+      "slug": "goldie-hawn",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "buffalo sabres",
+      "slug": "buffalo-sabres",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ipswich town vs brentford f.c. standings",
+      "slug": "ipswich-town-vs-brentford-f-c-standings",
       "traffic": 5000,
       "geos": [
-        "NZ"
+        "KE"
       ]
     },
     {
-      "topic": "mavericks vs suns",
-      "slug": "mavericks-vs-suns",
-      "traffic": 2600,
+      "topic": "aston villa vs leeds united f.c.",
+      "slug": "aston-villa-vs-leeds-united-f-c",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "GB",
-        "PH"
+        "KE"
       ]
     },
     {
-      "topic": "bulls vs pistons",
-      "slug": "bulls-vs-pistons",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "vikings vs commanders",
-      "slug": "vikings-vs-commanders",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "today weather",
-      "slug": "today-weather",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "j. k. rowling",
-      "slug": "j-k-rowling",
+      "topic": "martin st louis",
+      "slug": "martin-st-louis",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "auckland airport security incident",
-      "slug": "auckland-airport-security-incident",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kevin o'connell",
-      "slug": "kevin-o-connell",
+      "topic": "sydney airport curfew flight diverted",
+      "slug": "sydney-airport-curfew-flight-diverted",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "the chase died",
-      "slug": "the-chase-died",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "magic vs raptors",
-      "slug": "magic-vs-raptors",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
       ]
     },
     {
@@ -158,51 +133,35 @@
       ]
     },
     {
-      "topic": "dare nijaat drama episode 42 ary digital",
-      "slug": "dare-nijaat-drama-episode-42-ary-digital",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "john collins",
-      "slug": "john-collins",
+      "topic": "kate hudson",
+      "slug": "kate-hudson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brian flores",
-      "slug": "brian-flores",
+      "topic": "devin booker",
+      "slug": "devin-booker",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "austin ekeler",
-      "slug": "austin-ekeler",
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jaden daniels",
-      "slug": "jaden-daniels",
-      "traffic": 500,
+      "topic": "winning lotto ticket boxing day",
+      "slug": "winning-lotto-ticket-boxing-day",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the office",
-      "slug": "the-office",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -211,15 +170,6 @@
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
       ]
     },
     {
@@ -240,21 +190,70 @@
       ]
     },
     {
-      "topic": "singapore",
-      "slug": "singapore",
+      "topic": "yang di-pertuan agong",
+      "slug": "yang-di-pertuan-agong",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "hull city",
-      "slug": "hull-city",
-      "traffic": 600,
+      "topic": "today's weather",
+      "slug": "today-s-weather",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "larkin",
+      "slug": "larkin",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "shane warne",
+      "slug": "shane-warne",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "PK"
+      ]
+    },
+    {
+      "topic": "wizards vs trail blazers",
+      "slug": "wizards-vs-trail-blazers",
+      "traffic": 700,
       "geos": [
         "ZA",
-        "NG",
-        "KE"
+        "NG"
+      ]
+    },
+    {
+      "topic": "john collins",
+      "slug": "john-collins",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "jorge jesus",
+      "slug": "jorge-jesus",
+      "traffic": 1000,
+      "geos": [
+        "NG"
       ]
     }
   ]
