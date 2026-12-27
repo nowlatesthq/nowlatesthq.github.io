@@ -1,33 +1,14 @@
 {
-  "updated": "2026-12-27T20:01:20+00:00",
+  "updated": "2026-12-27T21:01:21+00:00",
   "items": [
-    {
-      "topic": "man utd vs nottm forest",
-      "slug": "man-utd-vs-nottm-forest",
-      "traffic": 323000,
-      "geos": [
-        "AU",
-        "SG",
-        "PH",
-        "MY",
-        "KE",
-        "PK",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
     {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 182300,
+      "traffic": 299400,
       "geos": [
-        "IN",
-        "AU",
         "NZ",
         "SG",
         "PH",
-        "IE",
         "ZA",
         "MY",
         "NG",
@@ -39,17 +20,21 @@
       ]
     },
     {
-      "topic": "patriots",
-      "slug": "patriots",
-      "traffic": 50000,
+      "topic": "man utd vs nottm forest",
+      "slug": "man-utd-vs-nottm-forest",
+      "traffic": 92000,
       "geos": [
-        "US"
+        "SG",
+        "MY",
+        "PK",
+        "HK",
+        "GH"
       ]
     },
     {
       "topic": "al-nassr vs al wasl",
       "slug": "al-nassr-vs-al-wasl",
-      "traffic": 41300,
+      "traffic": 42400,
       "geos": [
         "NZ",
         "SG",
@@ -60,87 +45,138 @@
       ]
     },
     {
-      "topic": "will howard",
-      "slug": "will-howard",
+      "topic": "allar",
+      "slug": "allar",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
+      "topic": "coventry city fc vs chelsea f.c. standings",
+      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "SG",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "montreal canadiens dylan larkin",
+      "slug": "montreal-canadiens-dylan-larkin",
+      "traffic": 20000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nlex pba",
+      "slug": "nlex-pba",
+      "traffic": 20000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "winter storm warnings snow gusts",
+      "slug": "winter-storm-warnings-snow-gusts",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "coventry vs chelsea",
       "slug": "coventry-vs-chelsea",
-      "traffic": 20500,
+      "traffic": 20000,
       "geos": [
-        "PH",
         "GH"
       ]
     },
     {
-      "topic": "coventry city fc vs chelsea f.c. standings",
-      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
-      "traffic": 11000,
+      "topic": "harry potter and the philosopher's stone 2026",
+      "slug": "harry-potter-and-the-philosopher-s-stone-2026",
+      "traffic": 5000,
       "geos": [
-        "NZ",
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "thunder vs rockets",
-      "slug": "thunder-vs-rockets",
-      "traffic": 5500,
-      "geos": [
-        "US",
-        "CA"
+        "IN"
       ]
     },
     {
       "topic": "al-nassr vs al wasl f.c. standings",
       "slug": "al-nassr-vs-al-wasl-f-c-standings",
-      "traffic": 12000,
+      "traffic": 10000,
       "geos": [
-        "AU",
         "KE"
       ]
     },
     {
-      "topic": "pyramids vs zamalek",
-      "slug": "pyramids-vs-zamalek",
-      "traffic": 6200,
+      "topic": "chamindu wickramasinghe",
+      "slug": "chamindu-wickramasinghe",
+      "traffic": 5000,
       "geos": [
-        "ZA",
-        "KE",
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "price",
-      "slug": "price",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ratajski",
-      "slug": "ratajski",
+      "topic": "behren morton",
+      "slug": "behren-morton",
       "traffic": 2000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockets vs thunder",
+      "slug": "rockets-vs-thunder",
+      "traffic": 1300,
+      "geos": [
+        "AU",
+        "NZ",
+        "PH",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. standings",
+      "slug": "arsenal-f-c-standings",
+      "traffic": 1300,
+      "geos": [
+        "GB",
+        "ZA",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "cyclone qld",
+      "slug": "cyclone-qld",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "drew allar",
+      "slug": "drew-allar",
+      "traffic": 1200,
+      "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "russia ukraine war",
-      "slug": "russia-ukraine-war",
+      "topic": "nfl draft order 2027",
+      "slug": "nfl-draft-order-2027",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jake moody",
-      "slug": "jake-moody",
+      "topic": "ne patriots",
+      "slug": "ne-patriots",
       "traffic": 1000,
       "geos": [
         "US"
@@ -155,11 +191,29 @@
       ]
     },
     {
-      "topic": "argus aspiras",
-      "slug": "argus-aspiras",
-      "traffic": 2000,
+      "topic": "snow forecast uk",
+      "slug": "snow-forecast-uk",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
+      ]
+    },
+    {
+      "topic": "pyramids vs zamalek",
+      "slug": "pyramids-vs-zamalek",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "chiefs vs 49ers",
+      "slug": "chiefs-vs-49ers",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
       ]
     },
     {
@@ -171,52 +225,11 @@
       ]
     },
     {
-      "topic": "mmff awards",
-      "slug": "mmff-awards",
+      "topic": "49ers vs chiefs",
+      "slug": "49ers-vs-chiefs",
       "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "flyers vs blackhawks",
-      "slug": "flyers-vs-blackhawks",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ukraine ballistic missile",
-      "slug": "ukraine-ballistic-missile",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather forecasting",
-      "slug": "weather-forecasting",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "manu",
-      "slug": "manu",
-      "traffic": 1500,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "gohar shah",
-      "slug": "gohar-shah",
-      "traffic": 2000,
-      "geos": [
-        "PK"
       ]
     },
     {
@@ -228,53 +241,37 @@
       ]
     },
     {
-      "topic": "darío osorio",
-      "slug": "dario-osorio",
+      "topic": "asante samuel",
+      "slug": "asante-samuel",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "germie bernard",
-      "slug": "germie-bernard",
+      "topic": "kai havertz",
+      "slug": "kai-havertz",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "darts tonight",
-      "slug": "darts-tonight",
-      "traffic": 1000,
+      "topic": "belarus",
+      "slug": "belarus",
+      "traffic": 600,
       "geos": [
+        "AU",
         "IE"
       ]
     },
     {
-      "topic": "ireland",
-      "slug": "ireland",
-      "traffic": 1000,
+      "topic": "jets vs patriots",
+      "slug": "jets-vs-patriots",
+      "traffic": 600,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "premier league stats",
-      "slug": "premier-league-stats",
-      "traffic": 500,
-      "geos": [
-        "IN",
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "princess eugenie",
-      "slug": "princess-eugenie",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "IE",
+        "ZA"
       ]
     }
   ]
