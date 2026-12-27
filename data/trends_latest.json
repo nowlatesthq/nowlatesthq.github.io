@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:01:42+00:00",
+  "updated": "2026-12-27T05:01:21+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
@@ -8,6 +8,25 @@
       "geos": [
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "vikings nfl standings",
+      "slug": "vikings-nfl-standings",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 16200,
+      "geos": [
+        "SG",
+        "ZA",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -20,14 +39,20 @@
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 12700,
+      "topic": "todd murphy",
+      "slug": "todd-murphy",
+      "traffic": 10200,
       "geos": [
-        "SG",
-        "ZA",
-        "PK",
-        "AE"
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "maple leafs – canadiens de montréal",
+      "slug": "maple-leafs-canadiens-de-montreal",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -39,47 +64,29 @@
       ]
     },
     {
-      "topic": "standard vs union",
-      "slug": "standard-vs-union",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "maple leafs – canadiens de montréal",
-      "slug": "maple-leafs-canadiens-de-montreal",
+      "topic": "playoff picture",
+      "slug": "playoff-picture",
       "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vikings vs commanders",
-      "slug": "vikings-vs-commanders",
-      "traffic": 1400,
-      "geos": [
-        "GB",
-        "NZ",
-        "PH",
-        "IE"
-      ]
-    },
-    {
-      "topic": "aaron taylor johnson",
-      "slug": "aaron-taylor-johnson",
-      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clippers vs grizzlies",
-      "slug": "clippers-vs-grizzlies",
-      "traffic": 2500,
+      "topic": "vikings vs commanders",
+      "slug": "vikings-vs-commanders",
+      "traffic": 2400,
       "geos": [
-        "AU",
-        "PH"
+        "GB",
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "powerball numbers",
+      "slug": "powerball-numbers",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -91,42 +98,16 @@
       ]
     },
     {
-      "topic": "dakota johnson",
-      "slug": "dakota-johnson",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "aston villa vs leeds united f.c.",
-      "slug": "aston-villa-vs-leeds-united-f-c",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "la havane",
-      "slug": "la-havane",
+      "topic": "how many episodes of harry potter season 1",
+      "slug": "how-many-episodes-of-harry-potter-season-1",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "frankie luvu",
-      "slug": "frankie-luvu",
+      "topic": "john mulaney",
+      "slug": "john-mulaney",
       "traffic": 1000,
       "geos": [
         "US"
@@ -141,6 +122,14 @@
       ]
     },
     {
+      "topic": "house",
+      "slug": "house",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "fuel",
       "slug": "fuel",
       "traffic": 2000,
@@ -149,20 +138,30 @@
       ]
     },
     {
-      "topic": "raja permaisuri agong",
-      "slug": "raja-permaisuri-agong",
-      "traffic": 2000,
+      "topic": "tom latham",
+      "slug": "tom-latham",
+      "traffic": 700,
       "geos": [
-        "MY"
+        "AU",
+        "NZ",
+        "PK"
       ]
     },
     {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 1100,
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1500,
       "geos": [
-        "GB",
-        "PH"
+        "MY",
+        "GH"
+      ]
+    },
+    {
+      "topic": "san jose sharks",
+      "slug": "san-jose-sharks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -176,63 +175,19 @@
       ]
     },
     {
-      "topic": "mavericks vs suns",
-      "slug": "mavericks-vs-suns",
+      "topic": "david fincher",
+      "slug": "david-fincher",
       "traffic": 500,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "pat cummins",
-      "slug": "pat-cummins",
+      "topic": "certificate of entitlement",
+      "slug": "certificate-of-entitlement",
       "traffic": 1000,
       "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "scott caan",
-      "slug": "scott-caan",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "quentin tarantino",
-      "slug": "quentin-tarantino",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mariska hargitay",
-      "slug": "mariska-hargitay",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael jai white",
-      "slug": "michael-jai-white",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "simone biles",
-      "slug": "simone-biles",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -253,11 +208,57 @@
       ]
     },
     {
+      "topic": "sri lanka national cricket team",
+      "slug": "sri-lanka-national-cricket-team",
+      "traffic": 700,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "clippers vs grizzlies",
+      "slug": "clippers-vs-grizzlies",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "NZ",
+        "MY"
+      ]
+    },
+    {
+      "topic": "mavericks vs suns",
+      "slug": "mavericks-vs-suns",
+      "traffic": 500,
+      "geos": [
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "union saint gilloise",
       "slug": "union-saint-gilloise",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "zach edey",
+      "slug": "zach-edey",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "PH"
       ]
     }
   ]
