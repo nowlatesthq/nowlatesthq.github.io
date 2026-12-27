@@ -1,99 +1,77 @@
 {
-  "updated": "2026-12-27T15:01:36+00:00",
+  "updated": "2026-12-27T16:01:22+00:00",
   "items": [
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 121800,
+      "topic": "man utd vs nottm forest",
+      "slug": "man-utd-vs-nottm-forest",
+      "traffic": 57500,
       "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
         "SG",
-        "PH",
+        "IE",
         "ZA",
         "MY",
         "NG",
         "KE",
         "PK",
-        "HK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 200000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al wasl",
+      "slug": "al-nassr-vs-al-wasl",
+      "traffic": 40200,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
         "GH"
       ]
     },
     {
       "topic": "coventry vs chelsea",
       "slug": "coventry-vs-chelsea",
-      "traffic": 44800,
+      "traffic": 51700,
       "geos": [
         "AU",
         "NZ",
         "SG",
         "PH",
-        "IE",
         "MY",
-        "PK",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 22200,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 11900,
       "geos": [
-        "CA",
         "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "tilak varma",
-      "slug": "tilak-varma",
-      "traffic": 10700,
-      "geos": [
-        "IN",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "high wind gusts snow storm",
-      "slug": "high-wind-gusts-snow-storm",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pba",
-      "slug": "pba",
-      "traffic": 20000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 6100,
-      "geos": [
-        "AU",
-        "ZA",
+        "PH",
         "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "chamindu wickramasinghe",
-      "slug": "chamindu-wickramasinghe",
-      "traffic": 10500,
-      "geos": [
-        "CA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 7000,
-      "geos": [
+        "NG",
+        "KE",
         "HK",
         "GH"
       ]
@@ -101,32 +79,75 @@
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 2500,
+      "traffic": 10000,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 2400,
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 20000,
       "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "rob cross",
+      "slug": "rob-cross",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 3700,
+      "geos": [
+        "AU",
         "SG",
-        "KE",
-        "GH"
+        "ZA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "william shatner",
+      "slug": "william-shatner",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "joão pedro",
       "slug": "joao-pedro",
-      "traffic": 1300,
+      "traffic": 1800,
       "geos": [
-        "US",
+        "CA",
         "ZA",
         "MY",
-        "NG",
-        "KE"
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "heart of midlothian f.c. vs hibernian f.c. standings",
+      "slug": "heart-of-midlothian-f-c-vs-hibernian-f-c-standings",
+      "traffic": 3000,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "mmff 2026 winners",
+      "slug": "mmff-2026-winners",
+      "traffic": 2100,
+      "geos": [
+        "CA",
+        "PH"
       ]
     },
     {
@@ -146,134 +167,123 @@
       ]
     },
     {
-      "topic": "temperature",
-      "slug": "temperature",
+      "topic": "david bedingham",
+      "slug": "david-bedingham",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "ZA",
+        "PK"
       ]
     },
     {
-      "topic": "hearts vs hibernian",
-      "slug": "hearts-vs-hibernian",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "KE"
-      ]
-    },
-    {
-      "topic": "vodafone data breach",
-      "slug": "vodafone-data-breach",
+      "topic": "eddie howe",
+      "slug": "eddie-howe",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "neige",
-      "slug": "neige",
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "kuching city",
+      "slug": "kuching-city",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "neelofa",
+      "slug": "neelofa",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tilak varma",
+      "slug": "tilak-varma",
+      "traffic": 1500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "autoroute laurentienne",
+      "slug": "autoroute-laurentienne",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "harry potter and the philosopher's stone",
-      "slug": "harry-potter-and-the-philosopher-s-stone",
+      "topic": "dominic mclaughlin",
+      "slug": "dominic-mclaughlin",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "electrolux",
-      "slug": "electrolux",
-      "traffic": 1000,
+      "topic": "joao pedro injury",
+      "slug": "joao-pedro-injury",
+      "traffic": 400,
       "geos": [
-        "AU"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "frank ocean",
-      "slug": "frank-ocean",
-      "traffic": 800,
-      "geos": [
-        "PH",
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "gretchen whitmer",
-      "slug": "gretchen-whitmer",
+      "topic": "dave canales",
+      "slug": "dave-canales",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jack nicklaus",
-      "slug": "jack-nicklaus",
+      "topic": "100 million credit score settlement",
+      "slug": "100-million-credit-score-settlement",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joni ernst",
-      "slug": "joni-ernst",
+      "topic": "taraji p henson",
+      "slug": "taraji-p-henson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 1000,
+      "topic": "boxing day sales nintendo switch games",
+      "slug": "boxing-day-sales-nintendo-switch-games",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "heart of midlothian f.c. vs hibernian f.c. standings",
-      "slug": "heart-of-midlothian-f-c-vs-hibernian-f-c-standings",
-      "traffic": 1000,
+      "topic": "wesley fofana",
+      "slug": "wesley-fofana",
+      "traffic": 500,
       "geos": [
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "cricket live",
-      "slug": "cricket-live",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "david bedingham",
-      "slug": "david-bedingham",
-      "traffic": 1000,
-      "geos": [
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "horse racing results",
-      "slug": "horse-racing-results",
+      "topic": "harry potter series voldemort actor",
+      "slug": "harry-potter-series-voldemort-actor",
       "traffic": 500,
       "geos": [
         "GB"
