@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:01:23+00:00",
+  "updated": "2026-12-27T04:01:42+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
@@ -8,36 +8,6 @@
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "newcastle vs man city",
-      "slug": "newcastle-vs-man-city",
-      "traffic": 30000,
-      "geos": [
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "vikings vs commanders",
-      "slug": "vikings-vs-commanders",
-      "traffic": 10200,
-      "geos": [
-        "GB",
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 13200,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -50,11 +20,22 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 12700,
+      "geos": [
+        "SG",
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "newcastle vs man city",
+      "slug": "newcastle-vs-man-city",
       "traffic": 20000,
       "geos": [
-        "SG"
+        "GH"
       ]
     },
     {
@@ -66,36 +47,56 @@
       ]
     },
     {
-      "topic": "grizzlies vs clippers",
-      "slug": "grizzlies-vs-clippers",
-      "traffic": 2200,
+      "topic": "maple leafs – canadiens de montréal",
+      "slug": "maple-leafs-canadiens-de-montreal",
+      "traffic": 5000,
       "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "goldie hawn",
-      "slug": "goldie-hawn",
+      "topic": "vikings vs commanders",
+      "slug": "vikings-vs-commanders",
+      "traffic": 1400,
+      "geos": [
+        "GB",
+        "NZ",
+        "PH",
+        "IE"
+      ]
+    },
+    {
+      "topic": "aaron taylor johnson",
+      "slug": "aaron-taylor-johnson",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "buffalo sabres",
-      "slug": "buffalo-sabres",
-      "traffic": 2000,
+      "topic": "clippers vs grizzlies",
+      "slug": "clippers-vs-grizzlies",
+      "traffic": 2500,
       "geos": [
-        "US"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "ipswich town vs brentford f.c. standings",
-      "slug": "ipswich-town-vs-brentford-f-c-standings",
-      "traffic": 5000,
+      "topic": "donald trump cuba news",
+      "slug": "donald-trump-cuba-news",
+      "traffic": 2000,
       "geos": [
-        "KE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "dakota johnson",
+      "slug": "dakota-johnson",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -107,19 +108,61 @@
       ]
     },
     {
-      "topic": "martin st louis",
-      "slug": "martin-st-louis",
+      "topic": "la havane",
+      "slug": "la-havane",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sydney airport curfew flight diverted",
-      "slug": "sydney-airport-curfew-flight-diverted",
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "frankie luvu",
+      "slug": "frankie-luvu",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "winning lotto ticket boxing day",
+      "slug": "winning-lotto-ticket-boxing-day",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "raja permaisuri agong",
+      "slug": "raja-permaisuri-agong",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 1100,
+      "geos": [
+        "GB",
+        "PH"
       ]
     },
     {
@@ -133,52 +176,80 @@
       ]
     },
     {
-      "topic": "kate hudson",
-      "slug": "kate-hudson",
+      "topic": "mavericks vs suns",
+      "slug": "mavericks-vs-suns",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "devin booker",
-      "slug": "devin-booker",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jennifer garner",
-      "slug": "jennifer-garner",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "winning lotto ticket boxing day",
-      "slug": "winning-lotto-ticket-boxing-day",
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
       "traffic": 1000,
       "geos": [
-        "NZ"
+        "NZ",
+        "PK"
       ]
     },
     {
-      "topic": "weather singapore",
-      "slug": "weather-singapore",
+      "topic": "scott caan",
+      "slug": "scott-caan",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "quentin tarantino",
+      "slug": "quentin-tarantino",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mariska hargitay",
+      "slug": "mariska-hargitay",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michael jai white",
+      "slug": "michael-jai-white",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "simone biles",
+      "slug": "simone-biles",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "social welfare payments",
+      "slug": "social-welfare-payments",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
       "topic": "donnarumma",
       "slug": "donnarumma",
-      "traffic": 700,
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA"
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -187,73 +258,6 @@
       "traffic": 1000,
       "geos": [
         "ZA"
-      ]
-    },
-    {
-      "topic": "yang di-pertuan agong",
-      "slug": "yang-di-pertuan-agong",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "today's weather",
-      "slug": "today-s-weather",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "larkin",
-      "slug": "larkin",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "shane warne",
-      "slug": "shane-warne",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pat cummins",
-      "slug": "pat-cummins",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "wizards vs trail blazers",
-      "slug": "wizards-vs-trail-blazers",
-      "traffic": 700,
-      "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "john collins",
-      "slug": "john-collins",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "jorge jesus",
-      "slug": "jorge-jesus",
-      "traffic": 1000,
-      "geos": [
-        "NG"
       ]
     }
   ]
