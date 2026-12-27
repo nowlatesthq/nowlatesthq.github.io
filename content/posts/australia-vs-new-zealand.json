@@ -11,6 +11,7 @@
     "test cricket"
   ],
   "key_points": [
+    "Rain halts play on day two at the MCG with Australia at 81-3 against New Zealand.",
     "New Zealand won the toss and elected to field in the third test against Australia.",
     "The match at the MCG serves as a defining Test for both sides.",
     "The clash is part of a broader, historic Trans-Tasman sporting rivalry."
@@ -43,6 +44,21 @@
   ],
   "traffic": 15000,
   "sources": [
+    {
+      "title": "Live: Aussies looking to steady ship on day two at MCG",
+      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "Watch 9News Latest Stories - Season 2026 - Thousands to return to the MCG after wet first day of Boxing Day test",
+      "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy4yyh7900220hmrxadn9ah8",
+      "source": "9Now"
+    },
+    {
+      "title": "'Just not the same': New star's brutal reality check; nagging Smith secret no one knows as fresh history made",
+      "url": "https://www.foxsports.com.au/en-AU/news/cricket/boxing-day-test-day-one-talking-points-australia-new-zealand-bowl-first-steve-smith-record/14eruz2a0sp6n1wke7hmal3gid",
+      "source": "Fox Sports"
+    },
     {
       "title": "New Zealand win toss, to field in third test v Australia",
       "url": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
@@ -81,8 +97,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Australia%E2%80%93New_Zealand_soccer_rivalry"
   },
   "published": "2026-12-26T01:01:55+00:00",
-  "modified": "2026-12-26T01:01:55+00:00",
+  "modified": "2026-12-27T00:02:14+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-27T00:02:14+00:00",
+      "html": "<p>Day two of the Boxing Day Test at the Melbourne Cricket Ground has brought fresh drama, with thousands of spectators returning to the venue following a rain-soaked opening day. Australia reached 81-3 before unfavorable weather interrupted New Zealand's mounting momentum. As the hosts attempt to stabilize their innings, players are grappling with harsh realities on the pitch, alongside subtle tactical shifts.</p><p>Live commentary tracks the ongoing action closely as the contest unfolds. Meanwhile, details are still emerging surrounding a mysterious strategy involving Steve Smith, even as fresh history is written during this intense trans-Tasman showdown.</p>"
+    }
+  ]
 }

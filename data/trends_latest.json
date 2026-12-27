@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-26T23:01:28+00:00",
+  "updated": "2026-12-27T00:01:44+00:00",
   "items": [
+    {
+      "topic": "hull vs liverpool",
+      "slug": "hull-vs-liverpool",
+      "traffic": 75500,
+      "geos": [
+        "SG",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
     {
       "topic": "newcastle vs man city",
       "slug": "newcastle-vs-man-city",
-      "traffic": 69200,
+      "traffic": 35200,
       "geos": [
-        "IN",
-        "NZ",
-        "SG",
-        "MY",
         "PK",
         "AE",
         "HK",
@@ -17,33 +25,23 @@
       ]
     },
     {
-      "topic": "hull vs liverpool",
-      "slug": "hull-vs-liverpool",
-      "traffic": 87500,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 20300,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "newcastle united f.c. vs man city standings",
+      "slug": "newcastle-united-f-c-vs-man-city-standings",
+      "traffic": 14000,
       "geos": [
         "NZ",
         "SG",
-        "MY",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "cricket start time today",
-      "slug": "cricket-start-time-today",
-      "traffic": 100000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pelicans vs nets",
-      "slug": "pelicans-vs-nets",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
+        "MY"
       ]
     },
     {
@@ -56,11 +54,59 @@
       ]
     },
     {
-      "topic": "cte bus rampage driver father",
-      "slug": "cte-bus-rampage-driver-father",
+      "topic": "minnesota vs ucf",
+      "slug": "minnesota-vs-ucf",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rain",
+      "slug": "rain",
+      "traffic": 20000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "harry potter series jk rowling",
+      "slug": "harry-potter-series-jk-rowling",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "flight disruption auckland",
+      "slug": "flight-disruption-auckland",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 10000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "mark labbett",
+      "slug": "mark-labbett",
+      "traffic": 5000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -72,8 +118,8 @@
       ]
     },
     {
-      "topic": "lightning vs panthers",
-      "slug": "lightning-vs-panthers",
+      "topic": "jets vs wild",
+      "slug": "jets-vs-wild",
       "traffic": 3000,
       "geos": [
         "US",
@@ -81,52 +127,28 @@
       ]
     },
     {
-      "topic": "hellofresh hacked",
-      "slug": "hellofresh-hacked",
+      "topic": "islanders vs bruins",
+      "slug": "islanders-vs-bruins",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "aus vs nz",
+      "slug": "aus-vs-nz",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "auckland airport",
-      "slug": "auckland-airport",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "nick sirianni",
-      "slug": "nick-sirianni",
+      "topic": "lioness netflix",
+      "slug": "lioness-netflix",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "belgian pro league",
-      "slug": "belgian-pro-league",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "tottenham vs afc bournemouth standings",
-      "slug": "tottenham-vs-afc-bournemouth-standings",
-      "traffic": 2500,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "national lottery lotto results",
-      "slug": "national-lottery-lotto-results",
-      "traffic": 2000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -138,27 +160,26 @@
       ]
     },
     {
-      "topic": "banking cyber attacks",
-      "slug": "banking-cyber-attacks",
+      "topic": "wimmera",
+      "slug": "wimmera",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 1700,
+      "topic": "kyle jamieson",
+      "slug": "kyle-jamieson",
+      "traffic": 1200,
       "geos": [
-        "NZ",
-        "SG",
-        "MY"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "jazz vs pacers",
-      "slug": "jazz-vs-pacers",
-      "traffic": 1400,
+      "topic": "nets vs pelicans",
+      "slug": "nets-vs-pelicans",
+      "traffic": 1300,
       "geos": [
         "AU",
         "GB",
@@ -166,106 +187,78 @@
       ]
     },
     {
-      "topic": "amitabh bachchan",
-      "slug": "amitabh-bachchan",
-      "traffic": 1100,
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 1700,
       "geos": [
-        "IN",
-        "GB"
+        "IE",
+        "ZA",
+        "NG"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
+      "topic": "denny hamlin",
+      "slug": "denny-hamlin",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dexter lawrence",
+      "slug": "dexter-lawrence",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tottenham vs afc bournemouth standings",
+      "slug": "tottenham-vs-afc-bournemouth-standings",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "air france boeing 777",
-      "slug": "air-france-boeing-777",
-      "traffic": 1000,
+      "topic": "the chase died",
+      "slug": "the-chase-died",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "IE"
       ]
     },
     {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "hull city",
-      "slug": "hull-city",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "wizards vs trail blazers",
-      "slug": "wizards-vs-trail-blazers",
-      "traffic": 900,
+      "topic": "dubai international airport",
+      "slug": "dubai-international-airport",
+      "traffic": 1200,
       "geos": [
         "NZ",
-        "ZA",
-        "NG"
+        "AE"
       ]
     },
     {
-      "topic": "streaming movies",
-      "slug": "streaming-movies",
-      "traffic": 500,
+      "topic": "kedudukan everton f.c. lwn sunderland a.f.c.",
+      "slug": "kedudukan-everton-f-c-lwn-sunderland-a-f-c",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "boye mafe",
-      "slug": "boye-mafe",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "steelers lineup changes before panthers",
-      "slug": "steelers-lineup-changes-before-panthers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fulham vs brighton",
-      "slug": "fulham-vs-brighton",
+      "topic": "man city",
+      "slug": "man-city",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "everton vs sunderland",
-      "slug": "everton-vs-sunderland",
+      "topic": "cameron green",
+      "slug": "cameron-green",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "donnarumma",
-      "slug": "donnarumma",
-      "traffic": 1000,
-      "geos": [
-        "ZA",
-        "NG"
+        "AU"
       ]
     }
   ]
