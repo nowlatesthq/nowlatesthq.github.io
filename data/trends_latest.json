@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-27T21:01:21+00:00",
+  "updated": "2026-12-27T22:01:21+00:00",
   "items": [
     {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 299400,
+      "traffic": 360700,
       "geos": [
-        "NZ",
         "SG",
         "PH",
-        "ZA",
         "MY",
         "NG",
         "KE",
@@ -20,86 +18,84 @@
       ]
     },
     {
+      "topic": "steelers nfl standings",
+      "slug": "steelers-nfl-standings",
+      "traffic": 100000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "man utd vs nottm forest",
       "slug": "man-utd-vs-nottm-forest",
-      "traffic": 92000,
+      "traffic": 42000,
       "geos": [
         "SG",
-        "MY",
         "PK",
         "HK",
         "GH"
       ]
     },
     {
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 20000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
       "topic": "al-nassr vs al wasl",
       "slug": "al-nassr-vs-al-wasl",
-      "traffic": 42400,
+      "traffic": 12000,
       "geos": [
-        "NZ",
         "SG",
-        "PH",
-        "MY",
-        "PK",
         "GH"
       ]
     },
     {
-      "topic": "allar",
-      "slug": "allar",
-      "traffic": 20000,
+      "topic": "demarcus robinson",
+      "slug": "demarcus-robinson",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "coventry city fc vs chelsea f.c. standings",
-      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
-      "traffic": 20000,
+      "topic": "browns schedule",
+      "slug": "browns-schedule",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "PK",
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "montreal canadiens dylan larkin",
-      "slug": "montreal-canadiens-dylan-larkin",
-      "traffic": 20000,
+      "topic": "manchester united f.c. vs nottingham forest standings",
+      "slug": "manchester-united-f-c-vs-nottingham-forest-standings",
+      "traffic": 6000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nlex pba",
-      "slug": "nlex-pba",
-      "traffic": 20000,
-      "geos": [
+        "NZ",
         "PH"
       ]
     },
     {
-      "topic": "winter storm warnings snow gusts",
-      "slug": "winter-storm-warnings-snow-gusts",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "harry potter and the philosopher's stone 2026",
-      "slug": "harry-potter-and-the-philosopher-s-stone-2026",
+      "topic": "luke littler",
+      "slug": "luke-littler",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "rockets vs thunder",
+      "slug": "rockets-vs-thunder",
+      "traffic": 3000,
+      "geos": [
+        "IN",
+        "NZ",
+        "PH",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -119,64 +115,49 @@
       ]
     },
     {
-      "topic": "behren morton",
-      "slug": "behren-morton",
+      "topic": "boomer esiason",
+      "slug": "boomer-esiason",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rockets vs thunder",
-      "slug": "rockets-vs-thunder",
-      "traffic": 1300,
+      "topic": "kennedy center honors",
+      "slug": "kennedy-center-honors",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "NZ",
-        "PH",
-        "ZA",
-        "NG"
+        "US"
       ]
     },
     {
-      "topic": "arsenal f.c. standings",
-      "slug": "arsenal-f-c-standings",
-      "traffic": 1300,
+      "topic": "ravens",
+      "slug": "ravens",
+      "traffic": 2000,
       "geos": [
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
+        "CA"
       ]
     },
     {
-      "topic": "cyclone qld",
-      "slug": "cyclone-qld",
+      "topic": "cyclone cairns",
+      "slug": "cyclone-cairns",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "drew allar",
-      "slug": "drew-allar",
-      "traffic": 1200,
+      "topic": "new england patriots standings",
+      "slug": "new-england-patriots-standings",
+      "traffic": 1000,
       "geos": [
         "CA",
         "GB"
       ]
     },
     {
-      "topic": "nfl draft order 2027",
-      "slug": "nfl-draft-order-2027",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ne patriots",
-      "slug": "ne-patriots",
+      "topic": "is taylor swift at the game today",
+      "slug": "is-taylor-swift-at-the-game-today",
       "traffic": 1000,
       "geos": [
         "US"
@@ -191,11 +172,55 @@
       ]
     },
     {
-      "topic": "snow forecast uk",
-      "slug": "snow-forecast-uk",
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 1500,
+      "geos": [
+        "ZA",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "kevin keegan",
+      "slug": "kevin-keegan",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "are shops open tomorrow",
+      "slug": "are-shops-open-tomorrow",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cleveland browns",
+      "slug": "cleveland-browns",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bongbong marcos",
+      "slug": "bongbong-marcos",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. standings",
+      "slug": "arsenal-f-c-standings",
+      "traffic": 1400,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -208,15 +233,6 @@
       ]
     },
     {
-      "topic": "chiefs vs 49ers",
-      "slug": "chiefs-vs-49ers",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
       "topic": "japan smfg yes bank",
       "slug": "japan-smfg-yes-bank",
       "traffic": 1000,
@@ -225,8 +241,8 @@
       ]
     },
     {
-      "topic": "49ers vs chiefs",
-      "slug": "49ers-vs-chiefs",
+      "topic": "attaque cuba trump",
+      "slug": "attaque-cuba-trump",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -241,35 +257,11 @@
       ]
     },
     {
-      "topic": "asante samuel",
-      "slug": "asante-samuel",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kai havertz",
-      "slug": "kai-havertz",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "belarus",
-      "slug": "belarus",
+      "topic": "chiefs vs 49ers",
+      "slug": "chiefs-vs-49ers",
       "traffic": 600,
       "geos": [
-        "AU",
-        "IE"
-      ]
-    },
-    {
-      "topic": "jets vs patriots",
-      "slug": "jets-vs-patriots",
-      "traffic": 600,
-      "geos": [
+        "NZ",
         "IE",
         "ZA"
       ]
