@@ -11,6 +11,7 @@
     "business news"
   ],
   "key_points": [
+    "Regional reports detail specific holiday operating hours and closures for major supermarkets across different UK areas.",
     "Shoppers frequently search for store availability during major holidays like Christmas Day.",
     "Major outlets adjust their operating hours or close entirely to give employees a break.",
     "Understanding holiday schedules helps consumers plan their grocery errands effectively.",
@@ -55,6 +56,21 @@
   "traffic": 1000,
   "sources": [
     {
+      "title": "Which supermarkets are open in Norfolk on Boxing Day?",
+      "url": "https://www.edp24.co.uk/news/26835851.norfolk-supermarkets-open-boxing-day-2026/",
+      "source": "EDP24"
+    },
+    {
+      "title": "Tesco, Asda and other supermarket opening times in Stoke-on-Trent this Christmas",
+      "url": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/tesco-asda-morrisons-sainsburys-boxing-11292356",
+      "source": "The Sentinel"
+    },
+    {
+      "title": "Christmas Day supermarket reminder as major chains reveal plans",
+      "url": "https://www.yorkshireeveningpost.co.uk/business/consumer/leeds-christmas-day-supermarket-hours-explained-9518760",
+      "source": "Yorkshire Evening Post"
+    },
+    {
       "title": "Need groceries on Christmas Day? See which stores are closed",
       "url": "https://www.usatoday.com/story/grocery/stores/2026/12/24/christmas-day-grocery-store-run-see-whats-closed/93310833007/",
       "source": "USA Today"
@@ -77,8 +93,13 @@
     "credit_url": ""
   },
   "published": "2026-12-26T08:06:01+00:00",
-  "modified": "2026-12-26T08:06:01+00:00",
+  "modified": "2026-12-27T09:07:26+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-27T09:07:26+00:00",
+      "html": "<p>Recent local reports outline how major supermarket chains coordinate their holiday schedules across different regions. Outlets in areas like Norfolk, Stoke-on-Trent, and Yorkshire are finalizing their specific timelines for the festive season.</p><p>While traditional holiday closures remain expected for major celebrations like Christmas Day, questions persist regarding exact hours for subsequent dates such as Boxing Day. Consumers aiming to map out their grocery runs should verify localized branch schedules ahead of time, as specific operating hours continue to vary by region.</p>"
+    }
+  ]
 }

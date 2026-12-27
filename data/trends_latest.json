@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T08:01:39+00:00",
+  "updated": "2026-12-27T09:01:43+00:00",
   "items": [
     {
       "topic": "australia national cricket team vs new zealand national cricket team",
       "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 48000,
+      "traffic": 33000,
       "geos": [
-        "AU",
+        "NZ",
         "ZA",
         "MY",
         "PK",
@@ -14,20 +14,28 @@
       ]
     },
     {
-      "topic": "nfl football playoff picture",
-      "slug": "nfl-football-playoff-picture",
+      "topic": "is aldi open today",
+      "slug": "is-aldi-open-today",
       "traffic": 20000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 25000,
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 15000,
       "geos": [
-        "KE",
-        "GH"
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "jessica biel and justin timberlake",
+      "slug": "jessica-biel-and-justin-timberlake",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -47,23 +55,6 @@
       ]
     },
     {
-      "topic": "lewis hamilton",
-      "slug": "lewis-hamilton",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "melbourne city fc vs auckland fc",
-      "slug": "melbourne-city-fc-vs-auckland-fc",
-      "traffic": 4000,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
       "traffic": 10000,
@@ -72,99 +63,92 @@
       ]
     },
     {
-      "topic": "us storms",
-      "slug": "us-storms",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lotto results national lottery results",
-      "slug": "lotto-results-national-lottery-results",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 3000,
-      "geos": [
-        "MY",
-        "GH"
-      ]
-    },
-    {
-      "topic": "south africa cricket",
-      "slug": "south-africa-cricket",
+      "topic": "house",
+      "slug": "house",
       "traffic": 5000,
       "geos": [
-        "PK"
+        "SG"
       ]
     },
     {
-      "topic": "இருபது20",
-      "slug": "20",
+      "topic": "the rookie",
+      "slug": "the-rookie",
       "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jelena dokic engaged",
-      "slug": "jelena-dokic-engaged",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jorge jesus",
-      "slug": "jorge-jesus",
-      "traffic": 2300,
-      "geos": [
-        "ZA",
-        "MY",
-        "NG"
-      ]
-    },
-    {
-      "topic": "seahawks no 6 seed chances",
-      "slug": "seahawks-no-6-seed-chances",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "police system cyberattack data stolen",
-      "slug": "police-system-cyberattack-data-stolen",
+      "topic": "mohamed mounir",
+      "slug": "mohamed-mounir",
+      "traffic": 2500,
+      "geos": [
+        "NZ",
+        "IE"
+      ]
+    },
+    {
+      "topic": "are shops open today",
+      "slug": "are-shops-open-today",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "billy loughnane",
+      "slug": "billy-loughnane",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "sydney airport",
+      "slug": "sydney-airport",
+      "traffic": 2200,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "kagiso rabada",
+      "slug": "kagiso-rabada",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "melbourne city fc vs auckland fc",
+      "slug": "melbourne-city-fc-vs-auckland-fc",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "house",
-      "slug": "house",
+      "topic": "data breach",
+      "slug": "data-breach",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -179,28 +163,28 @@
       ]
     },
     {
-      "topic": "certificate of entitlement",
-      "slug": "certificate-of-entitlement",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ibps clerk mains exam",
-      "slug": "ibps-clerk-mains-exam",
+      "topic": "david warner",
+      "slug": "david-warner",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "adelaide united vs central coast mariners",
+      "slug": "adelaide-united-vs-central-coast-mariners",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "swimming",
+      "slug": "swimming",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -212,30 +196,52 @@
       ]
     },
     {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
       "topic": "michael rae",
       "slug": "michael-rae",
-      "traffic": 1100,
+      "traffic": 2000,
       "geos": [
-        "GB",
         "PK"
       ]
     },
     {
-      "topic": "clippers vs grizzlies",
-      "slug": "clippers-vs-grizzlies",
-      "traffic": 600,
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG",
-        "MY"
+        "GH"
       ]
     },
     {
-      "topic": "social welfare payments",
-      "slug": "social-welfare-payments",
+      "topic": "thu vs ren",
+      "slug": "thu-vs-ren",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "israeli military",
+      "slug": "israeli-military",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dane paterson",
+      "slug": "dane-paterson",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "AE"
       ]
     },
     {
@@ -245,14 +251,6 @@
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "cameron boozer",
-      "slug": "cameron-boozer",
-      "traffic": 1000,
-      "geos": [
-        "PH"
       ]
     }
   ]
