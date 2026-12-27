@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:01:21+00:00",
+  "updated": "2026-12-27T06:01:23+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
@@ -11,48 +11,29 @@
       ]
     },
     {
-      "topic": "vikings nfl standings",
-      "slug": "vikings-nfl-standings",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "australia vs new zealand",
       "slug": "australia-vs-new-zealand",
-      "traffic": 16200,
+      "traffic": 27000,
       "geos": [
-        "SG",
         "ZA",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 25000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "todd murphy",
-      "slug": "todd-murphy",
-      "traffic": 10200,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "maple leafs – canadiens de montréal",
-      "slug": "maple-leafs-canadiens-de-montreal",
+      "topic": "david suchet ludwig christmas special",
+      "slug": "david-suchet-ludwig-christmas-special",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -64,8 +45,8 @@
       ]
     },
     {
-      "topic": "playoff picture",
-      "slug": "playoff-picture",
+      "topic": "powerball winning numbers",
+      "slug": "powerball-winning-numbers",
       "traffic": 5000,
       "geos": [
         "US"
@@ -74,43 +55,70 @@
     {
       "topic": "vikings vs commanders",
       "slug": "vikings-vs-commanders",
-      "traffic": 2400,
+      "traffic": 2200,
       "geos": [
         "GB",
-        "NZ",
         "IE"
       ]
     },
     {
-      "topic": "powerball numbers",
-      "slug": "powerball-numbers",
-      "traffic": 2000,
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "ZA"
       ]
     },
     {
-      "topic": "donald trump cuba news",
-      "slug": "donald-trump-cuba-news",
+      "topic": "cuban military",
+      "slug": "cuban-military",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "how many episodes of harry potter season 1",
-      "slug": "how-many-episodes-of-harry-potter-season-1",
+      "topic": "mount warren park",
+      "slug": "mount-warren-park",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "john mulaney",
-      "slug": "john-mulaney",
+      "topic": "mavericks vs suns",
+      "slug": "mavericks-vs-suns",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 2500,
+      "geos": [
+        "MY",
+        "GH"
+      ]
+    },
+    {
+      "topic": "prince harry and meghan markle",
+      "slug": "prince-harry-and-meghan-markle",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "police system cyberattack data stolen",
+      "slug": "police-system-cyberattack-data-stolen",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -130,56 +138,84 @@
       ]
     },
     {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 2000,
+      "topic": "baba miller",
+      "slug": "baba-miller",
+      "traffic": 1200,
       "geos": [
-        "ZA"
+        "US",
+        "PH"
       ]
     },
     {
-      "topic": "tom latham",
-      "slug": "tom-latham",
-      "traffic": 700,
+      "topic": "kia seltos hybrid india",
+      "slug": "kia-seltos-hybrid-india",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "NZ",
-        "PK"
+        "IN"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1500,
+      "topic": "srinagar",
+      "slug": "srinagar",
+      "traffic": 1000,
       "geos": [
-        "MY",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "san jose sharks",
-      "slug": "san-jose-sharks",
+      "topic": "trump tariffs canada",
+      "slug": "trump-tariffs-canada",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "woman",
-      "slug": "woman",
-      "traffic": 1200,
+      "topic": "kangaroo lake",
+      "slug": "kangaroo-lake",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "KE",
+        "AU"
+      ]
+    },
+    {
+      "topic": "fulham f.c. vs brighton & hove albion f.c.",
+      "slug": "fulham-f-c-vs-brighton-hove-albion-f-c",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "man city",
+      "slug": "man-city",
+      "traffic": 2000,
+      "geos": [
         "GH"
       ]
     },
     {
-      "topic": "david fincher",
-      "slug": "david-fincher",
+      "topic": "hogwarts legacy 2 major change",
+      "slug": "hogwarts-legacy-2-major-change",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "tom felton",
+      "slug": "tom-felton",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -191,6 +227,14 @@
       ]
     },
     {
+      "topic": "kellie harrington",
+      "slug": "kellie-harrington",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "social welfare payments",
       "slug": "social-welfare-payments",
       "traffic": 1000,
@@ -199,66 +243,12 @@
       ]
     },
     {
-      "topic": "donnarumma",
-      "slug": "donnarumma",
-      "traffic": 1000,
+      "topic": "woman",
+      "slug": "woman",
+      "traffic": 1100,
       "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team",
-      "slug": "sri-lanka-national-cricket-team",
-      "traffic": 700,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "clippers vs grizzlies",
-      "slug": "clippers-vs-grizzlies",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mavericks vs suns",
-      "slug": "mavericks-vs-suns",
-      "traffic": 500,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "union saint gilloise",
-      "slug": "union-saint-gilloise",
-      "traffic": 1000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "zach edey",
-      "slug": "zach-edey",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "PH"
+        "KE",
+        "GH"
       ]
     }
   ]
