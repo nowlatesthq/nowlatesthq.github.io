@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-27T11:01:36+00:00",
+  "updated": "2026-12-27T12:01:22+00:00",
   "items": [
-    {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 31000,
-      "geos": [
-        "NZ",
-        "MY",
-        "AE"
-      ]
-    },
     {
       "topic": "resident loses suit against mcst",
       "slug": "resident-loses-suit-against-mcst",
@@ -28,26 +18,48 @@
       ]
     },
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 10000,
+      "topic": "beyond the valley 2026",
+      "slug": "beyond-the-valley-2026",
+      "traffic": 5000,
       "geos": [
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 4000,
+      "topic": "hearts vs hibernian",
+      "slug": "hearts-vs-hibernian",
+      "traffic": 2300,
       "geos": [
-        "SG",
-        "MY"
+        "GB",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "jordan cox",
+      "slug": "jordan-cox",
+      "traffic": 2400,
+      "geos": [
+        "IN",
+        "GB",
+        "PK"
+      ]
+    },
+    {
+      "topic": "gus atkinson",
+      "slug": "gus-atkinson",
+      "traffic": 3100,
+      "geos": [
+        "GB",
+        "ZA",
+        "PK",
+        "AE"
       ]
     },
     {
       "topic": "mohamed mounir",
       "slug": "mohamed-mounir",
-      "traffic": 2600,
+      "traffic": 2700,
       "geos": [
         "NZ",
         "PH",
@@ -55,12 +67,20 @@
       ]
     },
     {
-      "topic": "will sutherland",
-      "slug": "will-sutherland",
-      "traffic": 2100,
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 2200,
       "geos": [
         "IN",
-        "AU"
+        "SG"
       ]
     },
     {
@@ -72,12 +92,27 @@
       ]
     },
     {
-      "topic": "frank ocean",
-      "slug": "frank-ocean",
+      "topic": "uttar pradesh cricket team vs karnataka cricket team standings",
+      "slug": "uttar-pradesh-cricket-team-vs-karnataka-cricket-team-standings",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ugc net",
+      "slug": "ugc-net",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "elizabeth hurley christmas photo",
+      "slug": "elizabeth-hurley-christmas-photo",
       "traffic": 1000,
       "geos": [
-        "US",
-        "AU"
+        "US"
       ]
     },
     {
@@ -97,37 +132,28 @@
       ]
     },
     {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 1100,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 1500,
       "geos": [
-        "GB",
         "SG",
-        "PH"
+        "MY"
       ]
     },
     {
-      "topic": "india vs sri lanka (dec 27, 2026) international cricket council pre match breakdown and analysis",
-      "slug": "india-vs-sri-lanka-dec-27-2026-international-cricket-council-pre-match",
+      "topic": "areas facing snow tuesday",
+      "slug": "areas-facing-snow-tuesday",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "nikin jose",
-      "slug": "nikin-jose",
+      "topic": "jake fraser-mcgurk",
+      "slug": "jake-fraser-mcgurk",
       "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "snow storm montreal",
-      "slug": "snow-storm-montreal",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -139,11 +165,21 @@
       ]
     },
     {
-      "topic": "cliff booth movie",
-      "slug": "cliff-booth-movie",
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "yakuza",
+      "slug": "yakuza",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "SG",
+        "PH"
       ]
     },
     {
@@ -155,8 +191,16 @@
       ]
     },
     {
-      "topic": "asante kotoko",
-      "slug": "asante-kotoko",
+      "topic": "school",
+      "slug": "school",
+      "traffic": 2000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 2000,
       "geos": [
         "GH"
@@ -172,11 +216,11 @@
       ]
     },
     {
-      "topic": "nvidia stocks",
-      "slug": "nvidia-stocks",
-      "traffic": 500,
+      "topic": "leopardstown races today",
+      "slug": "leopardstown-races-today",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
@@ -188,70 +232,27 @@
       ]
     },
     {
-      "topic": "dane paterson",
-      "slug": "dane-paterson",
+      "topic": "eviction",
+      "slug": "eviction",
       "traffic": 1000,
       "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "KE"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "man utd transfer news",
-      "slug": "man-utd-transfer-news",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "emmerdale spoilers",
-      "slug": "emmerdale-spoilers",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "paul townend",
-      "slug": "paul-townend",
-      "traffic": 400,
-      "geos": [
-        "GB",
         "IE"
       ]
     },
     {
-      "topic": "weather varanasi",
-      "slug": "weather-varanasi",
+      "topic": "football transfer news man utd",
+      "slug": "football-transfer-news-man-utd",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "the moon tonight",
-      "slug": "the-moon-tonight",
+      "topic": "lucas tindall christmas debut",
+      "slug": "lucas-tindall-christmas-debut",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]
