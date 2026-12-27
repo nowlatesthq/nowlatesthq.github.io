@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:01:22+00:00",
+  "updated": "2026-12-27T13:01:23+00:00",
   "items": [
     {
       "topic": "resident loses suit against mcst",
@@ -18,69 +18,66 @@
       ]
     },
     {
-      "topic": "beyond the valley 2026",
-      "slug": "beyond-the-valley-2026",
-      "traffic": 5000,
+      "topic": "road warriors vs tnt katropa",
+      "slug": "road-warriors-vs-tnt-katropa",
+      "traffic": 10000,
       "geos": [
-        "AU"
+        "PH"
       ]
     },
     {
       "topic": "hearts vs hibernian",
       "slug": "hearts-vs-hibernian",
-      "traffic": 2300,
+      "traffic": 2100,
       "geos": [
-        "GB",
+        "AU",
+        "IE",
         "ZA",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "jordan cox",
-      "slug": "jordan-cox",
-      "traffic": 2400,
+      "topic": "winter storm warnings snow gusts",
+      "slug": "winter-storm-warnings-snow-gusts",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "GB",
-        "PK"
+        "US"
+      ]
+    },
+    {
+      "topic": "stabbing",
+      "slug": "stabbing",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "gus atkinson",
       "slug": "gus-atkinson",
-      "traffic": 3100,
+      "traffic": 2700,
       "geos": [
-        "GB",
         "ZA",
         "PK",
         "AE"
       ]
     },
     {
+      "topic": "areas facing snow tuesday",
+      "slug": "areas-facing-snow-tuesday",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "mohamed mounir",
       "slug": "mohamed-mounir",
-      "traffic": 2700,
-      "geos": [
-        "NZ",
-        "PH",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "road warriors vs tnt katropa",
-      "slug": "road-warriors-vs-tnt-katropa",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
       "traffic": 2200,
       "geos": [
-        "IN",
-        "SG"
+        "NZ",
+        "PH"
       ]
     },
     {
@@ -92,27 +89,30 @@
       ]
     },
     {
-      "topic": "uttar pradesh cricket team vs karnataka cricket team standings",
-      "slug": "uttar-pradesh-cricket-team-vs-karnataka-cricket-team-standings",
+      "topic": "tropical cyclone north queensland",
+      "slug": "tropical-cyclone-north-queensland",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "ugc net",
-      "slug": "ugc-net",
+      "topic": "yakuza",
+      "slug": "yakuza",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "SG",
+        "PH"
       ]
     },
     {
-      "topic": "elizabeth hurley christmas photo",
-      "slug": "elizabeth-hurley-christmas-photo",
-      "traffic": 1000,
+      "topic": "car",
+      "slug": "car",
+      "traffic": 1300,
       "geos": [
-        "US"
+        "SG",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -124,36 +124,76 @@
       ]
     },
     {
-      "topic": "csa police ai data breaches",
-      "slug": "csa-police-ai-data-breaches",
+      "topic": "lawsuit",
+      "slug": "lawsuit",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "areas facing snow tuesday",
-      "slug": "areas-facing-snow-tuesday",
+      "topic": "coventry vs chelsea",
+      "slug": "coventry-vs-chelsea",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jake fraser-mcgurk",
-      "slug": "jake-fraser-mcgurk",
+      "topic": "mary berry",
+      "slug": "mary-berry",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
+      ]
+    },
+    {
+      "topic": "journalist russel molefe passing",
+      "slug": "journalist-russel-molefe-passing",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bn ministers resume government duties",
+      "slug": "bn-ministers-resume-government-duties",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "新城勁爆頒獎禮 2026",
+      "slug": "2026",
+      "traffic": 2000,
+      "geos": [
+        "HK"
+      ]
+    },
+    {
+      "topic": "earthquake",
+      "slug": "earthquake",
+      "traffic": 1000,
+      "geos": [
+        "IN",
+        "PK"
+      ]
+    },
+    {
+      "topic": "snowbirds",
+      "slug": "snowbirds",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -165,21 +205,20 @@
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 700,
+      "topic": "fraser mcgurk",
+      "slug": "fraser-mcgurk",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "NZ"
+        "AU"
       ]
     },
     {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 1000,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 700,
       "geos": [
-        "SG",
-        "PH"
+        "US",
+        "SG"
       ]
     },
     {
@@ -191,68 +230,28 @@
       ]
     },
     {
-      "topic": "school",
-      "slug": "school",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
+      "topic": "asante kotoko",
+      "slug": "asante-kotoko",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "josh brown",
-      "slug": "josh-brown",
-      "traffic": 700,
+      "topic": "covid symptoms",
+      "slug": "covid-symptoms",
+      "traffic": 500,
       "geos": [
-        "AU",
+        "US"
+      ]
+    },
+    {
+      "topic": "ollie robinson",
+      "slug": "ollie-robinson",
+      "traffic": 1100,
+      "geos": [
+        "ZA",
         "PK"
-      ]
-    },
-    {
-      "topic": "leopardstown races today",
-      "slug": "leopardstown-races-today",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "television",
-      "slug": "television",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "eviction",
-      "slug": "eviction",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "football transfer news man utd",
-      "slug": "football-transfer-news-man-utd",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lucas tindall christmas debut",
-      "slug": "lucas-tindall-christmas-debut",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     }
   ]
