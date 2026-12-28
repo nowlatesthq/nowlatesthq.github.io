@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T09:01:45+00:00",
+  "updated": "2026-12-28T10:01:33+00:00",
   "items": [
     {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 11500,
+      "traffic": 17000,
       "geos": [
         "SG",
         "PH",
@@ -15,40 +15,73 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
+      "topic": "andy burnham",
+      "slug": "andy-burnham",
+      "traffic": 20000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "deborra-lee furness",
-      "slug": "deborra-lee-furness",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 3000,
-      "geos": [
-        "CA",
-        "NZ",
-        "AE"
+        "GB"
       ]
     },
     {
       "topic": "mount fuji",
       "slug": "mount-fuji",
-      "traffic": 2500,
+      "traffic": 6200,
       "geos": [
         "NZ",
         "SG",
         "PH",
         "MY"
+      ]
+    },
+    {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "us cuba",
+      "slug": "us-cuba",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "sikh temple shooting california",
+      "slug": "sikh-temple-shooting-california",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cuba news",
+      "slug": "cuba-news",
+      "traffic": 4000,
+      "geos": [
+        "NZ",
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cabinet reshuffle",
+      "slug": "cabinet-reshuffle",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs arsenal f.c. standings",
+      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
+      "traffic": 10000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -76,97 +109,80 @@
       ]
     },
     {
-      "topic": "hea vs str",
-      "slug": "hea-vs-str",
+      "topic": "bbc news",
+      "slug": "bbc-news",
       "traffic": 2200,
       "geos": [
-        "IN",
-        "PK"
+        "CA",
+        "NZ",
+        "IE"
       ]
     },
     {
-      "topic": "petrol prices south africa",
-      "slug": "petrol-prices-south-africa",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "best overlooked tv shows 2026",
-      "slug": "best-overlooked-tv-shows-2026",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "call the midwife sisters",
-      "slug": "call-the-midwife-sisters",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nothing",
-      "slug": "nothing",
+      "topic": "gold silver prices 28 december",
+      "slug": "gold-silver-prices-28-december",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "us cuba",
-      "slug": "us-cuba",
+      "topic": "woolworths free produce meat clearance",
+      "slug": "woolworths-free-produce-meat-clearance",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "sikh temple shooting california",
-      "slug": "sikh-temple-shooting-california",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bbc news",
-      "slug": "bbc-news",
-      "traffic": 1500,
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1200,
       "geos": [
         "CA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ataque a cuba",
+      "slug": "ataque-a-cuba",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 2000,
+      "geos": [
         "IE"
       ]
     },
     {
-      "topic": "cuba news",
-      "slug": "cuba-news",
+      "topic": "temba bavuma",
+      "slug": "temba-bavuma",
       "traffic": 1500,
       "geos": [
-        "IE",
-        "ZA"
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "the guardian",
-      "slug": "the-guardian",
-      "traffic": 700,
+      "topic": "david bedingham",
+      "slug": "david-bedingham",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "GB"
+        "AU",
+        "AE"
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
+      "topic": "gasoline",
+      "slug": "gasoline",
       "traffic": 2000,
       "geos": [
-        "KE",
-        "GH"
+        "PH"
       ]
     },
     {
@@ -178,46 +194,27 @@
       ]
     },
     {
-      "topic": "fnb",
-      "slug": "fnb",
+      "topic": "chiefs pirates downs transfer rumors",
+      "slug": "chiefs-pirates-downs-transfer-rumors",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "cabinet reshuffle",
-      "slug": "cabinet-reshuffle",
+      "topic": "national student financial aid scheme",
+      "slug": "national-student-financial-aid-scheme",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "razarudin husain",
+      "slug": "razarudin-husain",
       "traffic": 2000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "bbc",
-      "slug": "bbc",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "IE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "suzlon inox wind stock news",
-      "slug": "suzlon-inox-wind-stock-news",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "scorpio horoscope today",
-      "slug": "scorpio-horoscope-today",
-      "traffic": 1000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -229,37 +226,39 @@
       ]
     },
     {
-      "topic": "rba warning fake banknotes",
-      "slug": "rba-warning-fake-banknotes",
+      "topic": "a league",
+      "slug": "a-league",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "airport",
-      "slug": "airport",
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "PH"
+      ]
+    },
+    {
+      "topic": "lagos abuja ethanol petrol pilot",
+      "slug": "lagos-abuja-ethanol-petrol-pilot",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "sydney fc vs macarthur",
-      "slug": "sydney-fc-vs-macarthur",
+      "topic": "sydney fc",
+      "slug": "sydney-fc",
       "traffic": 500,
       "geos": [
-        "IN",
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "ataque a cuba",
-      "slug": "ataque-a-cuba",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "US",
+        "ZA",
+        "NG",
+        "KE"
       ]
     }
   ]
