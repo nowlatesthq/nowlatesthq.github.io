@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-28T06:01:29+00:00",
+  "updated": "2026-12-28T07:01:29+00:00",
   "items": [
-    {
-      "topic": "nfl standings cowboys",
-      "slug": "nfl-standings-cowboys",
-      "traffic": 50000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gerard gallant",
-      "slug": "gerard-gallant",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "al-nassr vs al wasl f.c. standings",
       "slug": "al-nassr-vs-al-wasl-f-c-standings",
@@ -24,44 +8,6 @@
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "donald trump cuba news",
-      "slug": "donald-trump-cuba-news",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "palace vs arsenal",
-      "slug": "palace-vs-arsenal",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "lakers vs grizzlies",
-      "slug": "lakers-vs-grizzlies",
-      "traffic": 2600,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs arsenal f.c.",
-      "slug": "crystal-palace-f-c-vs-arsenal-f-c",
-      "traffic": 10000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -73,34 +19,44 @@
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 4000,
+      "topic": "lakers vs grizzlies",
+      "slug": "lakers-vs-grizzlies",
+      "traffic": 2500,
       "geos": [
         "GB",
-        "ZA"
+        "NZ",
+        "SG",
+        "NG",
+        "AE",
+        "HK"
       ]
     },
     {
       "topic": "clippers vs 76ers",
       "slug": "clippers-vs-76ers",
-      "traffic": 1700,
+      "traffic": 1100,
       "geos": [
         "GB",
         "NZ",
         "SG",
-        "ZA",
-        "MY",
+        "NG",
         "AE"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
       "topic": "warriors vs timberwolves",
       "slug": "warriors-vs-timberwolves",
-      "traffic": 1700,
+      "traffic": 1500,
       "geos": [
         "SG",
-        "ZA",
         "NG",
         "KE",
         "AE",
@@ -108,22 +64,28 @@
       ]
     },
     {
-      "topic": "glenn phillips",
-      "slug": "glenn-phillips",
-      "traffic": 1700,
+      "topic": "tom blundell",
+      "slug": "tom-blundell",
+      "traffic": 2500,
       "geos": [
-        "IN",
-        "AU",
-        "NZ"
+        "ZA",
+        "AE"
       ]
     },
     {
-      "topic": "megaspeed",
-      "slug": "megaspeed",
-      "traffic": 2500,
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "sikh temple shooting",
+      "slug": "sikh-temple-shooting",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -135,6 +97,39 @@
       ]
     },
     {
+      "topic": "beach",
+      "slug": "beach",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "weather los angeles",
+      "slug": "weather-los-angeles",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore",
+      "slug": "singapore",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "scoot sia power bank ban",
       "slug": "scoot-sia-power-bank-ban",
       "traffic": 2000,
@@ -143,29 +138,19 @@
       ]
     },
     {
-      "topic": "sydney martin coronation street",
-      "slug": "sydney-martin-coronation-street",
+      "topic": "coronation street exit sydney martin",
+      "slug": "coronation-street-exit-sydney-martin",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "tom blundell",
-      "slug": "tom-blundell",
-      "traffic": 2000,
+      "topic": "harry potter series hbo max",
+      "slug": "harry-potter-series-hbo-max",
+      "traffic": 1000,
       "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "sheikh hasina",
-      "slug": "sheikh-hasina",
-      "traffic": 800,
-      "geos": [
-        "CA",
-        "GB",
-        "AE"
+        "GB"
       ]
     },
     {
@@ -177,20 +162,27 @@
       ]
     },
     {
-      "topic": "chiefs vs 49ers",
-      "slug": "chiefs-vs-49ers",
-      "traffic": 1100,
+      "topic": "where to watch golden state warriors vs timberwolves",
+      "slug": "where-to-watch-golden-state-warriors-vs-timberwolves",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "NG"
+        "PH"
       ]
     },
     {
-      "topic": "sikh temple shooting",
-      "slug": "sikh-temple-shooting",
-      "traffic": 1000,
+      "topic": "petrol prices south africa",
+      "slug": "petrol-prices-south-africa",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "perkahwinan",
+      "slug": "perkahwinan",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -202,28 +194,11 @@
       ]
     },
     {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
+      "topic": "cyber attacks",
+      "slug": "cyber-attacks",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "shane warne",
-      "slug": "shane-warne",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 1500,
-      "geos": [
-        "KE",
-        "GH"
       ]
     },
     {
@@ -232,6 +207,38 @@
       "traffic": 2000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "sam elliott",
+      "slug": "sam-elliott",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "blueface",
+      "slug": "blueface",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joe biden",
+      "slug": "joe-biden",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brad pitt streaming movie number one",
+      "slug": "brad-pitt-streaming-movie-number-one",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -248,23 +255,6 @@
       "traffic": 1000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 1000,
-      "geos": [
-        "KE",
-        "GH"
       ]
     }
   ]
