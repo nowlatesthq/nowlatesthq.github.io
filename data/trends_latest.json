@@ -1,22 +1,14 @@
 {
-  "updated": "2026-12-28T22:01:26+00:00",
+  "updated": "2026-12-28T23:01:23+00:00",
   "items": [
-    {
-      "topic": "duke vs arizona",
-      "slug": "duke-vs-arizona",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 10700,
+      "traffic": 11300,
       "geos": [
         "IN",
-        "CA",
         "AU",
+        "SG",
         "IE",
         "ZA",
         "MY",
@@ -27,19 +19,11 @@
       ]
     },
     {
-      "topic": "highest paid ceo south africa",
-      "slug": "highest-paid-ceo-south-africa",
-      "traffic": 10000,
+      "topic": "julián quiñones' wife",
+      "slug": "julian-quinones-wife",
+      "traffic": 5000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "pendakwah",
-      "slug": "pendakwah",
-      "traffic": 10000,
-      "geos": [
-        "MY"
+        "US"
       ]
     },
     {
@@ -48,22 +32,6 @@
       "traffic": 10000,
       "geos": [
         "NG"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "delta airlines",
-      "slug": "delta-airlines",
-      "traffic": 5000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -77,39 +45,43 @@
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 2600,
-      "geos": [
-        "SG",
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "fc porto",
-      "slug": "fc-porto",
-      "traffic": 1600,
-      "geos": [
-        "US",
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "mn wild",
-      "slug": "mn-wild",
+      "topic": "the onion",
+      "slug": "the-onion",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "national grid power outage",
-      "slug": "national-grid-power-outage",
+      "topic": "highest paid ceo south africa",
+      "slug": "highest-paid-ceo-south-africa",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "menteri",
+      "slug": "menteri",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "snooker",
+      "slug": "snooker",
       "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -121,27 +93,42 @@
       ]
     },
     {
-      "topic": "south africa national cricket team vs england cricket team",
-      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "zac brown",
-      "slug": "zac-brown",
+      "topic": "canadian blood services",
+      "slug": "canadian-blood-services",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "gian van veen",
-      "slug": "gian-van-veen",
-      "traffic": 1100,
+      "topic": "world juniors",
+      "slug": "world-juniors",
+      "traffic": 1000,
       "geos": [
-        "GB",
+        "US"
+      ]
+    },
+    {
+      "topic": "cricket fans tribute jordie barrett",
+      "slug": "cricket-fans-tribute-jordie-barrett",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "extreme weather",
+      "slug": "extreme-weather",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "daryl gurney",
+      "slug": "daryl-gurney",
+      "traffic": 2000,
+      "geos": [
         "IE"
       ]
     },
@@ -150,55 +137,7 @@
       "slug": "julian-quinones",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "justin reid",
-      "slug": "justin-reid",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trump homelessness program overhaul scotus",
-      "slug": "trump-homelessness-program-overhaul-scotus",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sheikh hasina bangladesh",
-      "slug": "sheikh-hasina-bangladesh",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "nocturne",
-      "slug": "nocturne",
-      "traffic": 1000,
-      "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "alexandra palace",
-      "slug": "alexandra-palace",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "subpoena",
-      "slug": "subpoena",
-      "traffic": 2000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -210,44 +149,62 @@
       ]
     },
     {
-      "topic": "alden richards",
-      "slug": "alden-richards",
+      "topic": "petrol prices",
+      "slug": "petrol-prices",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "mexico",
-      "slug": "mexico",
+      "topic": "fc porto",
+      "slug": "fc-porto",
+      "traffic": 900,
+      "geos": [
+        "GB",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "canada game",
+      "slug": "canada-game",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "michael garron hospital",
-      "slug": "michael-garron-hospital",
+      "topic": "pologne",
+      "slug": "pologne",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "gta patch",
-      "slug": "gta-patch",
+      "topic": "kit harington",
+      "slug": "kit-harington",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
-      "traffic": 700,
+      "topic": "2026",
+      "slug": "2026",
+      "traffic": 1000,
       "geos": [
-        "CA",
         "AU"
+      ]
+    },
+    {
+      "topic": "andy lau saves jj lin",
+      "slug": "andy-lau-saves-jj-lin",
+      "traffic": 1000,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -256,6 +213,46 @@
       "traffic": 2000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "nocturne sydney sweeney hbo max",
+      "slug": "nocturne-sydney-sweeney-hbo-max",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "old dominion basketball",
+      "slug": "old-dominion-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "clemson football",
+      "slug": "clemson-football",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "richie mccaw",
+      "slug": "richie-mccaw",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     }
   ]
