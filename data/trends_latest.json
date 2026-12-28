@@ -1,23 +1,39 @@
 {
-  "updated": "2026-12-28T10:01:33+00:00",
+  "updated": "2026-12-28T11:01:28+00:00",
   "items": [
     {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 17000,
+      "traffic": 15000,
       "geos": [
         "SG",
         "PH",
         "MY",
         "KE",
-        "PK",
         "HK"
       ]
     },
     {
-      "topic": "andy burnham",
-      "slug": "andy-burnham",
+      "topic": "new ott release movies",
+      "slug": "new-ott-release-movies",
       "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 12000,
+      "geos": [
+        "CA",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "rugby union",
+      "slug": "rugby-union",
+      "traffic": 10000,
       "geos": [
         "GB"
       ]
@@ -25,7 +41,7 @@
     {
       "topic": "mount fuji",
       "slug": "mount-fuji",
-      "traffic": 6200,
+      "traffic": 6700,
       "geos": [
         "NZ",
         "SG",
@@ -34,54 +50,27 @@
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 10000,
+      "topic": "fabrizio romano rashford bayern news",
+      "slug": "fabrizio-romano-rashford-bayern-news",
+      "traffic": 5000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "us cuba",
-      "slug": "us-cuba",
+      "topic": "california sikh temple shooting",
+      "slug": "california-sikh-temple-shooting",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sikh temple shooting california",
-      "slug": "sikh-temple-shooting-california",
+      "topic": "woolworths free produce meat clearance",
+      "slug": "woolworths-free-produce-meat-clearance",
       "traffic": 5000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cuba news",
-      "slug": "cuba-news",
-      "traffic": 4000,
-      "geos": [
-        "NZ",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "cabinet reshuffle",
-      "slug": "cabinet-reshuffle",
-      "traffic": 5500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs arsenal f.c. standings",
-      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
-      "traffic": 10000,
-      "geos": [
-        "GH"
+        "AU"
       ]
     },
     {
@@ -93,87 +82,86 @@
       ]
     },
     {
-      "topic": "singapore",
-      "slug": "singapore",
+      "topic": "anwar cabinet changes tomorrow",
+      "slug": "anwar-cabinet-changes-tomorrow",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "scoot sia power bank ban",
-      "slug": "scoot-sia-power-bank-ban",
+      "topic": "roberto de zerbi",
+      "slug": "roberto-de-zerbi",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gold rate in pakistan today per tola",
+      "slug": "gold-rate-in-pakistan-today-per-tola",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "PK"
       ]
     },
     {
-      "topic": "bbc news",
-      "slug": "bbc-news",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "NZ",
-        "IE"
-      ]
-    },
-    {
-      "topic": "gold silver prices 28 december",
-      "slug": "gold-silver-prices-28-december",
+      "topic": "immigration",
+      "slug": "immigration",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "woolworths free produce meat clearance",
-      "slug": "woolworths-free-produce-meat-clearance",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ataque a cuba",
-      "slug": "ataque-a-cuba",
+      "topic": "sydney fc",
+      "slug": "sydney-fc",
       "traffic": 1000,
       "geos": [
-        "US"
+        "US",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
+      "topic": "cold snap ireland met eireann",
+      "slug": "cold-snap-ireland-met-eireann",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "temba bavuma",
-      "slug": "temba-bavuma",
-      "traffic": 1500,
+      "topic": "indian expat big ticket win",
+      "slug": "indian-expat-big-ticket-win",
+      "traffic": 2000,
       "geos": [
-        "PK",
         "AE"
       ]
     },
     {
       "topic": "david bedingham",
       "slug": "david-bedingham",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
-        "AU",
+        "AE"
+      ]
+    },
+    {
+      "topic": "cuba news",
+      "slug": "cuba-news",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "brisbane heat vs adelaide strikers",
+      "slug": "brisbane-heat-vs-adelaide-strikers",
+      "traffic": 2200,
+      "geos": [
+        "PK",
         "AE"
       ]
     },
@@ -194,6 +182,14 @@
       ]
     },
     {
+      "topic": "news24",
+      "slug": "news24",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "chiefs pirates downs transfer rumors",
       "slug": "chiefs-pirates-downs-transfer-rumors",
       "traffic": 2000,
@@ -210,6 +206,22 @@
       ]
     },
     {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ustaz wan hizam",
+      "slug": "ustaz-wan-hizam",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "razarudin husain",
       "slug": "razarudin-husain",
       "traffic": 2000,
@@ -218,28 +230,19 @@
       ]
     },
     {
-      "topic": "immigration",
-      "slug": "immigration",
+      "topic": "cuba états-unis",
+      "slug": "cuba-etats-unis",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "a league",
-      "slug": "a-league",
+      "topic": "callum vidler",
+      "slug": "callum-vidler",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "PH"
       ]
     },
     {
@@ -248,17 +251,6 @@
       "traffic": 2000,
       "geos": [
         "NG"
-      ]
-    },
-    {
-      "topic": "sydney fc",
-      "slug": "sydney-fc",
-      "traffic": 500,
-      "geos": [
-        "US",
-        "ZA",
-        "NG",
-        "KE"
       ]
     }
   ]
