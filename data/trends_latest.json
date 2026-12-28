@@ -1,56 +1,29 @@
 {
-  "updated": "2026-12-28T21:01:24+00:00",
+  "updated": "2026-12-28T22:01:26+00:00",
   "items": [
+    {
+      "topic": "duke vs arizona",
+      "slug": "duke-vs-arizona",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 6000,
+      "traffic": 10700,
       "geos": [
-        "US",
         "IN",
         "CA",
         "AU",
         "IE",
         "ZA",
+        "MY",
         "NG",
         "KE",
         "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "gary anderson world darts championship",
-      "slug": "gary-anderson-world-darts-championship",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gta patch",
-      "slug": "gta-patch",
-      "traffic": 4200,
-      "geos": [
-        "US",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "luke humphries",
-      "slug": "luke-humphries",
-      "traffic": 6000,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "is amon ra st brown playing tonight",
-      "slug": "is-amon-ra-st-brown-playing-tonight",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -62,11 +35,42 @@
       ]
     },
     {
+      "topic": "pendakwah",
+      "slug": "pendakwah",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "fidelity bank peter obi",
+      "slug": "fidelity-bank-peter-obi",
+      "traffic": 10000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "delta airlines",
+      "slug": "delta-airlines",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "al ahly vs al ittihad",
       "slug": "al-ahly-vs-al-ittihad",
-      "traffic": 3400,
+      "traffic": 3200,
       "geos": [
-        "CA",
         "NG",
         "KE",
         "AE"
@@ -83,28 +87,29 @@
       ]
     },
     {
-      "topic": "kate middleton surprise beauty christmas",
-      "slug": "kate-middleton-surprise-beauty-christmas",
+      "topic": "fc porto",
+      "slug": "fc-porto",
+      "traffic": 1600,
+      "geos": [
+        "US",
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "mn wild",
+      "slug": "mn-wild",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mount fuji",
-      "slug": "mount-fuji",
-      "traffic": 5000,
+      "topic": "national grid power outage",
+      "slug": "national-grid-power-outage",
+      "traffic": 2000,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "vancouver international airport",
-      "slug": "vancouver-international-airport",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
@@ -124,60 +129,44 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 5000,
+      "topic": "zac brown",
+      "slug": "zac-brown",
+      "traffic": 2000,
       "geos": [
-        "GH"
+        "CA"
       ]
     },
     {
-      "topic": "roma",
-      "slug": "roma",
-      "traffic": 1200,
+      "topic": "gian van veen",
+      "slug": "gian-van-veen",
+      "traffic": 1100,
       "geos": [
-        "IN",
-        "AU"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "rieger lorenz",
-      "slug": "rieger-lorenz",
+      "topic": "julian quiñones",
+      "slug": "julian-quinones",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "giga chikadze",
-      "slug": "giga-chikadze",
+      "topic": "justin reid",
+      "slug": "justin-reid",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "auckland weather",
-      "slug": "auckland-weather",
-      "traffic": 2000,
+      "topic": "trump homelessness program overhaul scotus",
+      "slug": "trump-homelessness-program-overhaul-scotus",
+      "traffic": 1000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "delta airlines",
-      "slug": "delta-airlines",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "michael o'flynn housing plan rejected",
-      "slug": "michael-o-flynn-housing-plan-rejected",
-      "traffic": 2000,
-      "geos": [
-        "IE"
+        "US"
       ]
     },
     {
@@ -189,14 +178,27 @@
       ]
     },
     {
-      "topic": "maritimo vs braga",
-      "slug": "maritimo-vs-braga",
-      "traffic": 1300,
+      "topic": "nocturne",
+      "slug": "nocturne",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "NG",
-        "KE",
-        "KE"
+        "GB"
+      ]
+    },
+    {
+      "topic": "alexandra palace",
+      "slug": "alexandra-palace",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "subpoena",
+      "slug": "subpoena",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -216,19 +218,36 @@
       ]
     },
     {
-      "topic": "petrol prices",
-      "slug": "petrol-prices",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "ahaan panday cousin passed away",
-      "slug": "ahaan-panday-cousin-passed-away",
+      "topic": "mexico",
+      "slug": "mexico",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "michael garron hospital",
+      "slug": "michael-garron-hospital",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "gta patch",
+      "slug": "gta-patch",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AU"
       ]
     },
     {
@@ -237,30 +256,6 @@
       "traffic": 2000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "deepika padukone",
-      "slug": "deepika-padukone",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "kent state vs kentucky",
-      "slug": "kent-state-vs-kentucky",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lao huo tang founder lawsuit",
-      "slug": "lao-huo-tang-founder-lawsuit",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     }
   ]
