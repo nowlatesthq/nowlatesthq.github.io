@@ -1,11 +1,13 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/christian-mccaffrey/",
-    "https://nowlatesthq.github.io/george-kittle/",
-    "https://nowlatesthq.github.io/how-s-george-kittle-doing/"
+    "https://nowlatesthq.github.io/palace-vs-arsenal/",
+    "https://nowlatesthq.github.io/crystal-palace-f-c-vs-arsenal-f-c-standings/",
+    "https://nowlatesthq.github.io/crystal-palace-fc-vs-arsenal-fc-standings-all/",
+    "https://nowlatesthq.github.io/crystal-palace-f-c-vs-arsenal-f-c-standings-top/",
+    "https://nowlatesthq.github.io/weather/"
   ],
   "daily": {
-    "2026-12-28": 3
+    "2026-12-28": 8
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

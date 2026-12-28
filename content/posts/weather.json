@@ -12,11 +12,11 @@
     "forecast"
   ],
   "key_points": [
+    "An exceptional El Niño event approaching its peak is projected to drive intense global weather impacts through 2027.",
     "Philadelphia and parts of Pennsylvania face flood watches, heavy rain, strong winds, and potential snow.",
     "New weather forecasts issued for Maui and Hawaii County covering late December 2026.",
     "Winter storms disrupt Christmas travel and cause power outages across the U.S. while weekend forecasts bring cooler rain chances.",
-    "New weather alerts warn of a major incoming storm with potential flooding, rain, and snow amidst wild temperature swings.",
-    "UAE weather brings falling temperatures down to 6°C, rough seas, and a warm Christmas Day forecast with possible eastern rain."
+    "New weather alerts warn of a major incoming storm with potential flooding, rain, and snow amidst wild temperature swings."
   ],
   "body_html": "<p>Weather latest update reveals a dramatic split across the landscape, as severe thunderstorms and heavy rain watches grip the North Island while the east coast bakes under soaring temperatures. People tracking the weather forecast are seeing a volatile mix of atmospheric activity, ranging from intense heatwaves to sudden winter snow alerts abroad. Day-to-day atmospheric shifts in the troposphere are driving these sudden changes, impacting daily routines and regional safety.</p>\n\n<h2>What happened with the weather news today</h2>\n<p>Across the North Island, meteorologists issued heavy rain watches alongside a notable thunderstorm risk. While much of the region braces for intense downpours, the east coast has climbed to a scorching 32 degrees Celsius. This striking contrast highlights the unpredictable nature of current meteorological events. Meanwhile, international updates show alert days being issued for sudden snow showers and bursts, keeping communities on edge globally as climate variables shift.</p>\n\n<h2>Understanding the science of atmospheric conditions</h2>\n<p>To grasp why these disruptions occur, it helps to look at the baseline mechanics of our atmosphere. Weather refers to the specific state of the Earth's atmosphere at a given place and time, typically described through temperature, humidity, cloud cover, and atmospheric stability. Nearly all of these phenomena take place within the lowest layer of our planet's atmosphere, known as the troposphere, which sits directly beneath the stratosphere. While climate measures long-term averages over extended periods, day-to-day weather handles immediate precipitation and atmospheric volatility.</p>\n\n<h2>Why everyone is searching for the weather forecast right now</h2>\n<p>Public interest has surged significantly due to the sheer severity of these localized events. Communities are closely checking the weather news to prepare for sudden hazards. Agricultural sectors are also reacting; warmer winter conditions can leave stored grain vulnerable to serious insect damage, creating economic concerns alongside physical safety worries. When people search for what is weather today, they are responding to rapid, tangible shifts that directly affect their immediate environments.</p>\n\n<h2>What happens next and the weather latest news</h2>\n<p>As these weather systems continue to evolve, details are still emerging regarding potential property impacts and agricultural losses. Observers should monitor local updates closely as rain watches and thunderstorm warnings remain active. Understanding why weather changes can help communities better prepare for the next wave of atmospheric instability.</p>\n\n<h2>Frequently Asked Questions</h2>\n<p><strong>What is weather?</strong> Weather is the short-term state of the Earth's atmosphere at a specific place and time, described in terms of temperature, humidity, cloud cover, and stability.</p>\n<p><strong>What is weather today?</strong> Today's conditions feature heavy rain watches and thunderstorm risks across parts of the North Island, alongside east coast temperatures reaching 32 degrees Celsius.</p>\n<p><strong>Why weather changes?</strong> Weather changes due to dynamic shifts in atmospheric conditions and stability, mostly occurring within the troposphere layer of the Earth's atmosphere.</p>\n<p><strong>Why weather is so hot?</strong> Temperatures can spike dramatically, such as the 32C heat seen on the east coast, driven by warm air masses and specific regional weather patterns.</p>",
   "secondary_keywords": [
@@ -51,6 +51,21 @@
   ],
   "traffic": 15000,
   "sources": [
+    {
+      "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Exceptional El Niño nears its peak, impacts will persist into 2027",
+      "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+      "source": "World Meteorological Organization WMO"
+    },
+    {
+      "title": "2026 El Niño could be strongest in 150 years, US scientist warns",
+      "url": "https://news.cgtn.com/news/2026-12-27/2026-El-Ni-o-could-be-strongest-in-150-years-US-scientist-warns-1TdE26J5LWg/p.html",
+      "source": "CGTN"
+    },
     {
       "title": "The Philadelphia region is under a flood watch with heavy rains expected early Monday",
       "url": "https://www.inquirer.com/weather/philadelphia-region-flood-watch-coastal-storm-20261226.html",
@@ -209,10 +224,14 @@
     "credit_url": "https://en.wikipedia.org/wiki/Weather"
   },
   "published": "2026-12-16T00:09:04+00:00",
-  "modified": "2026-12-27T01:02:38+00:00",
+  "modified": "2026-12-28T01:05:39+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-28T01:05:39+00:00",
+      "html": "<p>Global climate patterns are shifting dramatically as a powerful weather phenomenon intensifies. Experts warn that a historic El Niño cycle, potentially the most severe in a century and a half, is approaching its zenith. While meteorologists track these colossal global shifts, their lingering effects are projected to stretch far into 2027.</p><p>Regional impacts are already becoming starkly visible across different parts of the world. Along the western coast of the United States, severe environmental pressure has led to crumbling historic estates and ruined marine piers. Details are still emerging on how communities plan to adapt to these expanding climate disruptions.</p>"
+    },
     {
       "date": "2026-12-27T01:02:38+00:00",
       "html": "<p>Fresh weather alerts highlight a mounting flood watch spanning the Philadelphia area as severe downpours approach early Monday. Regional forecasts point toward a disruptive start to the work week, driven by potent winds and heavy precipitation. Meanwhile, parts of Pennsylvania face an escalating threat of additional rainfall, accumulating snow, and subsequent flooding. Details are still emerging regarding the full scope of potential property impacts as local authorities monitor the developing meteorological conditions closely.</p>"

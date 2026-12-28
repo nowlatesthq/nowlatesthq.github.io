@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:01:24+00:00",
+  "updated": "2026-12-28T01:01:26+00:00",
   "items": [
     {
       "topic": "palace vs arsenal",
@@ -14,23 +14,53 @@
       ]
     },
     {
-      "topic": "hawks vs spurs",
-      "slug": "hawks-vs-spurs",
-      "traffic": 20500,
+      "topic": "raiders nfl standings",
+      "slug": "raiders-nfl-standings",
+      "traffic": 20000,
       "geos": [
-        "US",
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "titans nfl standings",
+      "slug": "titans-nfl-standings",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "today weather",
+      "slug": "today-weather",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "delhi weather today",
+      "slug": "delhi-weather-today",
+      "traffic": 20000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "crystal palace f.c. vs arsenal f.c. standings",
       "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
-      "traffic": 29000,
+      "traffic": 14000,
       "geos": [
         "NZ",
         "SG",
-        "MY",
         "PK"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -43,8 +73,8 @@
       ]
     },
     {
-      "topic": "christian mccaffrey",
-      "slug": "christian-mccaffrey",
+      "topic": "timberwolves vs warriors",
+      "slug": "timberwolves-vs-warriors",
       "traffic": 5200,
       "geos": [
         "US",
@@ -52,35 +82,45 @@
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "stars vs canadiens",
-      "slug": "stars-vs-canadiens",
+      "topic": "super bowl 2027",
+      "slug": "super-bowl-2027",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "the good the bad and the ugly",
+      "slug": "the-good-the-bad-and-the-ugly",
+      "traffic": 2100,
       "geos": [
-        "SG"
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "chiefs vs 49ers",
+      "slug": "chiefs-vs-49ers",
+      "traffic": 2500,
+      "geos": [
+        "NZ",
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "old farmer's almanac",
+      "slug": "old-farmer-s-almanac",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "rockets vs thunder",
       "slug": "rockets-vs-thunder",
-      "traffic": 1900,
+      "traffic": 1800,
       "geos": [
-        "IN",
         "NZ",
         "ZA",
         "MY",
@@ -89,24 +129,8 @@
       ]
     },
     {
-      "topic": "george kittle",
-      "slug": "george-kittle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nancy guthrie disappearance",
-      "slug": "nancy-guthrie-disappearance",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the good the bad and the ugly",
-      "slug": "the-good-the-bad-and-the-ugly",
+      "topic": "glasgow news",
+      "slug": "glasgow-news",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -121,23 +145,19 @@
       ]
     },
     {
-      "topic": "heat vs hornets",
-      "slug": "heat-vs-hornets",
-      "traffic": 1400,
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB",
-        "PH"
+        "IN"
       ]
     },
     {
-      "topic": "chiefs vs 49ers",
-      "slug": "chiefs-vs-49ers",
-      "traffic": 1500,
+      "topic": "tropical cyclone queensland",
+      "slug": "tropical-cyclone-queensland",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "IE",
-        "ZA"
+        "AU"
       ]
     },
     {
@@ -151,37 +171,19 @@
       ]
     },
     {
-      "topic": "epl results",
-      "slug": "epl-results",
-      "traffic": 1300,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "olivia culpo",
-      "slug": "olivia-culpo",
+      "topic": "byd stock",
+      "slug": "byd-stock",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gunnar helm",
-      "slug": "gunnar-helm",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luke littler",
-      "slug": "luke-littler",
+      "topic": "music festival cancelled",
+      "slug": "music-festival-cancelled",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "NZ"
       ]
     },
     {
@@ -193,27 +195,11 @@
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 2000,
+      "topic": "iranian embassy siege",
+      "slug": "iranian-embassy-siege",
+      "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "maybank",
-      "slug": "maybank",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "man utd vs nottm forest",
-      "slug": "man-utd-vs-nottm-forest",
-      "traffic": 2000,
-      "geos": [
-        "HK"
+        "GB"
       ]
     },
     {
@@ -226,8 +212,8 @@
       ]
     },
     {
-      "topic": "cavaliers vs wizards",
-      "slug": "cavaliers-vs-wizards",
+      "topic": "pistons vs trail blazers",
+      "slug": "pistons-vs-trail-blazers",
       "traffic": 1200,
       "geos": [
         "AU",
@@ -235,35 +221,43 @@
       ]
     },
     {
-      "topic": "chandigarh weather",
-      "slug": "chandigarh-weather",
+      "topic": "today's weather",
+      "slug": "today-s-weather",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "russia covid news",
-      "slug": "russia-covid-news",
-      "traffic": 1000,
+      "topic": "anthony hill jr",
+      "slug": "anthony-hill-jr",
+      "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "mathrubhumi",
-      "slug": "mathrubhumi",
-      "traffic": 1000,
+      "topic": "spacex investment news",
+      "slug": "spacex-investment-news",
+      "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
+      "topic": "ryan fitzpatrick",
+      "slug": "ryan-fitzpatrick",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore weather",
+      "slug": "singapore-weather",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "SG"
       ]
     }
   ]
