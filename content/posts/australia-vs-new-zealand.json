@@ -11,6 +11,7 @@
     "test cricket"
   ],
   "key_points": [
+    "Australia suffers a batting collapse giving New Zealand a crucial first-innings lead at the MCG.",
     "Rain halts play on day two at the MCG with Australia at 81-3 against New Zealand.",
     "New Zealand won the toss and elected to field in the third test against Australia.",
     "The match at the MCG serves as a defining Test for both sides.",
@@ -44,6 +45,21 @@
   ],
   "traffic": 15000,
   "sources": [
+    {
+      "title": "Murphy impresses as New Zealand grind towards parity",
+      "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "MCG arm wrestle has series and race for WTC27 Final wide open",
+      "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/mcg-arm-wrestle-has-series-and-race-for-wtc27-final-wide-open",
+      "source": "ICC"
+    },
+    {
+      "title": "Australia collapse as New Zealand build crucial first-innings lead",
+      "url": "https://www.nation.com.pk/28-Dec-2026/australia-collapse-new-zealand-build-crucial-first-innings-lead",
+      "source": "The Nation (Pakistan )"
+    },
     {
       "title": "Live: Aussies looking to steady ship on day two at MCG",
       "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
@@ -97,10 +113,14 @@
     "credit_url": "https://en.wikipedia.org/wiki/Australia%E2%80%93New_Zealand_soccer_rivalry"
   },
   "published": "2026-12-26T01:01:55+00:00",
-  "modified": "2026-12-27T00:02:14+00:00",
+  "modified": "2026-12-28T03:03:43+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-28T03:03:43+00:00",
+      "html": "<p>The battle at the Melbourne Cricket Ground has intensified significantly as the fixture progresses. Australia stumbled with a dramatic batting collapse, handing New Zealand a vital first-innings advantage in the crucial third Test.</p><p>Despite the visiting side building momentum, bowler Todd Murphy managed to impress by making key breakthroughs as the Black Caps worked hard to reach parity. This tense contest has left the broader series and the qualification path for the WTC27 Final completely wide open. As both nations fight for dominance in this historic Trans-Tasman rivalry, details are still emerging on how the match will unfold following the latest shifts in momentum.</p>"
+    },
     {
       "date": "2026-12-27T00:02:14+00:00",
       "html": "<p>Day two of the Boxing Day Test at the Melbourne Cricket Ground has brought fresh drama, with thousands of spectators returning to the venue following a rain-soaked opening day. Australia reached 81-3 before unfavorable weather interrupted New Zealand's mounting momentum. As the hosts attempt to stabilize their innings, players are grappling with harsh realities on the pitch, alongside subtle tactical shifts.</p><p>Live commentary tracks the ongoing action closely as the contest unfolds. Meanwhile, details are still emerging surrounding a mysterious strategy involving Steve Smith, even as fresh history is written during this intense trans-Tasman showdown.</p>"

@@ -1,49 +1,27 @@
 {
-  "updated": "2026-12-28T02:01:29+00:00",
+  "updated": "2026-12-28T03:01:27+00:00",
   "items": [
     {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 141000,
+      "traffic": 221000,
       "geos": [
         "KE",
-        "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "jakobi meyers",
-      "slug": "jakobi-meyers",
-      "traffic": 20000,
+      "topic": "lakers vs grizzlies",
+      "slug": "lakers-vs-grizzlies",
+      "traffic": 7600,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "todd murphy",
-      "slug": "todd-murphy",
-      "traffic": 12000,
-      "geos": [
+        "AU",
         "GB",
-        "AE"
-      ]
-    },
-    {
-      "topic": "tom blundell",
-      "slug": "tom-blundell",
-      "traffic": 21000,
-      "geos": [
         "NZ",
-        "PK"
+        "SG",
+        "PH",
+        "MY"
       ]
     },
     {
@@ -55,65 +33,72 @@
       ]
     },
     {
-      "topic": "crystal palace f.c. vs arsenal f.c. standings",
-      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
-      "traffic": 12000,
-      "geos": [
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "warriors vs timberwolves",
-      "slug": "warriors-vs-timberwolves",
-      "traffic": 3400,
-      "geos": [
-        "AU",
-        "GB",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "toronto leafs",
-      "slug": "toronto-leafs",
-      "traffic": 5000,
+      "topic": "canadiens de montréal",
+      "slug": "canadiens-de-montreal",
+      "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bunnings data breach customer warning",
-      "slug": "bunnings-data-breach-customer-warning",
-      "traffic": 5000,
+      "topic": "clippers vs 76ers",
+      "slug": "clippers-vs-76ers",
+      "traffic": 5400,
       "geos": [
-        "AU"
+        "IN",
+        "GB",
+        "PH"
       ]
     },
     {
-      "topic": "jk dobbins",
-      "slug": "jk-dobbins",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 10000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "cowboys coach",
+      "slug": "cowboys-coach",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nuggets vs pacers",
-      "slug": "nuggets-vs-pacers",
-      "traffic": 2500,
+      "topic": "warriors vs timberwolves",
+      "slug": "warriors-vs-timberwolves",
+      "traffic": 1400,
       "geos": [
-        "AU",
-        "PH"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "cowboys vs jaguars",
-      "slug": "cowboys-vs-jaguars",
-      "traffic": 1500,
+      "topic": "avion",
+      "slug": "avion",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "jetstar",
+      "slug": "jetstar",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "infotrack matty j sydney hobart",
+      "slug": "infotrack-matty-j-sydney-hobart",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -126,12 +111,12 @@
       ]
     },
     {
-      "topic": "lakers vs grizzlies",
-      "slug": "lakers-vs-grizzlies",
-      "traffic": 1500,
+      "topic": "cowboys vs jaguars",
+      "slug": "cowboys-vs-jaguars",
+      "traffic": 1100,
       "geos": [
-        "AU",
-        "PH"
+        "GB",
+        "NZ"
       ]
     },
     {
@@ -144,51 +129,43 @@
       ]
     },
     {
-      "topic": "lucy guo",
-      "slug": "lucy-guo",
+      "topic": "dallas stars",
+      "slug": "dallas-stars",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jerry jones",
-      "slug": "jerry-jones",
+      "topic": "florida",
+      "slug": "florida",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ceedee lamb",
-      "slug": "ceedee-lamb",
+      "topic": "is lebron playing tonight",
+      "slug": "is-lebron-playing-tonight",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "george pickens",
-      "slug": "george-pickens",
+      "topic": "tyler goodson",
+      "slug": "tyler-goodson",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "dallas cowboys injury",
+      "slug": "dallas-cowboys-injury",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "music festival cancelled",
-      "slug": "music-festival-cancelled",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -200,49 +177,19 @@
       ]
     },
     {
-      "topic": "spurs vs hawks",
-      "slug": "spurs-vs-hawks",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "man utd vs nottm forest",
-      "slug": "man-utd-vs-nottm-forest",
+      "topic": "todd murphy",
+      "slug": "todd-murphy",
       "traffic": 2000,
       "geos": [
-        "HK"
-      ]
-    },
-    {
-      "topic": "pyramids vs zamalek",
-      "slug": "pyramids-vs-zamalek",
-      "traffic": 1200,
-      "geos": [
-        "KE",
         "AE"
       ]
     },
     {
-      "topic": "clippers vs 76ers",
-      "slug": "clippers-vs-76ers",
-      "traffic": 1200,
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "taiwan",
-      "slug": "taiwan",
-      "traffic": 900,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
+        "ZA"
       ]
     },
     {
@@ -256,11 +203,61 @@
       ]
     },
     {
-      "topic": "andy garcia",
-      "slug": "andy-garcia",
+      "topic": "canadien de montreal",
+      "slug": "canadien-de-montreal",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "bradman best",
+      "slug": "bradman-best",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 1100,
+      "geos": [
+        "MY",
+        "AE"
+      ]
+    },
+    {
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 1500,
+      "geos": [
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs arsenal f.c. standings",
+      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "los angeles dodgers",
+      "slug": "los-angeles-dodgers",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "von miller",
+      "slug": "von-miller",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
