@@ -1,7 +1,11 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/christian-mccaffrey/",
+    "https://nowlatesthq.github.io/george-kittle/",
+    "https://nowlatesthq.github.io/how-s-george-kittle-doing/"
+  ],
   "daily": {
-    "2026-12-27": 40
+    "2026-12-28": 3
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
