@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-28T07:01:29+00:00",
+  "updated": "2026-12-28T08:01:24+00:00",
   "items": [
     {
-      "topic": "al-nassr vs al wasl f.c. standings",
-      "slug": "al-nassr-vs-al-wasl-f-c-standings",
-      "traffic": 20000,
+      "topic": "us cuba",
+      "slug": "us-cuba",
+      "traffic": 6000,
       "geos": [
-        "KE",
-        "GH"
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "darts results",
+      "slug": "darts-results",
+      "traffic": 10000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -19,154 +27,141 @@
       ]
     },
     {
-      "topic": "lakers vs grizzlies",
-      "slug": "lakers-vs-grizzlies",
-      "traffic": 2500,
+      "topic": "cuba news",
+      "slug": "cuba-news",
+      "traffic": 5100,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "NG",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "clippers vs 76ers",
-      "slug": "clippers-vs-76ers",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "warriors vs timberwolves",
-      "slug": "warriors-vs-timberwolves",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "tom blundell",
-      "slug": "tom-blundell",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sikh temple shooting",
-      "slug": "sikh-temple-shooting",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kate beckinsale grief",
-      "slug": "kate-beckinsale-grief",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "beach",
-      "slug": "beach",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 1100,
-      "geos": [
-        "AU",
+        "IN",
         "ZA"
       ]
     },
     {
-      "topic": "weather los angeles",
-      "slug": "weather-los-angeles",
-      "traffic": 1000,
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 4500,
       "geos": [
-        "US"
+        "SG",
+        "PH",
+        "MY",
+        "PK",
+        "HK"
       ]
     },
     {
-      "topic": "singapore",
-      "slug": "singapore",
-      "traffic": 2000,
+      "topic": "bbc",
+      "slug": "bbc",
+      "traffic": 1800,
       "geos": [
-        "SG"
+        "US",
+        "IN",
+        "IE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al wasl f.c. standings",
+      "slug": "al-nassr-vs-al-wasl-f-c-standings",
+      "traffic": 10000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 1900,
+      "geos": [
+        "IN",
+        "CA",
+        "NZ",
+        "IE",
+        "AE"
       ]
     },
     {
       "topic": "scoot sia power bank ban",
       "slug": "scoot-sia-power-bank-ban",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sky news",
+      "slug": "sky-news",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "mount fuji",
+      "slug": "mount-fuji",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "sikh temple shooting california",
+      "slug": "sikh-temple-shooting-california",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "megaspeed",
+      "slug": "megaspeed",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "coronation street exit sydney martin",
-      "slug": "coronation-street-exit-sydney-martin",
-      "traffic": 2000,
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 800,
       "geos": [
+        "CA",
+        "AU",
         "IE"
       ]
     },
     {
-      "topic": "harry potter series hbo max",
-      "slug": "harry-potter-series-hbo-max",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "m",
-      "slug": "m",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "where to watch golden state warriors vs timberwolves",
-      "slug": "where-to-watch-golden-state-warriors-vs-timberwolves",
+      "topic": "maybank singapore cyber attack",
+      "slug": "maybank-singapore-cyber-attack",
       "traffic": 2000,
       "geos": [
         "PH"
+      ]
+    },
+    {
+      "topic": "tom blundell",
+      "slug": "tom-blundell",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "fnb",
+      "slug": "fnb",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -178,67 +173,43 @@
       ]
     },
     {
-      "topic": "perkahwinan",
-      "slug": "perkahwinan",
+      "topic": "cabinet reshuffle",
+      "slug": "cabinet-reshuffle",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "travis kelce taylor swift",
-      "slug": "travis-kelce-taylor-swift",
+      "topic": "darjah kebesaran negeri negeri sembilan",
+      "slug": "darjah-kebesaran-negeri-negeri-sembilan",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "slug": "immigration",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "cyber attacks",
-      "slug": "cyber-attacks",
+      "topic": "sydney fc vs macarthur",
+      "slug": "sydney-fc-vs-macarthur",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "nadra",
-      "slug": "nadra",
-      "traffic": 2000,
+      "topic": "government payment increases january 2027",
+      "slug": "government-payment-increases-january-2027",
+      "traffic": 1000,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "sam elliott",
-      "slug": "sam-elliott",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blueface",
-      "slug": "blueface",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joe biden",
-      "slug": "joe-biden",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brad pitt streaming movie number one",
-      "slug": "brad-pitt-streaming-movie-number-one",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "AU"
       ]
     },
     {
@@ -250,11 +221,48 @@
       ]
     },
     {
-      "topic": "myhome.ie fraudulent emails warning",
-      "slug": "myhome-ie-fraudulent-emails-warning",
+      "topic": "the times of india",
+      "slug": "the-times-of-india",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "AE"
+      ]
+    },
+    {
+      "topic": "clippers vs 76ers",
+      "slug": "clippers-vs-76ers",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "SG",
+        "NG"
+      ]
+    },
+    {
+      "topic": "al jazeera",
+      "slug": "al-jazeera",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "lakers vs grizzlies",
+      "slug": "lakers-vs-grizzlies",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bbc presenters leaving",
+      "slug": "bbc-presenters-leaving",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
