@@ -1,21 +1,22 @@
 {
-  "updated": "2026-12-28T14:01:26+00:00",
+  "updated": "2026-12-28T15:01:32+00:00",
   "items": [
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 60000,
+      "topic": "brisbane heat vs adelaide strikers standings",
+      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
+      "traffic": 25500,
       "geos": [
-        "GB",
-        "ZA"
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "montreal canadiens larkin slafkovsky update",
-      "slug": "montreal-canadiens-larkin-slafkovsky-update",
-      "traffic": 10000,
+      "topic": "singer",
+      "slug": "singer",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -27,22 +28,6 @@
       ]
     },
     {
-      "topic": "warrant officer",
-      "slug": "warrant-officer",
-      "traffic": 10000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "frank ocean music",
-      "slug": "frank-ocean-music",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 10000,
@@ -51,36 +36,27 @@
       ]
     },
     {
-      "topic": "south africa national cricket team vs england cricket team",
-      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
-      "traffic": 10000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "brisbane heat vs adelaide strikers standings",
-      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
-      "traffic": 5500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ustaz",
-      "slug": "ustaz",
+      "topic": "spark customers hacked",
+      "slug": "spark-customers-hacked",
       "traffic": 5000,
       "geos": [
-        "MY"
+        "NZ"
       ]
     },
     {
-      "topic": "shadow fleet",
-      "slug": "shadow-fleet",
+      "topic": "poundstretcher news",
+      "slug": "poundstretcher-news",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "tunde bakare",
+      "slug": "tunde-bakare",
+      "traffic": 5000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -92,11 +68,11 @@
       ]
     },
     {
-      "topic": "cuba nouvelles",
-      "slug": "cuba-nouvelles",
-      "traffic": 2000,
+      "topic": "south africa national cricket team vs england cricket team",
+      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "PK"
       ]
     },
     {
@@ -109,12 +85,11 @@
       ]
     },
     {
-      "topic": "mark chapman",
-      "slug": "mark-chapman",
-      "traffic": 1500,
+      "topic": "spy stock",
+      "slug": "spy-stock",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "PK"
+        "US"
       ]
     },
     {
@@ -126,64 +101,40 @@
       ]
     },
     {
-      "topic": "jockey jack kennedy comeback road",
-      "slug": "jockey-jack-kennedy-comeback-road",
+      "topic": "poundstretcher",
+      "slug": "poundstretcher",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "fabrizio romano",
-      "slug": "fabrizio-romano",
+      "topic": "carlisle vs hartlepool",
+      "slug": "carlisle-vs-hartlepool",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dainfern",
-      "slug": "dainfern",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "gold price forecast 2027",
-      "slug": "gold-price-forecast-2027",
+      "topic": "oppo oneplus coloros 17 rollout",
+      "slug": "oppo-oneplus-coloros-17-rollout",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "empoisonnement",
-      "slug": "empoisonnement",
+      "topic": "school holiday",
+      "slug": "school-holiday",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "vaccin",
-      "slug": "vaccin",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tunde bakare",
-      "slug": "tunde-bakare",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "nnpc petrol price cut",
-      "slug": "nnpc-petrol-price-cut",
+      "topic": "jamb challenges admission age verdict",
+      "slug": "jamb-challenges-admission-age-verdict",
       "traffic": 2000,
       "geos": [
         "NG"
@@ -222,27 +173,75 @@
       ]
     },
     {
-      "topic": "jeff ross",
-      "slug": "jeff-ross",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us cuban airspace closure",
-      "slug": "us-cuban-airspace-closure",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "australia national cricket team vs new zealand national cricket team",
       "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
       "traffic": 1000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "motorcycle",
+      "slug": "motorcycle",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "china",
+      "slug": "china",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "standard chartered online banking disruption",
+      "slug": "standard-chartered-online-banking-disruption",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore data breaches cybersecurity workload",
+      "slug": "singapore-data-breaches-cybersecurity-workload",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ireland",
+      "slug": "ireland",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "clare fm",
+      "slug": "clare-fm",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "kate garraway",
+      "slug": "kate-garraway",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "sutton united vs southend utd",
+      "slug": "sutton-united-vs-southend-utd",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
