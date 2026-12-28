@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-28T13:01:25+00:00",
+  "updated": "2026-12-28T14:01:26+00:00",
   "items": [
     {
-      "topic": "snow",
-      "slug": "snow",
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 60000,
+      "geos": [
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "montreal canadiens larkin slafkovsky update",
+      "slug": "montreal-canadiens-larkin-slafkovsky-update",
       "traffic": 10000,
       "geos": [
         "CA"
@@ -18,65 +27,57 @@
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 12000,
-      "geos": [
-        "PH",
-        "KE"
-      ]
-    },
-    {
-      "topic": "alan soutar",
-      "slug": "alan-soutar",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "spark customers hacked",
-      "slug": "spark-customers-hacked",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cold snap ireland met eireann",
-      "slug": "cold-snap-ireland-met-eireann",
-      "traffic": 5000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "49ers loss impacts detroit lions",
-      "slug": "49ers-loss-impacts-detroit-lions",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is amon ra st brown playing today",
-      "slug": "is-amon-ra-st-brown-playing-today",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us strikes cuba rand impact",
-      "slug": "us-strikes-cuba-rand-impact",
-      "traffic": 5000,
+      "topic": "warrant officer",
+      "slug": "warrant-officer",
+      "traffic": 10000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "tottenham transfer news",
-      "slug": "tottenham-transfer-news",
+      "topic": "frank ocean music",
+      "slug": "frank-ocean-music",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 10000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "south africa national cricket team vs england cricket team",
+      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
+      "traffic": 10000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "brisbane heat vs adelaide strikers standings",
+      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
+      "traffic": 5500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ustaz",
+      "slug": "ustaz",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "shadow fleet",
+      "slug": "shadow-fleet",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -91,11 +92,11 @@
       ]
     },
     {
-      "topic": "australia road rule changes 2027",
-      "slug": "australia-road-rule-changes-2027",
+      "topic": "cuba nouvelles",
+      "slug": "cuba-nouvelles",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -108,38 +109,12 @@
       ]
     },
     {
-      "topic": "television show",
-      "slug": "television-show",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "IE"
-      ]
-    },
-    {
-      "topic": "brisbane heat vs adelaide strikers standings",
-      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
-      "traffic": 2500,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "mark chapman",
       "slug": "mark-chapman",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "AU",
         "PK"
-      ]
-    },
-    {
-      "topic": "military bowl",
-      "slug": "military-bowl",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -151,67 +126,59 @@
       ]
     },
     {
-      "topic": "indian expat big ticket win",
-      "slug": "indian-expat-big-ticket-win",
+      "topic": "jockey jack kennedy comeback road",
+      "slug": "jockey-jack-kennedy-comeback-road",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "IE"
       ]
     },
     {
-      "topic": "gasoline",
-      "slug": "gasoline",
-      "traffic": 2000,
+      "topic": "fabrizio romano",
+      "slug": "fabrizio-romano",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "warrant officer",
-      "slug": "warrant-officer",
+      "topic": "dainfern",
+      "slug": "dainfern",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "fuel truck blast durban n2",
-      "slug": "fuel-truck-blast-durban-n2",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "lok sabha reply 8th pay",
-      "slug": "lok-sabha-reply-8th-pay",
+      "topic": "gold price forecast 2027",
+      "slug": "gold-price-forecast-2027",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "the times of india",
-      "slug": "the-times-of-india",
+      "topic": "empoisonnement",
+      "slug": "empoisonnement",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "callum vidler",
-      "slug": "callum-vidler",
+      "topic": "vaccin",
+      "slug": "vaccin",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "tunde bakare",
+      "slug": "tunde-bakare",
+      "traffic": 2000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -220,6 +187,14 @@
       "traffic": 2000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 2000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -239,11 +214,35 @@
       ]
     },
     {
-      "topic": "cbs sunday morning",
-      "slug": "cbs-sunday-morning",
+      "topic": "adebayo ogunlesi",
+      "slug": "adebayo-ogunlesi",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "jeff ross",
+      "slug": "jeff-ross",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "us cuban airspace closure",
+      "slug": "us-cuban-airspace-closure",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     }
   ]
