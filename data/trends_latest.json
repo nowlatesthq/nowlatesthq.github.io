@@ -1,109 +1,93 @@
 {
-  "updated": "2026-12-28T12:01:28+00:00",
+  "updated": "2026-12-28T13:01:25+00:00",
   "items": [
     {
-      "topic": "maybank singapore cyber breach",
-      "slug": "maybank-singapore-cyber-breach",
-      "traffic": 20000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "gerry adams",
-      "slug": "gerry-adams",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "neige",
-      "slug": "neige",
-      "traffic": 5000,
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
+      "topic": "afl player missing",
+      "slug": "afl-player-missing",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 6000,
+      "traffic": 12000,
       "geos": [
         "PH",
         "KE"
       ]
     },
     {
-      "topic": "morgan eastwood",
-      "slug": "morgan-eastwood",
+      "topic": "alan soutar",
+      "slug": "alan-soutar",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "spark customers hacked",
+      "slug": "spark-customers-hacked",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cold snap ireland met eireann",
+      "slug": "cold-snap-ireland-met-eireann",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "49ers loss impacts detroit lions",
+      "slug": "49ers-loss-impacts-detroit-lions",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "how can steelers make playoffs",
-      "slug": "how-can-steelers-make-playoffs",
+      "topic": "is amon ra st brown playing today",
+      "slug": "is-amon-ra-st-brown-playing-today",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chiefs pirates downs transfer rumors",
-      "slug": "chiefs-pirates-downs-transfer-rumors",
+      "topic": "us strikes cuba rand impact",
+      "slug": "us-strikes-cuba-rand-impact",
       "traffic": 5000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "national student financial aid scheme",
-      "slug": "national-student-financial-aid-scheme",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "ferry",
-      "slug": "ferry",
+      "topic": "tottenham transfer news",
+      "slug": "tottenham-transfer-news",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "gold rate in pakistan today per tola",
-      "slug": "gold-rate-in-pakistan-today-per-tola",
+      "topic": "fg petrol test lagos abuja",
+      "slug": "fg-petrol-test-lagos-abuja",
       "traffic": 5000,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "cbc news",
-      "slug": "cbc-news",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cuba états-unis",
-      "slug": "cuba-etats-unis",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "NG"
       ]
     },
     {
@@ -124,8 +108,35 @@
       ]
     },
     {
-      "topic": "quentin tarantino netflix release update",
-      "slug": "quentin-tarantino-netflix-release-update",
+      "topic": "television show",
+      "slug": "television-show",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "IE"
+      ]
+    },
+    {
+      "topic": "brisbane heat vs adelaide strikers standings",
+      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
+      "traffic": 2500,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "mark chapman",
+      "slug": "mark-chapman",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "military bowl",
+      "slug": "military-bowl",
       "traffic": 1000,
       "geos": [
         "US"
@@ -137,14 +148,6 @@
       "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "cold snap ireland met eireann",
-      "slug": "cold-snap-ireland-met-eireann",
-      "traffic": 2000,
-      "geos": [
-        "IE"
       ]
     },
     {
@@ -164,24 +167,40 @@
       ]
     },
     {
-      "topic": "ustaz wan hizam",
-      "slug": "ustaz-wan-hizam",
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "ZA"
       ]
     },
     {
-      "topic": "razarudin husain",
-      "slug": "razarudin-husain",
+      "topic": "warrant officer",
+      "slug": "warrant-officer",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "ZA"
       ]
     },
     {
-      "topic": "herald sun",
-      "slug": "herald-sun",
+      "topic": "fuel truck blast durban n2",
+      "slug": "fuel-truck-blast-durban-n2",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "lok sabha reply 8th pay",
+      "slug": "lok-sabha-reply-8th-pay",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "the times of india",
+      "slug": "the-times-of-india",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -196,16 +215,8 @@
       ]
     },
     {
-      "topic": "skyfall",
-      "slug": "skyfall",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fg petrol test lagos abuja",
-      "slug": "fg-petrol-test-lagos-abuja",
+      "topic": "nnpc petrol price cut",
+      "slug": "nnpc-petrol-price-cut",
       "traffic": 2000,
       "geos": [
         "NG"
@@ -228,22 +239,11 @@
       ]
     },
     {
-      "topic": "ben stokes",
-      "slug": "ben-stokes",
-      "traffic": 700,
+      "topic": "cbs sunday morning",
+      "slug": "cbs-sunday-morning",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "sydney fc",
-      "slug": "sydney-fc",
-      "traffic": 800,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
+        "US"
       ]
     }
   ]
