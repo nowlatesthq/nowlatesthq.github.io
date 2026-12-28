@@ -1,30 +1,73 @@
 {
-  "updated": "2026-12-28T15:01:32+00:00",
+  "updated": "2026-12-28T16:01:32+00:00",
   "items": [
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 200000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "brisbane heat vs adelaide strikers standings",
       "slug": "brisbane-heat-vs-adelaide-strikers-standings",
-      "traffic": 25500,
+      "traffic": 20500,
       "geos": [
         "AU",
-        "PK",
         "AE"
       ]
     },
     {
-      "topic": "singer",
-      "slug": "singer",
+      "topic": "snow",
+      "slug": "snow",
       "traffic": 20000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
       "topic": "afl player missing",
       "slug": "afl-player-missing",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 12000,
+      "geos": [
+        "PH",
+        "KE"
+      ]
+    },
+    {
+      "topic": "marco jansen",
+      "slug": "marco-jansen",
+      "traffic": 3100,
+      "geos": [
+        "IN",
+        "GB",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "pendakwah",
+      "slug": "pendakwah",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mid air collision",
+      "slug": "mid-air-collision",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -44,27 +87,11 @@
       ]
     },
     {
-      "topic": "poundstretcher news",
-      "slug": "poundstretcher-news",
+      "topic": "aldi holiday hours jan 1",
+      "slug": "aldi-holiday-hours-jan-1",
       "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tunde bakare",
-      "slug": "tunde-bakare",
-      "traffic": 5000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "fg petrol test lagos abuja",
-      "slug": "fg-petrol-test-lagos-abuja",
-      "traffic": 5000,
-      "geos": [
-        "NG"
+        "US"
       ]
     },
     {
@@ -85,16 +112,24 @@
       ]
     },
     {
-      "topic": "spy stock",
-      "slug": "spy-stock",
+      "topic": "january 2027 calendar",
+      "slug": "january-2027-calendar",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cuba news",
-      "slug": "cuba-news",
+      "topic": "chicago cubs",
+      "slug": "chicago-cubs",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -109,27 +144,27 @@
       ]
     },
     {
-      "topic": "carlisle vs hartlepool",
-      "slug": "carlisle-vs-hartlepool",
-      "traffic": 1000,
+      "topic": "lotto result december 28 2026",
+      "slug": "lotto-result-december-28-2026",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "oppo oneplus coloros 17 rollout",
-      "slug": "oppo-oneplus-coloros-17-rollout",
+      "topic": "william nylander trade predictions nhl",
+      "slug": "william-nylander-trade-predictions-nhl",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "school holiday",
-      "slug": "school-holiday",
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
@@ -138,14 +173,6 @@
       "traffic": 2000,
       "geos": [
         "NG"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 2000,
-      "geos": [
-        "KE"
       ]
     },
     {
@@ -165,11 +192,35 @@
       ]
     },
     {
+      "topic": "edward omane boamah",
+      "slug": "edward-omane-boamah",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "adebayo ogunlesi",
       "slug": "adebayo-ogunlesi",
       "traffic": 2000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "jay clayton",
+      "slug": "jay-clayton",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is rubio cuban",
+      "slug": "is-rubio-cuban",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -189,59 +240,11 @@
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
+      "topic": "cyber incident",
+      "slug": "cyber-incident",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "standard chartered online banking disruption",
-      "slug": "standard-chartered-online-banking-disruption",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "singapore data breaches cybersecurity workload",
-      "slug": "singapore-data-breaches-cybersecurity-workload",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ireland",
-      "slug": "ireland",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "clare fm",
-      "slug": "clare-fm",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "kate garraway",
-      "slug": "kate-garraway",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sutton united vs southend utd",
-      "slug": "sutton-united-vs-southend-utd",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "NZ"
       ]
     }
   ]
