@@ -11,6 +11,7 @@
     "us military"
   ],
   "key_points": [
+    "Trump claims a chance to free Cuba while Republicans urge him against a military invasion.",
     "US military activity near Florida and Cuba has sparked widespread online searches.",
     "A US ambassador described the Cuban regime as shaky amid mounting attention.",
     "Reports note multiple US aircraft and a warship spotted in the region.",
@@ -41,6 +42,16 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump urged not to invade Cuba as several Republicans join opposition",
+      "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+      "source": "Sky News"
+    },
+    {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
       "source": "BBC"
@@ -68,10 +79,15 @@
     "credit_url": "https://en.wikipedia.org/wiki/Second_presidency_of_Donald_Trump"
   },
   "published": "2026-12-27T04:06:03+00:00",
-  "modified": "2026-12-27T04:06:03+00:00",
+  "modified": "2026-12-28T05:02:37+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-28T05:02:37+00:00",
+      "html": "<p>Political tensions surrounding the island nation have intensified as Donald Trump publicly asserts that an opportunity exists to liberate the country. These remarks arrive alongside growing apprehension in Washington, where various lawmakers are cautioning against drastic measures.</p><p>Amid rising military mobilization in the region, a group of Republicans has formally cautioned the former president against pursuing any invasion of Cuba. Meanwhile, diplomatic officials continue to characterize the local administration as unstable, though details are still emerging regarding official next steps or specific policy implementations.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "Is Cuba a Threat to the US? Latest Developments Explained",
