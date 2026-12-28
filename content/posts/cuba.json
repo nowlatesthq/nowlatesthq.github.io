@@ -11,6 +11,7 @@
     "world news"
   ],
   "key_points": [
+    "US military launches precision strike targeting Cuba's drone and missile programs, drawing warnings from lawmakers.",
     "US military exercises and preparations for potential strikes in Cuba heighten regional tensions.",
     "A Canadian pilot who reportedly dropped anti-regime leaflets over Havana was arrested in Florida.",
     "The arrest occurred on an unrelated charge while the pilot was walking a dog along a highway.",
@@ -40,6 +41,21 @@
   ],
   "traffic": 2000,
   "sources": [
+    {
+      "title": "Live updates: US launches strike on Cuba",
+      "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "source": "CNN"
+    },
+    {
+      "title": "US lawmakers warn against launching Cuba military action",
+      "url": "https://www.channelnewsasia.com/world/us-lawmakers-warn-cuba-military-action-6738696",
+      "source": "CNA"
+    },
+    {
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "source": "Bloomberg.com"
+    },
     {
       "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
       "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
@@ -83,10 +99,14 @@
     "credit_url": "https://en.wikipedia.org/wiki/Cuba"
   },
   "published": "2026-12-15T02:05:16+00:00",
-  "modified": "2026-12-26T06:02:12+00:00",
+  "modified": "2026-12-28T09:01:46+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-28T09:01:46+00:00",
+      "html": "<p>Military tensions in the region have escalated sharply following a sudden United States offensive. According to reports, American forces have executed a precision military strike targeting the island nation's missile and drone infrastructure. Former President Donald Trump confirmed the operation publicly.</p><p>The sudden escalation has drawn swift pushback from Capitol Hill. Lawmakers from the Democratic Party, alongside several Republican figures, have openly cautioned against the military action, raising serious concerns regarding the intervention. Meanwhile, financial markets across Asia are reacting with caution to the developing geopolitical situation, while cryptocurrency assets like Bitcoin have seen upward movement.</p><p>As the situation unfolds, details are still emerging surrounding the full scope of the military engagement and any potential regional fallout.</p>"
+    },
     {
       "date": "2026-12-26T06:02:12+00:00",
       "html": "<p>Tensions between Washington and Havana are escalating sharply. Reports indicate that American military exercises have commenced following previous threats from Donald Trump regarding potential action against the Cuban regime. Air-raid sirens and school drills are currently underway in Cuba as the nation prepares for a possible United States strike.</p><p>Observers suggest the campaign against the government in Havana is intensifying. Discussions regarding prospective military intervention continue to grow across international media. Analysts note that a confrontation could unfold soon, though the situation remains volatile and details are still emerging.</p>"
