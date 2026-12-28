@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-28T19:01:31+00:00",
+  "updated": "2026-12-28T20:01:27+00:00",
   "items": [
+    {
+      "topic": "lindsay and craig foreman",
+      "slug": "lindsay-and-craig-foreman",
+      "traffic": 50000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "brisbane heat vs adelaide strikers standings",
       "slug": "brisbane-heat-vs-adelaide-strikers-standings",
@@ -10,28 +18,20 @@
       ]
     },
     {
-      "topic": "afl player missing",
-      "slug": "afl-player-missing",
+      "topic": "ross smith",
+      "slug": "ross-smith",
+      "traffic": 10100,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 20000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "golden knights vs wild",
-      "slug": "golden-knights-vs-wild",
-      "traffic": 7000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "noovo info",
-      "slug": "noovo-info",
-      "traffic": 10000,
-      "geos": [
-        "CA"
+        "NZ"
       ]
     },
     {
@@ -43,46 +43,80 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "fuel",
-      "slug": "fuel",
-      "traffic": 10000,
+      "topic": "zac brown",
+      "slug": "zac-brown",
+      "traffic": 5000,
       "geos": [
-        "ZA"
+        "US"
+      ]
+    },
+    {
+      "topic": "st. brown availability lions giants",
+      "slug": "st-brown-availability-lions-giants",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "russian ukraine war",
+      "slug": "russian-ukraine-war",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "al ahly vs al ittihad",
       "slug": "al-ahly-vs-al-ittihad",
-      "traffic": 3400,
+      "traffic": 1900,
       "geos": [
-        "US",
-        "ZA",
+        "IN",
+        "CA",
         "NG",
+        "KE",
         "AE"
       ]
     },
     {
       "topic": "marítimo vs braga",
       "slug": "maritimo-vs-braga",
-      "traffic": 1600,
+      "traffic": 2300,
       "geos": [
-        "US",
-        "IN",
         "ZA",
-        "NG"
+        "NG",
+        "NG",
+        "KE",
+        "KE"
       ]
     },
     {
-      "topic": "st. brown availability lions giants",
-      "slug": "st-brown-availability-lions-giants",
+      "topic": "rose bowl",
+      "slug": "rose-bowl",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
       "traffic": 2000,
       "geos": [
         "US"
@@ -105,23 +139,6 @@
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 5000,
@@ -130,40 +147,34 @@
       ]
     },
     {
-      "topic": "south africa national cricket team vs england cricket team",
-      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
-      "traffic": 5000,
+      "topic": "roma",
+      "slug": "roma",
+      "traffic": 900,
       "geos": [
-        "PK"
+        "IN",
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "robinhood",
-      "slug": "robinhood",
+      "topic": "cholangiocarcinoma",
+      "slug": "cholangiocarcinoma",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jauan jennings",
-      "slug": "jauan-jennings",
-      "traffic": 1000,
+      "topic": "sheikh hasina bangladesh",
+      "slug": "sheikh-hasina-bangladesh",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AE"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gta",
-      "slug": "gta",
+      "topic": "channel 5",
+      "slug": "channel-5",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -202,24 +213,8 @@
       ]
     },
     {
-      "topic": "i miss you vintage",
-      "slug": "i-miss-you-vintage",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "gta patch",
       "slug": "gta-patch",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "impôt",
-      "slug": "impot",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -234,19 +229,27 @@
       ]
     },
     {
-      "topic": "afl player death",
-      "slug": "afl-player-death",
-      "traffic": 1000,
+      "topic": "globe soccer awards",
+      "slug": "globe-soccer-awards",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "NG"
       ]
     },
     {
-      "topic": "2026 kjsea school placement review",
-      "slug": "2026-kjsea-school-placement-review",
+      "topic": "kenya hosting afcon 2027 advantages",
+      "slug": "kenya-hosting-afcon-2027-advantages",
       "traffic": 2000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "deepika padukone",
+      "slug": "deepika-padukone",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     }
   ]
