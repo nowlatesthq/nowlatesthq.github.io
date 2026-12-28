@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:01:37+00:00",
+  "updated": "2026-12-28T19:01:31+00:00",
   "items": [
     {
       "topic": "brisbane heat vs adelaide strikers standings",
@@ -18,19 +18,36 @@
       ]
     },
     {
-      "topic": "delta collision",
-      "slug": "delta-collision",
+      "topic": "golden knights vs wild",
+      "slug": "golden-knights-vs-wild",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "noovo info",
+      "slug": "noovo-info",
       "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "ian rapoport mike mccarthy update",
-      "slug": "ian-rapoport-mike-mccarthy-update",
-      "traffic": 5000,
+      "topic": "delta mid air collision",
+      "slug": "delta-mid-air-collision",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -42,27 +59,58 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
+      "topic": "al ahly vs al ittihad",
+      "slug": "al-ahly-vs-al-ittihad",
+      "traffic": 3400,
+      "geos": [
+        "US",
+        "ZA",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "marítimo vs braga",
+      "slug": "maritimo-vs-braga",
+      "traffic": 1600,
+      "geos": [
+        "US",
+        "IN",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "st. brown availability lions giants",
+      "slug": "st-brown-availability-lions-giants",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mount fuji",
+      "slug": "mount-fuji",
       "traffic": 5000,
       "geos": [
-        "NZ"
+        "PH"
       ]
     },
     {
-      "topic": "american airlines cuba faa ban",
-      "slug": "american-airlines-cuba-faa-ban",
-      "traffic": 2000,
+      "topic": "highest paid ceo south africa",
+      "slug": "highest-paid-ceo-south-africa",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "ZA"
       ]
     },
     {
-      "topic": "is amon ra going to play",
-      "slug": "is-amon-ra-going-to-play",
-      "traffic": 2000,
+      "topic": "china",
+      "slug": "china",
+      "traffic": 2500,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -90,86 +138,35 @@
       ]
     },
     {
-      "topic": "multibagger stock",
-      "slug": "multibagger-stock",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tempête de neige québec",
-      "slug": "tempete-de-neige-quebec",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mount fuji",
-      "slug": "mount-fuji",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "how did the today show hosts announce emilie ikeda's baby birth",
-      "slug": "how-did-the-today-show-hosts-announce-emilie-ikeda-s-baby-birth",
+      "topic": "robinhood",
+      "slug": "robinhood",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "major richard star act",
-      "slug": "major-richard-star-act",
+      "topic": "jauan jennings",
+      "slug": "jauan-jennings",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cuba news",
-      "slug": "cuba-news",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "globe soccer awards 2026",
-      "slug": "globe-soccer-awards-2026",
-      "traffic": 900,
-      "geos": [
-        "US",
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "harry potter films",
-      "slug": "harry-potter-films",
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dwp",
-      "slug": "dwp",
+      "topic": "gta",
+      "slug": "gta",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "subpoena",
-      "slug": "subpoena",
-      "traffic": 2000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -189,33 +186,40 @@
       ]
     },
     {
-      "topic": "gta 6 player complaints fix",
-      "slug": "gta-6-player-complaints-fix",
-      "traffic": 700,
+      "topic": "petrol prices",
+      "slug": "petrol-prices",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "standard chartered online banking",
+      "slug": "standard-chartered-online-banking",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "i miss you vintage",
+      "slug": "i-miss-you-vintage",
+      "traffic": 1000,
+      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pranav v",
-      "slug": "pranav-v",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "france beaudoin",
-      "slug": "france-beaudoin",
+      "topic": "gta patch",
+      "slug": "gta-patch",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "kit harington",
-      "slug": "kit-harington",
+      "topic": "impôt",
+      "slug": "impot",
       "traffic": 1000,
       "geos": [
         "CA"
