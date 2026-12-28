@@ -1,85 +1,71 @@
 {
-  "updated": "2026-12-28T20:01:27+00:00",
+  "updated": "2026-12-28T21:01:24+00:00",
   "items": [
     {
-      "topic": "lindsay and craig foreman",
-      "slug": "lindsay-and-craig-foreman",
-      "traffic": 50000,
+      "topic": "porto vs nacional",
+      "slug": "porto-vs-nacional",
+      "traffic": 6000,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "gary anderson world darts championship",
+      "slug": "gary-anderson-world-darts-championship",
+      "traffic": 10000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "brisbane heat vs adelaide strikers standings",
-      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
-      "traffic": 20000,
+      "topic": "gta patch",
+      "slug": "gta-patch",
+      "traffic": 4200,
       "geos": [
-        "AU"
+        "US",
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "ross smith",
-      "slug": "ross-smith",
-      "traffic": 10100,
+      "topic": "luke humphries",
+      "slug": "luke-humphries",
+      "traffic": 6000,
       "geos": [
         "GB",
         "IE"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
+      "topic": "is amon ra st brown playing tonight",
+      "slug": "is-amon-ra-st-brown-playing-tonight",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
-      "topic": "delta mid air collision",
-      "slug": "delta-mid-air-collision",
+      "topic": "highest paid ceo south africa",
+      "slug": "highest-paid-ceo-south-africa",
       "traffic": 10000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "demar derozan",
-      "slug": "demar-derozan",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "zac brown",
-      "slug": "zac-brown",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "st. brown availability lions giants",
-      "slug": "st-brown-availability-lions-giants",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "russian ukraine war",
-      "slug": "russian-ukraine-war",
-      "traffic": 5000,
-      "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
       "topic": "al ahly vs al ittihad",
       "slug": "al-ahly-vs-al-ittihad",
-      "traffic": 1900,
+      "traffic": 3400,
       "geos": [
-        "IN",
         "CA",
         "NG",
         "KE",
@@ -87,36 +73,18 @@
       ]
     },
     {
-      "topic": "marítimo vs braga",
-      "slug": "maritimo-vs-braga",
-      "traffic": 2300,
+      "topic": "china",
+      "slug": "china",
+      "traffic": 2600,
       "geos": [
-        "ZA",
-        "NG",
-        "NG",
-        "KE",
-        "KE"
+        "SG",
+        "MY",
+        "HK"
       ]
     },
     {
-      "topic": "rose bowl",
-      "slug": "rose-bowl",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "kate middleton surprise beauty christmas",
+      "slug": "kate-middleton-surprise-beauty-christmas",
       "traffic": 2000,
       "geos": [
         "US"
@@ -131,11 +99,12 @@
       ]
     },
     {
-      "topic": "highest paid ceo south africa",
-      "slug": "highest-paid-ceo-south-africa",
-      "traffic": 5000,
+      "topic": "vancouver international airport",
+      "slug": "vancouver-international-airport",
+      "traffic": 1500,
       "geos": [
-        "ZA"
+        "US",
+        "CA"
       ]
     },
     {
@@ -147,21 +116,68 @@
       ]
     },
     {
+      "topic": "south africa national cricket team vs england cricket team",
+      "slug": "south-africa-national-cricket-team-vs-england-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 5000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "roma",
       "slug": "roma",
-      "traffic": 900,
+      "traffic": 1200,
       "geos": [
         "IN",
-        "AU",
+        "AU"
+      ]
+    },
+    {
+      "topic": "rieger lorenz",
+      "slug": "rieger-lorenz",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "giga chikadze",
+      "slug": "giga-chikadze",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "auckland weather",
+      "slug": "auckland-weather",
+      "traffic": 2000,
+      "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "cholangiocarcinoma",
-      "slug": "cholangiocarcinoma",
-      "traffic": 1000,
+      "topic": "delta airlines",
+      "slug": "delta-airlines",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "IE"
+      ]
+    },
+    {
+      "topic": "michael o'flynn housing plan rejected",
+      "slug": "michael-o-flynn-housing-plan-rejected",
+      "traffic": 2000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -173,11 +189,14 @@
       ]
     },
     {
-      "topic": "channel 5",
-      "slug": "channel-5",
-      "traffic": 1000,
+      "topic": "maritimo vs braga",
+      "slug": "maritimo-vs-braga",
+      "traffic": 1300,
       "geos": [
-        "GB"
+        "NG",
+        "NG",
+        "KE",
+        "KE"
       ]
     },
     {
@@ -205,35 +224,11 @@
       ]
     },
     {
-      "topic": "standard chartered online banking",
-      "slug": "standard-chartered-online-banking",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "gta patch",
-      "slug": "gta-patch",
+      "topic": "ahaan panday cousin passed away",
+      "slug": "ahaan-panday-cousin-passed-away",
       "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "globe soccer awards",
-      "slug": "globe-soccer-awards",
-      "traffic": 2000,
-      "geos": [
-        "NG"
       ]
     },
     {
@@ -250,6 +245,22 @@
       "traffic": 2000,
       "geos": [
         "PK"
+      ]
+    },
+    {
+      "topic": "kent state vs kentucky",
+      "slug": "kent-state-vs-kentucky",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lao huo tang founder lawsuit",
+      "slug": "lao-huo-tang-founder-lawsuit",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
