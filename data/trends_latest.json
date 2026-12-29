@@ -1,84 +1,93 @@
 {
-  "updated": "2026-12-29T04:01:40+00:00",
+  "updated": "2026-12-29T05:01:23+00:00",
   "items": [
     {
-      "topic": "cedrick wilson jr.",
-      "slug": "cedrick-wilson-jr",
-      "traffic": 20000,
+      "topic": "giants standings nfl",
+      "slug": "giants-standings-nfl",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "why is teslaa inactive",
-      "slug": "why-is-teslaa-inactive",
-      "traffic": 20000,
+      "topic": "commanders schedule",
+      "slug": "commanders-schedule",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 16000,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 6400,
       "geos": [
-        "ZA",
-        "PK",
+        "GB",
+        "SG",
+        "MY",
         "AE"
       ]
     },
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 10000,
+      "traffic": 9000,
       "geos": [
-        "IE",
         "ZA",
         "NG",
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "canadian man killed in mexico",
-      "slug": "canadian-man-killed-in-mexico",
-      "traffic": 10000,
+      "topic": "diesel fuel",
+      "slug": "diesel-fuel",
+      "traffic": 8000,
       "geos": [
-        "CA"
+        "NZ",
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 12000,
       "geos": [
-        "AE"
+        "ZA",
+        "PK"
       ]
     },
     {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 2600,
+      "topic": "nfc east standings",
+      "slug": "nfc-east-standings",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
       "topic": "suns vs warriors",
       "slug": "suns-vs-warriors",
-      "traffic": 1900,
+      "traffic": 2400,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
         "NG",
+        "KE",
         "AE",
         "HK"
+      ]
+    },
+    {
+      "topic": "cody williams",
+      "slug": "cody-williams",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "PH"
       ]
     },
     {
@@ -98,21 +107,19 @@
       ]
     },
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
-      "traffic": 3200,
-      "geos": [
-        "IN",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "star trek actress dies",
-      "slug": "star-trek-actress-dies",
+      "topic": "warren buffett",
+      "slug": "warren-buffett",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "lukanisman awang sauni",
+      "slug": "lukanisman-awang-sauni",
+      "traffic": 5000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -126,14 +133,6 @@
       ]
     },
     {
-      "topic": "dwp payments",
-      "slug": "dwp-payments",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "plane crash in owerri",
       "slug": "plane-crash-in-owerri",
       "traffic": 5000,
@@ -142,11 +141,19 @@
       ]
     },
     {
-      "topic": "montréal",
-      "slug": "montreal",
+      "topic": "ram raiding",
+      "slug": "ram-raiding",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "janus electric battery fire australia",
+      "slug": "janus-electric-battery-fire-australia",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -161,27 +168,35 @@
       ]
     },
     {
-      "topic": "kayvon thibodeaux",
-      "slug": "kayvon-thibodeaux",
+      "topic": "week 17 nfl schedule",
+      "slug": "week-17-nfl-schedule",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rain",
-      "slug": "rain",
+      "topic": "all black star gets engaged",
+      "slug": "all-black-star-gets-engaged",
       "traffic": 2000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "cricket score",
-      "slug": "cricket-score",
+      "topic": "zahid hamidi removed deputy pm",
+      "slug": "zahid-hamidi-removed-deputy-pm",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
+      ]
+    },
+    {
+      "topic": "endowus data breach singapore",
+      "slug": "endowus-data-breach-singapore",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -193,77 +208,63 @@
       ]
     },
     {
-      "topic": "neemias queta",
-      "slug": "neemias-queta",
-      "traffic": 700,
+      "topic": "al ahly sc vs al ittihad alexandria club standings",
+      "slug": "al-ahly-sc-vs-al-ittihad-alexandria-club-standings",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "PH"
+        "AE"
       ]
     },
     {
-      "topic": "roma",
-      "slug": "roma",
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "dwp payments",
+      "slug": "dwp-payments",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lukanisman awang sauni",
-      "slug": "lukanisman-awang-sauni",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "prabhsimran singh",
-      "slug": "prabhsimran-singh",
+      "topic": "irctc share price",
+      "slug": "irctc-share-price",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "collision",
-      "slug": "collision",
+      "topic": "ruturaj gaikwad",
+      "slug": "ruturaj-gaikwad",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "steve smith catch",
+      "slug": "steve-smith-catch",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cedrick wilson jr.",
+      "slug": "cedrick-wilson-jr",
       "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "janus electric battery fire australia",
-      "slug": "janus-electric-battery-fire-australia",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ben stokes",
-      "slug": "ben-stokes",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "raptors vs pelicans",
-      "slug": "raptors-vs-pelicans",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "kenya hosting afcon 2027 advantages",
-      "slug": "kenya-hosting-afcon-2027-advantages",
-      "traffic": 2000,
-      "geos": [
-        "KE"
       ]
     }
   ]
