@@ -1,29 +1,37 @@
 {
-  "updated": "2026-12-29T21:01:25+00:00",
+  "updated": "2026-12-29T22:01:19+00:00",
   "items": [
+    {
+      "topic": "oklahoma st vs clemson",
+      "slug": "oklahoma-st-vs-clemson",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "everton vs man city",
       "slug": "everton-vs-man-city",
-      "traffic": 30000,
+      "traffic": 31300,
       "geos": [
         "NZ",
         "SG",
-        "IE",
+        "PH",
         "MY",
         "PK",
         "AE",
+        "HK",
         "GH"
       ]
     },
     {
       "topic": "spurs vs brighton",
       "slug": "spurs-vs-brighton",
-      "traffic": 32000,
+      "traffic": 23000,
       "geos": [
         "NZ",
         "SG",
         "MY",
-        "KE",
         "PK",
         "AE",
         "GH"
@@ -38,65 +46,56 @@
         "SG",
         "MY",
         "PK",
-        "AE",
-        "GH"
+        "AE"
       ]
     },
     {
-      "topic": "rob cross",
-      "slug": "rob-cross",
-      "traffic": 5500,
+      "topic": "south africa cricket",
+      "slug": "south-africa-cricket",
+      "traffic": 10000,
       "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "barry cutler",
-      "slug": "barry-cutler",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
       "topic": "benfica vs sporting",
       "slug": "benfica-vs-sporting",
-      "traffic": 3200,
+      "traffic": 4900,
       "geos": [
-        "US",
-        "CA",
+        "IN",
         "ZA",
         "NG",
-        "KE"
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 2800,
+      "geos": [
+        "GB",
+        "IE",
+        "ZA",
+        "GH"
       ]
     },
     {
       "topic": "anthony davis",
       "slug": "anthony-davis",
-      "traffic": 5700,
+      "traffic": 5600,
       "geos": [
         "NZ",
         "PH",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "star trek actress died",
-      "slug": "star-trek-actress-died",
-      "traffic": 5000,
-      "geos": [
-        "AU"
+        "AE"
       ]
     },
     {
       "topic": "pl",
       "slug": "pl",
-      "traffic": 1800,
+      "traffic": 2800,
       "geos": [
         "IN",
-        "CA",
-        "AU",
         "KE",
         "PK",
         "AE"
@@ -111,51 +110,27 @@
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 2500,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "southampton vs west ham",
-      "slug": "southampton-vs-west-ham",
-      "traffic": 1300,
-      "geos": [
-        "CA",
-        "AU",
-        "IE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "gerónimo rulli",
-      "slug": "geronimo-rulli",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "CA",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "beau greaves age",
-      "slug": "beau-greaves-age",
+      "topic": "un security council cuba strike",
+      "slug": "un-security-council-cuba-strike",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "south east melbourne phoenix police",
-      "slug": "south-east-melbourne-phoenix-police",
+      "topic": "tottenham vs brighton & hove albion f.c. standings",
+      "slug": "tottenham-vs-brighton-hove-albion-f-c-standings",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "toronto maple leafs coach",
+      "slug": "toronto-maple-leafs-coach",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -169,16 +144,19 @@
       ]
     },
     {
-      "topic": "usc vs wisconsin",
-      "slug": "usc-vs-wisconsin",
-      "traffic": 1000,
+      "topic": "gerónimo rulli",
+      "slug": "geronimo-rulli",
+      "traffic": 1300,
       "geos": [
-        "US"
+        "ZA",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
+      "topic": "jeffrey siow budget speech",
+      "slug": "jeffrey-siow-budget-speech",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -193,96 +171,109 @@
       ]
     },
     {
-      "topic": "championship",
-      "slug": "championship",
-      "traffic": 700,
+      "topic": "rob cross",
+      "slug": "rob-cross",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "IN"
+        "IE"
       ]
     },
     {
-      "topic": "premier league",
-      "slug": "premier-league",
-      "traffic": 1100,
+      "topic": "grand unified theory of mathematics",
+      "slug": "grand-unified-theory-of-mathematics",
+      "traffic": 1000,
       "geos": [
-        "NZ",
-        "PK",
-        "HK"
+        "GB"
       ]
     },
     {
-      "topic": "delhi temperature",
-      "slug": "delhi-temperature",
+      "topic": "dhurandhar 2",
+      "slug": "dhurandhar-2",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "emilie kiser trigg drowning",
-      "slug": "emilie-kiser-trigg-drowning",
+      "topic": "quadrantids meteor shower",
+      "slug": "quadrantids-meteor-shower",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "royal ottawa hospital",
+      "slug": "royal-ottawa-hospital",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 1000,
+      "topic": "epl fixtures",
+      "slug": "epl-fixtures",
+      "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "centrelink",
-      "slug": "centrelink",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "west brom vs preston",
-      "slug": "west-brom-vs-preston",
-      "traffic": 700,
-      "geos": [
-        "IE",
-        "ZA",
         "KE"
       ]
     },
     {
-      "topic": "popular donut chain closes stores",
-      "slug": "popular-donut-chain-closes-stores",
+      "topic": "cj carr",
+      "slug": "cj-carr",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "donnie walsh lived life fullest",
-      "slug": "donnie-walsh-lived-life-fullest",
-      "traffic": 500,
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "washington supreme court",
-      "slug": "washington-supreme-court",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ryan joyce",
-      "slug": "ryan-joyce",
+      "topic": "van gerwen",
+      "slug": "van-gerwen",
       "traffic": 1000,
       "geos": [
         "IE"
+      ]
+    },
+    {
+      "topic": "google gemini ai",
+      "slug": "google-gemini-ai",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "burnley vs lincoln city",
+      "slug": "burnley-vs-lincoln-city",
+      "traffic": 1000,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "james maddison",
+      "slug": "james-maddison",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "anton stach",
+      "slug": "anton-stach",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
