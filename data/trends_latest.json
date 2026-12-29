@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:01:19+00:00",
+  "updated": "2026-12-29T14:01:24+00:00",
   "items": [
     {
       "topic": "yellow level 2 warning saws",
@@ -19,19 +19,9 @@
       ]
     },
     {
-      "topic": "melbourne stars vs hobart hurricanes standings",
-      "slug": "melbourne-stars-vs-hobart-hurricanes-standings",
-      "traffic": 15200,
-      "geos": [
-        "AU",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "nicole seah",
       "slug": "nicole-seah",
-      "traffic": 10500,
+      "traffic": 20500,
       "geos": [
         "SG",
         "MY"
@@ -46,40 +36,27 @@
       ]
     },
     {
-      "topic": "welsh grand national",
-      "slug": "welsh-grand-national",
-      "traffic": 4000,
+      "topic": "gary anderson short press conference",
+      "slug": "gary-anderson-short-press-conference",
+      "traffic": 5000,
       "geos": [
-        "GB",
-        "IE"
+        "GB"
       ]
     },
     {
-      "topic": "toronto maple leafs jim hiller",
-      "slug": "toronto-maple-leafs-jim-hiller",
-      "traffic": 5000,
+      "topic": "petrol price outlook january",
+      "slug": "petrol-price-outlook-january",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 5000,
+      "topic": "herman mashaba",
+      "slug": "herman-mashaba",
+      "traffic": 10000,
       "geos": [
-        "PH",
-        "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "anrich nortje",
-      "slug": "anrich-nortje",
-      "traffic": 2700,
-      "geos": [
-        "IN",
-        "ZA",
-        "PK"
       ]
     },
     {
@@ -91,50 +68,34 @@
       ]
     },
     {
-      "topic": "flight",
-      "slug": "flight",
+      "topic": "cam crabtree",
+      "slug": "cam-crabtree",
+      "traffic": 2200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "melbourne stars vs hobart hurricanes standings",
+      "slug": "melbourne-stars-vs-hobart-hurricanes-standings",
+      "traffic": 5200,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "h-1b visa",
+      "slug": "h-1b-visa",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brittany hotel bgc closes",
-      "slug": "brittany-hotel-bgc-closes",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "expected petrol price january",
-      "slug": "expected-petrol-price-january",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "benjamin netanyahu",
-      "slug": "benjamin-netanyahu",
-      "traffic": 2700,
-      "geos": [
-        "CA",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuba us military action trump",
-      "slug": "cuba-us-military-action-trump",
+      "topic": "motorola razr flex",
+      "slug": "motorola-razr-flex",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -150,11 +111,49 @@
       ]
     },
     {
-      "topic": "herman mashaba",
-      "slug": "herman-mashaba",
-      "traffic": 5000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 3000,
       "geos": [
+        "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "benjamin netanyahu",
+      "slug": "benjamin-netanyahu",
+      "traffic": 3000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "bribery",
+      "slug": "bribery",
+      "traffic": 2100,
+      "geos": [
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "south africa",
+      "slug": "south-africa",
+      "traffic": 1300,
+      "geos": [
+        "NG",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "IE"
       ]
     },
     {
@@ -182,40 +181,16 @@
       ]
     },
     {
-      "topic": "ncea results house prices comparison",
-      "slug": "ncea-results-house-prices-comparison",
-      "traffic": 2000,
+      "topic": "van gerwen greaves littler darts",
+      "slug": "van-gerwen-greaves-littler-darts",
+      "traffic": 1000,
       "geos": [
-        "NZ"
+        "GB"
       ]
     },
     {
-      "topic": "mount elizabeth",
-      "slug": "mount-elizabeth",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "uae 2027 el nino weather",
-      "slug": "uae-2027-el-nino-weather",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "scuderia ferrari",
-      "slug": "scuderia-ferrari",
+      "topic": "johan manzambi",
+      "slug": "johan-manzambi",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -230,28 +205,52 @@
       ]
     },
     {
-      "topic": "2027",
-      "slug": "2027",
+      "topic": "police officer",
+      "slug": "police-officer",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "sthree sakthi kerala lottery results",
-      "slug": "sthree-sakthi-kerala-lottery-results",
+      "topic": "jofra archer",
+      "slug": "jofra-archer",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "wtc points table",
+      "slug": "wtc-points-table",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "news",
-      "slug": "news",
+      "topic": "south africa women's national cricket team vs india women's national cricket team players",
+      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "IE"
+        "IN"
+      ]
+    },
+    {
+      "topic": "niagara falls gorge trail collapse",
+      "slug": "niagara-falls-gorge-trail-collapse",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     }
   ]
