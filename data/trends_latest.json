@@ -1,25 +1,14 @@
 {
-  "updated": "2026-12-29T19:01:28+00:00",
+  "updated": "2026-12-29T20:01:24+00:00",
   "items": [
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 220000,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
     {
       "topic": "spurs vs brighton",
       "slug": "spurs-vs-brighton",
-      "traffic": 23900,
+      "traffic": 78000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "AU",
-        "GB",
+        "NZ",
+        "SG",
         "IE",
         "ZA",
         "MY",
@@ -31,139 +20,121 @@
       ]
     },
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 31300,
+      "topic": "everton vs man city",
+      "slug": "everton-vs-man-city",
+      "traffic": 26400,
       "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
+        "NZ",
         "SG",
+        "IE",
         "MY",
         "PK",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "hull vs leeds",
       "slug": "hull-vs-leeds",
-      "traffic": 12100,
+      "traffic": 27100,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
+        "AU",
+        "NZ",
+        "SG",
         "IE",
         "MY",
         "NG",
         "KE",
+        "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "nba trades",
-      "slug": "nba-trades",
-      "traffic": 15000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
       "topic": "anthony davis",
       "slug": "anthony-davis",
-      "traffic": 7400,
+      "traffic": 3200,
       "geos": [
-        "IN",
-        "CA",
         "AU",
-        "GB",
+        "NZ",
         "PH"
       ]
     },
     {
-      "topic": "singapore pools data breach",
-      "slug": "singapore-pools-data-breach",
-      "traffic": 20000,
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 1700,
       "geos": [
+        "GB",
+        "ZA",
+        "NG",
+        "KE",
+        "PK"
+      ]
+    },
+    {
+      "topic": "japan flight cancellations heavy snow",
+      "slug": "japan-flight-cancellations-heavy-snow",
+      "traffic": 5000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "southampton vs west ham",
+      "slug": "southampton-vs-west-ham",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2200,
+      "geos": [
+        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "nicole seah",
-      "slug": "nicole-seah",
-      "traffic": 20000,
+      "topic": "omar marmoush",
+      "slug": "omar-marmoush",
+      "traffic": 1200,
       "geos": [
-        "SG"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "south africa cricket team",
-      "slug": "south-africa-cricket-team",
-      "traffic": 10000,
+      "topic": "premalu",
+      "slug": "premalu",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "smriti mandhana",
-      "slug": "smriti-mandhana",
-      "traffic": 5200,
-      "geos": [
-        "IN",
-        "AE"
-      ]
-    },
-    {
-      "topic": "wrexham vs blackburn rovers",
-      "slug": "wrexham-vs-blackburn-rovers",
-      "traffic": 3300,
-      "geos": [
-        "IN",
-        "AU",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "donald trump cuban",
-      "slug": "donald-trump-cuban",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "melbourne victory vs wellington phoenix",
-      "slug": "melbourne-victory-vs-wellington-phoenix",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "te waihou blue spring closed",
-      "slug": "te-waihou-blue-spring-closed",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "warriors schedule",
-      "slug": "warriors-schedule",
+      "topic": "premier league schedule",
+      "slug": "premier-league-schedule",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south auckland",
-      "slug": "south-auckland",
+      "topic": "cyberattack",
+      "slug": "cyberattack",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -175,54 +146,39 @@
       ]
     },
     {
-      "topic": "aston villa f.c.",
-      "slug": "aston-villa-f-c",
-      "traffic": 1100,
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 1300,
       "geos": [
-        "IE",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "watford vs wolves",
+      "slug": "watford-vs-wolves",
+      "traffic": 1500,
+      "geos": [
         "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "jeremy clarkson james blunt",
-      "slug": "jeremy-clarkson-james-blunt",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "montreal car accident",
-      "slug": "montreal-car-accident",
+      "topic": "benyamin netanyahou",
+      "slug": "benyamin-netanyahou",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "radar",
-      "slug": "radar",
-      "traffic": 1000,
+      "topic": "president mahama service allowance hike",
+      "slug": "president-mahama-service-allowance-hike",
+      "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bom",
-      "slug": "bom",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "GH"
       ]
     },
     {
@@ -234,49 +190,104 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 2000,
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
+      "traffic": 1000,
       "geos": [
-        "GH"
+        "IE"
       ]
     },
     {
-      "topic": "trae young",
-      "slug": "trae-young",
-      "traffic": 500,
+      "topic": "al ain fc vs ajman club standings",
+      "slug": "al-ain-fc-vs-ajman-club-standings",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "AE"
       ]
     },
     {
-      "topic": "when does jimmy butler come back",
-      "slug": "when-does-jimmy-butler-come-back",
-      "traffic": 500,
+      "topic": "wrexham vs blackburn rovers",
+      "slug": "wrexham-vs-blackburn-rovers",
+      "traffic": 1100,
       "geos": [
-        "US"
+        "NZ",
+        "KE"
       ]
     },
     {
-      "topic": "selena gomez",
-      "slug": "selena-gomez",
-      "traffic": 500,
+      "topic": "casa pia vs famalicão",
+      "slug": "casa-pia-vs-famalicao",
+      "traffic": 800,
       "geos": [
-        "US"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "when is jimmy butler coming back",
-      "slug": "when-is-jimmy-butler-coming-back",
-      "traffic": 500,
+      "topic": "ayie elham",
+      "slug": "ayie-elham",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "nba trade deadline",
-      "slug": "nba-trade-deadline",
+      "topic": "leyton orient vs leicester city",
+      "slug": "leyton-orient-vs-leicester-city",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bbc football",
+      "slug": "bbc-football",
       "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "middlesbrough vs bolton",
+      "slug": "middlesbrough-vs-bolton",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "philly",
+      "slug": "philly",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "paddy barry",
+      "slug": "paddy-barry",
+      "traffic": 500,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "shree charani",
+      "slug": "shree-charani",
+      "traffic": 400,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 200,
       "geos": [
         "US"
       ]
