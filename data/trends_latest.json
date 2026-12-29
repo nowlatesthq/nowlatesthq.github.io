@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-28T23:01:23+00:00",
+  "updated": "2026-12-29T00:01:32+00:00",
   "items": [
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 11300,
+      "traffic": 10600,
       "geos": [
-        "IN",
-        "AU",
         "SG",
         "IE",
         "ZA",
@@ -19,11 +17,29 @@
       ]
     },
     {
-      "topic": "julián quiñones' wife",
-      "slug": "julian-quinones-wife",
+      "topic": "pelicans vs raptors",
+      "slug": "pelicans-vs-raptors",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "when is super bowl 2027",
+      "slug": "when-is-super-bowl-2027",
       "traffic": 5000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2500,
+      "geos": [
+        "US",
+        "SG"
       ]
     },
     {
@@ -35,21 +51,11 @@
       ]
     },
     {
-      "topic": "al ahly vs al ittihad",
-      "slug": "al-ahly-vs-al-ittihad",
-      "traffic": 3200,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
       "geos": [
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "the onion",
-      "slug": "the-onion",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -61,16 +67,8 @@
       ]
     },
     {
-      "topic": "menteri",
-      "slug": "menteri",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "snooker",
-      "slug": "snooker",
+      "topic": "darts results today",
+      "slug": "darts-results-today",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -93,19 +91,27 @@
       ]
     },
     {
-      "topic": "canadian blood services",
-      "slug": "canadian-blood-services",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "world juniors",
-      "slug": "world-juniors",
+      "topic": "grand theft auto",
+      "slug": "grand-theft-auto",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "2027 haircut trends",
+      "slug": "2027-haircut-trends",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -133,6 +139,22 @@
       ]
     },
     {
+      "topic": "al ahly sc vs al ittihad alexandria club standings",
+      "slug": "al-ahly-sc-vs-al-ittihad-alexandria-club-standings",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "ana gabriela",
+      "slug": "ana-gabriela",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "julian quiñones",
       "slug": "julian-quinones",
       "traffic": 1000,
@@ -141,70 +163,35 @@
       ]
     },
     {
-      "topic": "lotto result december 28 2026",
-      "slug": "lotto-result-december-28-2026",
+      "topic": "bribery",
+      "slug": "bribery",
       "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "petrol prices",
-      "slug": "petrol-prices",
+      "topic": "menteri",
+      "slug": "menteri",
       "traffic": 2000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "fc porto",
-      "slug": "fc-porto",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "canada game",
-      "slug": "canada-game",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "pologne",
-      "slug": "pologne",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kit harington",
-      "slug": "kit-harington",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "andy lau saves jj lin",
-      "slug": "andy-lau-saves-jj-lin",
-      "traffic": 1000,
-      "geos": [
-        "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "malayalam",
+      "slug": "malayalam",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "beckett hamilton",
+      "slug": "beckett-hamilton",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -216,40 +203,50 @@
       ]
     },
     {
-      "topic": "nocturne sydney sweeney hbo max",
-      "slug": "nocturne-sydney-sweeney-hbo-max",
-      "traffic": 500,
+      "topic": "zac brown",
+      "slug": "zac-brown",
+      "traffic": 600,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "old dominion basketball",
-      "slug": "old-dominion-basketball",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "clemson football",
-      "slug": "clemson-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 1000,
-      "geos": [
+        "AU",
         "NZ"
       ]
     },
     {
-      "topic": "richie mccaw",
-      "slug": "richie-mccaw",
+      "topic": "al ahly vs al ittihad",
+      "slug": "al-ahly-vs-al-ittihad",
+      "traffic": 1200,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "lions injury report",
+      "slug": "lions-injury-report",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wcco on-air staff exits",
+      "slug": "wcco-on-air-staff-exits",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eagles coach leaves late season",
+      "slug": "eagles-coach-leaves-late-season",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "thunderstorm",
+      "slug": "thunderstorm",
       "traffic": 1000,
       "geos": [
         "NZ"

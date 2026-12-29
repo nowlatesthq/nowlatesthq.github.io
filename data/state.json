@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/porto-vs-nacional/",
+    "https://nowlatesthq.github.io/fidelity-bank-peter-obi/"
+  ],
   "daily": {
-    "2026-12-28": 40
+    "2026-12-29": 2
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
