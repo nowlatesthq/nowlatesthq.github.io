@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T12:01:22+00:00",
+  "updated": "2026-12-29T13:01:19+00:00",
   "items": [
+    {
+      "topic": "yellow level 2 warning saws",
+      "slug": "yellow-level-2-warning-saws",
+      "traffic": 100000,
+      "geos": [
+        "ZA"
+      ]
+    },
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
@@ -11,48 +19,67 @@
       ]
     },
     {
-      "topic": "emirates extreme el nino study",
-      "slug": "emirates-extreme-el-nino-study",
-      "traffic": 20000,
+      "topic": "melbourne stars vs hobart hurricanes standings",
+      "slug": "melbourne-stars-vs-hobart-hurricanes-standings",
+      "traffic": 15200,
       "geos": [
+        "AU",
+        "PK",
         "AE"
       ]
     },
     {
       "topic": "nicole seah",
       "slug": "nicole-seah",
-      "traffic": 10200,
+      "traffic": 10500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 6000,
+      "topic": "singapore pools data breach",
+      "slug": "singapore-pools-data-breach",
+      "traffic": 10000,
       "geos": [
-        "PH",
-        "NG",
-        "KE",
-        "PK",
-        "GH"
+        "SG"
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
+      "topic": "welsh grand national",
+      "slug": "welsh-grand-national",
+      "traffic": 4000,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "toronto maple leafs jim hiller",
+      "slug": "toronto-maple-leafs-jim-hiller",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "robbie williams denosh bennett tribute",
-      "slug": "robbie-williams-denosh-bennett-tribute",
+      "topic": "donald trump",
+      "slug": "donald-trump",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "PH",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "anrich nortje",
+      "slug": "anrich-nortje",
+      "traffic": 2700,
+      "geos": [
+        "IN",
+        "ZA",
+        "PK"
       ]
     },
     {
@@ -64,27 +91,26 @@
       ]
     },
     {
-      "topic": "singapore pools data breach",
-      "slug": "singapore-pools-data-breach",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ohio lottery",
-      "slug": "ohio-lottery",
+      "topic": "flight",
+      "slug": "flight",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
-      "traffic": 2500,
+      "topic": "brittany hotel bgc closes",
+      "slug": "brittany-hotel-bgc-closes",
+      "traffic": 5000,
       "geos": [
-        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "expected petrol price january",
+      "slug": "expected-petrol-price-january",
+      "traffic": 5000,
+      "geos": [
         "ZA"
       ]
     },
@@ -93,9 +119,25 @@
       "slug": "benjamin-netanyahu",
       "traffic": 2700,
       "geos": [
-        "AU",
+        "CA",
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cuba us military action trump",
+      "slug": "cuba-us-military-action-trump",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -112,23 +154,6 @@
       "slug": "herman-mashaba",
       "traffic": 5000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "bbl table",
-      "slug": "bbl-table",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "porto vs nacional",
-      "slug": "porto-vs-nacional",
-      "traffic": 3000,
-      "geos": [
-        "KE",
         "GH"
       ]
     },
@@ -181,8 +206,16 @@
       ]
     },
     {
-      "topic": "ab de villiers",
-      "slug": "ab-de-villiers",
+      "topic": "uae 2027 el nino weather",
+      "slug": "uae-2027-el-nino-weather",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "scuderia ferrari",
+      "slug": "scuderia-ferrari",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -197,59 +230,28 @@
       ]
     },
     {
-      "topic": "brittany hotel bgc closes",
-      "slug": "brittany-hotel-bgc-closes",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "zimbabwe",
-      "slug": "zimbabwe",
+      "topic": "2027",
+      "slug": "2027",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "retraite",
-      "slug": "retraite",
+      "topic": "sthree sakthi kerala lottery results",
+      "slug": "sthree-sakthi-kerala-lottery-results",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "tva nouvelles",
-      "slug": "tva-nouvelles",
+      "topic": "news",
+      "slug": "news",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nb power outages",
-      "slug": "nb-power-outages",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "michael hawkins west virginia football",
-      "slug": "michael-hawkins-west-virginia-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "passport",
-      "slug": "passport",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "SG",
+        "IE"
       ]
     }
   ]
