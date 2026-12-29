@@ -1,23 +1,11 @@
 {
-  "updated": "2026-12-29T02:01:35+00:00",
+  "updated": "2026-12-29T03:01:38+00:00",
   "items": [
-    {
-      "topic": "jake weatherald",
-      "slug": "jake-weatherald",
-      "traffic": 24200,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ",
-        "PK"
-      ]
-    },
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 10100,
+      "traffic": 10000,
       "geos": [
-        "SG",
         "IE",
         "ZA",
         "NG",
@@ -27,28 +15,60 @@
       ]
     },
     {
-      "topic": "jahmyr gibbs",
-      "slug": "jahmyr-gibbs",
+      "topic": "timberwolves vs nuggets",
+      "slug": "timberwolves-vs-nuggets",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "nfc east",
+      "slug": "nfc-east",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al ahly sc vs al ittihad alexandria club standings",
-      "slug": "al-ahly-sc-vs-al-ittihad-alexandria-club-standings",
-      "traffic": 7000,
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 2800,
       "geos": [
-        "ZA",
+        "AU",
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 5100,
+      "geos": [
+        "SG",
         "AE"
       ]
     },
     {
-      "topic": "upcoming australian law changes 1 january",
-      "slug": "upcoming-australian-law-changes-1-january",
+      "topic": "forces armées canadiennes",
+      "slug": "forces-armees-canadiennes",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "lions vs giants",
+      "slug": "lions-vs-giants",
+      "traffic": 2200,
+      "geos": [
+        "AU",
+        "GB",
+        "NZ",
+        "PH"
       ]
     },
     {
@@ -68,62 +88,6 @@
       ]
     },
     {
-      "topic": "eve brenner",
-      "slug": "eve-brenner",
-      "traffic": 3100,
-      "geos": [
-        "NZ",
-        "IE",
-        "MY"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 2700,
-      "geos": [
-        "IN",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 2300,
-      "geos": [
-        "SG",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "ben sauls",
-      "slug": "ben-sauls",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "celtics vs cavaliers",
-      "slug": "celtics-vs-cavaliers",
-      "traffic": 1300,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ"
-      ]
-    },
-    {
       "topic": "dwp payments",
       "slug": "dwp-payments",
       "traffic": 2000,
@@ -132,70 +96,45 @@
       ]
     },
     {
-      "topic": "darts results today",
-      "slug": "darts-results-today",
-      "traffic": 2000,
+      "topic": "plane crash in owerri",
+      "slug": "plane-crash-in-owerri",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "NG"
       ]
     },
     {
-      "topic": "lions vs giants",
-      "slug": "lions-vs-giants",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
+      "topic": "al ahly vs al ittihad",
+      "slug": "al-ahly-vs-al-ittihad",
       "traffic": 2200,
       "geos": [
-        "SG",
-        "MY"
+        "KE",
+        "AE"
       ]
     },
     {
       "topic": "jack clayton",
       "slug": "jack-clayton",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "AU",
         "PK"
       ]
     },
     {
-      "topic": "the spot hulu",
-      "slug": "the-spot-hulu",
-      "traffic": 1000,
+      "topic": "rain",
+      "slug": "rain",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "jim harbaugh",
-      "slug": "jim-harbaugh",
-      "traffic": 1000,
+      "topic": "cricket score",
+      "slug": "cricket-score",
+      "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "james harden",
-      "slug": "james-harden",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "harvard vs texas",
-      "slug": "harvard-vs-texas",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -215,6 +154,14 @@
       ]
     },
     {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "daryl gurney",
       "slug": "daryl-gurney",
       "traffic": 2000,
@@ -223,12 +170,12 @@
       ]
     },
     {
-      "topic": "michael porter jr",
-      "slug": "michael-porter-jr",
-      "traffic": 1000,
+      "topic": "eve brenner",
+      "slug": "eve-brenner",
+      "traffic": 1200,
       "geos": [
-        "US",
-        "PH"
+        "IE",
+        "MY"
       ]
     },
     {
@@ -240,20 +187,29 @@
       ]
     },
     {
-      "topic": "ronaldo",
-      "slug": "ronaldo",
+      "topic": "jim maxwell",
+      "slug": "jim-maxwell",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "kings vs canucks",
-      "slug": "kings-vs-canucks",
-      "traffic": 700,
+      "topic": "ram-raiding",
+      "slug": "ram-raiding",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "raptors vs pelicans",
+      "slug": "raptors-vs-pelicans",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "NZ",
+        "MY"
       ]
     },
     {
@@ -262,6 +218,46 @@
       "traffic": 2000,
       "geos": [
         "KE"
+      ]
+    },
+    {
+      "topic": "kyle jamieson",
+      "slug": "kyle-jamieson",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "lions halftime show today",
+      "slug": "lions-halftime-show-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oregon ducks football",
+      "slug": "oregon-ducks-football",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "primetime",
+      "slug": "primetime",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ben johnson lineup change impact",
+      "slug": "ben-johnson-lineup-change-impact",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]
