@@ -1,21 +1,27 @@
 {
-  "updated": "2026-12-29T06:01:23+00:00",
+  "updated": "2026-12-29T07:01:38+00:00",
   "items": [
     {
-      "topic": "denver nuggets",
-      "slug": "denver-nuggets",
-      "traffic": 10000,
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
       "topic": "australia vs new zealand",
       "slug": "australia-vs-new-zealand",
-      "traffic": 12500,
+      "traffic": 11000,
       "geos": [
         "GB",
-        "ZA",
         "PK"
       ]
     },
@@ -28,36 +34,19 @@
       ]
     },
     {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 2300,
+      "topic": "south africa agoa removal 2027",
+      "slug": "south-africa-agoa-removal-2027",
+      "traffic": 10000,
       "geos": [
-        "GB",
-        "NZ",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "porto vs nacional",
-      "slug": "porto-vs-nacional",
-      "traffic": 7000,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "diesel fuel",
-      "slug": "diesel-fuel",
-      "traffic": 6000,
-      "geos": [
-        "IE",
         "ZA"
+      ]
+    },
+    {
+      "topic": "premium times",
+      "slug": "premium-times",
+      "traffic": 10000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -69,42 +58,63 @@
       ]
     },
     {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 3200,
+      "topic": "eve brenner",
+      "slug": "eve-brenner",
+      "traffic": 4000,
       "geos": [
-        "NZ",
-        "PK",
-        "AE"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
+      "topic": "all black star gets engaged",
+      "slug": "all-black-star-gets-engaged",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "anne hathaway",
+      "slug": "anne-hathaway",
       "traffic": 1500,
       "geos": [
-        "GB",
-        "NZ",
+        "AU",
         "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "KE"
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "lions vs giants",
-      "slug": "lions-vs-giants",
-      "traffic": 1300,
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 1700,
       "geos": [
-        "GB",
         "NZ",
-        "IE"
+        "NG",
+        "KE",
+        "HK"
       ]
     },
     {
-      "topic": "powerball winning numbers",
-      "slug": "powerball-winning-numbers",
+      "topic": "22k gold rate december 29",
+      "slug": "22k-gold-rate-december-29",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "yashasvi jaiswal",
+      "slug": "yashasvi-jaiswal",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lamelo ball",
+      "slug": "lamelo-ball",
       "traffic": 1000,
       "geos": [
         "US"
@@ -119,6 +129,14 @@
       ]
     },
     {
+      "topic": "netflix",
+      "slug": "netflix",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "ncea results house prices comparison",
       "slug": "ncea-results-house-prices-comparison",
       "traffic": 2000,
@@ -127,11 +145,11 @@
       ]
     },
     {
-      "topic": "all black star gets engaged",
-      "slug": "all-black-star-gets-engaged",
+      "topic": "andy lau jj lin connection",
+      "slug": "andy-lau-jj-lin-connection",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -151,11 +169,19 @@
       ]
     },
     {
-      "topic": "data breach",
-      "slug": "data-breach",
+      "topic": "budget 2027",
+      "slug": "budget-2027",
       "traffic": 2000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "martin brady",
+      "slug": "martin-brady",
+      "traffic": 2000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -167,28 +193,37 @@
       ]
     },
     {
-      "topic": "anne hathaway",
-      "slug": "anne-hathaway",
-      "traffic": 1200,
+      "topic": "january 2027 uae gasoline prices",
+      "slug": "january-2027-uae-gasoline-prices",
+      "traffic": 2000,
       "geos": [
-        "SG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "sapporo snowstorm",
+      "slug": "sapporo-snowstorm",
+      "traffic": 2000,
+      "geos": [
         "PH"
       ]
     },
     {
-      "topic": "south africa agoa removal 2027",
-      "slug": "south-africa-agoa-removal-2027",
-      "traffic": 2000,
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 1500,
       "geos": [
-        "ZA"
+        "NZ",
+        "PK"
       ]
     },
     {
-      "topic": "anwar offers zahid minister role",
-      "slug": "anwar-offers-zahid-minister-role",
-      "traffic": 2000,
+      "topic": "star trek actress dies",
+      "slug": "star-trek-actress-dies",
+      "traffic": 700,
       "geos": [
-        "MY"
+        "CA",
+        "GB"
       ]
     },
     {
@@ -208,60 +243,20 @@
       ]
     },
     {
-      "topic": "wirrina cove",
-      "slug": "wirrina-cove",
-      "traffic": 1000,
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 600,
       "geos": [
-        "AU"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "cameron green",
-      "slug": "cameron-green",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "herman mashaba",
-      "slug": "herman-mashaba",
+      "topic": "plane crash in owerri",
+      "slug": "plane-crash-in-owerri",
       "traffic": 2000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "jack black",
-      "slug": "jack-black",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "when does spider man brand new day come to netflix",
-      "slug": "when-does-spider-man-brand-new-day-come-to-netflix",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
+        "NG"
       ]
     }
   ]
