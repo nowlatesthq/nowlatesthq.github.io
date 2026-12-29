@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-29T00:01:32+00:00",
+  "updated": "2026-12-29T01:01:26+00:00",
   "items": [
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
-      "traffic": 10600,
+      "traffic": 10100,
       "geos": [
         "SG",
         "IE",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "AE",
@@ -17,29 +16,37 @@
       ]
     },
     {
-      "topic": "pelicans vs raptors",
-      "slug": "pelicans-vs-raptors",
+      "topic": "russian missile finland",
+      "slug": "russian-missile-finland",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cricket score",
+      "slug": "cricket-score",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "doughnut",
+      "slug": "doughnut",
+      "traffic": 6000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "al ahly sc vs al ittihad alexandria club standings",
+      "slug": "al-ahly-sc-vs-al-ittihad-alexandria-club-standings",
       "traffic": 7000,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "when is super bowl 2027",
-      "slug": "when-is-super-bowl-2027",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "SG"
+        "ZA",
+        "AE"
       ]
     },
     {
@@ -51,6 +58,14 @@
       ]
     },
     {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
       "topic": "weather",
       "slug": "weather",
       "traffic": 5000,
@@ -59,11 +74,31 @@
       ]
     },
     {
-      "topic": "highest paid ceo south africa",
-      "slug": "highest-paid-ceo-south-africa",
-      "traffic": 5000,
+      "topic": "raptors vs pelicans",
+      "slug": "raptors-vs-pelicans",
+      "traffic": 2700,
       "geos": [
-        "ZA"
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "jj mccarthy",
+      "slug": "jj-mccarthy",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eve brenner",
+      "slug": "eve-brenner",
+      "traffic": 2100,
+      "geos": [
+        "NZ",
+        "PH",
+        "IE"
       ]
     },
     {
@@ -83,24 +118,50 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 5000,
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2100,
       "geos": [
-        "PK"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "grand theft auto",
-      "slug": "grand-theft-auto",
+      "topic": "upcoming australian law changes 1 january",
+      "slug": "upcoming-australian-law-changes-1-january",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ana gabriela",
+      "slug": "ana-gabriela",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "cam skattebo",
+      "slug": "cam-skattebo",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "2027 haircut trends",
-      "slug": "2027-haircut-trends",
+      "topic": "fox news cuba",
+      "slug": "fox-news-cuba",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dianna russini",
+      "slug": "dianna-russini",
       "traffic": 1000,
       "geos": [
         "US"
@@ -123,51 +184,11 @@
       ]
     },
     {
-      "topic": "extreme weather",
-      "slug": "extreme-weather",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
       "topic": "daryl gurney",
       "slug": "daryl-gurney",
       "traffic": 2000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "al ahly sc vs al ittihad alexandria club standings",
-      "slug": "al-ahly-sc-vs-al-ittihad-alexandria-club-standings",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "ana gabriela",
-      "slug": "ana-gabriela",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "julian quiñones",
-      "slug": "julian-quinones",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bribery",
-      "slug": "bribery",
-      "traffic": 2000,
-      "geos": [
-        "PH"
       ]
     },
     {
@@ -179,19 +200,29 @@
       ]
     },
     {
-      "topic": "malayalam",
-      "slug": "malayalam",
+      "topic": "celtics vs cavaliers",
+      "slug": "celtics-vs-cavaliers",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "beckett hamilton",
-      "slug": "beckett-hamilton",
+      "topic": "giants vs lions",
+      "slug": "giants-vs-lions",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "kyle jamieson",
+      "slug": "kyle-jamieson",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -200,15 +231,6 @@
       "traffic": 2000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "zac brown",
-      "slug": "zac-brown",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "NZ"
       ]
     },
     {
@@ -221,35 +243,19 @@
       ]
     },
     {
-      "topic": "lions injury report",
-      "slug": "lions-injury-report",
+      "topic": "donna mills",
+      "slug": "donna-mills",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wcco on-air staff exits",
-      "slug": "wcco-on-air-staff-exits",
+      "topic": "goliath on netflix",
+      "slug": "goliath-on-netflix",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "eagles coach leaves late season",
-      "slug": "eagles-coach-leaves-late-season",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thunderstorm",
-      "slug": "thunderstorm",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     }
   ]
