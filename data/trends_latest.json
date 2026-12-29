@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:01:23+00:00",
+  "updated": "2026-12-29T11:01:23+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -11,17 +11,9 @@
       ]
     },
     {
-      "topic": "agensi kerajaan",
-      "slug": "agensi-kerajaan",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "donald trump",
       "slug": "donald-trump",
-      "traffic": 3300,
+      "traffic": 5700,
       "geos": [
         "PH",
         "NG",
@@ -32,21 +24,53 @@
       ]
     },
     {
-      "topic": "new covid variant pj 2.1",
-      "slug": "new-covid-variant-pj-2-1",
+      "topic": "cramer urges buying tech stock",
+      "slug": "cramer-urges-buying-tech-stock",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spike in heart attacks",
+      "slug": "spike-in-heart-attacks",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nicole seah",
+      "slug": "nicole-seah",
+      "traffic": 5100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ss552 lottery result",
+      "slug": "ss552-lottery-result",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "julián quiñones",
-      "slug": "julian-quinones",
-      "traffic": 2700,
+      "topic": "shashi tharoor",
+      "slug": "shashi-tharoor",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "IE",
-        "NG"
+        "IN"
+      ]
+    },
+    {
+      "topic": "nbl",
+      "slug": "nbl",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "PH"
       ]
     },
     {
@@ -66,37 +90,12 @@
       ]
     },
     {
-      "topic": "ihh healthcare digital platforms breach",
-      "slug": "ihh-healthcare-digital-platforms-breach",
-      "traffic": 5000,
+      "topic": "julián quiñones",
+      "slug": "julian-quinones",
+      "traffic": 2500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "january 2027 uae gasoline prices",
-      "slug": "january-2027-uae-gasoline-prices",
-      "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "kagiso rabada",
-      "slug": "kagiso-rabada",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "spike in heart attacks",
-      "slug": "spike-in-heart-attacks",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "CA",
+        "NG"
       ]
     },
     {
@@ -117,14 +116,38 @@
       ]
     },
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
-      "traffic": 1400,
+      "topic": "jordan cox",
+      "slug": "jordan-cox",
+      "traffic": 1300,
       "geos": [
-        "NZ",
-        "SG",
-        "NG",
-        "KE"
+        "IN",
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "robbie williams denosh bennett tribute",
+      "slug": "robbie-williams-denosh-bennett-tribute",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "boxing day test weatherald scrutiny",
+      "slug": "boxing-day-test-weatherald-scrutiny",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kagiso rabada",
+      "slug": "kagiso-rabada",
+      "traffic": 2500,
+      "geos": [
+        "ZA",
+        "PK"
       ]
     },
     {
@@ -137,8 +160,26 @@
       ]
     },
     {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
+        "SG",
+        "KE"
+      ]
+    },
+    {
       "topic": "lake tahoe weather",
       "slug": "lake-tahoe-weather",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "snowfall",
+      "slug": "snowfall",
       "traffic": 1000,
       "geos": [
         "US"
@@ -169,8 +210,8 @@
       ]
     },
     {
-      "topic": "nicole seah",
-      "slug": "nicole-seah",
+      "topic": "ihh healthcare digital platforms breach",
+      "slug": "ihh-healthcare-digital-platforms-breach",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -193,19 +234,23 @@
       ]
     },
     {
-      "topic": "threat",
-      "slug": "threat",
-      "traffic": 2000,
+      "topic": "jamie smith",
+      "slug": "jamie-smith",
+      "traffic": 800,
       "geos": [
-        "IE"
+        "AU",
+        "GB",
+        "ZA"
       ]
     },
     {
-      "topic": "2026 small boat crossings drop",
-      "slug": "2026-small-boat-crossings-drop",
-      "traffic": 1000,
+      "topic": "benjamin netanyahu",
+      "slug": "benjamin-netanyahu",
+      "traffic": 1400,
       "geos": [
-        "GB"
+        "AU",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -214,48 +259,6 @@
       "traffic": 2000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "dpwh geotagged photos probe",
-      "slug": "dpwh-geotagged-photos-probe",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "dane paterson",
-      "slug": "dane-paterson",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "zahid stepped down before reshuffle",
-      "slug": "zahid-stepped-down-before-reshuffle",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "ZA",
-        "PK"
       ]
     }
   ]
