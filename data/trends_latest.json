@@ -1,39 +1,49 @@
 {
-  "updated": "2026-12-29T08:01:21+00:00",
+  "updated": "2026-12-29T09:01:35+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "traffic": 30000,
       "geos": [
         "NZ",
         "GH"
       ]
     },
     {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 22000,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 20000,
       "geos": [
-        "NZ",
         "PK"
       ]
     },
     {
-      "topic": "south africa agoa removal 2027",
-      "slug": "south-africa-agoa-removal-2027",
-      "traffic": 20000,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 5200,
       "geos": [
-        "ZA"
+        "GB",
+        "IE"
       ]
     },
     {
-      "topic": "eve brenner",
-      "slug": "eve-brenner",
-      "traffic": 7000,
+      "topic": "melbourne victory vs wellington phoenix",
+      "slug": "melbourne-victory-vs-wellington-phoenix",
+      "traffic": 3400,
       "geos": [
-        "IE",
-        "ZA"
+        "IN",
+        "AU",
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "cuban donald trump",
+      "slug": "cuban-donald-trump",
+      "traffic": 5000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -45,35 +55,27 @@
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
+      "topic": "south auckland",
+      "slug": "south-auckland",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "all black star gets engaged",
-      "slug": "all-black-star-gets-engaged",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
+      "topic": "ihh healthcare digital platforms breach",
+      "slug": "ihh-healthcare-digital-platforms-breach",
       "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "world darts championship",
-      "slug": "world-darts-championship",
+      "topic": "anwar accepts appointees resignations",
+      "slug": "anwar-accepts-appointees-resignations",
       "traffic": 5000,
       "geos": [
-        "IE"
+        "MY"
       ]
     },
     {
@@ -89,16 +91,16 @@
       ]
     },
     {
-      "topic": "hardik pandya",
-      "slug": "hardik-pandya",
+      "topic": "ftse 100",
+      "slug": "ftse-100",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "new covid 19",
-      "slug": "new-covid-19",
+      "topic": "india gold rate forecast 2027",
+      "slug": "india-gold-rate-forecast-2027",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -111,6 +113,31 @@
       "geos": [
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "sta vs hur",
+      "slug": "sta-vs-hur",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "joseph zada",
+      "slug": "joseph-zada",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "te waihou blue spring closed",
+      "slug": "te-waihou-blue-spring-closed",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -130,11 +157,11 @@
       ]
     },
     {
-      "topic": "ihh healthcare digital platforms breach",
-      "slug": "ihh-healthcare-digital-platforms-breach",
+      "topic": "steve smith",
+      "slug": "steve-smith",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
@@ -162,11 +189,11 @@
       ]
     },
     {
-      "topic": "budget 2027",
-      "slug": "budget-2027",
+      "topic": "threat",
+      "slug": "threat",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
@@ -178,8 +205,17 @@
       ]
     },
     {
-      "topic": "putin acknowledges finnish airspace breach",
-      "slug": "putin-acknowledges-finnish-airspace-breach",
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 2000,
+      "geos": [
+        "ZA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "set for life results",
+      "slug": "set-for-life-results",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -194,63 +230,27 @@
       ]
     },
     {
-      "topic": "actor sues rockstar games",
-      "slug": "actor-sues-rockstar-games",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 1500,
-      "geos": [
-        "ZA",
-        "GH"
-      ]
-    },
-    {
-      "topic": "herman mashaba",
-      "slug": "herman-mashaba",
+      "topic": "pension fund",
+      "slug": "pension-fund",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "ZA"
       ]
     },
     {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 600,
+      "topic": "asyraf wajdi dusuki",
+      "slug": "asyraf-wajdi-dusuki",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "PH"
-      ]
-    },
-    {
-      "topic": "anne hathaway",
-      "slug": "anne-hathaway",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "PH",
         "MY"
       ]
     },
     {
-      "topic": "blue",
-      "slug": "blue",
-      "traffic": 500,
+      "topic": "bryan ng police report asyraf",
+      "slug": "bryan-ng-police-report-asyraf",
+      "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "la weather",
-      "slug": "la-weather",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "MY"
       ]
     }
   ]

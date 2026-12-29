@@ -10,6 +10,7 @@
     "sports news"
   ],
   "key_points": [
+    "England faces a historic run chase on day four at Centurion following Bedingham's brilliance and Atkinson's rescue effort.",
     "South Africa won the toss at the start of the second test against England.",
     "Day one action is underway at Centurion with live scores and updates tracking closely.",
     "The Proteas are weighing up an all-pace attack on a pitch known as a green mamba.",
@@ -50,6 +51,21 @@
   "traffic": 63000,
   "sources": [
     {
+      "title": "South Africa vs England LIVE: Second Test, day four, Centurion - cricket score & updates",
+      "url": "https://www.bbc.co.uk/sport/cricket/live/cqy88xl1mk1vt",
+      "source": "BBC"
+    },
+    {
+      "title": "Atkinson reveals his true character to save England from themselves",
+      "url": "https://www.cricinfo.com/story/eng-vs-sa-2nd-test-atkinson-reveals-his-true-character-to-save-england-from-themselves-1568568",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "England must make history to win second Test after Bedingham brilliance",
+      "url": "https://www.independent.co.uk/sport/cricket/england-south-africa-bedingham-third-test-day-three-b3109227.html",
+      "source": "The Independent"
+    },
+    {
       "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
       "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
       "source": "BBC"
@@ -87,10 +103,15 @@
     "credit_url": "https://commons.wikimedia.org/w/index.php?curid=1471454"
   },
   "published": "2026-12-26T10:08:16+00:00",
-  "modified": "2026-12-26T10:08:16+00:00",
+  "modified": "2026-12-29T09:01:39+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-29T09:01:39+00:00",
+      "html": "<p>Action at Centurion has advanced to day four of the second Test, with live scoring and updates tracking the critical stages of the match. England faces a monumental challenge, needing to achieve a historic victory to secure a win.</p><p>The path forward became significantly steeper following a brilliant performance by South Africa's Bedingham. The standout batsman admitted he previously feared his career at the Test level had ended entirely, making his recent heroics even more remarkable.</p><p>Meanwhile, Atkinson stepped up to display his true character, playing a crucial role in rescuing England from a self-inflicted collapse. Details are still emerging as the match unfolds on day four.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "When Is South Africa vs England? 2nd Test Live Updates",
