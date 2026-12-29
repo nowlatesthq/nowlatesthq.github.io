@@ -1,43 +1,38 @@
 {
-  "updated": "2026-12-29T07:01:38+00:00",
+  "updated": "2026-12-29T08:01:21+00:00",
   "items": [
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
-      "traffic": 3000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
       "geos": [
-        "GB",
         "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "AE"
+        "GH"
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 11000,
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 22000,
       "geos": [
-        "GB",
+        "NZ",
         "PK"
-      ]
-    },
-    {
-      "topic": "british seniors open snooker results",
-      "slug": "british-seniors-open-snooker-results",
-      "traffic": 5000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "south africa agoa removal 2027",
       "slug": "south-africa-agoa-removal-2027",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "eve brenner",
+      "slug": "eve-brenner",
+      "traffic": 7000,
+      "geos": [
+        "IE",
         "ZA"
       ]
     },
@@ -50,20 +45,11 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 5000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "eve brenner",
-      "slug": "eve-brenner",
-      "traffic": 4000,
-      "geos": [
-        "IE",
-        "ZA"
+        "NZ"
       ]
     },
     {
@@ -75,57 +61,56 @@
       ]
     },
     {
-      "topic": "anne hathaway",
-      "slug": "anne-hathaway",
+      "topic": "news",
+      "slug": "news",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "world darts championship",
+      "slug": "world-darts-championship",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
       "traffic": 1500,
       "geos": [
-        "AU",
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 1700,
-      "geos": [
         "NZ",
+        "SG",
         "NG",
         "KE",
-        "HK"
+        "AE"
       ]
     },
     {
-      "topic": "22k gold rate december 29",
-      "slug": "22k-gold-rate-december-29",
+      "topic": "hardik pandya",
+      "slug": "hardik-pandya",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "yashasvi jaiswal",
-      "slug": "yashasvi-jaiswal",
+      "topic": "new covid 19",
+      "slug": "new-covid-19",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 1000,
+      "topic": "porto vs nacional",
+      "slug": "porto-vs-nacional",
+      "traffic": 3000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -142,6 +127,14 @@
       "traffic": 2000,
       "geos": [
         "NZ"
+      ]
+    },
+    {
+      "topic": "ihh healthcare digital platforms breach",
+      "slug": "ihh-healthcare-digital-platforms-breach",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -177,22 +170,6 @@
       ]
     },
     {
-      "topic": "martin brady",
-      "slug": "martin-brady",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "daryl gurney",
-      "slug": "daryl-gurney",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
       "topic": "january 2027 uae gasoline prices",
       "slug": "january-2027-uae-gasoline-prices",
       "traffic": 2000,
@@ -201,29 +178,19 @@
       ]
     },
     {
-      "topic": "sapporo snowstorm",
-      "slug": "sapporo-snowstorm",
+      "topic": "putin acknowledges finnish airspace breach",
+      "slug": "putin-acknowledges-finnish-airspace-breach",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dpwh geotagged photos probe",
+      "slug": "dpwh-geotagged-photos-probe",
       "traffic": 2000,
       "geos": [
         "PH"
-      ]
-    },
-    {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "PK"
-      ]
-    },
-    {
-      "topic": "star trek actress dies",
-      "slug": "star-trek-actress-dies",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB"
       ]
     },
     {
@@ -235,11 +202,20 @@
       ]
     },
     {
-      "topic": "detroit lions standings",
-      "slug": "detroit-lions-standings",
-      "traffic": 1000,
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 1500,
       "geos": [
-        "CA"
+        "ZA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "herman mashaba",
+      "slug": "herman-mashaba",
+      "traffic": 2000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -248,15 +224,33 @@
       "traffic": 600,
       "geos": [
         "CA",
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "plane crash in owerri",
-      "slug": "plane-crash-in-owerri",
-      "traffic": 2000,
+      "topic": "anne hathaway",
+      "slug": "anne-hathaway",
+      "traffic": 600,
       "geos": [
-        "NG"
+        "AU",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "blue",
+      "slug": "blue",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "la weather",
+      "slug": "la-weather",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     }
   ]

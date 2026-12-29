@@ -11,6 +11,7 @@
     "technology"
   ],
   "key_points": [
+    "Foodstuffs faces a prolonged online shopping blackout as supermarket outages impact vulnerable shoppers.",
     "Popular fashion label Supré reports a major security breach affecting 32,000 credit card details.",
     "France suspends online fine payments following a targeted digital breach on the Interior Ministry.",
     "ANSSI confirms the compromise of the amendes.gouv.fr portal as contractor leads emerge.",
@@ -51,6 +52,21 @@
   "traffic": 10100,
   "sources": [
     {
+      "title": "Cyber-attacks: Why 2027 could be the year Kiwis shop offline",
+      "url": "https://www.1news.co.nz/2026/12/29/cyber-attacks-why-2027-could-be-the-year-kiwis-shop-offline/",
+      "source": "1News"
+    },
+    {
+      "title": "Foodstuffs apologises as online shopping blackout enters sixth day",
+      "url": "https://www.nzherald.co.nz/nz/foodstuffs-cyber-attack-new-world-paknsave-online-shopping-blackout-enters-sixth-day/WZFC2ZYHKVAHNADKZPKVSAACPA/",
+      "source": "NZ Herald"
+    },
+    {
+      "title": "Supermarket website outages leave shoppers with disabilities struggling to access groceries",
+      "url": "https://www.rnz.co.nz/news/science-and-technology/3364960/supermarket-website-outages-leave-shoppers-with-disabilities-struggling-to-access-groceries",
+      "source": "RNZ"
+    },
+    {
       "title": "Supré reveals 32,000 credit card details may have been stolen by hackers",
       "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation"
@@ -88,8 +104,13 @@
     "credit_url": "https://www.flickr.com/photos/37996580417@N01/52056958893"
   },
   "published": "2026-12-25T05:08:54+00:00",
-  "modified": "2026-12-25T05:08:54+00:00",
+  "modified": "2026-12-29T08:01:49+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-29T08:01:49+00:00",
+      "html": "<p>Recent digital disruptions are hitting grocery networks hard. A major online shopping blackout at Foodstuffs has stretched into its sixth consecutive day, prompting a formal apology from the company.</p><p>These ongoing technical failures are causing severe hardship for vulnerable populations. Supermarket website outages have left shoppers with disabilities struggling significantly to secure essential groceries.</p><p>Looking further ahead, security analysts warn that the mounting digital threats could force consumers to return to physical stores entirely by 2027. Details are still emerging as the situation develops.</p>"
+    }
+  ]
 }
