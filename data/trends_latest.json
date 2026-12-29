@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-29T03:01:38+00:00",
+  "updated": "2026-12-29T04:01:40+00:00",
   "items": [
+    {
+      "topic": "cedrick wilson jr.",
+      "slug": "cedrick-wilson-jr",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "why is teslaa inactive",
+      "slug": "why-is-teslaa-inactive",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 16000,
+      "geos": [
+        "ZA",
+        "PK",
+        "AE"
+      ]
+    },
     {
       "topic": "porto vs nacional",
       "slug": "porto-vs-nacional",
@@ -15,65 +41,49 @@
       ]
     },
     {
-      "topic": "timberwolves vs nuggets",
-      "slug": "timberwolves-vs-nuggets",
-      "traffic": 5200,
+      "topic": "canadian man killed in mexico",
+      "slug": "canadian-man-killed-in-mexico",
+      "traffic": 10000,
       "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "nfc east",
-      "slug": "nfc-east",
-      "traffic": 5000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "AE"
       ]
     },
     {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 2800,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 2600,
       "geos": [
+        "CA",
         "AU",
-        "GB",
-        "NZ",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 5100,
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 1900,
       "geos": [
-        "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "forces armées canadiennes",
-      "slug": "forces-armees-canadiennes",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "lions vs giants",
-      "slug": "lions-vs-giants",
-      "traffic": 2200,
-      "geos": [
-        "AU",
         "GB",
         "NZ",
-        "PH"
+        "SG",
+        "ZA",
+        "NG",
+        "AE",
+        "HK"
       ]
     },
     {
-      "topic": "peter obi fidelity bank",
-      "slug": "peter-obi-fidelity-bank",
+      "topic": "fidelity bank peter obi",
+      "slug": "fidelity-bank-peter-obi",
       "traffic": 10000,
       "geos": [
         "NG"
@@ -85,6 +95,34 @@
       "traffic": 10000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 3200,
+      "geos": [
+        "IN",
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "star trek actress dies",
+      "slug": "star-trek-actress-dies",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lions vs giants",
+      "slug": "lions-vs-giants",
+      "traffic": 1300,
+      "geos": [
+        "GB",
+        "NZ",
+        "IE"
       ]
     },
     {
@@ -104,21 +142,30 @@
       ]
     },
     {
-      "topic": "al ahly vs al ittihad",
-      "slug": "al-ahly-vs-al-ittihad",
-      "traffic": 2200,
+      "topic": "montréal",
+      "slug": "montreal",
+      "traffic": 2000,
       "geos": [
-        "KE",
-        "AE"
+        "CA"
       ]
     },
     {
-      "topic": "jack clayton",
-      "slug": "jack-clayton",
-      "traffic": 1500,
+      "topic": "celtics vs cavaliers",
+      "slug": "celtics-vs-cavaliers",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "PK"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kayvon thibodeaux",
+      "slug": "kayvon-thibodeaux",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -138,30 +185,6 @@
       ]
     },
     {
-      "topic": "jordie barrett mcg",
-      "slug": "jordie-barrett-mcg",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "doughnut",
-      "slug": "doughnut",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "daryl gurney",
       "slug": "daryl-gurney",
       "traffic": 2000,
@@ -170,12 +193,12 @@
       ]
     },
     {
-      "topic": "eve brenner",
-      "slug": "eve-brenner",
-      "traffic": 1200,
+      "topic": "neemias queta",
+      "slug": "neemias-queta",
+      "traffic": 700,
       "geos": [
-        "IE",
-        "MY"
+        "US",
+        "PH"
       ]
     },
     {
@@ -187,16 +210,40 @@
       ]
     },
     {
-      "topic": "jim maxwell",
-      "slug": "jim-maxwell",
+      "topic": "lukanisman awang sauni",
+      "slug": "lukanisman-awang-sauni",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "prabhsimran singh",
+      "slug": "prabhsimran-singh",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "collision",
+      "slug": "collision",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "janus electric battery fire australia",
+      "slug": "janus-electric-battery-fire-australia",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ram-raiding",
-      "slug": "ram-raiding",
+      "topic": "ben stokes",
+      "slug": "ben-stokes",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -205,11 +252,10 @@
     {
       "topic": "raptors vs pelicans",
       "slug": "raptors-vs-pelicans",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "GB",
-        "NZ",
-        "MY"
+        "NZ"
       ]
     },
     {
@@ -218,46 +264,6 @@
       "traffic": 2000,
       "geos": [
         "KE"
-      ]
-    },
-    {
-      "topic": "kyle jamieson",
-      "slug": "kyle-jamieson",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "lions halftime show today",
-      "slug": "lions-halftime-show-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "oregon ducks football",
-      "slug": "oregon-ducks-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "primetime",
-      "slug": "primetime",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ben johnson lineup change impact",
-      "slug": "ben-johnson-lineup-change-impact",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     }
   ]

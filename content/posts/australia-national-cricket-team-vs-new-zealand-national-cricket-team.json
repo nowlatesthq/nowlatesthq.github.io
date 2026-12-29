@@ -11,6 +11,7 @@
     "sports"
   ],
   "key_points": [
+    "Australia faces mounting pressure on day four amid squad illness, injuries, and growing speculation over Steve Smith's Test future.",
     "The Boxing Day Test stands evenly poised after an eventful second day at the MCG.",
     "New Zealand dominated early proceedings before Australian bowlers struck back with late wickets.",
     "Australia's ongoing batting struggles left them chasing as the Black Caps maintained a strong position."
@@ -41,6 +42,16 @@
   ],
   "traffic": 31000,
   "sources": [
+    {
+      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Recent Match Report - Australia vs New Zealand, New Zealand tour of Australia, 3rd Test | ESPN.com",
+      "url": "https://www.espn.com/cricket/series/19430/report/1528713/day/4/australia-vs-new-zealand-3rd-test-19430",
+      "source": "ESPN"
+    },
     {
       "title": "Australia fight back with late wickets, but NZ well placed in Boxing Day test",
       "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-late-wickets-see-australia-roar-back-but-new-zealand-poised-to-take-lead-in-melbourne/K5FO2A7DHFDPTCHVBSP5J7GXM4/",
@@ -74,8 +85,13 @@
     "credit_url": ""
   },
   "published": "2026-12-27T11:01:43+00:00",
-  "modified": "2026-12-27T11:01:43+00:00",
+  "modified": "2026-12-29T04:05:26+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-29T04:05:26+00:00",
+      "html": "<p>The Trans-Tasman series has reached a critical stage as action moves to day four of the final men's Test match. Australia finds itself under heavy pressure following a tough sequence of events.</p><p>Reports indicate that Travis Head suffered a brutal blow, while an unexpected illness has swept through the squad, casting doubt over the immediate Test future of a recently recalled player. Meanwhile, mounting speculation surrounds veteran star Steve Smith as retirement rumors pick up ahead of the Sydney fixture, sparking fresh concerns among supporters.</p><p>Live score updates and ball-by-ball commentary show the contest hanging in the balance. With so many off-field worries compounding their on-field challenges, the hosts face a nervous finish to the series.</p>"
+    }
+  ]
 }
