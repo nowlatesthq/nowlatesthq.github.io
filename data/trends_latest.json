@@ -1,21 +1,39 @@
 {
-  "updated": "2026-12-29T15:01:23+00:00",
+  "updated": "2026-12-29T16:01:23+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 30000,
+      "traffic": 330000,
       "geos": [
+        "IN",
         "NZ",
+        "PK",
         "GH"
       ]
     },
     {
-      "topic": "met office snow warnings scotland",
-      "slug": "met-office-snow-warnings-scotland",
-      "traffic": 20000,
+      "topic": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
+      "traffic": 58800,
       "geos": [
-        "GB"
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 20200,
+      "geos": [
+        "IN",
+        "PK"
       ]
     },
     {
@@ -35,11 +53,11 @@
       ]
     },
     {
-      "topic": "petrol price outlook january",
-      "slug": "petrol-price-outlook-january",
-      "traffic": 20000,
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 5000,
       "geos": [
-        "ZA"
+        "US"
       ]
     },
     {
@@ -52,6 +70,22 @@
       ]
     },
     {
+      "topic": "nagaland state lottery",
+      "slug": "nagaland-state-lottery",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "philly",
+      "slug": "philly",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "herman mashaba",
       "slug": "herman-mashaba",
       "traffic": 10000,
@@ -60,72 +94,20 @@
       ]
     },
     {
-      "topic": "sitcom",
-      "slug": "sitcom",
-      "traffic": 2200,
+      "topic": "te waihou blue spring closed",
+      "slug": "te-waihou-blue-spring-closed",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "garda speeding detection 246km/h",
-      "slug": "garda-speeding-detection-246km-h",
-      "traffic": 5000,
+      "topic": "dave chisnall",
+      "slug": "dave-chisnall",
+      "traffic": 2200,
       "geos": [
+        "GB",
         "IE"
-      ]
-    },
-    {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "corruption",
-      "slug": "corruption",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "benjamin netanyahu",
-      "slug": "benjamin-netanyahu",
-      "traffic": 3100,
-      "geos": [
-        "ZA",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 4000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dwp benefit payment dates change",
-      "slug": "dwp-benefit-payment-dates-change",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "melbourne victory vs wellington phoenix",
-      "slug": "melbourne-victory-vs-wellington-phoenix",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "SG"
       ]
     },
     {
@@ -137,6 +119,14 @@
       ]
     },
     {
+      "topic": "thousands without power maritimes",
+      "slug": "thousands-without-power-maritimes",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "arrest",
       "slug": "arrest",
       "traffic": 2000,
@@ -145,17 +135,24 @@
       ]
     },
     {
-      "topic": "south africa",
-      "slug": "south-africa",
-      "traffic": 1200,
+      "topic": "ncis",
+      "slug": "ncis",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "te waihou blue spring closed",
-      "slug": "te-waihou-blue-spring-closed",
+      "topic": "oregon football",
+      "slug": "oregon-football",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "melbourne victory fc vs wellington phoenix fc standings",
+      "slug": "melbourne-victory-fc-vs-wellington-phoenix-fc-standings",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -170,85 +167,92 @@
       ]
     },
     {
-      "topic": "jack charlton",
-      "slug": "jack-charlton",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "2027 el niño assistance gsis",
-      "slug": "2027-el-nino-assistance-gsis",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "police officer",
-      "slug": "police-officer",
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "blizzard",
-      "slug": "blizzard",
-      "traffic": 700,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2000,
       "geos": [
-        "CA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "benjamin netanyahu",
+      "slug": "benjamin-netanyahu",
+      "traffic": 1200,
+      "geos": [
+        "ZA",
+        "GH"
+      ]
+    },
+    {
+      "topic": "action for aids",
+      "slug": "action-for-aids",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "dubai metro extended hours nye",
+      "slug": "dubai-metro-extended-hours-nye",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "alexandra palace",
+      "slug": "alexandra-palace",
+      "traffic": 500,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ispl",
-      "slug": "ispl",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sbi po result",
-      "slug": "sbi-po-result",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "adam grogan",
-      "slug": "adam-grogan",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "paul nicholls",
-      "slug": "paul-nicholls",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
+      "topic": "blizzard",
+      "slug": "blizzard",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "jonathan haight",
-      "slug": "jonathan-haight",
-      "traffic": 500,
+      "topic": "abs-cbn audit research heads exit",
+      "slug": "abs-cbn-audit-research-heads-exit",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "PH"
+      ]
+    },
+    {
+      "topic": "sahpra medication recall south africa",
+      "slug": "sahpra-medication-recall-south-africa",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ayie elham",
+      "slug": "ayie-elham",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "lobbying",
+      "slug": "lobbying",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
