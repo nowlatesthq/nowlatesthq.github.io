@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:01:35+00:00",
+  "updated": "2026-12-29T10:01:23+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -11,52 +11,55 @@
       ]
     },
     {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 20000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 5200,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "melbourne victory vs wellington phoenix",
-      "slug": "melbourne-victory-vs-wellington-phoenix",
-      "traffic": 3400,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "cuban donald trump",
-      "slug": "cuban-donald-trump",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "premium times",
-      "slug": "premium-times",
+      "topic": "agensi kerajaan",
+      "slug": "agensi-kerajaan",
       "traffic": 10000,
       "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 3300,
+      "geos": [
+        "PH",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "new covid variant pj 2.1",
+      "slug": "new-covid-variant-pj-2-1",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "julián quiñones",
+      "slug": "julian-quinones",
+      "traffic": 2700,
+      "geos": [
+        "CA",
+        "IE",
         "NG"
       ]
     },
     {
       "topic": "south auckland",
       "slug": "south-auckland",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
       "traffic": 5000,
       "geos": [
         "NZ"
@@ -71,39 +74,57 @@
       ]
     },
     {
-      "topic": "anwar accepts appointees resignations",
-      "slug": "anwar-accepts-appointees-resignations",
+      "topic": "january 2027 uae gasoline prices",
+      "slug": "january-2027-uae-gasoline-prices",
       "traffic": 5000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "SG",
-        "NG",
-        "KE",
         "AE"
       ]
     },
     {
-      "topic": "ftse 100",
-      "slug": "ftse-100",
+      "topic": "kagiso rabada",
+      "slug": "kagiso-rabada",
+      "traffic": 2200,
+      "geos": [
+        "IN",
+        "ZA",
+        "PK"
+      ]
+    },
+    {
+      "topic": "spike in heart attacks",
+      "slug": "spike-in-heart-attacks",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "india gold rate forecast 2027",
-      "slug": "india-gold-rate-forecast-2027",
-      "traffic": 2000,
+      "topic": "melbourne victory vs wellington phoenix",
+      "slug": "melbourne-victory-vs-wellington-phoenix",
+      "traffic": 2200,
       "geos": [
-        "IN"
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "herman mashaba",
+      "slug": "herman-mashaba",
+      "traffic": 5000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 1400,
+      "geos": [
+        "NZ",
+        "SG",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -116,17 +137,8 @@
       ]
     },
     {
-      "topic": "sta vs hur",
-      "slug": "sta-vs-hur",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "joseph zada",
-      "slug": "joseph-zada",
+      "topic": "lake tahoe weather",
+      "slug": "lake-tahoe-weather",
       "traffic": 1000,
       "geos": [
         "US"
@@ -157,11 +169,11 @@
       ]
     },
     {
-      "topic": "steve smith",
-      "slug": "steve-smith",
+      "topic": "nicole seah",
+      "slug": "nicole-seah",
       "traffic": 2000,
       "geos": [
-        "NZ"
+        "SG"
       ]
     },
     {
@@ -181,14 +193,6 @@
       ]
     },
     {
-      "topic": "endowus data breach singapore",
-      "slug": "endowus-data-breach-singapore",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "threat",
       "slug": "threat",
       "traffic": 2000,
@@ -197,28 +201,19 @@
       ]
     },
     {
-      "topic": "january 2027 uae gasoline prices",
-      "slug": "january-2027-uae-gasoline-prices",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 2000,
-      "geos": [
-        "ZA",
-        "GH"
-      ]
-    },
-    {
-      "topic": "set for life results",
-      "slug": "set-for-life-results",
+      "topic": "2026 small boat crossings drop",
+      "slug": "2026-small-boat-crossings-drop",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "brittany hotel bgc",
+      "slug": "brittany-hotel-bgc",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -230,11 +225,19 @@
       ]
     },
     {
-      "topic": "pension fund",
-      "slug": "pension-fund",
+      "topic": "dane paterson",
+      "slug": "dane-paterson",
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "zahid stepped down before reshuffle",
+      "slug": "zahid-stepped-down-before-reshuffle",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -246,11 +249,13 @@
       ]
     },
     {
-      "topic": "bryan ng police report asyraf",
-      "slug": "bryan-ng-police-report-asyraf",
-      "traffic": 2000,
+      "topic": "jamie smith",
+      "slug": "jamie-smith",
+      "traffic": 900,
       "geos": [
-        "MY"
+        "GB",
+        "ZA",
+        "PK"
       ]
     }
   ]
