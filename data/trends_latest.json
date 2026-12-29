@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:01:23+00:00",
+  "updated": "2026-12-29T12:01:22+00:00",
   "items": [
     {
       "topic": "weather tomorrow",
@@ -11,74 +11,48 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 5700,
+      "topic": "emirates extreme el nino study",
+      "slug": "emirates-extreme-el-nino-study",
+      "traffic": 20000,
       "geos": [
-        "PH",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "cramer urges buying tech stock",
-      "slug": "cramer-urges-buying-tech-stock",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spike in heart attacks",
-      "slug": "spike-in-heart-attacks",
-      "traffic": 5000,
-      "geos": [
-        "GB"
+        "AE"
       ]
     },
     {
       "topic": "nicole seah",
       "slug": "nicole-seah",
-      "traffic": 5100,
+      "traffic": 10200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ss552 lottery result",
-      "slug": "ss552-lottery-result",
-      "traffic": 5000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 6000,
       "geos": [
-        "IN"
+        "PH",
+        "NG",
+        "KE",
+        "PK",
+        "GH"
       ]
     },
     {
-      "topic": "shashi tharoor",
-      "slug": "shashi-tharoor",
+      "topic": "météo",
+      "slug": "meteo",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "south auckland",
-      "slug": "south-auckland",
+      "topic": "robbie williams denosh bennett tribute",
+      "slug": "robbie-williams-denosh-bennett-tribute",
       "traffic": 5000,
       "geos": [
-        "NZ"
+        "AU"
       ]
     },
     {
@@ -90,12 +64,38 @@
       ]
     },
     {
-      "topic": "julián quiñones",
-      "slug": "julian-quinones",
+      "topic": "singapore pools data breach",
+      "slug": "singapore-pools-data-breach",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ohio lottery",
+      "slug": "ohio-lottery",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jamie smith",
+      "slug": "jamie-smith",
       "traffic": 2500,
       "geos": [
-        "CA",
-        "NG"
+        "AU",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "benjamin netanyahu",
+      "slug": "benjamin-netanyahu",
+      "traffic": 2700,
+      "geos": [
+        "AU",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -116,38 +116,11 @@
       ]
     },
     {
-      "topic": "jordan cox",
-      "slug": "jordan-cox",
-      "traffic": 1300,
-      "geos": [
-        "IN",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "robbie williams denosh bennett tribute",
-      "slug": "robbie-williams-denosh-bennett-tribute",
+      "topic": "bbl table",
+      "slug": "bbl-table",
       "traffic": 2000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "boxing day test weatherald scrutiny",
-      "slug": "boxing-day-test-weatherald-scrutiny",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kagiso rabada",
-      "slug": "kagiso-rabada",
-      "traffic": 2500,
-      "geos": [
-        "ZA",
-        "PK"
       ]
     },
     {
@@ -160,34 +133,16 @@
       ]
     },
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "SG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "lake tahoe weather",
-      "slug": "lake-tahoe-weather",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snowfall",
-      "slug": "snowfall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "te waihou blue spring closed",
       "slug": "te-waihou-blue-spring-closed",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "south auckland",
+      "slug": "south-auckland",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -210,55 +165,91 @@
       ]
     },
     {
-      "topic": "ihh healthcare digital platforms breach",
-      "slug": "ihh-healthcare-digital-platforms-breach",
+      "topic": "mount elizabeth",
+      "slug": "mount-elizabeth",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "andy lau jj lin connection",
-      "slug": "andy-lau-jj-lin-connection",
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "zahid hamidi removed deputy pm",
-      "slug": "zahid-hamidi-removed-deputy-pm",
-      "traffic": 2000,
+      "topic": "ab de villiers",
+      "slug": "ab-de-villiers",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
-      "traffic": 800,
+      "topic": "2027 el niño assistance gsis",
+      "slug": "2027-el-nino-assistance-gsis",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "brittany hotel bgc closes",
+      "slug": "brittany-hotel-bgc-closes",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "zimbabwe",
+      "slug": "zimbabwe",
+      "traffic": 2000,
+      "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "benjamin netanyahu",
-      "slug": "benjamin-netanyahu",
-      "traffic": 1400,
+      "topic": "retraite",
+      "slug": "retraite",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "KE",
-        "GH"
+        "CA"
       ]
     },
     {
-      "topic": "brittany hotel bgc",
-      "slug": "brittany-hotel-bgc",
-      "traffic": 2000,
+      "topic": "tva nouvelles",
+      "slug": "tva-nouvelles",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "nb power outages",
+      "slug": "nb-power-outages",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "michael hawkins west virginia football",
+      "slug": "michael-hawkins-west-virginia-football",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "passport",
+      "slug": "passport",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
