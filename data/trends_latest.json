@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T09:01:36+00:00",
+  "updated": "2026-12-30T10:01:29+00:00",
   "items": [
     {
-      "topic": "littler dekker world darts championship",
-      "slug": "littler-dekker-world-darts-championship",
+      "topic": "2025–2027 आईसीसी विश्व टेस्ट चैम्पियनशिप",
+      "slug": "20252027",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
@@ -18,19 +18,18 @@
       ]
     },
     {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
+      "topic": "storm",
+      "slug": "storm",
       "traffic": 10000,
       "geos": [
-        "SG"
+        "ZA"
       ]
     },
     {
-      "topic": "lebron james",
-      "slug": "lebron-james",
-      "traffic": 5100,
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
+      "traffic": 5000,
       "geos": [
-        "CA",
         "SG"
       ]
     },
@@ -43,51 +42,23 @@
       ]
     },
     {
-      "topic": "self-driving car",
-      "slug": "self-driving-car",
-      "traffic": 5000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "wendy's",
-      "slug": "wendy-s",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sacramento kings vs 76ers",
-      "slug": "sacramento-kings-vs-76ers",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "princess kate parenting christmas outing",
-      "slug": "princess-kate-parenting-christmas-outing",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "bank account",
       "slug": "bank-account",
       "traffic": 5000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "lakers vs rockets",
+      "slug": "lakers-vs-rockets",
+      "traffic": 1500,
+      "geos": [
+        "IE",
+        "NG",
+        "KE",
+        "HK",
+        "GH"
       ]
     },
     {
@@ -99,79 +70,40 @@
         "ZA",
         "NG",
         "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "kailum graves",
-      "slug": "kailum-graves",
-      "traffic": 1700,
-      "geos": [
-        "IE",
-        "ZA",
         "PK"
       ]
     },
     {
-      "topic": "philomena lee",
-      "slug": "philomena-lee",
+      "topic": "sligo",
+      "slug": "sligo",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "sharjah",
-      "slug": "sharjah",
+      "topic": "snow",
+      "slug": "snow",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "IE"
       ]
     },
     {
-      "topic": "lakers vs rockets",
-      "slug": "lakers-vs-rockets",
-      "traffic": 1400,
+      "topic": "soccer",
+      "slug": "soccer",
+      "traffic": 1500,
       "geos": [
-        "NG",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "martin lewis",
-      "slug": "martin-lewis",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "shah rukh khan king box office",
-      "slug": "shah-rukh-khan-king-box-office",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "malcolm greenslade death",
-      "slug": "malcolm-greenslade-death",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "NG",
+        "ZA",
         "KE"
+      ]
+    },
+    {
+      "topic": "nigeria debt reduction 2027 tinubu",
+      "slug": "nigeria-debt-reduction-2027-tinubu",
+      "traffic": 2000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -183,37 +115,52 @@
       ]
     },
     {
-      "topic": "sligo",
-      "slug": "sligo",
+      "topic": "bomb disposal",
+      "slug": "bomb-disposal",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 1000,
+      "topic": "brisbane roar vs perth glory",
+      "slug": "brisbane-roar-vs-perth-glory",
+      "traffic": 700,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "dave ramsey",
-      "slug": "dave-ramsey",
-      "traffic": 400,
-      "geos": [
-        "GB",
         "NZ",
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "the chase death",
-      "slug": "the-chase-death",
+      "topic": "man utd striker transfer news",
+      "slug": "man-utd-striker-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "joe shorrocks",
+      "slug": "joe-shorrocks",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "goldie hawn",
+      "slug": "goldie-hawn",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sacramento kings vs 76ers",
+      "slug": "sacramento-kings-vs-76ers",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -225,6 +172,22 @@
       ]
     },
     {
+      "topic": "toddler",
+      "slug": "toddler",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "dr akmal saleh flag mistake",
+      "slug": "dr-akmal-saleh-flag-mistake",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "2027",
       "slug": "2027",
       "traffic": 1000,
@@ -233,17 +196,16 @@
       ]
     },
     {
-      "topic": "north korea",
-      "slug": "north-korea",
-      "traffic": 400,
+      "topic": "aneurin donald",
+      "slug": "aneurin-donald",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "ashton turner",
-      "slug": "ashton-turner",
+      "topic": "sivagiri theerthadanam 2026 holiday",
+      "slug": "sivagiri-theerthadanam-2026-holiday",
       "traffic": 500,
       "geos": [
         "IN"
@@ -255,6 +217,38 @@
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "aaron taylor johnson",
+      "slug": "aaron-taylor-johnson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mongolian buddhist leader",
+      "slug": "mongolian-buddhist-leader",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dina eastwood",
+      "slug": "dina-eastwood",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "gold coast weather",
+      "slug": "gold-coast-weather",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
