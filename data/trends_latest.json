@@ -1,72 +1,23 @@
 {
-  "updated": "2026-12-30T14:01:25+00:00",
+  "updated": "2026-12-30T15:01:24+00:00",
   "items": [
-    {
-      "topic": "cam crabtree darts",
-      "slug": "cam-crabtree-darts",
-      "traffic": 100000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "90 million lottery winner canada",
-      "slug": "90-million-lottery-winner-canada",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "west bromwich albion f.c.",
-      "slug": "west-bromwich-albion-f-c",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs perth scorchers standings",
-      "slug": "sydney-thunder-vs-perth-scorchers-standings",
-      "traffic": 12200,
-      "geos": [
-        "AU",
-        "PK",
-        "AE"
-      ]
-    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 12000,
+      "traffic": 22000,
       "geos": [
         "AU",
         "NZ"
       ]
     },
     {
-      "topic": "oliver skipp",
-      "slug": "oliver-skipp",
-      "traffic": 10000,
+      "topic": "sydney thunder vs perth scorchers standings",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "traffic": 15200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cam crabtree",
-      "slug": "cam-crabtree",
-      "traffic": 5200,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "rob gronkowski",
-      "slug": "rob-gronkowski",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -86,25 +37,73 @@
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 5000,
+      "topic": "denosh bennett",
+      "slug": "denosh-bennett",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 2500,
+      "topic": "estados unidos",
+      "slug": "estados-unidos",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "kelce swift first married christmas",
-      "slug": "kelce-swift-first-married-christmas",
+      "topic": "gucci owner",
+      "slug": "gucci-owner",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "the chase death bambi",
+      "slug": "the-chase-death-bambi",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gilding darts",
+      "slug": "gilding-darts",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fast ds extension",
+      "slug": "fast-ds-extension",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "free games playstation plus january 2027",
+      "slug": "free-games-playstation-plus-january-2027",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1500,
+      "geos": [
+        "IN",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "crwd stock",
+      "slug": "crwd-stock",
       "traffic": 1000,
       "geos": [
         "US"
@@ -135,22 +134,19 @@
       ]
     },
     {
-      "topic": "jam pot cafe sligo closure",
-      "slug": "jam-pot-cafe-sligo-closure",
+      "topic": "michael van gerwen",
+      "slug": "michael-van-gerwen",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "general dynamics f-16 fighting falcon",
-      "slug": "general-dynamics-f-16-fighting-falcon",
-      "traffic": 1300,
+      "topic": "andrew gilding",
+      "slug": "andrew-gilding",
+      "traffic": 1000,
       "geos": [
-        "PH",
-        "NG",
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
@@ -162,11 +158,36 @@
       ]
     },
     {
-      "topic": "rhulani mokwena",
-      "slug": "rhulani-mokwena",
+      "topic": "lotto result december 30 2026",
+      "slug": "lotto-result-december-30-2026",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "sassa social grants january 2027",
+      "slug": "sassa-social-grants-january-2027",
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "kuching city f.c. lwn penang f.c.",
+      "slug": "kuching-city-f-c-lwn-penang-f-c",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "amad diallo",
+      "slug": "amad-diallo",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "NG"
       ]
     },
     {
@@ -178,40 +199,41 @@
       ]
     },
     {
-      "topic": "festus keyamo",
-      "slug": "festus-keyamo",
-      "traffic": 2000,
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 1500,
       "geos": [
-        "NG"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "ghanaian government holiday announcement 2027",
-      "slug": "ghanaian-government-holiday-announcement-2027",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "kemis grade 10 admission letters",
-      "slug": "kemis-grade-10-admission-letters",
+      "topic": "january reporting dates grade 10",
+      "slug": "january-reporting-dates-grade-10",
       "traffic": 2000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "rose bowl weather forecast",
-      "slug": "rose-bowl-weather-forecast",
-      "traffic": 500,
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "KE"
       ]
     },
     {
-      "topic": "pro bowl 2027",
-      "slug": "pro-bowl-2027",
+      "topic": "umera ahmed",
+      "slug": "umera-ahmed",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "andy kim",
+      "slug": "andy-kim",
       "traffic": 500,
       "geos": [
         "US"
@@ -223,30 +245,6 @@
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "ahmad zahid hamidi",
-      "slug": "ahmad-zahid-hamidi",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "michael van gerwen",
-      "slug": "michael-van-gerwen",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "gucci ceo regrets leaked clip",
-      "slug": "gucci-ceo-regrets-leaked-clip",
-      "traffic": 1000,
-      "geos": [
-        "IE"
       ]
     }
   ]
