@@ -1,27 +1,32 @@
 {
-  "updated": "2026-12-30T18:01:29+00:00",
+  "updated": "2026-12-30T19:01:29+00:00",
   "items": [
     {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 543400,
+      "topic": "man utd vs sunderland",
+      "slug": "man-utd-vs-sunderland",
+      "traffic": 52200,
       "geos": [
+        "US",
         "IN",
+        "CA",
         "AU",
-        "GB",
+        "NZ",
         "SG",
+        "IE",
         "ZA",
         "MY",
         "KE",
         "PK",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 58000,
+      "traffic": 72000,
       "geos": [
+        "IN",
         "AU",
         "NZ",
         "SG",
@@ -31,45 +36,88 @@
       ]
     },
     {
-      "topic": "australian road rule changes",
-      "slug": "australian-road-rule-changes",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "man utd vs sunderland",
-      "slug": "man-utd-vs-sunderland",
-      "traffic": 7000,
-      "geos": [
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "donald trump shield of the americas",
-      "slug": "donald-trump-shield-of-the-americas",
-      "traffic": 2500,
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 44200,
       "geos": [
         "US",
-        "CA"
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "IE",
+        "ZA",
+        "MY",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 21500,
+      "geos": [
+        "AU",
+        "SG",
+        "MY",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "newcastle vs nottm forest",
+      "slug": "newcastle-vs-nottm-forest",
+      "traffic": 10100,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "palace vs bournemouth",
+      "slug": "palace-vs-bournemouth",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "coventry vs brentford",
+      "slug": "coventry-vs-brentford",
+      "traffic": 5300,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "IE",
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "laura wolvaardt",
+      "slug": "laura-wolvaardt",
+      "traffic": 10000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -81,68 +129,51 @@
       ]
     },
     {
-      "topic": "toledo vs michigan",
-      "slug": "toledo-vs-michigan",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "briggs cherry",
-      "slug": "briggs-cherry",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pitso mosimane on rhulani mokwena",
-      "slug": "pitso-mosimane-on-rhulani-mokwena",
+      "topic": "mas flight power bank rules",
+      "slug": "mas-flight-power-bank-rules",
       "traffic": 5000,
       "geos": [
-        "ZA"
+        "MY"
       ]
     },
     {
-      "topic": "lily rose depp",
-      "slug": "lily-rose-depp",
-      "traffic": 1200,
+      "topic": "ginny weasley",
+      "slug": "ginny-weasley",
+      "traffic": 2000,
       "geos": [
-        "US",
         "GB"
       ]
     },
     {
-      "topic": "january reporting dates grade 10",
-      "slug": "january-reporting-dates-grade-10",
+      "topic": "chelsea vs ipswich",
+      "slug": "chelsea-vs-ipswich",
       "traffic": 5000,
       "geos": [
         "KE"
       ]
     },
     {
-      "topic": "deepti sharma",
-      "slug": "deepti-sharma",
+      "topic": "cuba north korea",
+      "slug": "cuba-north-korea",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "larry johnson ohio state",
-      "slug": "larry-johnson-ohio-state",
-      "traffic": 1000,
+      "topic": "emergency department",
+      "slug": "emergency-department",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
-      "topic": "kate middleton ring stack change",
-      "slug": "kate-middleton-ring-stack-change",
-      "traffic": 1000,
+      "topic": "storm eric",
+      "slug": "storm-eric",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "IE"
       ]
     },
     {
@@ -154,44 +185,28 @@
       ]
     },
     {
-      "topic": "fuel tax",
-      "slug": "fuel-tax",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "donald trump shield of the americas",
+      "slug": "donald-trump-shield-of-the-americas",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "fulham vs arsenal",
-      "slug": "fulham-vs-arsenal",
-      "traffic": 2000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "diogenes vinicius",
-      "slug": "diogenes-vinicius",
+      "topic": "diogenes santos",
+      "slug": "diogenes-santos",
       "traffic": 700,
       "geos": [
-        "IN",
-        "NG"
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "ball drop",
-      "slug": "ball-drop",
-      "traffic": 1000,
+      "topic": "chattanooga basketball",
+      "slug": "chattanooga-basketball",
+      "traffic": 500,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -219,46 +234,67 @@
       ]
     },
     {
-      "topic": "ahmad zahid hamidi",
-      "slug": "ahmad-zahid-hamidi",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "seth rogen",
-      "slug": "seth-rogen",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "AE"
-      ]
-    },
-    {
-      "topic": "diogenes santos",
-      "slug": "diogenes-santos",
-      "traffic": 500,
-      "geos": [
-        "AU",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jennifer grey",
-      "slug": "jennifer-grey",
+      "topic": "myles lewis-skelly",
+      "slug": "myles-lewis-skelly",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "katie price",
+      "slug": "katie-price",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "miguel díaz-canel",
+      "slug": "miguel-diaz-canel",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "earth's magnetic field",
+      "slug": "earth-s-magnetic-field",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kra tax returns april",
+      "slug": "kra-tax-returns-april",
+      "traffic": 1000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "sahibzada farhan",
+      "slug": "sahibzada-farhan",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "data breach",
+      "slug": "data-breach",
+      "traffic": 500,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cyber incident",
+      "slug": "cyber-incident",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     }
   ]
