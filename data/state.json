@@ -1,13 +1,10 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/self-driving-car/",
-    "https://nowlatesthq.github.io/what-is-self-driving-car/",
-    "https://nowlatesthq.github.io/sharjah/",
-    "https://nowlatesthq.github.io/how-sharjah/",
-    "https://nowlatesthq.github.io/storm/"
+    "https://nowlatesthq.github.io/weather-tomorrow/",
+    "https://nowlatesthq.github.io/bank-account/"
   ],
   "daily": {
-    "2026-12-30": 29
+    "2026-12-30": 31
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
