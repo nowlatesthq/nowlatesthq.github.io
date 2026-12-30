@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-30T12:01:28+00:00",
+  "updated": "2026-12-30T13:01:32+00:00",
   "items": [
     {
-      "topic": "everton f.c. vs man city standings",
-      "slug": "everton-f-c-vs-man-city-standings",
-      "traffic": 50000,
+      "topic": "sydney thunder vs perth scorchers standings",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "traffic": 15200,
       "geos": [
-        "ZA"
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "donner pass",
+      "slug": "donner-pass",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -18,27 +28,37 @@
       ]
     },
     {
-      "topic": "harry potter audience score rebound",
-      "slug": "harry-potter-audience-score-rebound",
-      "traffic": 5000,
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 11000,
       "geos": [
-        "GB"
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "sagar defence engineering stock",
-      "slug": "sagar-defence-engineering-stock",
-      "traffic": 5000,
+      "topic": "mahama increases service allowance ghana",
+      "slug": "mahama-increases-service-allowance-ghana",
+      "traffic": 10000,
       "geos": [
-        "IN"
+        "GH"
       ]
     },
     {
-      "topic": "nathan fillion",
-      "slug": "nathan-fillion",
-      "traffic": 2000,
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "SG"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 5500,
+      "geos": [
+        "NG",
+        "KE"
       ]
     },
     {
@@ -50,56 +70,43 @@
       ]
     },
     {
-      "topic": "mahama increases service allowance ghana",
-      "slug": "mahama-increases-service-allowance-ghana",
-      "traffic": 5000,
+      "topic": "gta 6 relationship system update",
+      "slug": "gta-6-relationship-system-update",
+      "traffic": 2000,
       "geos": [
-        "GH"
+        "GB"
       ]
     },
     {
-      "topic": "kaynes technology india ltd",
-      "slug": "kaynes-technology-india-ltd",
+      "topic": "rrb alp result",
+      "slug": "rrb-alp-result",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mongolian buddhist leader",
-      "slug": "mongolian-buddhist-leader",
+      "topic": "ryan smith",
+      "slug": "ryan-smith",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "nhg health",
+      "slug": "nhg-health",
       "traffic": 2000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "general dynamics f-16 fighting falcon",
-      "slug": "general-dynamics-f-16-fighting-falcon",
-      "traffic": 1400,
-      "geos": [
-        "PH",
-        "NG",
-        "KE",
-        "PK"
-      ]
-    },
-    {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 1300,
-      "geos": [
-        "ZA",
-        "PK",
-        "AE"
       ]
     },
     {
@@ -111,68 +118,85 @@
       ]
     },
     {
-      "topic": "kick",
-      "slug": "kick",
-      "traffic": 600,
+      "topic": "microsoft voluntary buyout exit packages",
+      "slug": "microsoft-voluntary-buyout-exit-packages",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "PH"
+        "IN"
       ]
     },
     {
-      "topic": "ashton turner",
-      "slug": "ashton-turner",
+      "topic": "u.s. cuba",
+      "slug": "u-s-cuba",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "corey rocchiccioli",
+      "slug": "corey-rocchiccioli",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "gout gout",
-      "slug": "gout-gout",
+      "topic": "money",
+      "slug": "money",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "fulham vs arsenal",
-      "slug": "fulham-vs-arsenal",
+      "topic": "general dynamics f-16 fighting falcon",
+      "slug": "general-dynamics-f-16-fighting-falcon",
+      "traffic": 1200,
+      "geos": [
+        "PH",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "festus keyamo",
+      "slug": "festus-keyamo",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "nigeria debt reduction 2027 tinubu",
-      "slug": "nigeria-debt-reduction-2027-tinubu",
+      "topic": "ghanaian government holiday announcement 2027",
+      "slug": "ghanaian-government-holiday-announcement-2027",
       "traffic": 2000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "sydney thunder vs perth scorchers standings",
-      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "topic": "grade 10 admission letter",
+      "slug": "grade-10-admission-letter",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "KE"
       ]
     },
     {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
+      "topic": "people",
+      "slug": "people",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lotto",
+      "slug": "lotto",
       "traffic": 1000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "nhg health",
-      "slug": "nhg-health",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -184,6 +208,14 @@
       ]
     },
     {
+      "topic": "michael van gerwen",
+      "slug": "michael-van-gerwen",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "snow ireland",
       "slug": "snow-ireland",
       "traffic": 1000,
@@ -192,61 +224,28 @@
       ]
     },
     {
-      "topic": "dave ramsey",
-      "slug": "dave-ramsey",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "AE"
-      ]
-    },
-    {
-      "topic": "soccer",
-      "slug": "soccer",
+      "topic": "gucci ceo regrets leaked clip",
+      "slug": "gucci-ceo-regrets-leaked-clip",
       "traffic": 1000,
       "geos": [
-        "ZA",
-        "KE"
+        "IE"
       ]
     },
     {
-      "topic": "emmerdale belle",
-      "slug": "emmerdale-belle",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "scarborough shoal",
-      "slug": "scarborough-shoal",
+      "topic": "jam pot cafe sligo closure",
+      "slug": "jam-pot-cafe-sligo-closure",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "IE"
       ]
     },
     {
-      "topic": "kagiso rabada bowling vs england",
-      "slug": "kagiso-rabada-bowling-vs-england",
-      "traffic": 1000,
+      "topic": "dina eastwood",
+      "slug": "dina-eastwood",
+      "traffic": 600,
       "geos": [
+        "IE",
         "ZA"
-      ]
-    },
-    {
-      "topic": "dr akmal saleh flag mistake",
-      "slug": "dr-akmal-saleh-flag-mistake",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "philly",
-      "slug": "philly",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     }
   ]
