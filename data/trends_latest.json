@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-30T15:01:24+00:00",
+  "updated": "2026-12-30T16:01:34+00:00",
   "items": [
+    {
+      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
+      "traffic": 97000,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "ZA",
+        "MY",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "beau greaves world championship exit",
+      "slug": "beau-greaves-world-championship-exit",
+      "traffic": 100000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
@@ -11,13 +34,27 @@
       ]
     },
     {
+      "topic": "louisville vs auburn",
+      "slug": "louisville-vs-auburn",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singer",
+      "slug": "singer",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "sydney thunder vs perth scorchers standings",
       "slug": "sydney-thunder-vs-perth-scorchers-standings",
-      "traffic": 15200,
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "PK",
-        "AE"
+        "AU"
       ]
     },
     {
@@ -29,6 +66,14 @@
       ]
     },
     {
+      "topic": "ginny weasley harry potter series",
+      "slug": "ginny-weasley-harry-potter-series",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "mahama increases service allowance ghana",
       "slug": "mahama-increases-service-allowance-ghana",
       "traffic": 10000,
@@ -37,76 +82,35 @@
       ]
     },
     {
-      "topic": "denosh bennett",
-      "slug": "denosh-bennett",
-      "traffic": 2000,
+      "topic": "pitso mosimane on rhulani mokwena",
+      "slug": "pitso-mosimane-on-rhulani-mokwena",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "ZA"
       ]
     },
     {
-      "topic": "estados unidos",
-      "slug": "estados-unidos",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gucci owner",
-      "slug": "gucci-owner",
+      "topic": "dwp new year payment changes",
+      "slug": "dwp-new-year-payment-changes",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "the chase death bambi",
-      "slug": "the-chase-death-bambi",
-      "traffic": 2000,
+      "topic": "january reporting dates grade 10",
+      "slug": "january-reporting-dates-grade-10",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "KE"
       ]
     },
     {
-      "topic": "gilding darts",
-      "slug": "gilding-darts",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fast ds extension",
-      "slug": "fast-ds-extension",
+      "topic": "jumanji open world",
+      "slug": "jumanji-open-world",
       "traffic": 2000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "free games playstation plus january 2027",
-      "slug": "free-games-playstation-plus-january-2027",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 1500,
-      "geos": [
-        "IN",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "crwd stock",
-      "slug": "crwd-stock",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -134,16 +138,16 @@
       ]
     },
     {
-      "topic": "michael van gerwen",
-      "slug": "michael-van-gerwen",
+      "topic": "new year late late lineup",
+      "slug": "new-year-late-late-lineup",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "andrew gilding",
-      "slug": "andrew-gilding",
+      "topic": "mark labbett intensive care update",
+      "slug": "mark-labbett-intensive-care-update",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -166,6 +170,14 @@
       ]
     },
     {
+      "topic": "fuel tax",
+      "slug": "fuel-tax",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
       "topic": "sassa social grants january 2027",
       "slug": "sassa-social-grants-january-2027",
       "traffic": 2000,
@@ -182,12 +194,19 @@
       ]
     },
     {
-      "topic": "amad diallo",
-      "slug": "amad-diallo",
+      "topic": "north korea cuba",
+      "slug": "north-korea-cuba",
       "traffic": 1000,
       "geos": [
-        "GB",
-        "NG"
+        "CA"
+      ]
+    },
+    {
+      "topic": "stat",
+      "slug": "stat",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -208,11 +227,11 @@
       ]
     },
     {
-      "topic": "january reporting dates grade 10",
-      "slug": "january-reporting-dates-grade-10",
+      "topic": "man u vs sunderland",
+      "slug": "man-u-vs-sunderland",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "NG"
       ]
     },
     {
@@ -229,22 +248,6 @@
       "traffic": 2000,
       "geos": [
         "PK"
-      ]
-    },
-    {
-      "topic": "andy kim",
-      "slug": "andy-kim",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lotto",
-      "slug": "lotto",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     }
   ]
