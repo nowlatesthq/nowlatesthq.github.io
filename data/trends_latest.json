@@ -1,53 +1,27 @@
 {
-  "updated": "2026-12-30T20:01:21+00:00",
+  "updated": "2026-12-30T21:01:31+00:00",
   "items": [
     {
-      "topic": "ipswich town vs chelsea",
-      "slug": "ipswich-town-vs-chelsea",
-      "traffic": 45400,
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 31000,
       "geos": [
-        "US",
         "IN",
-        "CA",
-        "AU",
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
+        "NZ",
+        "SG",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "man utd vs sunderland",
-      "slug": "man-utd-vs-sunderland",
-      "traffic": 78700,
+      "topic": "ipswich town vs chelsea",
+      "slug": "ipswich-town-vs-chelsea",
+      "traffic": 44000,
       "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "MY",
-        "KE",
-        "PK",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 19200,
-      "geos": [
-        "US",
         "IN",
-        "CA",
-        "AU",
-        "NZ",
-        "SG",
         "IE",
-        "MY",
-        "PK",
+        "KE",
         "AE",
         "GH"
       ]
@@ -55,43 +29,23 @@
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 57300,
+      "traffic": 55200,
       "geos": [
+        "PH",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "man utd vs sunderland",
+      "slug": "man-utd-vs-sunderland",
+      "traffic": 23000,
+      "geos": [
+        "NZ",
         "SG",
         "PH",
         "PK",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "newcastle vs nottm forest",
-      "slug": "newcastle-vs-nottm-forest",
-      "traffic": 21100,
-      "geos": [
-        "IN",
-        "AU",
-        "NZ",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "fulham vs arsenal",
-      "slug": "fulham-vs-arsenal",
-      "traffic": 20000,
-      "geos": [
-        "IN",
-        "NZ",
-        "SG",
-        "MY",
-        "PK",
+        "HK",
         "GH"
       ]
     },
@@ -100,51 +54,27 @@
       "slug": "premier-league",
       "traffic": 9700,
       "geos": [
-        "CA",
         "NZ",
-        "SG",
+        "PH",
         "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "palace vs bournemouth",
-      "slug": "palace-vs-bournemouth",
-      "traffic": 8900,
-      "geos": [
-        "AU",
-        "IE",
-        "ZA",
-        "MY",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "marcus rashford",
-      "slug": "marcus-rashford",
-      "traffic": 3400,
-      "geos": [
-        "US",
-        "IN",
-        "GB",
-        "ZA",
-        "MY",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "coventry vs brentford",
-      "slug": "coventry-vs-brentford",
-      "traffic": 7900,
-      "geos": [
-        "CA",
-        "IE",
-        "MY",
-        "NG",
+        "PK",
         "AE",
-        "GH"
+        "HK"
+      ]
+    },
+    {
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 4400,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "ZA",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
@@ -153,168 +83,233 @@
       "traffic": 3600,
       "geos": [
         "IN",
-        "CA",
-        "GB",
+        "AU",
         "IE",
-        "NG",
+        "ZA",
+        "MY",
+        "KE",
+        "PK",
         "AE"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 5000,
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 7900,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "2028 honda crv",
-      "slug": "2028-honda-crv",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "premier league schedule",
-      "slug": "premier-league-schedule",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man u",
-      "slug": "man-u",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "epl matches today",
-      "slug": "epl-matches-today",
-      "traffic": 5000,
-      "geos": [
+        "IE",
+        "ZA",
+        "NG",
+        "AE",
         "GH"
-      ]
-    },
-    {
-      "topic": "beach",
-      "slug": "beach",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sotto quo warranto legal issues",
-      "slug": "sotto-quo-warranto-legal-issues",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "fubo",
-      "slug": "fubo",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kilmarnock vs falkirk",
-      "slug": "kilmarnock-vs-falkirk",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "united game",
-      "slug": "united-game",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "elizabeth holmes",
-      "slug": "elizabeth-holmes",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "calvin bassey",
-      "slug": "calvin-bassey",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "topic": "manu",
-      "slug": "manu",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "KE"
-      ]
-    },
-    {
-      "topic": "premier league games",
-      "slug": "premier-league-games",
-      "traffic": 1000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "new years honours list 2027",
-      "slug": "new-years-honours-list-2027",
-      "traffic": 500,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "ball drop",
-      "slug": "ball-drop",
-      "traffic": 500,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cyber incident",
-      "slug": "cyber-incident",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     },
     {
       "topic": "dundee utd vs celtic",
       "slug": "dundee-utd-vs-celtic",
+      "traffic": 3600,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 4200,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "PK",
+        "HK"
+      ]
+    },
+    {
+      "topic": "capitals vs islanders",
+      "slug": "capitals-vs-islanders",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "epl table",
+      "slug": "epl-table",
+      "traffic": 1700,
+      "geos": [
+        "US",
+        "CA",
+        "SG",
+        "MY",
+        "GH"
+      ]
+    },
+    {
+      "topic": "rangers vs dundee",
+      "slug": "rangers-vs-dundee",
+      "traffic": 1800,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "newcastle vs nottm forest",
+      "slug": "newcastle-vs-nottm-forest",
+      "traffic": 2800,
+      "geos": [
+        "NZ",
+        "SG",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "pedro pascal film flop",
+      "slug": "pedro-pascal-film-flop",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "epl",
+      "slug": "epl",
+      "traffic": 2100,
+      "geos": [
+        "NZ",
+        "SG",
+        "HK"
+      ]
+    },
+    {
+      "topic": "coventry vs brentford",
+      "slug": "coventry-vs-brentford",
+      "traffic": 2300,
+      "geos": [
+        "NZ",
+        "SG",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "manzambi",
+      "slug": "manzambi",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hibs",
+      "slug": "hibs",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kering",
+      "slug": "kering",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nfl news",
+      "slug": "nfl-news",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "marcus rashford",
+      "slug": "marcus-rashford",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "bbc football scores",
+      "slug": "bbc-football-scores",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kia",
+      "slug": "kia",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "epl scores",
+      "slug": "epl-scores",
       "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "izzi stricker",
+      "slug": "izzi-stricker",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new years honours list 2027",
+      "slug": "new-years-honours-list-2027",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "manchester united",
+      "slug": "manchester-united",
+      "traffic": 1000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 400,
+      "topic": "palace vs bournemouth",
+      "slug": "palace-vs-bournemouth",
+      "traffic": 1100,
       "geos": [
-        "PK",
-        "AE"
+        "SG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "manu",
+      "slug": "manu",
+      "traffic": 800,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE"
       ]
     }
   ]
