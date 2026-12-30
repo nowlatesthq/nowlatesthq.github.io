@@ -1,26 +1,17 @@
 {
-  "updated": "2026-12-30T21:01:31+00:00",
+  "updated": "2026-12-30T22:01:39+00:00",
   "items": [
     {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 31000,
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 45600,
       "geos": [
         "IN",
+        "AU",
         "NZ",
-        "SG",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "ipswich town vs chelsea",
-      "slug": "ipswich-town-vs-chelsea",
-      "traffic": 44000,
-      "geos": [
-        "IN",
         "IE",
+        "ZA",
+        "NG",
         "KE",
         "AE",
         "GH"
@@ -29,144 +20,104 @@
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 55200,
+      "traffic": 52500,
       "geos": [
         "PH",
-        "PK",
-        "AE"
+        "KE",
+        "PK"
       ]
     },
     {
-      "topic": "man utd vs sunderland",
-      "slug": "man-utd-vs-sunderland",
-      "traffic": 23000,
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 24100,
       "geos": [
         "NZ",
         "SG",
-        "PH",
         "PK",
+        "AE",
         "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "ipswich town vs chelsea",
+      "slug": "ipswich-town-vs-chelsea",
+      "traffic": 18500,
+      "geos": [
+        "NZ",
+        "SG",
+        "IE",
+        "PK",
         "GH"
       ]
     },
     {
       "topic": "premier league",
       "slug": "premier-league",
-      "traffic": 9700,
+      "traffic": 11700,
       "geos": [
-        "NZ",
-        "PH",
-        "IE",
-        "PK",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 4400,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
         "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 3600,
-      "geos": [
-        "IN",
-        "AU",
-        "IE",
-        "ZA",
+        "PH",
         "MY",
-        "KE",
         "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 7900,
-      "geos": [
-        "IE",
-        "ZA",
-        "NG",
         "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dundee utd vs celtic",
-      "slug": "dundee-utd-vs-celtic",
-      "traffic": 3600,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "IE",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "fulham vs arsenal",
-      "slug": "fulham-vs-arsenal",
-      "traffic": 4200,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "PK",
         "HK"
-      ]
-    },
-    {
-      "topic": "capitals vs islanders",
-      "slug": "capitals-vs-islanders",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
       "topic": "epl table",
       "slug": "epl-table",
-      "traffic": 1700,
+      "traffic": 7400,
       "geos": [
-        "US",
-        "CA",
+        "IN",
+        "AU",
+        "GB",
+        "SG",
+        "IE",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 3900,
+      "geos": [
+        "NZ",
         "SG",
         "MY",
+        "NG",
+        "PK",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "rangers vs dundee",
-      "slug": "rangers-vs-dundee",
-      "traffic": 1800,
+      "topic": "trey nyoni",
+      "slug": "trey-nyoni",
+      "traffic": 2300,
       "geos": [
         "US",
-        "CA",
-        "AU",
+        "IN",
         "IE",
         "ZA",
-        "NG"
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "harry potter tv season 2",
+      "slug": "harry-potter-tv-season-2",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "newcastle vs nottm forest",
       "slug": "newcastle-vs-nottm-forest",
-      "traffic": 2800,
+      "traffic": 3700,
       "geos": [
         "NZ",
         "SG",
@@ -175,27 +126,56 @@
       ]
     },
     {
-      "topic": "pedro pascal film flop",
-      "slug": "pedro-pascal-film-flop",
+      "topic": "man utd vs sunderland",
+      "slug": "man-utd-vs-sunderland",
+      "traffic": 3500,
+      "geos": [
+        "NZ",
+        "PH",
+        "HK"
+      ]
+    },
+    {
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 1600,
+      "geos": [
+        "IE",
+        "MY",
+        "PK",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "byd company",
+      "slug": "byd-company",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 2100,
+      "topic": "oregon vs ohio state",
+      "slug": "oregon-vs-ohio-state",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG",
-        "HK"
+        "US"
+      ]
+    },
+    {
+      "topic": "fulham f.c. vs arsenal f.c. standings",
+      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
       ]
     },
     {
       "topic": "coventry vs brentford",
       "slug": "coventry-vs-brentford",
-      "traffic": 2300,
+      "traffic": 2500,
       "geos": [
         "NZ",
         "SG",
@@ -204,112 +184,120 @@
       ]
     },
     {
-      "topic": "manzambi",
-      "slug": "manzambi",
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 2200,
+      "geos": [
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "irandu vaanam movie mamitha baiju",
+      "slug": "irandu-vaanam-movie-mamitha-baiju",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "hibs",
-      "slug": "hibs",
+      "topic": "the chase star mark labbett",
+      "slug": "the-chase-star-mark-labbett",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "kering",
-      "slug": "kering",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfl news",
-      "slug": "nfl-news",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "marcus rashford",
-      "slug": "marcus-rashford",
-      "traffic": 800,
-      "geos": [
-        "IN",
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "bbc football scores",
-      "slug": "bbc-football-scores",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kia",
-      "slug": "kia",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "epl scores",
-      "slug": "epl-scores",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "izzi stricker",
-      "slug": "izzi-stricker",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new years honours list 2027",
-      "slug": "new-years-honours-list-2027",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "manchester united",
-      "slug": "manchester-united",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "palace vs bournemouth",
-      "slug": "palace-vs-bournemouth",
-      "traffic": 1100,
+      "topic": "epl results",
+      "slug": "epl-results",
+      "traffic": 1400,
       "geos": [
         "SG",
+        "NG",
         "GH"
       ]
     },
     {
-      "topic": "manu",
-      "slug": "manu",
-      "traffic": 800,
+      "topic": "morgan rogers",
+      "slug": "morgan-rogers",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "charles dickens",
+      "slug": "charles-dickens",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "united states",
+      "slug": "united-states",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hearts fc",
+      "slug": "hearts-fc",
+      "traffic": 900,
       "geos": [
         "ZA",
         "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "busy philipps",
+      "slug": "busy-philipps",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is anthony davis playing tonight",
+      "slug": "is-anthony-davis-playing-tonight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "depaul basketball",
+      "slug": "depaul-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fireworks near me",
+      "slug": "fireworks-near-me",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
