@@ -1,94 +1,60 @@
 {
-  "updated": "2026-12-29T23:01:28+00:00",
+  "updated": "2026-12-30T00:01:46+00:00",
   "items": [
     {
-      "topic": "everton vs man city",
-      "slug": "everton-vs-man-city",
-      "traffic": 36700,
+      "topic": "everton vs man city standings",
+      "slug": "everton-vs-man-city-standings",
+      "traffic": 27500,
       "geos": [
         "NZ",
         "SG",
         "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "everton vs man city",
+      "slug": "everton-vs-man-city",
+      "traffic": 35000,
+      "geos": [
         "PK",
         "AE",
-        "HK",
         "GH"
       ]
     },
     {
-      "topic": "spurs vs brighton",
-      "slug": "spurs-vs-brighton",
-      "traffic": 9000,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 12700,
       "geos": [
-        "NZ",
-        "SG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "government",
-      "slug": "government",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "anthony davis",
-      "slug": "anthony-davis",
-      "traffic": 6300,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 7000,
-      "geos": [
-        "US",
-        "IE"
-      ]
-    },
-    {
-      "topic": "hull city vs leeds united f.c. standings",
-      "slug": "hull-city-vs-leeds-united-f-c-standings",
-      "traffic": 8000,
-      "geos": [
+        "AU",
         "NZ",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "billy evans",
-      "slug": "billy-evans",
-      "traffic": 5000,
+      "topic": "hull city vs leeds united f.c. standings",
+      "slug": "hull-city-vs-leeds-united-f-c-standings",
+      "traffic": 16000,
+      "geos": [
+        "SG",
+        "IE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "illini basketball",
+      "slug": "illini-basketball",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 3000,
-      "geos": [
-        "IN",
-        "MY",
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "benfica vs sporting",
       "slug": "benfica-vs-sporting",
-      "traffic": 4200,
+      "traffic": 7300,
       "geos": [
         "IN",
         "MY",
@@ -99,64 +65,112 @@
       ]
     },
     {
-      "topic": "blake miller",
-      "slug": "blake-miller",
-      "traffic": 2000,
+      "topic": "డిసెంబర్ 30",
+      "slug": "30",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "japan flight cancellations heavy snow",
-      "slug": "japan-flight-cancellations-heavy-snow",
-      "traffic": 5000,
+      "topic": "spurs vs brighton",
+      "slug": "spurs-vs-brighton",
+      "traffic": 8000,
       "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 1500,
-      "geos": [
-        "IN",
-        "IE",
-        "ZA",
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "hull vs leeds",
-      "slug": "hull-vs-leeds",
-      "traffic": 2500,
-      "geos": [
+        "NZ",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "york city f.c. vs fleetwood town f.c. standings",
-      "slug": "york-city-f-c-vs-fleetwood-town-f-c-standings",
+      "topic": "hull vs leeds",
+      "slug": "hull-vs-leeds",
+      "traffic": 6500,
+      "geos": [
+        "NZ",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 10000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "tottenham vs brighton & hove albion f.c. standings",
+      "slug": "tottenham-vs-brighton-hove-albion-f-c-standings",
+      "traffic": 10000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 2900,
+      "geos": [
+        "IN",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "the chase",
+      "slug": "the-chase",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "wycombe wanderers f.c. vs stevenage f.c. standings",
+      "slug": "wycombe-wanderers-f-c-vs-stevenage-f-c-standings",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "delhi temperature",
-      "slug": "delhi-temperature",
+      "topic": "harry potter show actor replaced",
+      "slug": "harry-potter-show-actor-replaced",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "tommy bleyl",
-      "slug": "tommy-bleyl",
+      "topic": "caleb desnoyers",
+      "slug": "caleb-desnoyers",
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 1300,
+      "geos": [
+        "IN",
+        "ZA",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "epl table",
+      "slug": "epl-table",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "ZA",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -172,19 +186,38 @@
       ]
     },
     {
-      "topic": "everton fc contra manchester city",
-      "slug": "everton-fc-contra-manchester-city",
+      "topic": "gerónimo rulli",
+      "slug": "geronimo-rulli",
+      "traffic": 1400,
+      "geos": [
+        "MY",
+        "NG",
+        "KE",
+        "AE"
+      ]
+    },
+    {
+      "topic": "elizabeth holmes documentary",
+      "slug": "elizabeth-holmes-documentary",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mark labbett still unwell",
-      "slug": "mark-labbett-still-unwell",
-      "traffic": 2000,
+      "topic": "is luka playing tonight",
+      "slug": "is-luka-playing-tonight",
+      "traffic": 1000,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "joseph culp avengers doomsday cameo",
+      "slug": "joseph-culp-avengers-doomsday-cameo",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -196,91 +229,57 @@
       ]
     },
     {
-      "topic": "gerónimo rulli",
-      "slug": "geronimo-rulli",
-      "traffic": 900,
+      "topic": "draymond green",
+      "slug": "draymond-green",
+      "traffic": 1500,
+      "geos": [
+        "NZ",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 700,
       "geos": [
         "AU",
-        "MY",
-        "KE",
-        "AE"
+        "GB"
       ]
     },
     {
-      "topic": "premier league",
-      "slug": "premier-league",
-      "traffic": 1200,
-      "geos": [
-        "PH",
-        "PK"
-      ]
-    },
-    {
-      "topic": "birmingham vs cardiff city",
-      "slug": "birmingham-vs-cardiff-city",
-      "traffic": 500,
-      "geos": [
-        "AU",
-        "IE",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "where is the pop tart bowl",
-      "slug": "where-is-the-pop-tart-bowl",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is wemby playing tonight",
-      "slug": "is-wemby-playing-tonight",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gamecube emulator ai coding backlash",
-      "slug": "gamecube-emulator-ai-coding-backlash",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "diddy",
-      "slug": "diddy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jack moylan",
-      "slug": "jack-moylan",
+      "topic": "iihf",
+      "slug": "iihf",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "CA"
       ]
     },
     {
-      "topic": "mcfc",
-      "slug": "mcfc",
-      "traffic": 500,
+      "topic": "woolworths online",
+      "slug": "woolworths-online",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
+      ]
+    },
+    {
+      "topic": "hawks vs bulls",
+      "slug": "hawks-vs-bulls",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY",
+        "AE",
+        "HK"
       ]
     }
   ]
