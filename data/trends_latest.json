@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T11:01:29+00:00",
+  "updated": "2026-12-30T12:01:28+00:00",
   "items": [
     {
-      "topic": "dl84",
-      "slug": "dl84",
-      "traffic": 10000,
+      "topic": "everton f.c. vs man city standings",
+      "slug": "everton-f-c-vs-man-city-standings",
+      "traffic": 50000,
       "geos": [
-        "IN"
+        "ZA"
       ]
     },
     {
@@ -18,157 +18,129 @@
       ]
     },
     {
-      "topic": "yes bank news",
-      "slug": "yes-bank-news",
+      "topic": "harry potter audience score rebound",
+      "slug": "harry-potter-audience-score-rebound",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sagar defence engineering stock",
+      "slug": "sagar-defence-engineering-stock",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lebron james",
-      "slug": "lebron-james",
-      "traffic": 5000,
+      "topic": "nathan fillion",
+      "slug": "nathan-fillion",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "january 1 centrelink rate hikes",
-      "slug": "january-1-centrelink-rate-hikes",
+      "topic": "malaysia",
+      "slug": "malaysia",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "MY"
       ]
     },
     {
-      "topic": "bank account",
-      "slug": "bank-account",
-      "traffic": 10000,
+      "topic": "mahama increases service allowance ghana",
+      "slug": "mahama-increases-service-allowance-ghana",
+      "traffic": 5000,
       "geos": [
-        "NG"
+        "GH"
       ]
     },
     {
-      "topic": "world darts championship beau greaves",
-      "slug": "world-darts-championship-beau-greaves",
-      "traffic": 5000,
+      "topic": "kaynes technology india ltd",
+      "slug": "kaynes-technology-india-ltd",
+      "traffic": 2000,
       "geos": [
-        "IE"
+        "IN"
       ]
     },
     {
-      "topic": "self-driving car",
-      "slug": "self-driving-car",
-      "traffic": 5000,
+      "topic": "mongolian buddhist leader",
+      "slug": "mongolian-buddhist-leader",
+      "traffic": 1000,
       "geos": [
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "south african reserve bank forfeiture",
-      "slug": "south-african-reserve-bank-forfeiture",
-      "traffic": 5000,
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
+      "traffic": 2000,
       "geos": [
-        "ZA"
+        "SG"
       ]
     },
     {
       "topic": "general dynamics f-16 fighting falcon",
       "slug": "general-dynamics-f-16-fighting-falcon",
-      "traffic": 1800,
+      "traffic": 1400,
       "geos": [
         "PH",
-        "ZA",
         "NG",
         "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sporting director",
-      "slug": "sporting-director",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 5000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "67",
-      "slug": "67",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sligo",
-      "slug": "sligo",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "johan manzambi",
-      "slug": "johan-manzambi",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mongolian",
-      "slug": "mongolian",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "lakers vs rockets",
-      "slug": "lakers-vs-rockets",
-      "traffic": 1000,
-      "geos": [
-        "IE",
-        "KE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "missile",
-      "slug": "missile",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "aneurin donald",
-      "slug": "aneurin-donald",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "PK"
       ]
     },
     {
       "topic": "china",
       "slug": "china",
-      "traffic": 800,
+      "traffic": 1300,
       "geos": [
-        "IN",
         "ZA",
-        "PK"
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "jose riveiro south africa experience",
+      "slug": "jose-riveiro-south-africa-experience",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "kick",
+      "slug": "kick",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "ashton turner",
+      "slug": "ashton-turner",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "gout gout",
+      "slug": "gout-gout",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 2000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -180,16 +152,24 @@
       ]
     },
     {
-      "topic": "matthew gilkes",
-      "slug": "matthew-gilkes",
+      "topic": "sydney thunder vs perth scorchers standings",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "nhg health",
+      "slug": "nhg-health",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -204,12 +184,45 @@
       ]
     },
     {
+      "topic": "snow ireland",
+      "slug": "snow-ireland",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "dave ramsey",
       "slug": "dave-ramsey",
       "traffic": 700,
       "geos": [
         "NZ",
         "AE"
+      ]
+    },
+    {
+      "topic": "soccer",
+      "slug": "soccer",
+      "traffic": 1000,
+      "geos": [
+        "ZA",
+        "KE"
+      ]
+    },
+    {
+      "topic": "emmerdale belle",
+      "slug": "emmerdale-belle",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "scarborough shoal",
+      "slug": "scarborough-shoal",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -221,14 +234,6 @@
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "dr akmal saleh flag mistake",
       "slug": "dr-akmal-saleh-flag-mistake",
       "traffic": 1000,
@@ -237,19 +242,11 @@
       ]
     },
     {
-      "topic": "zambry thanks anwar zahid",
-      "slug": "zambry-thanks-anwar-zahid",
-      "traffic": 1000,
+      "topic": "philly",
+      "slug": "philly",
+      "traffic": 500,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "2027",
-      "slug": "2027",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "CA"
       ]
     }
   ]

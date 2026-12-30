@@ -11,6 +11,7 @@
     "immigration"
   ],
   "key_points": [
+    "Banks advise users can split DuitNow transfers over RM10,000, while officials urge cybersecurity vigilance following digital incidents.",
     "Thousands of travelers faced severe delays due to an immigration system breakdown.",
     "The technical failure struck auto-gates at critical checkpoints in Johor.",
     "Queues piled up across Malaysia, heavily impacting the busy Johor-Singapore border."
@@ -29,6 +30,21 @@
   ],
   "traffic": 2000,
   "sources": [
+    {
+      "title": "Malaysian capital market remains orderly despite cybersecurity incidents",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/30/malaysian-capital-market-remains-orderly-despite-cybersecurity-incidents",
+      "source": "The Star"
+    },
+    {
+      "title": "Embrace cybersecurity 'new norm', stay vigilant, says Johan",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1609258/embrace-cybersecurity-new-norm-stay-vigilant-says-johan",
+      "source": "NST Online"
+    },
+    {
+      "title": "Need to send more than RM10,000 via DuitNow? You can split it into several transfers, say banks",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/30/need-to-send-more-than-rm10000-via-duitnow-you-can-split-it-into-several-transfers-say-banks/248899",
+      "source": "Malay Mail"
+    },
     {
       "title": "Thousands delayed by auto-gate disruption at Johor checkpoint [WATCH]",
       "url": "https://www.nst.com.my/news/regional/2026/12/1606495/thousands-delayed-auto-gate-disruption-johor-checkpoint-watch",
@@ -57,8 +73,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Malaysia"
   },
   "published": "2026-12-26T07:08:48+00:00",
-  "modified": "2026-12-26T07:08:48+00:00",
+  "modified": "2026-12-30T12:03:40+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-30T12:03:40+00:00",
+      "html": "<p>While past congestion at the Johor-Singapore border stemmed directly from major immigration system failures, financial institutions have recently issued separate guidance regarding monetary transactions. Banks now advise that users needing to transfer sums exceeding RM10,000 through the DuitNow system can simply divide the amount into multiple smaller transactions.</p><p>Meanwhile, broader discussions across the country focus on digital security and market stability. Financial authorities and market watchers report that the local capital market continues to function in an orderly fashion despite recent cybersecurity challenges. Experts are urging citizens and institutions alike to adopt new digital safety habits and maintain high levels of vigilance moving forward.</p>"
+    }
+  ]
 }
