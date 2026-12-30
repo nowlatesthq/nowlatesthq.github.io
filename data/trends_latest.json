@@ -1,15 +1,16 @@
 {
-  "updated": "2026-12-30T16:01:34+00:00",
+  "updated": "2026-12-30T17:01:45+00:00",
   "items": [
     {
-      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
-      "traffic": 97000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 241200,
       "geos": [
         "US",
         "IN",
         "CA",
         "GB",
+        "SG",
         "ZA",
         "MY",
         "PK",
@@ -17,36 +18,49 @@
       ]
     },
     {
-      "topic": "beau greaves world championship exit",
-      "slug": "beau-greaves-world-championship-exit",
+      "topic": "louisville vs auburn",
+      "slug": "louisville-vs-auburn",
       "traffic": 100000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 22000,
+      "traffic": 42500,
       "geos": [
         "AU",
-        "NZ"
+        "NZ",
+        "SG",
+        "PH",
+        "MY",
+        "HK"
       ]
     },
     {
-      "topic": "louisville vs auburn",
-      "slug": "louisville-vs-auburn",
+      "topic": "indw vs sa-w",
+      "slug": "indw-vs-sa-w",
       "traffic": 20000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "singer",
-      "slug": "singer",
-      "traffic": 20000,
+      "topic": "gary anderson",
+      "slug": "gary-anderson",
+      "traffic": 10200,
       "geos": [
-        "US"
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "australian road rule changes",
+      "slug": "australian-road-rule-changes",
+      "traffic": 10000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -58,6 +72,14 @@
       ]
     },
     {
+      "topic": "ben roethlisberger",
+      "slug": "ben-roethlisberger",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
       "traffic": 10000,
@@ -66,19 +88,19 @@
       ]
     },
     {
-      "topic": "ginny weasley harry potter series",
-      "slug": "ginny-weasley-harry-potter-series",
+      "topic": "nhg health",
+      "slug": "nhg-health",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "mahama increases service allowance ghana",
-      "slug": "mahama-increases-service-allowance-ghana",
-      "traffic": 10000,
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
+      "traffic": 5000,
       "geos": [
-        "GH"
+        "SG"
       ]
     },
     {
@@ -90,8 +112,16 @@
       ]
     },
     {
-      "topic": "dwp new year payment changes",
-      "slug": "dwp-new-year-payment-changes",
+      "topic": "daryl gurney",
+      "slug": "daryl-gurney",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mark labbett intensive care update",
+      "slug": "mark-labbett-intensive-care-update",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -106,51 +136,11 @@
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nhg health",
-      "slug": "nhg-health",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bribery",
-      "slug": "bribery",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new year late late lineup",
-      "slug": "new-year-late-late-lineup",
+      "topic": "gucci ceo francesca bellettini",
+      "slug": "gucci-ceo-francesca-bellettini",
       "traffic": 2000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "mark labbett intensive care update",
-      "slug": "mark-labbett-intensive-care-update",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -178,57 +168,19 @@
       ]
     },
     {
-      "topic": "sassa social grants january 2027",
-      "slug": "sassa-social-grants-january-2027",
-      "traffic": 2000,
+      "topic": "diogenes santos",
+      "slug": "diogenes-santos",
+      "traffic": 700,
       "geos": [
-        "ZA"
+        "AU",
+        "ZA",
+        "MY",
+        "NG"
       ]
     },
     {
-      "topic": "kuching city f.c. lwn penang f.c.",
-      "slug": "kuching-city-f-c-lwn-penang-f-c",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "north korea cuba",
-      "slug": "north-korea-cuba",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "stat",
-      "slug": "stat",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "corey rocchiccioli",
-      "slug": "corey-rocchiccioli",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 1500,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "man u vs sunderland",
-      "slug": "man-u-vs-sunderland",
+      "topic": "man utd vs sunderland",
+      "slug": "man-utd-vs-sunderland",
       "traffic": 2000,
       "geos": [
         "NG"
@@ -243,11 +195,71 @@
       ]
     },
     {
-      "topic": "umera ahmed",
-      "slug": "umera-ahmed",
-      "traffic": 2000,
+      "topic": "fireworks",
+      "slug": "fireworks",
+      "traffic": 700,
       "geos": [
-        "PK"
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "six kings slam",
+      "slug": "six-kings-slam",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lotto",
+      "slug": "lotto",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "donation box theft sticky rod",
+      "slug": "donation-box-theft-sticky-rod",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "zambry abdul kadir",
+      "slug": "zambry-abdul-kadir",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ahmad zahid hamidi",
+      "slug": "ahmad-zahid-hamidi",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "AE"
+      ]
+    },
+    {
+      "topic": "s-400 missile system",
+      "slug": "s-400-missile-system",
+      "traffic": 500,
+      "geos": [
+        "AU",
+        "NG",
+        "KE"
       ]
     }
   ]
