@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-30T06:01:25+00:00",
+  "updated": "2026-12-30T07:01:25+00:00",
   "items": [
-    {
-      "topic": "world darts championship darts results",
-      "slug": "world-darts-championship-darts-results",
-      "traffic": 100000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "everton vs man city standings",
       "slug": "everton-vs-man-city-standings",
-      "traffic": 120000,
+      "traffic": 40000,
       "geos": [
         "IE",
         "KE"
@@ -29,34 +21,67 @@
       ]
     },
     {
-      "topic": "lakers vs rockets",
-      "slug": "lakers-vs-rockets",
-      "traffic": 3500,
+      "topic": "lakers standings",
+      "slug": "lakers-standings",
+      "traffic": 10000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK"
+        "US"
       ]
     },
     {
-      "topic": "taiwan index",
-      "slug": "taiwan-index",
+      "topic": "lebron james",
+      "slug": "lebron-james",
+      "traffic": 4100,
+      "geos": [
+        "CA",
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "wtc points table",
+      "slug": "wtc-points-table",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "gavin mckenna",
-      "slug": "gavin-mckenna",
+      "topic": "aaron taylor johnson",
+      "slug": "aaron-taylor-johnson",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "lakers vs rockets",
+      "slug": "lakers-vs-rockets",
+      "traffic": 2500,
+      "geos": [
+        "ZA",
+        "NG",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "singapore electricity rates q1 2027",
+      "slug": "singapore-electricity-rates-q1-2027",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "SG"
+      ]
+    },
+    {
+      "topic": "louisville vs auburn prediction",
+      "slug": "louisville-vs-auburn-prediction",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -64,9 +89,7 @@
       "slug": "kings-vs-76ers",
       "traffic": 1600,
       "geos": [
-        "GB",
         "NZ",
-        "SG",
         "ZA",
         "NG",
         "KE",
@@ -74,16 +97,8 @@
       ]
     },
     {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 5000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
+      "topic": "philomena lee",
+      "slug": "philomena-lee",
       "traffic": 2100,
       "geos": [
         "GB",
@@ -91,73 +106,59 @@
       ]
     },
     {
-      "topic": "lebron james",
-      "slug": "lebron-james",
-      "traffic": 1600,
+      "topic": "quentin grimes",
+      "slug": "quentin-grimes",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "AU",
+        "US"
+      ]
+    },
+    {
+      "topic": "uae new year weather",
+      "slug": "uae-new-year-weather",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "darts results yesterday",
+      "slug": "darts-results-yesterday",
+      "traffic": 1000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mar a lago",
-      "slug": "mar-a-lago",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hull city vs leeds united f.c. standings",
-      "slug": "hull-city-vs-leeds-united-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "devon conway",
-      "slug": "devon-conway",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "jebtsundamba khutuktu",
-      "slug": "jebtsundamba-khutuktu",
+      "topic": "ricky morton",
+      "slug": "ricky-morton",
       "traffic": 1000,
       "geos": [
-        "AU",
-        "SG",
-        "PH",
-        "PK"
+        "GB"
       ]
     },
     {
-      "topic": "lakers score",
-      "slug": "lakers-score",
+      "topic": "22k gold rate december 30",
+      "slug": "22k-gold-rate-december-30",
       "traffic": 1000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "air force vs utah",
-      "slug": "air-force-vs-utah",
+      "topic": "keith urban message faith margaret",
+      "slug": "keith-urban-message-faith-margaret",
       "traffic": 1000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "philomena lee",
-      "slug": "philomena-lee",
-      "traffic": 2000,
+      "topic": "janus electric truck fire audit",
+      "slug": "janus-electric-truck-fire-audit",
+      "traffic": 1000,
       "geos": [
-        "IE"
+        "AU"
       ]
     },
     {
@@ -170,12 +171,11 @@
       ]
     },
     {
-      "topic": "josh hazlewood",
-      "slug": "josh-hazlewood",
-      "traffic": 600,
+      "topic": "bank account",
+      "slug": "bank-account",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "PK"
+        "NG"
       ]
     },
     {
@@ -188,83 +188,77 @@
       ]
     },
     {
-      "topic": "philly",
-      "slug": "philly",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anthony mackie",
-      "slug": "anthony-mackie",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia national cricket team vs new zealand national cricket team match scorecard",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team-m",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "travel",
-      "slug": "travel",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uae new year weather",
-      "slug": "uae-new-year-weather",
+      "topic": "sharjah",
+      "slug": "sharjah",
       "traffic": 1000,
       "geos": [
         "AE"
       ]
     },
     {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 700,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "nba scores",
+      "slug": "nba-scores",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "world darts championship 2027",
-      "slug": "world-darts-championship-2027",
+      "topic": "proton",
+      "slug": "proton",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "MY"
       ]
     },
     {
-      "topic": "meteor showers",
-      "slug": "meteor-showers",
-      "traffic": 500,
+      "topic": "donnie walsh",
+      "slug": "donnie-walsh",
+      "traffic": 400,
       "geos": [
-        "IN"
+        "GB",
+        "NZ"
       ]
     },
     {
-      "topic": "fast ds",
-      "slug": "fast-ds",
-      "traffic": 500,
+      "topic": "nigeria debt reduction 2027 tinubu",
+      "slug": "nigeria-debt-reduction-2027-tinubu",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "NG"
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
+      "topic": "logbook",
+      "slug": "logbook",
+      "traffic": 1000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
       "traffic": 500,
       "geos": [
-        "AU"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     }
   ]
