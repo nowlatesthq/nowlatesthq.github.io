@@ -1,59 +1,31 @@
 {
-  "updated": "2026-12-30T02:01:28+00:00",
+  "updated": "2026-12-30T03:01:36+00:00",
   "items": [
     {
-      "topic": "pat cummins",
-      "slug": "pat-cummins",
-      "traffic": 50000,
+      "topic": "everton vs man city standings",
+      "slug": "everton-vs-man-city-standings",
+      "traffic": 70000,
       "geos": [
-        "IN"
+        "IE",
+        "KE"
+      ]
+    },
+    {
+      "topic": "rockets vs lakers",
+      "slug": "rockets-vs-lakers",
+      "traffic": 20500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "everton vs man city",
       "slug": "everton-vs-man-city",
-      "traffic": 35500,
+      "traffic": 20500,
       "geos": [
-        "PK",
-        "AE",
         "HK",
         "GH"
-      ]
-    },
-    {
-      "topic": "everton vs man city standings",
-      "slug": "everton-vs-man-city-standings",
-      "traffic": 25000,
-      "geos": [
-        "SG",
-        "IE"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 11500,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "deportación",
-      "slug": "deportacion",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -65,47 +37,67 @@
       ]
     },
     {
+      "topic": "benfica vs sporting",
+      "slug": "benfica-vs-sporting",
+      "traffic": 6600,
+      "geos": [
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "grizzlies vs spurs",
+      "slug": "grizzlies-vs-spurs",
+      "traffic": 2400,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 5100,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
       "topic": "tottenham vs brighton & hove albion f.c. standings",
       "slug": "tottenham-vs-brighton-hove-albion-f-c-standings",
-      "traffic": 11000,
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "hull city vs leeds united f.c. standings",
+      "slug": "hull-city-vs-leeds-united-f-c-standings",
+      "traffic": 6000,
       "geos": [
         "PK",
         "GH"
       ]
     },
     {
-      "topic": "trump administration cuba attacks",
-      "slug": "trump-administration-cuba-attacks",
+      "topic": "cricket score",
+      "slug": "cricket-score",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "kailum graves",
-      "slug": "kailum-graves",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "NZ",
-        "SG",
-        "IE"
-      ]
-    },
-    {
-      "topic": "luke littler",
-      "slug": "luke-littler",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
       "traffic": 5000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "kyrie irving",
-      "slug": "kyrie-irving",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "AE"
       ]
     },
     {
@@ -121,64 +113,47 @@
       ]
     },
     {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
-      "traffic": 2000,
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
+      "traffic": 1500,
       "geos": [
-        "CA"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "woolworths cyber attack",
-      "slug": "woolworths-cyber-attack",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "south dakota vs iowa",
-      "slug": "south-dakota-vs-iowa",
+      "topic": "cooper flagg stats",
+      "slug": "cooper-flagg-stats",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cor dekker",
-      "slug": "cor-dekker",
+      "topic": "charles david costanza",
+      "slug": "charles-david-costanza",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dekker darts",
+      "slug": "dekker-darts",
       "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "draymond green",
-      "slug": "draymond-green",
-      "traffic": 1500,
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 900,
       "geos": [
         "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "benfica vs sporting",
-      "slug": "benfica-vs-sporting",
-      "traffic": 1600,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "anthony davis",
-      "slug": "anthony-davis",
-      "traffic": 1100,
-      "geos": [
-        "MY",
-        "AE",
-        "HK"
+        "SG",
+        "IE",
+        "MY"
       ]
     },
     {
@@ -200,16 +175,37 @@
       ]
     },
     {
-      "topic": "katy perry justin trudeau",
-      "slug": "katy-perry-justin-trudeau",
-      "traffic": 1000,
+      "topic": "lakers vs rockets",
+      "slug": "lakers-vs-rockets",
+      "traffic": 1200,
       "geos": [
-        "CA"
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "beach",
-      "slug": "beach",
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 800,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "benjamin netanyahu",
+      "slug": "benjamin-netanyahu",
+      "traffic": 800,
+      "geos": [
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "sports",
+      "slug": "sports",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -226,47 +222,51 @@
       ]
     },
     {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 900,
-      "geos": [
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "southampton vs west ham",
-      "slug": "southampton-vs-west-ham",
-      "traffic": 800,
-      "geos": [
-        "NZ",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "cooper flagg girlfriend",
-      "slug": "cooper-flagg-girlfriend",
+      "topic": "avión",
+      "slug": "avion",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vehicle",
-      "slug": "vehicle",
-      "traffic": 1000,
+      "topic": "bulls game",
+      "slug": "bulls-game",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "philly",
-      "slug": "philly",
+      "topic": "jon bernthal",
+      "slug": "jon-bernthal",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "baba miller",
+      "slug": "baba-miller",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lidom",
+      "slug": "lidom",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "philomena lee",
+      "slug": "philomena-lee",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
