@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:01:37+00:00",
+  "updated": "2026-12-30T06:01:25+00:00",
   "items": [
     {
       "topic": "world darts championship darts results",
@@ -7,20 +7,6 @@
       "traffic": 100000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 29500,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "NZ",
-        "SG",
-        "MY",
-        "AE"
       ]
     },
     {
@@ -33,65 +19,58 @@
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 14100,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 25500,
       "geos": [
-        "GB",
-        "IE",
-        "ZA",
-        "PK"
-      ]
-    },
-    {
-      "topic": "tottenham vs brighton & hove albion f.c. standings",
-      "slug": "tottenham-vs-brighton-hove-albion-f-c-standings",
-      "traffic": 12000,
-      "geos": [
+        "SG",
         "PK",
-        "GH"
+        "AE"
       ]
     },
     {
       "topic": "lakers vs rockets",
       "slug": "lakers-vs-rockets",
-      "traffic": 2500,
+      "traffic": 3500,
       "geos": [
         "GB",
         "NZ",
         "SG",
         "ZA",
-        "MY",
+        "NG",
+        "KE",
         "AE",
         "HK"
       ]
     },
     {
-      "topic": "benfica vs sporting",
-      "slug": "benfica-vs-sporting",
-      "traffic": 6500,
+      "topic": "taiwan index",
+      "slug": "taiwan-index",
+      "traffic": 5000,
       "geos": [
-        "NG",
-        "KE",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "leafs",
-      "slug": "leafs",
+      "topic": "gavin mckenna",
+      "slug": "gavin-mckenna",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "josh hazlewood",
-      "slug": "josh-hazlewood",
-      "traffic": 2600,
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
+      "traffic": 1600,
       "geos": [
-        "IN",
-        "AU",
-        "PK"
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
@@ -103,8 +82,27 @@
       ]
     },
     {
-      "topic": "california storms flooding",
-      "slug": "california-storms-flooding",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "topic": "lebron james",
+      "slug": "lebron-james",
+      "traffic": 1600,
+      "geos": [
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "mar a lago",
+      "slug": "mar-a-lago",
       "traffic": 2000,
       "geos": [
         "US"
@@ -119,73 +117,47 @@
       ]
     },
     {
-      "topic": "yes bank share price",
-      "slug": "yes-bank-share-price",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cupid share price",
-      "slug": "cupid-share-price",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "fighter jets collide",
-      "slug": "fighter-jets-collide",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "property",
-      "slug": "property",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "AE"
-      ]
-    },
-    {
       "topic": "devon conway",
       "slug": "devon-conway",
-      "traffic": 1000,
+      "traffic": 1200,
       "geos": [
-        "IN"
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "paula bennett",
-      "slug": "paula-bennett",
+      "topic": "jebtsundamba khutuktu",
+      "slug": "jebtsundamba-khutuktu",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "AU",
+        "SG",
+        "PH",
+        "PK"
       ]
     },
     {
-      "topic": "mavericks vs heat",
-      "slug": "mavericks-vs-heat",
-      "traffic": 700,
+      "topic": "lakers score",
+      "slug": "lakers-score",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "air force vs utah",
+      "slug": "air-force-vs-utah",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "philomena lee",
+      "slug": "philomena-lee",
+      "traffic": 2000,
+      "geos": [
+        "IE"
       ]
     },
     {
@@ -198,10 +170,11 @@
       ]
     },
     {
-      "topic": "england cricket team",
-      "slug": "england-cricket-team",
-      "traffic": 2000,
+      "topic": "josh hazlewood",
+      "slug": "josh-hazlewood",
+      "traffic": 600,
       "geos": [
+        "AU",
         "PK"
       ]
     },
@@ -215,62 +188,83 @@
       ]
     },
     {
-      "topic": "wayne gretzky",
-      "slug": "wayne-gretzky",
+      "topic": "philly",
+      "slug": "philly",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "philomena lee",
-      "slug": "philomena-lee",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "jebtsundamba khutuktu",
-      "slug": "jebtsundamba-khutuktu",
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
       "traffic": 500,
       "geos": [
-        "AU",
-        "SG",
-        "PH"
+        "US"
       ]
     },
     {
-      "topic": "watford f.c. vs wolverhampton wanderers f.c. standings",
-      "slug": "watford-f-c-vs-wolverhampton-wanderers-f-c-standings",
+      "topic": "australia national cricket team vs new zealand national cricket team match scorecard",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team-m",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "travel",
+      "slug": "travel",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "uae new year weather",
+      "slug": "uae-new-year-weather",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "world darts championship 2027",
+      "slug": "world-darts-championship-2027",
       "traffic": 1000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "sagar defence share price",
-      "slug": "sagar-defence-share-price",
+      "topic": "meteor showers",
+      "slug": "meteor-showers",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "scott boland",
-      "slug": "scott-boland",
+      "topic": "fast ds",
+      "slug": "fast-ds",
       "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "zach lavine",
-      "slug": "zach-lavine",
-      "traffic": 300,
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 500,
       "geos": [
-        "US",
-        "PH"
+        "AU"
       ]
     }
   ]
