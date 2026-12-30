@@ -1,116 +1,99 @@
 {
-  "updated": "2026-12-30T07:01:25+00:00",
+  "updated": "2026-12-30T08:01:26+00:00",
   "items": [
-    {
-      "topic": "everton vs man city standings",
-      "slug": "everton-vs-man-city-standings",
-      "traffic": 40000,
-      "geos": [
-        "IE",
-        "KE"
-      ]
-    },
     {
       "topic": "australia national cricket team vs new zealand national cricket team",
       "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 25500,
+      "traffic": 30000,
       "geos": [
-        "SG",
-        "PK",
+        "NZ",
+        "ZA",
         "AE"
       ]
     },
     {
-      "topic": "lakers standings",
-      "slug": "lakers-standings",
-      "traffic": 10000,
+      "topic": "everton vs man city standings",
+      "slug": "everton-vs-man-city-standings",
+      "traffic": 50000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lebron james",
-      "slug": "lebron-james",
-      "traffic": 4100,
-      "geos": [
-        "CA",
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "wtc points table",
-      "slug": "wtc-points-table",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "aaron taylor johnson",
-      "slug": "aaron-taylor-johnson",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
+        "KE"
       ]
     },
     {
       "topic": "lakers vs rockets",
       "slug": "lakers-vs-rockets",
-      "traffic": 2500,
+      "traffic": 2400,
       "geos": [
         "ZA",
         "NG",
         "KE",
-        "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "singapore electricity rates q1 2027",
-      "slug": "singapore-electricity-rates-q1-2027",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "louisville vs auburn prediction",
-      "slug": "louisville-vs-auburn-prediction",
+      "topic": "wendy's",
+      "slug": "wendy-s",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
-      "traffic": 1600,
+      "topic": "donnie walsh",
+      "slug": "donnie-walsh",
+      "traffic": 1500,
       "geos": [
-        "NZ",
-        "ZA",
-        "NG",
-        "KE",
-        "AE"
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "nse sagar defence engineering",
+      "slug": "nse-sagar-defence-engineering",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lebron james",
+      "slug": "lebron-james",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "philomena lee",
       "slug": "philomena-lee",
-      "traffic": 2100,
+      "traffic": 2000,
       "geos": [
-        "GB",
         "IE"
       ]
     },
     {
-      "topic": "quentin grimes",
-      "slug": "quentin-grimes",
-      "traffic": 1000,
+      "topic": "self-driving car",
+      "slug": "self-driving-car",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AE"
+      ]
+    },
+    {
+      "topic": "sharjah",
+      "slug": "sharjah",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "abu dhabi rental index rules",
+      "slug": "abu-dhabi-rental-index-rules",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -122,52 +105,75 @@
       ]
     },
     {
-      "topic": "darts results yesterday",
-      "slug": "darts-results-yesterday",
-      "traffic": 1000,
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
+      "traffic": 1100,
       "geos": [
-        "GB"
+        "ZA",
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "ricky morton",
-      "slug": "ricky-morton",
-      "traffic": 1000,
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 1100,
       "geos": [
-        "GB"
+        "IE",
+        "ZA",
+        "PK"
       ]
     },
     {
-      "topic": "22k gold rate december 30",
-      "slug": "22k-gold-rate-december-30",
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "proton",
+      "slug": "proton",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "patanjali share price",
+      "slug": "patanjali-share-price",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "keith urban message faith margaret",
-      "slug": "keith-urban-message-faith-margaret",
+      "topic": "bullets vs 36ers",
+      "slug": "bullets-vs-36ers",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "janus electric truck fire audit",
-      "slug": "janus-electric-truck-fire-audit",
+      "topic": "jess wilson",
+      "slug": "jess-wilson",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 1500,
+      "topic": "general dynamics f-16 fighting falcon",
+      "slug": "general-dynamics-f-16-fighting-falcon",
+      "traffic": 600,
       "geos": [
-        "NG",
-        "KE"
+        "AU",
+        "ZA",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -179,29 +185,28 @@
       ]
     },
     {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sharjah",
-      "slug": "sharjah",
+      "topic": "el nino water safety warnings",
+      "slug": "el-nino-water-safety-warnings",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "NZ"
       ]
     },
     {
-      "topic": "kailum graves",
-      "slug": "kailum-graves",
-      "traffic": 700,
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 1000,
       "geos": [
-        "IE",
-        "ZA"
+        "IE"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
       ]
     },
     {
@@ -213,19 +218,36 @@
       ]
     },
     {
-      "topic": "proton",
-      "slug": "proton",
+      "topic": "2027",
+      "slug": "2027",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "donnie walsh",
-      "slug": "donnie-walsh",
+      "topic": "thu vs sco",
+      "slug": "thu-vs-sco",
       "traffic": 400,
       "geos": [
-        "GB",
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "tax",
+      "slug": "tax",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dave ramsey",
+      "slug": "dave-ramsey",
+      "traffic": 400,
+      "geos": [
+        "AU",
         "NZ"
       ]
     },
@@ -235,30 +257,6 @@
       "traffic": 1000,
       "geos": [
         "NG"
-      ]
-    },
-    {
-      "topic": "logbook",
-      "slug": "logbook",
-      "traffic": 1000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 500,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     }
   ]

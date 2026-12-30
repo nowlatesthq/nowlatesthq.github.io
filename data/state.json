@@ -1,11 +1,13 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/lebron-james/",
-    "https://nowlatesthq.github.io/how-lebron-james/",
-    "https://nowlatesthq.github.io/ricky-morton/"
+    "https://nowlatesthq.github.io/self-driving-car/",
+    "https://nowlatesthq.github.io/what-is-self-driving-car/",
+    "https://nowlatesthq.github.io/sharjah/",
+    "https://nowlatesthq.github.io/how-sharjah/",
+    "https://nowlatesthq.github.io/storm/"
   ],
   "daily": {
-    "2026-12-30": 24
+    "2026-12-30": 29
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
