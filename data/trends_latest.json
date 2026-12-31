@@ -1,20 +1,10 @@
 {
-  "updated": "2026-12-31T04:01:36+00:00",
+  "updated": "2026-12-31T05:01:18+00:00",
   "items": [
-    {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 72000,
-      "geos": [
-        "IE",
-        "ZA",
-        "GH"
-      ]
-    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 37000,
+      "traffic": 42000,
       "geos": [
         "IE",
         "ZA",
@@ -24,25 +14,56 @@
       ]
     },
     {
+      "topic": "aston villa vs liverpool f.c. standings",
+      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "traffic": 52000,
+      "geos": [
+        "IE",
+        "GH"
+      ]
+    },
+    {
       "topic": "crystal palace f.c. vs afc bournemouth standings",
       "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 22000,
+      "traffic": 22100,
       "geos": [
         "ZA",
         "KE",
+        "PK",
         "GH"
       ]
     },
     {
       "topic": "epl table",
       "slug": "epl-table",
-      "traffic": 14300,
+      "traffic": 12100,
       "geos": [
         "IE",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "ipswich town vs chelsea",
+      "slug": "ipswich-town-vs-chelsea",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "warriors vs rockets",
+      "slug": "warriors-vs-rockets",
+      "traffic": 2600,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
         "ZA",
+        "NG",
         "KE",
         "AE",
-        "GH"
+        "HK"
       ]
     },
     {
@@ -55,41 +76,11 @@
       ]
     },
     {
-      "topic": "washington wizards vs toronto raptors",
-      "slug": "washington-wizards-vs-toronto-raptors",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "kings honours list",
       "slug": "kings-honours-list",
       "traffic": 5000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "yes bank share",
-      "slug": "yes-bank-share",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 2100,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "AE",
-        "HK"
       ]
     },
     {
@@ -101,51 +92,79 @@
       ]
     },
     {
-      "topic": "ball tampering",
-      "slug": "ball-tampering",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "woolworths online ordering restoration timeline",
-      "slug": "woolworths-online-ordering-restoration-timeline",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 2500,
-      "geos": [
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "bulls vs celtics",
-      "slug": "bulls-vs-celtics",
-      "traffic": 900,
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
+      "traffic": 1600,
       "geos": [
         "GB",
         "NZ",
-        "MY"
+        "SG",
+        "ZA",
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "kirk herbstreit",
-      "slug": "kirk-herbstreit",
-      "traffic": 1000,
+      "topic": "upcoming movies 2027",
+      "slug": "upcoming-movies-2027",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl mock draft 2027",
-      "slug": "nfl-mock-draft-2027",
+      "topic": "cfb",
+      "slug": "cfb",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jalen brunson",
+      "slug": "jalen-brunson",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "PH"
+      ]
+    },
+    {
+      "topic": "samsung galaxy s27 pro",
+      "slug": "samsung-galaxy-s27-pro",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "leafs",
+      "slug": "leafs",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dejounte murray",
+      "slug": "dejounte-murray",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "miles bridges",
+      "slug": "miles-bridges",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "devin booker",
+      "slug": "devin-booker",
       "traffic": 1000,
       "geos": [
         "US"
@@ -168,54 +187,73 @@
       ]
     },
     {
-      "topic": "malevy leons",
-      "slug": "malevy-leons",
-      "traffic": 1200,
+      "topic": "warriors schedule",
+      "slug": "warriors-schedule",
+      "traffic": 2000,
       "geos": [
-        "US",
         "PH"
       ]
     },
     {
-      "topic": "ball drop",
-      "slug": "ball-drop",
-      "traffic": 1000,
+      "topic": "bayi",
+      "slug": "bayi",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "kitco metals inc.",
-      "slug": "kitco-metals-inc",
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "florian wirtz",
+      "slug": "florian-wirtz",
+      "traffic": 1100,
+      "geos": [
+        "IE",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "horoscope today",
+      "slug": "horoscope-today",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tva",
-      "slug": "tva",
+      "topic": "mount washington",
+      "slug": "mount-washington",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "nathan lyon india series selection",
-      "slug": "nathan-lyon-india-series-selection",
+      "topic": "ball tampering",
+      "slug": "ball-tampering",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "suns vs 76ers",
-      "slug": "suns-vs-76ers",
-      "traffic": 600,
+      "topic": "bulls vs celtics",
+      "slug": "bulls-vs-celtics",
+      "traffic": 700,
       "geos": [
         "GB",
-        "NZ",
-        "SG"
+        "NZ"
       ]
     },
     {
@@ -232,42 +270,6 @@
       "traffic": 2000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "amen thompson",
-      "slug": "amen-thompson",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "florian wirtz",
-      "slug": "florian-wirtz",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "epl top scorers",
-      "slug": "epl-top-scorers",
-      "traffic": 1200,
-      "geos": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "mike brown",
-      "slug": "mike-brown",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     }
   ]
