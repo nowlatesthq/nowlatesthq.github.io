@@ -1,11 +1,14 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/premier-league-standings/",
-    "https://nowlatesthq.github.io/lottery/",
-    "https://nowlatesthq.github.io/who-is-lottery-winners/"
+    "https://nowlatesthq.github.io/new-year-s-eve/",
+    "https://nowlatesthq.github.io/how-new-year-s-eve/",
+    "https://nowlatesthq.github.io/premier-league-table/",
+    "https://nowlatesthq.github.io/yes-bank-share/",
+    "https://nowlatesthq.github.io/what-is-yes-bank-share-future/",
+    "https://nowlatesthq.github.io/who-buy-yes-bank-share/"
   ],
   "daily": {
-    "2026-12-31": 13
+    "2026-12-31": 19
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
