@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-31T20:01:39+00:00",
+  "updated": "2026-12-31T21:01:38+00:00",
   "items": [
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 129200,
+      "traffic": 34200,
       "geos": [
-        "AU",
         "NZ",
         "SG",
         "MY",
@@ -18,12 +17,11 @@
     {
       "topic": "hornets vs spurs",
       "slug": "hornets-vs-spurs",
-      "traffic": 13700,
+      "traffic": 5400,
       "geos": [
         "AU",
         "NZ",
         "SG",
-        "PH",
         "IE",
         "ZA",
         "MY",
@@ -35,20 +33,12 @@
       ]
     },
     {
-      "topic": "bucks vs hawks",
-      "slug": "bucks-vs-hawks",
-      "traffic": 10200,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 25000,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "stock market futures",
-      "slug": "stock-market-futures",
-      "traffic": 10000,
-      "geos": [
-        "US"
+        "IE",
+        "KE"
       ]
     },
     {
@@ -57,38 +47,6 @@
       "traffic": 20000,
       "geos": [
         "IE"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "prince george christmas walkabout shuffle",
-      "slug": "prince-george-christmas-walkabout-shuffle",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "magic vs pacers",
-      "slug": "magic-vs-pacers",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "abu dhabi",
-      "slug": "abu-dhabi",
-      "traffic": 5000,
-      "geos": [
-        "AE"
       ]
     },
     {
@@ -103,44 +61,52 @@
       ]
     },
     {
-      "topic": "spirit movie sandeep reddy vanga",
-      "slug": "spirit-movie-sandeep-reddy-vanga",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
       "topic": "william, prince of wales",
       "slug": "william-prince-of-wales",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "gta 6 new patch",
-      "slug": "gta-6-new-patch",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "terry smith",
-      "slug": "terry-smith",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christian anderson jr.",
-      "slug": "christian-anderson-jr",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "AU"
+      ]
+    },
+    {
+      "topic": "cyber threats emergency virginia",
+      "slug": "cyber-threats-emergency-virginia",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tennessee vs texas a&m",
+      "slug": "tennessee-vs-texas-a-m",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new year countdown",
+      "slug": "new-year-countdown",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "countdown",
+      "slug": "countdown",
+      "traffic": 1200,
+      "geos": [
+        "AE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "pogoda jutro",
+      "slug": "pogoda-jutro",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -160,19 +126,33 @@
       ]
     },
     {
-      "topic": "david reinbacher",
-      "slug": "david-reinbacher",
-      "traffic": 1000,
+      "topic": "cavaliers vs clippers",
+      "slug": "cavaliers-vs-clippers",
+      "traffic": 700,
       "geos": [
-        "CA"
+        "IN",
+        "AU",
+        "PH"
       ]
     },
     {
-      "topic": "latest news",
-      "slug": "latest-news",
-      "traffic": 1000,
+      "topic": "新年快乐2027",
+      "slug": "2027",
+      "traffic": 600,
       "geos": [
-        "AU"
+        "SG",
+        "IE",
+        "MY",
+        "HK"
+      ]
+    },
+    {
+      "topic": "charles iii",
+      "slug": "charles-iii",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "NZ"
       ]
     },
     {
@@ -186,85 +166,110 @@
       ]
     },
     {
-      "topic": "stony brook basketball",
-      "slug": "stony-brook-basketball",
+      "topic": "aurora forecast",
+      "slug": "aurora-forecast",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "texas vs georgia",
-      "slug": "texas-vs-georgia",
+      "topic": "carter bryant",
+      "slug": "carter-bryant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "income insurance",
-      "slug": "income-insurance",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "supervalu opening hours",
-      "slug": "supervalu-opening-hours",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "al kholood vs al-hazem f.c. standings",
-      "slug": "al-kholood-vs-al-hazem-f-c-standings",
-      "traffic": 1000,
-      "geos": [
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "aircraft pilot",
-      "slug": "aircraft-pilot",
-      "traffic": 600,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "sean penn",
-      "slug": "sean-penn",
+      "topic": "busted",
+      "slug": "busted",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sipho mbule scores for zakho",
-      "slug": "sipho-mbule-scores-for-zakho",
+      "topic": "t",
+      "slug": "t",
       "traffic": 1000,
       "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "hawks vs bucks",
+      "slug": "hawks-vs-bucks",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "PH"
+      ]
+    },
+    {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lane hutson",
+      "slug": "lane-hutson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nollywood",
+      "slug": "nollywood",
+      "traffic": 1000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "petrol price today",
+      "slug": "petrol-price-today",
+      "traffic": 1000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 400,
+      "geos": [
+        "SG",
         "ZA"
       ]
     },
     {
-      "topic": "chez gérard fabreville",
-      "slug": "chez-gerard-fabreville",
-      "traffic": 500,
+      "topic": "car",
+      "slug": "car",
+      "traffic": 600,
       "geos": [
-        "CA"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "canadien de montreal",
-      "slug": "canadien-de-montreal",
+      "topic": "time",
+      "slug": "time",
       "traffic": 500,
       "geos": [
-        "CA"
+        "SG"
+      ]
+    },
+    {
+      "topic": "rain new year concert myanmar",
+      "slug": "rain-new-year-concert-myanmar",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     }
   ]
