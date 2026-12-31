@@ -1,52 +1,27 @@
 {
-  "updated": "2026-12-31T19:01:17+00:00",
+  "updated": "2026-12-31T20:01:39+00:00",
   "items": [
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 110000,
-      "geos": [
-        "KE",
-        "AE"
-      ]
-    },
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 29000,
+      "traffic": 129200,
       "geos": [
+        "AU",
         "NZ",
         "SG",
         "MY",
+        "PK",
+        "AE",
         "HK"
-      ]
-    },
-    {
-      "topic": "jj gabriel",
-      "slug": "jj-gabriel",
-      "traffic": 25800,
-      "geos": [
-        "CA",
-        "IE",
-        "ZA",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dave",
-      "slug": "dave",
-      "traffic": 20000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "hornets vs spurs",
       "slug": "hornets-vs-spurs",
-      "traffic": 7300,
+      "traffic": 13700,
       "geos": [
         "AU",
+        "NZ",
         "SG",
         "PH",
         "IE",
@@ -55,123 +30,117 @@
         "NG",
         "KE",
         "AE",
+        "HK",
         "GH"
       ]
     },
     {
-      "topic": "adelaide strikers vs melbourne stars",
-      "slug": "adelaide-strikers-vs-melbourne-stars",
+      "topic": "bucks vs hawks",
+      "slug": "bucks-vs-hawks",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "stock market futures",
+      "slug": "stock-market-futures",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "yellow snow warning",
+      "slug": "yellow-snow-warning",
       "traffic": 20000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "prince george christmas walkabout shuffle",
+      "slug": "prince-george-christmas-walkabout-shuffle",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "magic vs pacers",
+      "slug": "magic-vs-pacers",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "abu dhabi",
+      "slug": "abu-dhabi",
+      "traffic": 5000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "jj gabriel",
+      "slug": "jj-gabriel",
+      "traffic": 1600,
+      "geos": [
+        "IE",
+        "ZA",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "spirit movie sandeep reddy vanga",
+      "slug": "spirit-movie-sandeep-reddy-vanga",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "canadiens – lightning",
-      "slug": "canadiens-lightning",
-      "traffic": 10000,
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 1200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "powerball draw 1598 winners",
-      "slug": "powerball-draw-1598-winners",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "al-ittihad vs al-taawoun",
-      "slug": "al-ittihad-vs-al-taawoun",
-      "traffic": 3400,
-      "geos": [
-        "CA",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "penguins vs senators",
-      "slug": "penguins-vs-senators",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "hurricanes vs red wings",
-      "slug": "hurricanes-vs-red-wings",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "new years countdown",
-      "slug": "new-years-countdown",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "canadiens vs lightning",
-      "slug": "canadiens-vs-lightning",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "siya kolisi",
-      "slug": "siya-kolisi",
-      "traffic": 5000,
-      "geos": [
+        "AU",
         "ZA"
       ]
     },
     {
-      "topic": "time",
-      "slug": "time",
-      "traffic": 2500,
-      "geos": [
-        "NZ",
-        "SG",
-        "PK"
-      ]
-    },
-    {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 2200,
-      "geos": [
-        "NZ",
-        "HK"
-      ]
-    },
-    {
-      "topic": "happy new year",
-      "slug": "happy-new-year",
-      "traffic": 2200,
-      "geos": [
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "fireworks for new years near me",
-      "slug": "fireworks-for-new-years-near-me",
+      "topic": "gta 6 new patch",
+      "slug": "gta-6-new-patch",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "terry smith",
+      "slug": "terry-smith",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christian anderson jr.",
+      "slug": "christian-anderson-jr",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -191,57 +160,42 @@
       ]
     },
     {
-      "topic": "is it 2027",
-      "slug": "is-it-2027",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "aaj tak live",
-      "slug": "aaj-tak-live",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "james pearce jr",
-      "slug": "james-pearce-jr",
+      "topic": "david reinbacher",
+      "slug": "david-reinbacher",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "quinn hughes kaia gerber",
-      "slug": "quinn-hughes-kaia-gerber",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "prince",
-      "slug": "prince",
+      "topic": "latest news",
+      "slug": "latest-news",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "cbk co-operative bank restructuring",
-      "slug": "cbk-co-operative-bank-restructuring",
-      "traffic": 2000,
+      "topic": "al-ittihad vs al-taawoun",
+      "slug": "al-ittihad-vs-al-taawoun",
+      "traffic": 900,
       "geos": [
-        "KE"
+        "MY",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "grand theft auto vi likeness lawsuit",
-      "slug": "grand-theft-auto-vi-likeness-lawsuit",
+      "topic": "stony brook basketball",
+      "slug": "stony-brook-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texas vs georgia",
+      "slug": "texas-vs-georgia",
       "traffic": 500,
       "geos": [
         "US"
@@ -256,6 +210,14 @@
       ]
     },
     {
+      "topic": "supervalu opening hours",
+      "slug": "supervalu-opening-hours",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "al kholood vs al-hazem f.c. standings",
       "slug": "al-kholood-vs-al-hazem-f-c-standings",
       "traffic": 1000,
@@ -265,14 +227,44 @@
       ]
     },
     {
-      "topic": "新年快乐2027",
-      "slug": "2027",
+      "topic": "aircraft pilot",
+      "slug": "aircraft-pilot",
+      "traffic": 600,
+      "geos": [
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "sean penn",
+      "slug": "sean-penn",
       "traffic": 500,
       "geos": [
-        "SG",
-        "MY",
-        "HK",
-        "HK"
+        "GB"
+      ]
+    },
+    {
+      "topic": "sipho mbule scores for zakho",
+      "slug": "sipho-mbule-scores-for-zakho",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "chez gérard fabreville",
+      "slug": "chez-gerard-fabreville",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "canadien de montreal",
+      "slug": "canadien-de-montreal",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     }
   ]
