@@ -1,30 +1,55 @@
 {
-  "updated": "2026-12-31T11:01:25+00:00",
+  "updated": "2026-12-31T12:01:27+00:00",
   "items": [
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 25000,
+      "topic": "adelaide strikers vs melbourne stars standings",
+      "slug": "adelaide-strikers-vs-melbourne-stars-standings",
+      "traffic": 17200,
       "geos": [
-        "KE",
+        "IN",
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 20000,
+      "geos": [
         "GH"
       ]
     },
     {
-      "topic": "crystal palace f.c. vs afc bournemouth standings",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 12000,
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 10000,
       "geos": [
-        "KE",
-        "GH"
+        "NZ"
       ]
     },
     {
-      "topic": "toronto maple leafs vs los angeles kings",
-      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
+      "topic": "wellington fireworks",
+      "slug": "wellington-fireworks",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "veille du jour de l'an",
+      "slug": "veille-du-jour-de-l-an",
       "traffic": 5000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs afc bournemouth",
+      "slug": "crystal-palace-f-c-vs-afc-bournemouth",
+      "traffic": 10000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -36,19 +61,11 @@
       ]
     },
     {
-      "topic": "fulham f.c. vs arsenal f.c. standings",
-      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
-      "traffic": 10000,
+      "topic": "seth rogen wife",
+      "slug": "seth-rogen-wife",
+      "traffic": 2000,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "activesg",
-      "slug": "activesg",
-      "traffic": 5000,
-      "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -60,6 +77,24 @@
       ]
     },
     {
+      "topic": "january fuel price projections",
+      "slug": "january-fuel-price-projections",
+      "traffic": 5000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "judgment",
+      "slug": "judgment",
+      "traffic": 1400,
+      "geos": [
+        "AU",
+        "GB",
+        "IE"
+      ]
+    },
+    {
       "topic": "aston villa vs liverpool f.c. standings",
       "slug": "aston-villa-vs-liverpool-f-c-standings",
       "traffic": 5000,
@@ -68,28 +103,11 @@
       ]
     },
     {
-      "topic": "powerball",
-      "slug": "powerball",
-      "traffic": 2000,
+      "topic": "frontier airlines",
+      "slug": "frontier-airlines",
+      "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "matthew spoors",
-      "slug": "matthew-spoors",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "PK"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -101,43 +119,24 @@
       ]
     },
     {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 1700,
+      "topic": "bono",
+      "slug": "bono",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "KE",
-        "GH"
+        "IE"
       ]
     },
     {
-      "topic": "new years countdown",
-      "slug": "new-years-countdown",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "housing",
-      "slug": "housing",
+      "topic": "eamonn holmes",
+      "slug": "eamonn-holmes",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "supermarket",
-      "slug": "supermarket",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "january fuel price projections",
-      "slug": "january-fuel-price-projections",
+      "topic": "dollar",
+      "slug": "dollar",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -146,6 +145,14 @@
     {
       "topic": "mstar",
       "slug": "mstar",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "umno walkout claims denied",
+      "slug": "umno-walkout-claims-denied",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -162,32 +169,32 @@
       ]
     },
     {
-      "topic": "abc",
-      "slug": "abc",
+      "topic": "brandin podziemski",
+      "slug": "brandin-podziemski",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "raast",
-      "slug": "raast",
+      "topic": "big bash league",
+      "slug": "big-bash-league",
       "traffic": 2000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "man utd",
-      "slug": "man-utd",
+      "topic": "crystal palace f.c. vs afc bournemouth standings",
+      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "premier league table",
+      "slug": "premier-league-table",
       "traffic": 2000,
       "geos": [
         "GH"
@@ -202,53 +209,43 @@
       ]
     },
     {
-      "topic": "réveillon du nouvel an",
-      "slug": "reveillon-du-nouvel-an",
-      "traffic": 400,
+      "topic": "time",
+      "slug": "time",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "GB",
-        "AE"
+        "NZ"
       ]
     },
     {
-      "topic": "frontier airlines",
-      "slug": "frontier-airlines",
+      "topic": "2027 south africa public holidays",
+      "slug": "2027-south-africa-public-holidays",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "fitnah",
+      "slug": "fitnah",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "haris rauf",
+      "slug": "haris-rauf",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "china invades taiwan",
-      "slug": "china-invades-taiwan",
+      "topic": "yaxel lendeborg",
+      "slug": "yaxel-lendeborg",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bono",
-      "slug": "bono",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "new year",
-      "slug": "new-year",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "new year 2027",
-      "slug": "new-year-2027",
-      "traffic": 1000,
-      "geos": [
-        "PH"
+        "CA"
       ]
     }
   ]

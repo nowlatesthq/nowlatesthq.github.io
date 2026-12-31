@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Andoni Iraola hails the Villa comeback as a pivotal win that boosts team confidence and highlights Chiesa's impact.",
     "Liverpool stormed back to secure a 5-2 victory against Aston Villa.",
     "The clash saw a massive surge in trending searches across regions like Ghana.",
     "Managers and teams look ahead following the crucial Premier League battle."
@@ -44,6 +45,11 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "Liverpool analysis: Comeback at Villa can be Andoni Iraola's sliding door",
+      "url": "https://www.bbc.com/sport/football/articles/cmp331yd7r5lo",
+      "source": "BBC"
+    },
+    {
       "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
       "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
       "source": "BBC"
@@ -71,8 +77,13 @@
     "credit_url": "https://www.flickr.com/photos/77725780@N00/25015390875"
   },
   "published": "2026-12-31T02:03:18+00:00",
-  "modified": "2026-12-31T02:03:18+00:00",
+  "modified": "2026-12-31T12:01:43+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-31T12:01:43+00:00",
+      "html": "<p>Following Liverpool's dramatic five-goal surge against Aston Villa, fresh analysis suggests this crucial Premier League triumph could mark a pivotal turning point for Andoni Iraola. Speaking in a recent press conference, the manager highlighted the fixture as a vital win that significantly boosts squad confidence.</p><p>Discussions are also circulating around Federico Chiesa and his notable impact on the pitch. Meanwhile, details are still emerging as clubs assess the broader consequences of the match, while Chelsea simultaneously secured a dominant victory over Ipswich in weekend action.</p>"
+    }
+  ]
 }

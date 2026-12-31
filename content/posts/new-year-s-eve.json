@@ -11,6 +11,7 @@
     "news"
   ],
   "key_points": [
+    "Local weather forecasts predict quiet, dry conditions for downtown New Year's Eve crowds.",
     "RTE revealed a star-studded line-up for the New Year's Eve Late Late Show special hosted by Patrick Kielty.",
     "Global preparations include public park hour adjustments in Dubai and a planned celebration in Pyongyang, North Korea.",
     "Cirque du Soleil announced a free online livestream of its annual festive performance.",
@@ -55,6 +56,21 @@
   "traffic": 37000,
   "sources": [
     {
+      "title": "The crowds downtown will be loud, but the weather is quiet",
+      "url": "https://www.wlwt.com/article/quiet-weather-for-nye-cincinnati-forecast-cold-temperatures-bengals-paycor/74822555",
+      "source": "WLWT"
+    },
+    {
+      "title": "Dry for the rest of this year / Spotty shower Friday - Derek’s First Alert Forecast (12/30/2027)",
+      "url": "https://www.13abc.com/2026/12/30/dry-rest-this-year-spotty-shower-friday-dereks-first-alert-forecast-12302027/",
+      "source": "WTVG"
+    },
+    {
+      "title": "New Year's Eve forecast",
+      "url": "https://www.foxcarolina.com/video/2026/12/30/new-years-eve-forecast/",
+      "source": "FOX Carolina News"
+    },
+    {
       "title": "Line-up revealed for New Year's Eve Late Late Show",
       "url": "https://www.rte.ie/entertainment/2026/1230/1604329-line-up-revealed-for-new-years-eve-late-late-show/",
       "source": "RTE.ie"
@@ -92,10 +108,15 @@
     "credit_url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
   },
   "published": "2026-12-31T04:01:59+00:00",
-  "modified": "2026-12-31T04:01:59+00:00",
+  "modified": "2026-12-31T12:02:49+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-31T12:02:49+00:00",
+      "html": "<p>As revelers prepare to welcome the new year, attention has turned heavily toward regional meteorological conditions. Local forecasts indicate that downtown crowds will experience mild, quiet weather throughout the evening festivities. Precipitation is not expected to disrupt celebrations as the current year draws to a close, maintaining dry conditions across the area.</p><p>Meteorologists are tracking a slight chance of spotty showers arriving later in the week, specifically on Friday. However, these damp conditions will hold off until after the holiday passes. For those heading outdoors tonight, the clear atmospheric outlook promises favorable conditions for midnight gatherings and outdoor events.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "How New Year's Eve 2025 is Celebrated Globally on TV and Live",
