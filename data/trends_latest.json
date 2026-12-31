@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:01:26+00:00",
+  "updated": "2026-12-31T15:01:24+00:00",
   "items": [
     {
       "topic": "snow",
@@ -10,37 +10,54 @@
       ]
     },
     {
-      "topic": "live countdown",
-      "slug": "live-countdown",
-      "traffic": 5200,
+      "topic": "chatgpt",
+      "slug": "chatgpt",
+      "traffic": 20000,
       "geos": [
-        "AU",
-        "NZ"
+        "PH"
       ]
     },
     {
-      "topic": "wellington fireworks",
-      "slug": "wellington-fireworks",
+      "topic": "fulham f.c. vs arsenal f.c. standings",
+      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "time",
+      "slug": "time",
+      "traffic": 4200,
+      "geos": [
+        "IN",
+        "NZ",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "gemini ai",
+      "slug": "gemini-ai",
       "traffic": 10000,
       "geos": [
-        "NZ"
+        "PH"
+      ]
+    },
+    {
+      "topic": "new year's countdown",
+      "slug": "new-year-s-countdown",
+      "traffic": 5000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "adelaide strikers vs melbourne stars standings",
       "slug": "adelaide-strikers-vs-melbourne-stars-standings",
-      "traffic": 10500,
+      "traffic": 10000,
       "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "sovereign trust guernsey pilot payout",
-      "slug": "sovereign-trust-guernsey-pilot-payout",
-      "traffic": 5000,
-      "geos": [
-        "GB"
+        "PK"
       ]
     },
     {
@@ -52,35 +69,36 @@
       ]
     },
     {
-      "topic": "kallang fireworks",
-      "slug": "kallang-fireworks",
+      "topic": "str",
+      "slug": "str",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "gemini ai",
-      "slug": "gemini-ai",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "herman mashaba",
-      "slug": "herman-mashaba",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "max dowman",
-      "slug": "max-dowman",
+      "topic": "post office",
+      "slug": "post-office",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "big bash league",
+      "slug": "big-bash-league",
+      "traffic": 5000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -92,44 +110,43 @@
       ]
     },
     {
-      "topic": "small savings schemes interest rates",
-      "slug": "small-savings-schemes-interest-rates",
+      "topic": "uidai email update",
+      "slug": "uidai-email-update",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "gucci kering executive comments backlash",
-      "slug": "gucci-kering-executive-comments-backlash",
+      "topic": "alias rukmini ott release date",
+      "slug": "alias-rukmini-ott-release-date",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
       "topic": "al-ettifaq vs al-fayha",
       "slug": "al-ettifaq-vs-al-fayha",
-      "traffic": 1300,
+      "traffic": 1400,
       "geos": [
-        "US",
-        "ZA",
+        "MY",
         "NG",
+        "KE",
         "AE"
       ]
     },
     {
-      "topic": "pyramids vs national bank",
-      "slug": "pyramids-vs-national-bank",
-      "traffic": 2200,
+      "topic": "the town",
+      "slug": "the-town",
+      "traffic": 1000,
       "geos": [
-        "ZA",
-        "AE"
+        "US"
       ]
     },
     {
-      "topic": "kurten tx",
-      "slug": "kurten-tx",
+      "topic": "crime",
+      "slug": "crime",
       "traffic": 1000,
       "geos": [
         "US"
@@ -144,58 +161,24 @@
       ]
     },
     {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 1200,
+      "topic": "bishop larry duffy steps down",
+      "slug": "bishop-larry-duffy-steps-down",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "ZA"
+        "IE"
       ]
     },
     {
-      "topic": "post office",
-      "slug": "post-office",
+      "topic": "trump iran news",
+      "slug": "trump-iran-news",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "str",
-      "slug": "str",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "fitnah",
-      "slug": "fitnah",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "time",
-      "slug": "time",
-      "traffic": 1100,
-      "geos": [
-        "NZ",
-        "MY"
-      ]
-    },
-    {
-      "topic": "tariff",
-      "slug": "tariff",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "california weather",
-      "slug": "california-weather",
+      "topic": "gucci kering executive comments backlash",
+      "slug": "gucci-kering-executive-comments-backlash",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -210,19 +193,20 @@
       ]
     },
     {
+      "topic": "boeing",
+      "slug": "boeing",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
       "topic": "concert",
       "slug": "concert",
       "traffic": 2000,
       "geos": [
         "NG"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool f.c.",
-      "slug": "aston-villa-vs-liverpool-f-c",
-      "traffic": 2000,
-      "geos": [
-        "KE"
       ]
     },
     {
@@ -242,11 +226,27 @@
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 2000,
+      "topic": "bryant wesco",
+      "slug": "bryant-wesco",
+      "traffic": 500,
       "geos": [
-        "GH"
+        "US"
+      ]
+    },
+    {
+      "topic": "soap opera",
+      "slug": "soap-opera",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new years eve countdown",
+      "slug": "new-years-eve-countdown",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     }
   ]
