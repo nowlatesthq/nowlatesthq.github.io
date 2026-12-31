@@ -1,34 +1,18 @@
 {
-  "updated": "2026-12-31T15:01:24+00:00",
+  "updated": "2026-12-31T16:01:21+00:00",
   "items": [
     {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 20000,
+      "topic": "saws thunderstorm alert kzn",
+      "slug": "saws-thunderstorm-alert-kzn",
+      "traffic": 200000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "chatgpt",
-      "slug": "chatgpt",
-      "traffic": 20000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "fulham f.c. vs arsenal f.c. standings",
-      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
-      "traffic": 20000,
-      "geos": [
-        "GH"
+        "ZA"
       ]
     },
     {
       "topic": "time",
       "slug": "time",
-      "traffic": 4200,
+      "traffic": 9000,
       "geos": [
         "IN",
         "NZ",
@@ -37,68 +21,51 @@
       ]
     },
     {
-      "topic": "gemini ai",
-      "slug": "gemini-ai",
-      "traffic": 10000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "new year's countdown",
-      "slug": "new-year-s-countdown",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adelaide strikers vs melbourne stars standings",
-      "slug": "adelaide-strikers-vs-melbourne-stars-standings",
-      "traffic": 10000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "str",
-      "slug": "str",
+      "topic": "the beast the chase",
+      "slug": "the-beast-the-chase",
       "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "post office",
-      "slug": "post-office",
-      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 1200,
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "NZ"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "collision",
+      "slug": "collision",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl new years eve game",
+      "slug": "nfl-new-years-eve-game",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "countdown",
+      "slug": "countdown",
       "traffic": 5000,
       "geos": [
-        "PK"
+        "PH"
       ]
     },
     {
@@ -110,25 +77,25 @@
       ]
     },
     {
-      "topic": "uidai email update",
-      "slug": "uidai-email-update",
+      "topic": "dear lottery result",
+      "slug": "dear-lottery-result",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "alias rukmini ott release date",
-      "slug": "alias-rukmini-ott-release-date",
+      "topic": "new years count down",
+      "slug": "new-years-count-down",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
       "topic": "al-ettifaq vs al-fayha",
       "slug": "al-ettifaq-vs-al-fayha",
-      "traffic": 1400,
+      "traffic": 1600,
       "geos": [
         "MY",
         "NG",
@@ -137,19 +104,27 @@
       ]
     },
     {
-      "topic": "the town",
-      "slug": "the-town",
+      "topic": "covid news today",
+      "slug": "covid-news-today",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "crime",
-      "slug": "crime",
+      "topic": "doctor doom",
+      "slug": "doctor-doom",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "liam lawson",
+      "slug": "liam-lawson",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -169,16 +144,50 @@
       ]
     },
     {
-      "topic": "trump iran news",
-      "slug": "trump-iran-news",
-      "traffic": 1000,
+      "topic": "pyramids vs national bank",
+      "slug": "pyramids-vs-national-bank",
+      "traffic": 1500,
       "geos": [
-        "GB"
+        "NG",
+        "KE",
+        "AE"
       ]
     },
     {
-      "topic": "gucci kering executive comments backlash",
-      "slug": "gucci-kering-executive-comments-backlash",
+      "topic": "the citizen news",
+      "slug": "the-citizen-news",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "charles iii",
+      "slug": "charles-iii",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bantuan sara 2027",
+      "slug": "bantuan-sara-2027",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "reporter tv",
+      "slug": "reporter-tv",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "order of canada",
+      "slug": "order-of-canada",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -193,20 +202,20 @@
       ]
     },
     {
-      "topic": "boeing",
-      "slug": "boeing",
-      "traffic": 600,
+      "topic": "2026",
+      "slug": "2026",
+      "traffic": 700,
       "geos": [
         "CA",
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "concert",
-      "slug": "concert",
+      "topic": "kalonzo musyoka",
+      "slug": "kalonzo-musyoka",
       "traffic": 2000,
       "geos": [
-        "NG"
+        "KE"
       ]
     },
     {
@@ -218,35 +227,29 @@
       ]
     },
     {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 2000,
+      "topic": "zamalek",
+      "slug": "zamalek",
+      "traffic": 800,
       "geos": [
-        "GH"
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "bryant wesco",
-      "slug": "bryant-wesco",
+      "topic": "upcoming green card changes 2027",
+      "slug": "upcoming-green-card-changes-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "soap opera",
-      "slug": "soap-opera",
+      "topic": "jay leno",
+      "slug": "jay-leno",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "new years eve countdown",
-      "slug": "new-years-eve-countdown",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
       ]
     }
   ]
