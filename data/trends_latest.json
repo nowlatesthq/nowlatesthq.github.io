@@ -1,37 +1,35 @@
 {
-  "updated": "2026-12-31T06:01:24+00:00",
+  "updated": "2026-12-31T07:01:30+00:00",
   "items": [
     {
-      "topic": "warriors",
-      "slug": "warriors",
-      "traffic": 11200,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 100000,
       "geos": [
-        "US",
-        "CA",
-        "PH"
+        "ZA"
       ]
     },
     {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 6300,
+      "topic": "aston villa vs liverpool f.c. standings",
+      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "traffic": 52000,
       "geos": [
-        "CA",
-        "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "KE",
-        "AE",
-        "HK",
+        "IE",
         "GH"
+      ]
+    },
+    {
+      "topic": "houston rockets vs golden state warriors",
+      "slug": "houston-rockets-vs-golden-state-warriors",
+      "traffic": 20000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 20000,
+      "traffic": 30000,
       "geos": [
         "IE",
         "NG",
@@ -39,13 +37,11 @@
       ]
     },
     {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 12100,
+      "topic": "aston villa vs liverpool f.c.",
+      "slug": "aston-villa-vs-liverpool-f-c",
+      "traffic": 20000,
       "geos": [
-        "IE",
-        "KE",
-        "GH"
+        "IE"
       ]
     },
     {
@@ -59,6 +55,28 @@
       ]
     },
     {
+      "topic": "warriors vs rockets",
+      "slug": "warriors-vs-rockets",
+      "traffic": 4200,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "golden state warriors vs houston rockets",
+      "slug": "golden-state-warriors-vs-houston-rockets",
+      "traffic": 10500,
+      "geos": [
+        "IN",
+        "PH"
+      ]
+    },
+    {
       "topic": "premier league table",
       "slug": "premier-league-table",
       "traffic": 12000,
@@ -68,55 +86,74 @@
       ]
     },
     {
-      "topic": "suns vs 76ers",
-      "slug": "suns-vs-76ers",
-      "traffic": 1700,
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 2200,
       "geos": [
         "GB",
-        "NZ",
-        "SG",
-        "ZA",
-        "NG",
-        "AE"
+        "NZ"
       ]
     },
     {
-      "topic": "alex laferriere",
-      "slug": "alex-laferriere",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "district",
-      "slug": "district",
+      "topic": "icici bank",
+      "slug": "icici-bank",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "barry cutler",
-      "slug": "barry-cutler",
+      "topic": "డిసెంబర్ 31",
+      "slug": "31",
       "traffic": 2000,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "veille du jour de l'an",
+      "slug": "veille-du-jour-de-l-an",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "yaxel lendeborg",
+      "slug": "yaxel-lendeborg",
+      "traffic": 1100,
+      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 2500,
+      "topic": "activesg",
+      "slug": "activesg",
+      "traffic": 2000,
       "geos": [
-        "PK",
-        "GH"
+        "SG"
       ]
     },
     {
       "topic": "ahmad zahid hamidi",
       "slug": "ahmad-zahid-hamidi",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore police data breach",
+      "slug": "singapore-police-data-breach",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -139,36 +176,25 @@
       ]
     },
     {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 800,
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "veille du jour de l'an",
-      "slug": "veille-du-jour-de-l-an",
-      "traffic": 1000,
+      "topic": "us impact south africa economy",
+      "slug": "us-impact-south-africa-economy",
+      "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "ZA"
       ]
     },
     {
       "topic": "malevy leons",
       "slug": "malevy-leons",
-      "traffic": 500,
+      "traffic": 600,
       "geos": [
         "CA",
         "AU",
@@ -177,12 +203,29 @@
       ]
     },
     {
-      "topic": "epl top scorers",
-      "slug": "epl-top-scorers",
-      "traffic": 1500,
+      "topic": "commsec international trading security breach",
+      "slug": "commsec-international-trading-security-breach",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "KE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "blake shinn",
+      "slug": "blake-shinn",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -194,83 +237,29 @@
       ]
     },
     {
-      "topic": "armed forces",
-      "slug": "armed-forces",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "topic": "newcastle united f.c. vs nottingham forest standings",
+      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "tia chan",
-      "slug": "tia-chan",
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 800,
+      "geos": [
+        "ZA",
+        "MY",
+        "NG"
+      ]
+    },
+    {
+      "topic": "adam driver",
+      "slug": "adam-driver",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "dunnes",
-      "slug": "dunnes",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "tuanku muhriz",
-      "slug": "tuanku-muhriz",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "january 2027 calendar",
-      "slug": "january-2027-calendar",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "blake shinn",
-      "slug": "blake-shinn",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "assault",
-      "slug": "assault",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "new zealand police",
-      "slug": "new-zealand-police",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     }
   ]
