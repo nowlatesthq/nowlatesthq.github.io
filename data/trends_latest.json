@@ -1,36 +1,60 @@
 {
-  "updated": "2026-12-31T22:01:24+00:00",
+  "updated": "2026-12-31T23:01:25+00:00",
   "items": [
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 43000,
+      "traffic": 16000,
       "geos": [
-        "NZ",
         "SG",
-        "MY",
+        "ZA",
         "KE",
         "AE",
         "HK"
       ]
     },
     {
+      "topic": "nets vs kings",
+      "slug": "nets-vs-kings",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "s&p 500",
+      "slug": "s-p-500",
+      "traffic": 5100,
+      "geos": [
+        "US",
+        "ZA"
+      ]
+    },
+    {
       "topic": "weather tomorrow",
       "slug": "weather-tomorrow",
-      "traffic": 30000,
+      "traffic": 20000,
       "geos": [
-        "IE",
         "KE"
+      ]
+    },
+    {
+      "topic": "andrew scott",
+      "slug": "andrew-scott",
+      "traffic": 5500,
+      "geos": [
+        "GB",
+        "IE"
       ]
     },
     {
       "topic": "hornets vs spurs",
       "slug": "hornets-vs-spurs",
-      "traffic": 2700,
+      "traffic": 2500,
       "geos": [
         "NZ",
         "SG",
-        "IE",
         "MY",
         "KE",
         "AE",
@@ -39,22 +63,14 @@
       ]
     },
     {
-      "topic": "nick minchin",
-      "slug": "nick-minchin",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "timberwolves vs nuggets",
       "slug": "timberwolves-vs-nuggets",
-      "traffic": 1900,
+      "traffic": 2100,
       "geos": [
         "IN",
-        "AU",
+        "NZ",
         "PH",
-        "ZA",
+        "IE",
         "NG",
         "KE"
       ]
@@ -68,173 +84,128 @@
       ]
     },
     {
-      "topic": "new year countdown",
-      "slug": "new-year-countdown",
-      "traffic": 2700,
+      "topic": "elsinore",
+      "slug": "elsinore",
+      "traffic": 2000,
       "geos": [
-        "SG",
+        "GB"
+      ]
+    },
+    {
+      "topic": "chatgpt",
+      "slug": "chatgpt",
+      "traffic": 3000,
+      "geos": [
         "ZA",
         "KE"
       ]
     },
     {
-      "topic": "jj gabriel",
-      "slug": "jj-gabriel",
+      "topic": "avalanche vs mammoth",
+      "slug": "avalanche-vs-mammoth",
       "traffic": 2000,
       "geos": [
-        "IE",
-        "KE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "canadiens de montréal – lightning de tampa bay",
+      "slug": "canadiens-de-montreal-lightning-de-tampa-bay",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "2027 horoscopes",
+      "slug": "2027-horoscopes",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "cavaliers vs clippers",
       "slug": "cavaliers-vs-clippers",
-      "traffic": 1400,
+      "traffic": 1300,
       "geos": [
         "IN",
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "meg ryan",
-      "slug": "meg-ryan",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lsu football",
-      "slug": "lsu-football",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lightning",
-      "slug": "lightning",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 1500,
-      "geos": [
-        "KE",
-        "AE"
+        "PH",
+        "NG"
       ]
     },
     {
       "topic": "hawks vs bucks",
       "slug": "hawks-vs-bucks",
-      "traffic": 900,
+      "traffic": 1300,
       "geos": [
         "IN",
-        "AU",
-        "PH"
+        "PH",
+        "NG"
       ]
     },
     {
-      "topic": "hari tahun baru",
-      "slug": "hari-tahun-baru",
+      "topic": "nancy mace lodging reimbursement report",
+      "slug": "nancy-mace-lodging-reimbursement-report",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "john david baker",
+      "slug": "john-david-baker",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malay mail",
+      "slug": "malay-mail",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "john howard",
-      "slug": "john-howard",
-      "traffic": 1000,
+      "topic": "pacers vs magic",
+      "slug": "pacers-vs-magic",
+      "traffic": 1200,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "新年快乐2027",
-      "slug": "2027",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY",
-        "HK",
-        "HK"
-      ]
-    },
-    {
-      "topic": "abc",
-      "slug": "abc",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lee zeldin",
-      "slug": "lee-zeldin",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "svengoolie",
-      "slug": "svengoolie",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "amare thomas",
-      "slug": "amare-thomas",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bahrain",
-      "slug": "bahrain",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new year fireworks near me",
-      "slug": "new-year-fireworks-near-me",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "t",
-      "slug": "t",
-      "traffic": 1000,
-      "geos": [
+        "AU",
         "PH"
       ]
     },
     {
-      "topic": "countdown to 2027",
-      "slug": "countdown-to-2027",
+      "topic": "conceptia technologies ipo allotment",
+      "slug": "conceptia-technologies-ipo-allotment",
       "traffic": 1000,
       "geos": [
-        "ZA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "petrol price today",
+      "slug": "petrol-price-today",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "mary bell",
+      "slug": "mary-bell",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "AU"
       ]
     },
     {
       "topic": "new year countdown 2027",
       "slug": "new-year-countdown-2027",
-      "traffic": 600,
+      "traffic": 900,
       "geos": [
         "ZA",
         "KE",
@@ -242,32 +213,56 @@
       ]
     },
     {
-      "topic": "movies",
-      "slug": "movies",
+      "topic": "andrea bocelli",
+      "slug": "andrea-bocelli",
       "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "classement canadiens de montréal",
-      "slug": "classement-canadiens-de-montreal",
+      "topic": "pete golding",
+      "slug": "pete-golding",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore cybersecurity breach",
+      "slug": "singapore-cybersecurity-breach",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "hari tahun baru",
+      "slug": "hari-tahun-baru",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "automobiliste",
+      "slug": "automobiliste",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "nhl score",
-      "slug": "nhl-score",
+      "topic": "anderson cooper",
+      "slug": "anderson-cooper",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "product recall",
-      "slug": "product-recall",
+      "topic": "lhjmq",
+      "slug": "lhjmq",
       "traffic": 500,
       "geos": [
         "CA"
