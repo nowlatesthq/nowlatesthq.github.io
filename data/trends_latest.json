@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-31T18:01:22+00:00",
+  "updated": "2026-12-31T19:01:17+00:00",
   "items": [
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 110000,
+      "geos": [
+        "KE",
+        "AE"
+      ]
+    },
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 117000,
+      "traffic": 29000,
       "geos": [
-        "AU",
         "NZ",
         "SG",
         "MY",
@@ -14,19 +22,55 @@
       ]
     },
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 50000,
+      "topic": "jj gabriel",
+      "slug": "jj-gabriel",
+      "traffic": 25800,
       "geos": [
-        "AE"
+        "CA",
+        "IE",
+        "ZA",
+        "KE",
+        "GH"
       ]
     },
     {
-      "topic": "james pearce jr",
-      "slug": "james-pearce-jr",
-      "traffic": 10500,
+      "topic": "dave",
+      "slug": "dave",
+      "traffic": 20000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 7300,
+      "geos": [
+        "AU",
+        "SG",
+        "PH",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "adelaide strikers vs melbourne stars",
+      "slug": "adelaide-strikers-vs-melbourne-stars",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "canadiens – lightning",
+      "slug": "canadiens-lightning",
+      "traffic": 10000,
+      "geos": [
         "CA"
       ]
     },
@@ -39,36 +83,11 @@
       ]
     },
     {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "andy cohen engaged",
-      "slug": "andy-cohen-engaged",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "al-ittihad vs al-taawoun",
       "slug": "al-ittihad-vs-al-taawoun",
-      "traffic": 3300,
+      "traffic": 3400,
       "geos": [
-        "GB",
-        "ZA",
+        "CA",
         "MY",
         "NG",
         "KE",
@@ -78,14 +97,21 @@
       ]
     },
     {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
-      "traffic": 2900,
+      "topic": "penguins vs senators",
+      "slug": "penguins-vs-senators",
+      "traffic": 3000,
       "geos": [
-        "IN",
-        "AU",
-        "GB",
-        "PH"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "hurricanes vs red wings",
+      "slug": "hurricanes-vs-red-wings",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -97,116 +123,63 @@
       ]
     },
     {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 2700,
-      "geos": [
-        "NZ",
-        "SG",
-        "HK"
-      ]
-    },
-    {
-      "topic": "duke clark",
-      "slug": "duke-clark",
+      "topic": "canadiens vs lightning",
+      "slug": "canadiens-vs-lightning",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "abu dhabi",
-      "slug": "abu-dhabi",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "AE"
-      ]
-    },
-    {
-      "topic": "新年快乐2027",
-      "slug": "2027",
-      "traffic": 1500,
-      "geos": [
-        "SG",
-        "SG",
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "william, prince of wales",
-      "slug": "william-prince-of-wales",
-      "traffic": 2200,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "rain new year concert myanmar",
-      "slug": "rain-new-year-concert-myanmar",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "spurs vs hornets",
-      "slug": "spurs-vs-hornets",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "time",
-      "slug": "time",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "gator game",
-      "slug": "gator-game",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "happy new year",
-      "slug": "happy-new-year",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "meg ryan",
-      "slug": "meg-ryan",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "siya kolisi",
       "slug": "siya-kolisi",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "thabo mngomeni",
-      "slug": "thabo-mngomeni",
+      "topic": "time",
+      "slug": "time",
+      "traffic": 2500,
+      "geos": [
+        "NZ",
+        "SG",
+        "PK"
+      ]
+    },
+    {
+      "topic": "countdown",
+      "slug": "countdown",
+      "traffic": 2200,
+      "geos": [
+        "NZ",
+        "HK"
+      ]
+    },
+    {
+      "topic": "happy new year",
+      "slug": "happy-new-year",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "fireworks for new years near me",
+      "slug": "fireworks-for-new-years-near-me",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hari tahun baru",
+      "slug": "hari-tahun-baru",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "MY"
       ]
     },
     {
@@ -218,11 +191,36 @@
       ]
     },
     {
-      "topic": "horror movies",
-      "slug": "horror-movies",
+      "topic": "is it 2027",
+      "slug": "is-it-2027",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "aaj tak live",
+      "slug": "aaj-tak-live",
       "traffic": 1000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "james pearce jr",
+      "slug": "james-pearce-jr",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "quinn hughes kaia gerber",
+      "slug": "quinn-hughes-kaia-gerber",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -242,27 +240,39 @@
       ]
     },
     {
-      "topic": "crystal palace f.c. vs afc bournemouth standings",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "sandra bullock",
-      "slug": "sandra-bullock",
+      "topic": "grand theft auto vi likeness lawsuit",
+      "slug": "grand-theft-auto-vi-likeness-lawsuit",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anthony colandrea",
-      "slug": "anthony-colandrea",
+      "topic": "income insurance",
+      "slug": "income-insurance",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "al kholood vs al-hazem f.c. standings",
+      "slug": "al-kholood-vs-al-hazem-f-c-standings",
+      "traffic": 1000,
+      "geos": [
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "新年快乐2027",
+      "slug": "2027",
       "traffic": 500,
       "geos": [
-        "US"
+        "SG",
+        "MY",
+        "HK",
+        "HK"
       ]
     }
   ]
