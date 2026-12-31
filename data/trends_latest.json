@@ -1,22 +1,30 @@
 {
-  "updated": "2026-12-31T08:01:23+00:00",
+  "updated": "2026-12-31T09:01:20+00:00",
   "items": [
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 35000,
+      "traffic": 25000,
       "geos": [
         "IE",
-        "NG",
         "GH"
       ]
     },
     {
-      "topic": "toronto maple leafs vs los angeles kings",
-      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
-      "traffic": 10000,
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 25000,
       "geos": [
-        "CA"
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool f.c.",
+      "slug": "aston-villa-vs-liverpool-f-c",
+      "traffic": 20000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -26,6 +34,42 @@
       "geos": [
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "score",
+      "slug": "score",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "str vs sta",
+      "slug": "str-vs-sta",
+      "traffic": 3200,
+      "geos": [
+        "IN",
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "central coast mariners vs melbourne city fc",
+      "slug": "central-coast-mariners-vs-melbourne-city-fc",
+      "traffic": 2400,
+      "geos": [
+        "AU",
+        "NZ",
+        "SG"
       ]
     },
     {
@@ -41,38 +85,29 @@
       ]
     },
     {
-      "topic": "new year's eve 2027",
-      "slug": "new-year-s-eve-2027",
-      "traffic": 1600,
+      "topic": "ong ye kung",
+      "slug": "ong-ye-kung",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "ZA",
-        "MY",
-        "NG"
+        "SG"
       ]
     },
     {
-      "topic": "hotel",
-      "slug": "hotel",
-      "traffic": 2000,
+      "topic": "activesg",
+      "slug": "activesg",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "royal",
-      "slug": "royal",
-      "traffic": 2000,
+      "topic": "ben stokes",
+      "slug": "ben-stokes",
+      "traffic": 1300,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "norwich city f.c.",
-      "slug": "norwich-city-f-c",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "IN",
+        "AU",
+        "PK"
       ]
     },
     {
@@ -84,6 +119,14 @@
       ]
     },
     {
+      "topic": "avalanche",
+      "slug": "avalanche",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "veille du jour de l'an",
       "slug": "veille-du-jour-de-l-an",
       "traffic": 2000,
@@ -92,41 +135,27 @@
       ]
     },
     {
-      "topic": "central coast mariners vs melbourne city fc",
-      "slug": "central-coast-mariners-vs-melbourne-city-fc",
-      "traffic": 1200,
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 1400,
       "geos": [
-        "IN",
-        "AU"
+        "CA",
+        "ZA",
+        "MY",
+        "NG"
       ]
     },
     {
-      "topic": "activesg",
-      "slug": "activesg",
+      "topic": "liam lawson",
+      "slug": "liam-lawson",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "NZ"
       ]
     },
     {
       "topic": "ahmad zahid hamidi",
       "slug": "ahmad-zahid-hamidi",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "singapore police data breach",
-      "slug": "singapore-police-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "malaysia myniise app update",
-      "slug": "malaysia-myniise-app-update",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -141,43 +170,27 @@
       ]
     },
     {
-      "topic": "ryan joyce",
-      "slug": "ryan-joyce",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "dog",
-      "slug": "dog",
+      "topic": "martin schindler",
+      "slug": "martin-schindler",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "golden state warriors vs houston rockets",
-      "slug": "golden-state-warriors-vs-houston-rockets",
-      "traffic": 2000,
+      "topic": "british gas",
+      "slug": "british-gas",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
-      "topic": "us impact south africa economy",
-      "slug": "us-impact-south-africa-economy",
+      "topic": "nba golden state warriors",
+      "slug": "nba-golden-state-warriors",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PH"
       ]
     },
     {
@@ -189,70 +202,60 @@
       ]
     },
     {
-      "topic": "str vs sta",
-      "slug": "str-vs-sta",
-      "traffic": 700,
+      "topic": "umno walkout claims denied",
+      "slug": "umno-walkout-claims-denied",
+      "traffic": 2000,
       "geos": [
-        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "craig overton",
+      "slug": "craig-overton",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "brandin podziemski",
+      "slug": "brandin-podziemski",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 1000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "neetu kapoor",
-      "slug": "neetu-kapoor",
-      "traffic": 2000,
+      "topic": "scuderia ferrari",
+      "slug": "scuderia-ferrari",
+      "traffic": 1100,
       "geos": [
-        "PK"
+        "IE",
+        "ZA"
       ]
     },
     {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
       "traffic": 2000,
       "geos": [
-        "GH"
+        "NG"
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "epl",
-      "slug": "epl",
+      "topic": "chizaram ezenwata",
+      "slug": "chizaram-ezenwata",
       "traffic": 2000,
       "geos": [
         "GH"
-      ]
-    },
-    {
-      "topic": "surgeon",
-      "slug": "surgeon",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "suns vs 76ers",
-      "slug": "suns-vs-76ers",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "NG",
-        "AE"
       ]
     }
   ]

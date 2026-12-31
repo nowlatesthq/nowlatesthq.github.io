@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Manager Andoni Iraola hails the dramatic comeback win against Aston Villa as a potential turning point for the squad.",
     "Liverpool pulled off a stunning 5-2 victory after trailing by two goals against Aston Villa.",
     "Tyrone Mings received a red card, turning the momentum of the match entirely.",
     "Dominik Szoboszlai orchestrated the comeback while Florian Wirtz and Chiesa shone.",
@@ -51,6 +52,21 @@
   "traffic": 7000,
   "sources": [
     {
+      "title": "Liverpool analysis: Comeback at Villa can be Andoni Iraola's sliding door",
+      "url": "https://www.bbc.com/sport/football/articles/cmp331yd7r5lo",
+      "source": "BBC"
+    },
+    {
+      "title": "Andoni Iraola press conference | Villa an 'important' win, Chiesa impact, confidence and more",
+      "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-aston-villa-2-5-liverpool-premier-league",
+      "source": "Liverpool FC"
+    },
+    {
+      "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+      "url": "https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt?page=2",
+      "source": "BBC"
+    },
+    {
       "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
       "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
       "source": "Sky Sports"
@@ -88,10 +104,15 @@
     "credit_url": ""
   },
   "published": "2026-12-31T00:03:21+00:00",
-  "modified": "2026-12-31T00:03:21+00:00",
+  "modified": "2026-12-31T09:01:22+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-31T09:01:22+00:00",
+      "html": "<p>Following Liverpool's dramatic five-goal surge against Aston Villa, manager Andoni Iraola has pointed to the remarkable turnaround as a potential defining moment for his side. In his post-match press conference, Iraola highlighted the crucial impact of Chiesa and emphasized how the hard-fought victory has injected a fresh wave of confidence into the squad.</p><p>While details are still emerging from the manager's full remarks, analysts are already echoing his sentiments, viewing the fixture as a critical turning point following a chaotic Premier League weekend that also saw Chelsea dominate Ipswich. The club's ability to completely flip the script after falling behind by two goals continues to dominate sports discussion as the team looks to harness this newfound momentum.</p>"
+    }
+  ],
   "followups": [
     {
       "title": "Aston Villa vs Liverpool F.C. Stats: Reds' Comeback Win",
