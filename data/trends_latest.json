@@ -1,27 +1,25 @@
 {
-  "updated": "2026-12-31T01:01:28+00:00",
+  "updated": "2026-12-31T02:01:26+00:00",
   "items": [
     {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 49000,
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
+      "traffic": 37000,
       "geos": [
-        "NZ",
-        "SG",
+        "IE",
         "ZA",
-        "MY",
+        "NG",
+        "KE",
         "GH"
       ]
     },
     {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
-      "traffic": 26100,
+      "topic": "crystal palace f.c. vs afc bournemouth standings",
+      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
+      "traffic": 32500,
       "geos": [
-        "CA",
-        "IE",
+        "SG",
         "ZA",
-        "NG",
         "KE",
         "GH"
       ]
@@ -39,67 +37,49 @@
       ]
     },
     {
-      "topic": "aston villa vs liverpool f.c.",
-      "slug": "aston-villa-vs-liverpool-f-c",
-      "traffic": 20000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 12600,
+      "topic": "aston villa vs liverpool f.c. standings",
+      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "traffic": 10000,
       "geos": [
         "NZ",
-        "KE",
+        "SG",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "oilers vs bruins",
-      "slug": "oilers-vs-bruins",
+      "topic": "bruins score",
+      "slug": "bruins-score",
       "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ipswich town vs chelsea",
-      "slug": "ipswich-town-vs-chelsea",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "youtube tv",
-      "slug": "youtube-tv",
-      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "crystal palace f.c. vs afc bournemouth standings",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 4400,
+      "topic": "kings honours list",
+      "slug": "kings-honours-list",
+      "traffic": 10000,
       "geos": [
-        "SG",
-        "IE",
-        "ZA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "newcastle united f.c. vs nottingham forest standings",
+      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
+      "traffic": 12000,
+      "geos": [
         "KE",
-        "AE",
         "GH"
       ]
     },
     {
-      "topic": "wizards vs raptors",
-      "slug": "wizards-vs-raptors",
-      "traffic": 5000,
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 7500,
       "geos": [
-        "CA"
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -111,6 +91,14 @@
       ]
     },
     {
+      "topic": "new zealand police websites offline",
+      "slug": "new-zealand-police-websites-offline",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "maybank singapore banking security flaws",
       "slug": "maybank-singapore-banking-security-flaws",
       "traffic": 5000,
@@ -119,69 +107,34 @@
       ]
     },
     {
-      "topic": "harry hamlin",
-      "slug": "harry-hamlin",
+      "topic": "kraken vs canucks",
+      "slug": "kraken-vs-canucks",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "tnt",
-      "slug": "tnt",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pistons vs pelicans",
-      "slug": "pistons-vs-pelicans",
-      "traffic": 1300,
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
+      "traffic": 1500,
       "geos": [
         "AU",
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "bulls vs celtics",
-      "slug": "bulls-vs-celtics",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB",
         "PH"
       ]
     },
     {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "duke vs georgia tech",
-      "slug": "duke-vs-georgia-tech",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anderson cooper",
-      "slug": "anderson-cooper",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new zealand police websites offline",
-      "slug": "new-zealand-police-websites-offline",
+      "topic": "australia national cricket team",
+      "slug": "australia-national-cricket-team",
       "traffic": 2000,
       "geos": [
         "NZ"
@@ -204,6 +157,15 @@
       ]
     },
     {
+      "topic": "dunnes stores",
+      "slug": "dunnes-stores",
+      "traffic": 1200,
+      "geos": [
+        "GB",
+        "IE"
+      ]
+    },
+    {
       "topic": "florian wirtz",
       "slug": "florian-wirtz",
       "traffic": 1000,
@@ -215,15 +177,6 @@
       ]
     },
     {
-      "topic": "dunnes stores",
-      "slug": "dunnes-stores",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
       "topic": "the secret genius of the traitors",
       "slug": "the-secret-genius-of-the-traitors",
       "traffic": 1000,
@@ -232,30 +185,20 @@
       ]
     },
     {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "raptors vs wizards",
-      "slug": "raptors-vs-wizards",
-      "traffic": 600,
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 1000,
       "geos": [
         "AU",
-        "GB"
+        "PH"
       ]
     },
     {
-      "topic": "fulham f.c. vs arsenal f.c. standings",
-      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
-      "traffic": 2000,
+      "topic": "31 december 2026",
+      "slug": "31-december-2026",
+      "traffic": 1000,
       "geos": [
-        "PK"
+        "IN"
       ]
     },
     {
@@ -267,12 +210,61 @@
       ]
     },
     {
-      "topic": "epl top scorers",
-      "slug": "epl-top-scorers",
+      "topic": "epl",
+      "slug": "epl",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "chizaram ezenwata",
+      "slug": "chizaram-ezenwata",
       "traffic": 1200,
       "geos": [
-        "NG",
-        "KE"
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "meg ryan",
+      "slug": "meg-ryan",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vcu vs st bonaventure",
+      "slug": "vcu-vs-st-bonaventure",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "manchester united f.c. vs sunderland a.f.c. standings",
+      "slug": "manchester-united-f-c-vs-sunderland-a-f-c-standings",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "police e services data breach",
+      "slug": "police-e-services-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "hearts fc",
+      "slug": "hearts-fc",
+      "traffic": 1000,
+      "geos": [
+        "ZA",
+        "NG"
       ]
     }
   ]
