@@ -1,11 +1,11 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/weather/",
-    "https://nowlatesthq.github.io/us-impact-south-africa-economy/",
-    "https://nowlatesthq.github.io/blake-shinn/"
+    "https://nowlatesthq.github.io/hotel/",
+    "https://nowlatesthq.github.io/royal/",
+    "https://nowlatesthq.github.io/who-is-royal-musiq/"
   ],
   "daily": {
-    "2026-12-31": 28
+    "2026-12-31": 31
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

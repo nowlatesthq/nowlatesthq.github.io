@@ -1,35 +1,10 @@
 {
-  "updated": "2026-12-31T07:01:30+00:00",
+  "updated": "2026-12-31T08:01:23+00:00",
   "items": [
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 100000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 52000,
-      "geos": [
-        "IE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "houston rockets vs golden state warriors",
-      "slug": "houston-rockets-vs-golden-state-warriors",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 30000,
+      "traffic": 35000,
       "geos": [
         "IE",
         "NG",
@@ -37,48 +12,16 @@
       ]
     },
     {
-      "topic": "aston villa vs liverpool f.c.",
-      "slug": "aston-villa-vs-liverpool-f-c",
-      "traffic": 20000,
+      "topic": "toronto maple leafs vs los angeles kings",
+      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
+      "traffic": 10000,
       "geos": [
-        "IE"
+        "CA"
       ]
     },
     {
       "topic": "crystal palace f.c. vs afc bournemouth standings",
       "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 12100,
-      "geos": [
-        "KE",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 4200,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "golden state warriors vs houston rockets",
-      "slug": "golden-state-warriors-vs-houston-rockets",
-      "traffic": 10500,
-      "geos": [
-        "IN",
-        "PH"
-      ]
-    },
-    {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
       "traffic": 12000,
       "geos": [
         "KE",
@@ -86,36 +29,58 @@
       ]
     },
     {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
-      "traffic": 10000,
+      "topic": "warriors vs rockets",
+      "slug": "warriors-vs-rockets",
+      "traffic": 2800,
       "geos": [
+        "CA",
+        "NZ",
+        "NG",
+        "KE",
         "GH"
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 2200,
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 1600,
       "geos": [
-        "GB",
-        "NZ"
+        "US",
+        "ZA",
+        "MY",
+        "NG"
       ]
     },
     {
-      "topic": "icici bank",
-      "slug": "icici-bank",
+      "topic": "hotel",
+      "slug": "hotel",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "డిసెంబర్ 31",
-      "slug": "31",
+      "topic": "royal",
+      "slug": "royal",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "norwich city f.c.",
+      "slug": "norwich-city-f-c",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool f.c. standings",
+      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "traffic": 5000,
+      "geos": [
+        "GH"
       ]
     },
     {
@@ -127,11 +92,11 @@
       ]
     },
     {
-      "topic": "yaxel lendeborg",
-      "slug": "yaxel-lendeborg",
-      "traffic": 1100,
+      "topic": "central coast mariners vs melbourne city fc",
+      "slug": "central-coast-mariners-vs-melbourne-city-fc",
+      "traffic": 1200,
       "geos": [
-        "CA",
+        "IN",
         "AU"
       ]
     },
@@ -168,6 +133,14 @@
       ]
     },
     {
+      "topic": "dunnes stores",
+      "slug": "dunnes-stores",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
       "topic": "ryan joyce",
       "slug": "ryan-joyce",
       "traffic": 2000,
@@ -176,11 +149,27 @@
       ]
     },
     {
-      "topic": "musician",
-      "slug": "musician",
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "dog",
+      "slug": "dog",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "golden state warriors vs houston rockets",
+      "slug": "golden-state-warriors-vs-houston-rockets",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -192,48 +181,28 @@
       ]
     },
     {
-      "topic": "malevy leons",
-      "slug": "malevy-leons",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "AU",
-        "MY",
-        "HK"
-      ]
-    },
-    {
-      "topic": "commsec international trading security breach",
-      "slug": "commsec-international-trading-security-breach",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "blake shinn",
-      "slug": "blake-shinn",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "epl table today",
-      "slug": "epl-table-today",
+      "topic": "zika virus",
+      "slug": "zika-virus",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "str vs sta",
+      "slug": "str-vs-sta",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "neetu kapoor",
+      "slug": "neetu-kapoor",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -245,21 +214,45 @@
       ]
     },
     {
-      "topic": "new year's eve 2027",
-      "slug": "new-year-s-eve-2027",
-      "traffic": 800,
+      "topic": "premier league table",
+      "slug": "premier-league-table",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "MY",
-        "NG"
+        "GH"
       ]
     },
     {
-      "topic": "adam driver",
-      "slug": "adam-driver",
+      "topic": "epl",
+      "slug": "epl",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "surgeon",
+      "slug": "surgeon",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "liam lawson",
+      "slug": "liam-lawson",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "NG",
+        "AE"
       ]
     }
   ]

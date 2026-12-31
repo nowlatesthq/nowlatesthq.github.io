@@ -11,6 +11,7 @@
     "investigation"
   ],
   "key_points": [
+    "New reports highlight Trump's long-standing ambitions for a Cuban casino empire alongside speculation from a former aide about his strategic endgame.",
     "Corey Lewandowski’s DHS badge appearance at a hotel sparked an ethics probe",
     "Kristi Noem’s relationship timeline re‑emerged amid the same hotel‑focused inquiry",
     "A recording allegedly shows an ICE employee’s lover in a hotel room, adding to the frenzy"
@@ -32,6 +33,21 @@
   ],
   "traffic": 5000,
   "sources": [
+    {
+      "title": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba",
+      "url": "https://www.nbcnews.com/business/business-news/trump-cuba-attack-renews-dreams-post-castro-riches-rcna616816",
+      "source": "NBC News"
+    },
+    {
+      "title": "Trump’s decades-long dream of a Cuban casino empire",
+      "url": "https://www.telegraph.co.uk/politics/2026/12/30/trump-dream-mega-casino-havana/",
+      "source": "The Telegraph"
+    },
+    {
+      "title": "One-Time Donald Trump Aide Floats Wild Theory About His Real Endgame",
+      "url": "https://www.yahoo.com/news/politics/articles/one-time-donald-trump-aide-232325834.html",
+      "source": "Yahoo"
+    },
     {
       "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
       "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
@@ -60,8 +76,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Hotel"
   },
   "published": "2026-12-23T09:14:44+00:00",
-  "modified": "2026-12-23T09:14:44+00:00",
+  "modified": "2026-12-31T08:02:04+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-31T08:02:04+00:00",
+      "html": "<p>Recent media coverage highlights renewed attention on Donald Trump and his long-held aspirations for Cuba. Outlets are discussing the former president's historic ambitions regarding a casino empire on the island, alongside fresh speculation from a former aide concerning his ultimate strategic goals.</p><p>While these reports bring new geopolitical angles into the public eye, details are still emerging regarding how these discussions connect to ongoing domestic controversies.</p>"
+    }
+  ]
 }
