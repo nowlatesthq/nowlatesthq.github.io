@@ -1,39 +1,13 @@
 {
-  "updated": "2026-12-31T10:01:32+00:00",
+  "updated": "2026-12-31T11:01:25+00:00",
   "items": [
     {
-      "topic": "aston villa vs liverpool f.c.",
-      "slug": "aston-villa-vs-liverpool-f-c",
-      "traffic": 40000,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
+      "topic": "premier league table",
+      "slug": "premier-league-table",
       "traffic": 25000,
       "geos": [
-        "IE",
+        "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "ipswich town vs chelsea",
-      "slug": "ipswich-town-vs-chelsea",
-      "traffic": 20000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "golden state warriors vs houston rockets",
-      "slug": "golden-state-warriors-vs-houston-rockets",
-      "traffic": 10200,
-      "geos": [
-        "PH",
-        "ZA"
       ]
     },
     {
@@ -46,8 +20,24 @@
       ]
     },
     {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
+      "topic": "toronto maple leafs vs los angeles kings",
+      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "fulham f.c. vs arsenal f.c. standings",
+      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
       "traffic": 10000,
       "geos": [
         "GH"
@@ -62,6 +52,14 @@
       ]
     },
     {
+      "topic": "california storm flooding",
+      "slug": "california-storm-flooding",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "aston villa vs liverpool f.c. standings",
       "slug": "aston-villa-vs-liverpool-f-c-standings",
       "traffic": 5000,
@@ -70,25 +68,17 @@
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 5000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "veille du jour de l'an",
-      "slug": "veille-du-jour-de-l-an",
+      "topic": "powerball",
+      "slug": "powerball",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "mark chapman",
-      "slug": "mark-chapman",
-      "traffic": 1100,
+      "topic": "matthew spoors",
+      "slug": "matthew-spoors",
+      "traffic": 1200,
       "geos": [
         "IN",
         "PK"
@@ -103,11 +93,11 @@
       ]
     },
     {
-      "topic": "dunnes stores",
-      "slug": "dunnes-stores",
+      "topic": "cdc voucher",
+      "slug": "cdc-voucher",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
@@ -121,11 +111,36 @@
       ]
     },
     {
-      "topic": "hms glasgow",
-      "slug": "hms-glasgow",
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "housing",
+      "slug": "housing",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "supermarket",
+      "slug": "supermarket",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "january fuel price projections",
+      "slug": "january-fuel-price-projections",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -137,40 +152,18 @@
       ]
     },
     {
-      "topic": "umno walkout claims denied",
-      "slug": "umno-walkout-claims-denied",
-      "traffic": 2000,
+      "topic": "central coast mariners vs melbourne city fc",
+      "slug": "central-coast-mariners-vs-melbourne-city-fc",
+      "traffic": 900,
       "geos": [
-        "MY"
+        "NZ",
+        "SG",
+        "ZA"
       ]
     },
     {
-      "topic": "toronto maple leafs vs los angeles kings",
-      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tv guide",
-      "slug": "tv-guide",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "abc iview",
-      "slug": "abc-iview",
+      "topic": "abc",
+      "slug": "abc",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -185,20 +178,53 @@
       ]
     },
     {
-      "topic": "matthew spoors",
-      "slug": "matthew-spoors",
-      "traffic": 600,
+      "topic": "raast",
+      "slug": "raast",
+      "traffic": 2000,
       "geos": [
-        "AU",
         "PK"
       ]
     },
     {
-      "topic": "cdc voucher",
-      "slug": "cdc-voucher",
-      "traffic": 1000,
+      "topic": "man utd",
+      "slug": "man-utd",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "GH"
+      ]
+    },
+    {
+      "topic": "chizaram ezenwata",
+      "slug": "chizaram-ezenwata",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "réveillon du nouvel an",
+      "slug": "reveillon-du-nouvel-an",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB",
+        "AE"
+      ]
+    },
+    {
+      "topic": "frontier airlines",
+      "slug": "frontier-airlines",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "china invades taiwan",
+      "slug": "china-invades-taiwan",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -210,44 +236,19 @@
       ]
     },
     {
-      "topic": "central coast mariners vs melbourne city fc",
-      "slug": "central-coast-mariners-vs-melbourne-city-fc",
-      "traffic": 700,
-      "geos": [
-        "NZ",
-        "SG"
-      ]
-    },
-    {
-      "topic": "abc",
-      "slug": "abc",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kiribati",
-      "slug": "kiribati",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "raast",
-      "slug": "raast",
+      "topic": "new year",
+      "slug": "new-year",
       "traffic": 1000,
       "geos": [
-        "PK"
+        "AE"
       ]
     },
     {
-      "topic": "chizaram ezenwata",
-      "slug": "chizaram-ezenwata",
+      "topic": "new year 2027",
+      "slug": "new-year-2027",
       "traffic": 1000,
       "geos": [
-        "GH"
+        "PH"
       ]
     }
   ]
