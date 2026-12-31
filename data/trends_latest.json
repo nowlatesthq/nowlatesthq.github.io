@@ -1,31 +1,38 @@
 {
-  "updated": "2026-12-31T12:01:27+00:00",
+  "updated": "2026-12-31T13:01:27+00:00",
   "items": [
+    {
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 20000,
+      "geos": [
+        "IE"
+      ]
+    },
     {
       "topic": "adelaide strikers vs melbourne stars standings",
       "slug": "adelaide-strikers-vs-melbourne-stars-standings",
-      "traffic": 17200,
+      "traffic": 10700,
       "geos": [
-        "IN",
-        "AU",
+        "GB",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "aston villa vs liverpool",
-      "slug": "aston-villa-vs-liverpool",
+      "topic": "fulham f.c. vs arsenal f.c. standings",
+      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
       "traffic": 20000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "new years countdown",
-      "slug": "new-years-countdown",
-      "traffic": 10000,
+      "topic": "supermarket chain",
+      "slug": "supermarket-chain",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "US"
       ]
     },
     {
@@ -37,19 +44,11 @@
       ]
     },
     {
-      "topic": "veille du jour de l'an",
-      "slug": "veille-du-jour-de-l-an",
+      "topic": "powerball draw 1598",
+      "slug": "powerball-draw-1598",
       "traffic": 5000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs afc bournemouth",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth",
-      "traffic": 10000,
-      "geos": [
-        "KE"
+        "AU"
       ]
     },
     {
@@ -61,19 +60,20 @@
       ]
     },
     {
-      "topic": "seth rogen wife",
-      "slug": "seth-rogen-wife",
-      "traffic": 2000,
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
-      "topic": "california storm flooding",
-      "slug": "california-storm-flooding",
-      "traffic": 2000,
+      "topic": "kobbie mainoo",
+      "slug": "kobbie-mainoo",
+      "traffic": 5200,
       "geos": [
-        "US"
+        "NG",
+        "KE"
       ]
     },
     {
@@ -85,16 +85,6 @@
       ]
     },
     {
-      "topic": "judgment",
-      "slug": "judgment",
-      "traffic": 1400,
-      "geos": [
-        "AU",
-        "GB",
-        "IE"
-      ]
-    },
-    {
       "topic": "aston villa vs liverpool f.c. standings",
       "slug": "aston-villa-vs-liverpool-f-c-standings",
       "traffic": 5000,
@@ -103,11 +93,29 @@
       ]
     },
     {
-      "topic": "frontier airlines",
-      "slug": "frontier-airlines",
-      "traffic": 1000,
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "adam forde",
+      "slug": "adam-forde",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "judgment",
+      "slug": "judgment",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -119,69 +127,68 @@
       ]
     },
     {
-      "topic": "bono",
-      "slug": "bono",
-      "traffic": 2000,
+      "topic": "new years count down",
+      "slug": "new-years-count-down",
+      "traffic": 1200,
       "geos": [
-        "IE"
+        "AU",
+        "NZ"
       ]
     },
     {
-      "topic": "eamonn holmes",
-      "slug": "eamonn-holmes",
+      "topic": "max dowman",
+      "slug": "max-dowman",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dollar",
-      "slug": "dollar",
+      "topic": "sovereign trust guernsey pilot payout",
+      "slug": "sovereign-trust-guernsey-pilot-payout",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "herman mashaba",
+      "slug": "herman-mashaba",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "mstar",
-      "slug": "mstar",
+      "topic": "2027 south africa public holidays",
+      "slug": "2027-south-africa-public-holidays",
       "traffic": 2000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "umno walkout claims denied",
-      "slug": "umno-walkout-claims-denied",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "central coast mariners vs melbourne city fc",
-      "slug": "central-coast-mariners-vs-melbourne-city-fc",
-      "traffic": 900,
-      "geos": [
-        "NZ",
-        "SG",
         "ZA"
       ]
     },
     {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
+      "topic": "fitnah",
+      "slug": "fitnah",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "2020 canada cyber breach payout",
+      "slug": "2020-canada-cyber-breach-payout",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "concert",
+      "slug": "concert",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "NG"
       ]
     },
     {
@@ -193,19 +200,37 @@
       ]
     },
     {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
+      "topic": "epl table",
+      "slug": "epl-table",
       "traffic": 2000,
       "geos": [
         "GH"
       ]
     },
     {
-      "topic": "chizaram ezenwata",
-      "slug": "chizaram-ezenwata",
-      "traffic": 2000,
+      "topic": "al-ettifaq vs al-fayha",
+      "slug": "al-ettifaq-vs-al-fayha",
+      "traffic": 600,
       "geos": [
-        "GH"
+        "IN",
+        "ZA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "plane crashed",
+      "slug": "plane-crashed",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -217,35 +242,11 @@
       ]
     },
     {
-      "topic": "2027 south africa public holidays",
-      "slug": "2027-south-africa-public-holidays",
+      "topic": "kiribati",
+      "slug": "kiribati",
       "traffic": 1000,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "fitnah",
-      "slug": "fitnah",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "haris rauf",
-      "slug": "haris-rauf",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "yaxel lendeborg",
-      "slug": "yaxel-lendeborg",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "AE"
       ]
     }
   ]
