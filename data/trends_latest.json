@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-31T16:01:21+00:00",
+  "updated": "2026-12-31T17:01:28+00:00",
   "items": [
     {
-      "topic": "saws thunderstorm alert kzn",
-      "slug": "saws-thunderstorm-alert-kzn",
-      "traffic": 200000,
+      "topic": "new year's day",
+      "slug": "new-year-s-day",
+      "traffic": 17700,
       "geos": [
-        "ZA"
+        "AU",
+        "NZ",
+        "SG",
+        "MY",
+        "HK"
       ]
     },
     {
-      "topic": "time",
-      "slug": "time",
-      "traffic": 9000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 20000,
       "geos": [
-        "IN",
-        "NZ",
-        "PH",
-        "MY"
+        "AE"
+      ]
+    },
+    {
+      "topic": "trump cuba strikes",
+      "slug": "trump-cuba-strikes",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -29,43 +38,78 @@
       ]
     },
     {
-      "topic": "the beast the chase",
-      "slug": "the-beast-the-chase",
+      "topic": "fulham f.c. vs arsenal f.c. standings",
+      "slug": "fulham-f-c-vs-arsenal-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "new years countdown",
+      "slug": "new-years-countdown",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "wellington fireworks",
+      "slug": "wellington-fireworks",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "ekitike",
+      "slug": "ekitike",
       "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "new years countdown",
-      "slug": "new-years-countdown",
-      "traffic": 5000,
+      "topic": "2027",
+      "slug": "2027",
+      "traffic": 2600,
       "geos": [
+        "NZ",
+        "SG",
+        "SG",
+        "MY",
+        "HK",
+        "HK"
+      ]
+    },
+    {
+      "topic": "uber",
+      "slug": "uber",
+      "traffic": 2200,
+      "geos": [
+        "US",
         "NZ"
       ]
     },
     {
-      "topic": "collision",
-      "slug": "collision",
-      "traffic": 2000,
+      "topic": "cook islands",
+      "slug": "cook-islands",
+      "traffic": 2100,
       "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "nfl new years eve game",
-      "slug": "nfl-new-years-eve-game",
-      "traffic": 2000,
+      "topic": "al-ittihad vs al-taawoun",
+      "slug": "al-ittihad-vs-al-taawoun",
+      "traffic": 1300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 5000,
-      "geos": [
-        "PH"
+        "US",
+        "IN",
+        "ZA",
+        "NG",
+        "AE"
       ]
     },
     {
@@ -77,80 +121,52 @@
       ]
     },
     {
-      "topic": "dear lottery result",
-      "slug": "dear-lottery-result",
+      "topic": "new movies",
+      "slug": "new-movies",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "new years count down",
-      "slug": "new-years-count-down",
+      "topic": "neet pg cut off percentile",
+      "slug": "neet-pg-cut-off-percentile",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "al-ettifaq vs al-fayha",
-      "slug": "al-ettifaq-vs-al-fayha",
-      "traffic": 1600,
+      "topic": "time",
+      "slug": "time",
+      "traffic": 1500,
       "geos": [
-        "MY",
-        "NG",
-        "KE",
-        "AE"
-      ]
-    },
-    {
-      "topic": "covid news today",
-      "slug": "covid-news-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "doctor doom",
-      "slug": "doctor-doom",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liam lawson",
-      "slug": "liam-lawson",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cdc voucher",
-      "slug": "cdc-voucher",
-      "traffic": 2000,
-      "geos": [
+        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "bishop larry duffy steps down",
-      "slug": "bishop-larry-duffy-steps-down",
+      "topic": "ai",
+      "slug": "ai",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "PH"
       ]
     },
     {
-      "topic": "pyramids vs national bank",
-      "slug": "pyramids-vs-national-bank",
-      "traffic": 1500,
+      "topic": "siya kolisi",
+      "slug": "siya-kolisi",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "KE",
-        "AE"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "thabo mngomeni",
+      "slug": "thabo-mngomeni",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -162,35 +178,11 @@
       ]
     },
     {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "bantuan sara 2027",
-      "slug": "bantuan-sara-2027",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "reporter tv",
-      "slug": "reporter-tv",
+      "topic": "brisbane fireworks tonight live",
+      "slug": "brisbane-fireworks-tonight-live",
       "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "order of canada",
-      "slug": "order-of-canada",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -202,17 +194,8 @@
       ]
     },
     {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kalonzo musyoka",
-      "slug": "kalonzo-musyoka",
+      "topic": "cbk co-operative bank restructuring",
+      "slug": "cbk-co-operative-bank-restructuring",
       "traffic": 2000,
       "geos": [
         "KE"
@@ -237,19 +220,44 @@
       ]
     },
     {
-      "topic": "upcoming green card changes 2027",
-      "slug": "upcoming-green-card-changes-2027",
+      "topic": "al-ettifaq vs al-fayha",
+      "slug": "al-ettifaq-vs-al-fayha",
+      "traffic": 1200,
+      "geos": [
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "january social security payment schedule",
+      "slug": "january-social-security-payment-schedule",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jay leno",
-      "slug": "jay-leno",
+      "topic": "stock",
+      "slug": "stock",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "happy new year",
+      "slug": "happy-new-year",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "income insurance",
+      "slug": "income-insurance",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
