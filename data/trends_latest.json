@@ -1,12 +1,11 @@
 {
-  "updated": "2027-01-01T22:01:14+00:00",
+  "updated": "2027-01-01T23:01:19+00:00",
   "items": [
     {
       "topic": "leeds vs everton",
       "slug": "leeds-vs-everton",
-      "traffic": 20000,
+      "traffic": 25000,
       "geos": [
-        "IN",
         "NZ",
         "SG",
         "MY",
@@ -16,21 +15,21 @@
       ]
     },
     {
-      "topic": "the fall",
-      "slug": "the-fall",
-      "traffic": 20000,
+      "topic": "fort lauderdale airport",
+      "slug": "fort-lauderdale-airport",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "al-nassr vs al-hilal",
-      "slug": "al-nassr-vs-al-hilal",
-      "traffic": 10600,
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 11200,
       "geos": [
         "NZ",
-        "PH",
-        "KE"
+        "IE",
+        "ZA"
       ]
     },
     {
@@ -46,27 +45,28 @@
       ]
     },
     {
-      "topic": "mike bobo",
-      "slug": "mike-bobo",
-      "traffic": 5000,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 3300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rob cross",
-      "slug": "rob-cross",
-      "traffic": 10000,
-      "geos": [
+        "CA",
+        "AU",
+        "GB",
         "IE"
       ]
     },
     {
-      "topic": "dj zinhle songs 2026",
-      "slug": "dj-zinhle-songs-2026",
-      "traffic": 10000,
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 3300,
       "geos": [
-        "ZA"
+        "IN",
+        "NZ",
+        "PH",
+        "IE",
+        "ZA",
+        "NG",
+        "GH"
       ]
     },
     {
@@ -78,99 +78,84 @@
       ]
     },
     {
-      "topic": "mitchell starc",
-      "slug": "mitchell-starc",
+      "topic": "breakfast chain files chapter 11",
+      "slug": "breakfast-chain-files-chapter-11",
       "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bristol city vs west ham standings",
-      "slug": "bristol-city-vs-west-ham-standings",
-      "traffic": 6000,
-      "geos": [
-        "MY",
-        "KE"
-      ]
-    },
-    {
-      "topic": "luke littler watch",
-      "slug": "luke-littler-watch",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fall",
-      "slug": "fall",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "spurs vs wizards",
-      "slug": "spurs-vs-wizards",
-      "traffic": 2000,
-      "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "tirage moitié moitié luc poirier gagnant",
-      "slug": "tirage-moitie-moitie-luc-poirier-gagnant",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "byu football roster",
-      "slug": "byu-football-roster",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "byu coach",
-      "slug": "byu-coach",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "al-nassr vs al hilal sfc standings",
       "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 2000,
+      "traffic": 10000,
       "geos": [
-        "SG"
+        "KE"
       ]
     },
     {
-      "topic": "uae rain cold weather january",
-      "slug": "uae-rain-cold-weather-january",
-      "traffic": 2000,
+      "topic": "kristaps porzingis",
+      "slug": "kristaps-porzingis",
+      "traffic": 2200,
       "geos": [
-        "AE"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "lotto result jan 1 2027",
-      "slug": "lotto-result-jan-1-2027",
+      "topic": "cold weather advisory",
+      "slug": "cold-weather-advisory",
+      "traffic": 5000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al-hilal",
+      "slug": "al-nassr-vs-al-hilal",
+      "traffic": 2600,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH"
+      ]
+    },
+    {
+      "topic": "the are murders",
+      "slug": "the-are-murders",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tobacco ban",
+      "slug": "tobacco-ban",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christian horner",
+      "slug": "christian-horner",
+      "traffic": 2000,
+      "geos": [
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "scout op kashvi breakup",
+      "slug": "scout-op-kashvi-breakup",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lotto result january 1 2027",
+      "slug": "lotto-result-january-1-2027",
       "traffic": 2000,
       "geos": [
         "PH"
@@ -185,49 +170,24 @@
       ]
     },
     {
-      "topic": "modi",
-      "slug": "modi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "st hubert",
-      "slug": "st-hubert",
+      "topic": "wild vs penguins",
+      "slug": "wild-vs-penguins",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "commonwealth bank scam warning 2027",
-      "slug": "commonwealth-bank-scam-warning-2027",
-      "traffic": 1000,
+      "topic": "trae young",
+      "slug": "trae-young",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 1200,
-      "geos": [
-        "NZ",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "iulia vantur salman khan",
-      "slug": "iulia-vantur-salman-khan",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "jemele hill",
-      "slug": "jemele-hill",
+      "topic": "how many episodes in p valley season 3",
+      "slug": "how-many-episodes-in-p-valley-season-3",
       "traffic": 500,
       "geos": [
         "US"
@@ -242,8 +202,16 @@
       ]
     },
     {
-      "topic": "amber o donoghue",
-      "slug": "amber-o-donoghue",
+      "topic": "dr foster",
+      "slug": "dr-foster",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "luke littler net worth",
+      "slug": "luke-littler-net-worth",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -255,6 +223,46 @@
       "traffic": 1000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "euromillions lottery results",
+      "slug": "euromillions-lottery-results",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lotto jan 1 2027",
+      "slug": "lotto-jan-1-2027",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "al ahly pulls out super cup",
+      "slug": "al-ahly-pulls-out-super-cup",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "bristol city vs west ham standings",
+      "slug": "bristol-city-vs-west-ham-standings",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "indian cricket team",
+      "slug": "indian-cricket-team",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
