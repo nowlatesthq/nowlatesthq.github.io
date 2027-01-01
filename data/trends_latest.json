@@ -1,15 +1,47 @@
 {
-  "updated": "2027-01-01T01:01:21+00:00",
+  "updated": "2027-01-01T02:01:21+00:00",
   "items": [
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 18000,
+      "traffic": 22000,
       "geos": [
         "IE",
         "ZA",
         "KE",
         "GH"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 3600,
+      "geos": [
+        "IN",
+        "AU",
+        "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG"
+      ]
+    },
+    {
+      "topic": "joe burrow",
+      "slug": "joe-burrow",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "vancouver canucks",
+      "slug": "vancouver-canucks",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -47,86 +79,86 @@
       ]
     },
     {
-      "topic": "kings vs nets",
-      "slug": "kings-vs-nets",
-      "traffic": 2300,
-      "geos": [
-        "NZ",
-        "PH",
-        "NG"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "michael caine",
-      "slug": "michael-caine",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB",
-        "PH"
-      ]
-    },
-    {
       "topic": "uber",
       "slug": "uber",
-      "traffic": 1100,
+      "traffic": 2100,
       "geos": [
         "GB",
         "ZA"
       ]
     },
     {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 1500,
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 3000,
       "geos": [
         "AU",
         "PH"
       ]
     },
     {
-      "topic": "lamar jackson",
-      "slug": "lamar-jackson",
-      "traffic": 1000,
+      "topic": "jeff traylor",
+      "slug": "jeff-traylor",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gucci stock",
-      "slug": "gucci-stock",
-      "traffic": 1000,
+      "topic": "ja'marr chase",
+      "slug": "ja-marr-chase",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "from season 5",
-      "slug": "from-season-5",
-      "traffic": 1000,
+      "topic": "nicole kidman",
+      "slug": "nicole-kidman",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "druski",
-      "slug": "druski",
+      "topic": "the traitors",
+      "slug": "the-traitors",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "country",
+      "slug": "country",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "gucci",
+      "slug": "gucci",
+      "traffic": 1400,
+      "geos": [
+        "SG",
+        "PH",
+        "MY"
+      ]
+    },
+    {
+      "topic": "suns vs knicks",
+      "slug": "suns-vs-knicks",
+      "traffic": 900,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "cher",
+      "slug": "cher",
       "traffic": 1000,
       "geos": [
         "US"
@@ -141,22 +173,11 @@
       ]
     },
     {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 2000,
+      "topic": "new year message",
+      "slug": "new-year-message",
+      "traffic": 2100,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "timberwolves vs nuggets",
-      "slug": "timberwolves-vs-nuggets",
-      "traffic": 800,
-      "geos": [
-        "NZ",
-        "MY",
         "KE",
-        "AE",
         "GH"
       ]
     },
@@ -171,27 +192,28 @@
       ]
     },
     {
-      "topic": "king charles stripped honours list",
-      "slug": "king-charles-stripped-honours-list",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "power cuts",
-      "slug": "power-cuts",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ravens vs bengals",
-      "slug": "ravens-vs-bengals",
+      "topic": "canada cyberattack cash advice",
+      "slug": "canada-cyberattack-cash-advice",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "bengals vs ravens",
+      "slug": "bengals-vs-ravens",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "IE"
+      ]
+    },
+    {
+      "topic": "petrol price today",
+      "slug": "petrol-price-today",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -203,29 +225,27 @@
       ]
     },
     {
-      "topic": "live time",
-      "slug": "live-time",
-      "traffic": 600,
-      "geos": [
-        "IE",
-        "ZA",
-        "AE"
-      ]
-    },
-    {
-      "topic": "matt zollers",
-      "slug": "matt-zollers",
+      "topic": "hayden christensen",
+      "slug": "hayden-christensen",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "justice hill",
-      "slug": "justice-hill",
+      "topic": "julianne hough",
+      "slug": "julianne-hough",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "road",
+      "slug": "road",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -237,28 +257,11 @@
       ]
     },
     {
-      "topic": "umno",
-      "slug": "umno",
+      "topic": "supermarket chain",
+      "slug": "supermarket-chain",
       "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "singapore cybersecurity breach",
-      "slug": "singapore-cybersecurity-breach",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "gucci",
-      "slug": "gucci",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
       ]
     }
   ]
