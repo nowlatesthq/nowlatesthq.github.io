@@ -1,25 +1,15 @@
 {
-  "updated": "2027-01-01T00:01:24+00:00",
+  "updated": "2027-01-01T01:01:21+00:00",
   "items": [
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 34000,
+      "traffic": 18000,
       "geos": [
-        "SG",
+        "IE",
         "ZA",
         "KE",
-        "AE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "christian mccaffrey",
-      "slug": "christian-mccaffrey",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
+        "GH"
       ]
     },
     {
@@ -31,44 +21,8 @@
       ]
     },
     {
-      "topic": "cfb games today",
-      "slug": "cfb-games-today",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "timberwolves vs nuggets",
-      "slug": "timberwolves-vs-nuggets",
-      "traffic": 3200,
-      "geos": [
-        "IN",
-        "NZ",
-        "PH",
-        "MY",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
-      "traffic": 2500,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY",
-        "KE",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "peter walker",
-      "slug": "peter-walker",
+      "topic": "woolworths online shopping restoration",
+      "slug": "woolworths-online-shopping-restoration",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -77,7 +31,7 @@
     {
       "topic": "chatgpt",
       "slug": "chatgpt",
-      "traffic": 4000,
+      "traffic": 5000,
       "geos": [
         "ZA",
         "NG",
@@ -93,126 +47,193 @@
       ]
     },
     {
-      "topic": "timberwolves vs denver nuggets timeline",
-      "slug": "timberwolves-vs-denver-nuggets-timeline",
-      "traffic": 5000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "bbc",
-      "slug": "bbc",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "what is hogmanay",
-      "slug": "what-is-hogmanay",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "kings vs nets",
       "slug": "kings-vs-nets",
-      "traffic": 1100,
+      "traffic": 2300,
       "geos": [
-        "AU",
+        "NZ",
         "PH",
         "NG"
       ]
     },
     {
-      "topic": "john roberts",
-      "slug": "john-roberts",
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "michael caine",
+      "slug": "michael-caine",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "uber",
+      "slug": "uber",
+      "traffic": 1100,
+      "geos": [
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "PH"
+      ]
+    },
+    {
+      "topic": "lamar jackson",
+      "slug": "lamar-jackson",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new movies to stream",
-      "slug": "new-movies-to-stream",
+      "topic": "gucci stock",
+      "slug": "gucci-stock",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "publix hours",
-      "slug": "publix-hours",
+      "topic": "from season 5",
+      "slug": "from-season-5",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "london new years eve",
-      "slug": "london-new-years-eve",
+      "topic": "druski",
+      "slug": "druski",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "paul whitehouse",
-      "slug": "paul-whitehouse",
+      "topic": "eve",
+      "slug": "eve",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "countdown",
+      "slug": "countdown",
+      "traffic": 2000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "timberwolves vs nuggets",
+      "slug": "timberwolves-vs-nuggets",
+      "traffic": 800,
+      "geos": [
+        "NZ",
+        "MY",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "king charles stripped honours list",
+      "slug": "king-charles-stripped-honours-list",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "five",
-      "slug": "five",
+      "topic": "power cuts",
+      "slug": "power-cuts",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rylan clark",
-      "slug": "rylan-clark",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rylan",
-      "slug": "rylan",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "conceptia technologies ipo allotment",
-      "slug": "conceptia-technologies-ipo-allotment",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "radio canada",
-      "slug": "radio-canada",
+      "topic": "ravens vs bengals",
+      "slug": "ravens-vs-bengals",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pacers vs magic",
-      "slug": "pacers-vs-magic",
-      "traffic": 1100,
+      "topic": "happy new year 2027",
+      "slug": "happy-new-year-2027",
+      "traffic": 2000,
       "geos": [
-        "PH",
-        "NG"
+        "GH"
+      ]
+    },
+    {
+      "topic": "live time",
+      "slug": "live-time",
+      "traffic": 600,
+      "geos": [
+        "IE",
+        "ZA",
+        "AE"
+      ]
+    },
+    {
+      "topic": "matt zollers",
+      "slug": "matt-zollers",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justice hill",
+      "slug": "justice-hill",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ambulance demand new year's eve",
+      "slug": "ambulance-demand-new-year-s-eve",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -232,35 +253,12 @@
       ]
     },
     {
-      "topic": "new years countdown",
-      "slug": "new-years-countdown",
-      "traffic": 1000,
+      "topic": "gucci",
+      "slug": "gucci",
+      "traffic": 700,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "claire foy",
-      "slug": "claire-foy",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "andrew scott",
-      "slug": "andrew-scott",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "jamie dornan",
-      "slug": "jamie-dornan",
-      "traffic": 1000,
-      "geos": [
-        "IE"
+        "SG",
+        "MY"
       ]
     }
   ]

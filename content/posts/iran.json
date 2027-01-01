@@ -11,6 +11,7 @@
     "world news"
   ],
   "key_points": [
+    "Iran warns it is ready for war as Trump considers major US strikes following deadlocked talks and deadly attacks.",
     "Iran claims a military strike targeting a US base in Kuwait.",
     "Kuwaiti air defences respond actively to incoming hostile missiles and drones.",
     "A separate port attack in Saudi Arabia tragically leaves one person dead."
@@ -40,6 +41,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "source": "BBC"
+    },
+    {
+      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+      "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+      "source": "CNN"
+    },
+    {
       "title": "Middle East war: Iran claims strike on US base in Kuwait; Saudi port attack kills one",
       "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090",
       "source": "Gulf News"
@@ -62,8 +78,13 @@
     "credit_url": "https://www.flickr.com/photos/22939124@N08/3902305653"
   },
   "published": "2026-12-22T08:03:37+00:00",
-  "modified": "2026-12-22T08:03:37+00:00",
+  "modified": "2027-01-01T01:02:55+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2027-01-01T01:02:55+00:00",
+      "html": "<p>Tensions in the region continue to escalate rapidly as diplomatic efforts stall following earlier attacks. Tehran has issued a stark warning, declaring itself fully prepared for conflict as the White House weighs its response. Iranian leadership stated that the nation remains on high alert amid the ongoing hostilities.</p><p>President Trump is currently considering significant military options against Iran following a series of lethal incidents and stalled negotiations. Meanwhile, the defiant stance from Tehran underscores a growing risk of a wider regional war. Details are still emerging regarding the specific timeline and scope of potential American actions as officials determine their next moves.</p>"
+    }
+  ]
 }
