@@ -1,0 +1,69 @@
+{
+  "title": "Commonwealth Bank Data Leak: CommSec Hack Details",
+  "meta_description": "Discover what happened in the Commonwealth Bank data leak as hackers target CommSec customers, stealing sensitive ID and passport details.",
+  "focus_keyword": "commonwealth bank data leak",
+  "category": "Business",
+  "tags": [
+    "commonwealth bank",
+    "commsec",
+    "data leak",
+    "cyber security",
+    "banking"
+  ],
+  "key_points": [
+    "CommSec customers have been impacted by a third-party cyber breach.",
+    "Hackers successfully stole customer identification documents and headshots.",
+    "Passport details were among the sensitive information compromised in the incident.",
+    "Details are still emerging regarding the full scope of the breach."
+  ],
+  "body_html": "<p>A recent commonwealth bank data leak has compromised sensitive customer information through its brokerage arm, CommSec. Hackers managed to steal critical identification documents and headshots from affected clients in a third-party security breach.</p>\n<p>While the investigation remains active, authorities and security experts are working to determine how the unauthorized access occurred. Customers who use the platform are advised to stay vigilant as more information becomes available.</p>\n<h2>CommSec Security Breach Overview</h2>\n<p>The incident centers on CommSec, a major trading platform operated by the Commonwealth Bank of Australia. Reports indicate that a third-party vendor vulnerability allowed malicious actors to extract confidential client files. Because details are still emerging, the exact number of affected individuals has not yet been officially finalized by banking officials.</p>\n<h2>Stolen Information and Customer Impact</h2>\n<p>Among the compromised data are crucial personal identifiers. Hackers specifically targeted and stole:</p>\n<ul>\n<li>Customer identification documents</li>\n<li>Official headshots</li>\n<li>Passport details</li>\n</ul>\n<p>The exposure of such high-risk credentials leaves impacted users vulnerable to identity theft and related scams. Security teams are urging affected account holders to monitor their personal accounts closely for any suspicious activity.</p>\n<h2>Next Steps for Affected Users</h2>\n<p>As the institution works to contain the fallout, impacted clients should watch for official communications from the bank. Because details are still emerging, victims will likely receive specific guidance on fraud protection measures, credit monitoring, and identity replacement steps in the near future.</p>",
+  "secondary_keywords": [
+    "commsec hack details",
+    "commsec data breach"
+  ],
+  "faq": [
+    {
+      "q": "What data was stolen in the commonwealth bank data leak?",
+      "a": "Hackers stole customer identification documents, personal headshots, and passport details during the third-party security breach."
+    },
+    {
+      "q": "Who was targeted in the CommSec hack?",
+      "a": "CommSec customers using the brokerage platform were caught in the cyber attack, though the total number of victims is still being determined as details emerge."
+    }
+  ],
+  "type": "trend",
+  "topic": "commonwealth bank data leak",
+  "geos": [
+    "AU"
+  ],
+  "traffic": 2000,
+  "sources": [
+    {
+      "title": "CommSec customers have passport details stolen in third-party hack",
+      "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "CommSec customers caught in hack",
+      "url": "https://www.news.com.au/finance/commsec-drivers-licences-passports-and-selfies-stolen-in-thirdparty-hack/news-story/0690d862d512e2ac23636af61a1ba114",
+      "source": "News.com.au"
+    },
+    {
+      "title": "Hackers steal CommSec customers’ IDs and headshots",
+      "url": "https://www.theaustralian.com.au/business/technology/hackers-infiltrate-commsec-identity-vendor-to-steal-investor-data-following-major-tech-floats/news-story/87196d4d9f150fdc2a21156af6d600ec",
+      "source": "The Australian"
+    }
+  ],
+  "parent": "commonwealth-bank-data-breach",
+  "slug": "commonwealth-bank-data-leak",
+  "image": {
+    "file": "commonwealth-bank-data-breach.webp",
+    "credit": "",
+    "credit_url": ""
+  },
+  "published": "2027-01-01T09:06:31+00:00",
+  "modified": "2027-01-01T09:06:31+00:00",
+  "author": "NowLatestHQ Desk",
+  "draft": false,
+  "updates": []
+}
