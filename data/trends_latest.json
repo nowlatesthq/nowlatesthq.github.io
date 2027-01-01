@@ -1,77 +1,76 @@
 {
-  "updated": "2027-01-01T05:01:17+00:00",
+  "updated": "2027-01-01T06:01:20+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 50000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "new year's day",
-      "slug": "new-year-s-day",
-      "traffic": 30000,
-      "geos": [
-        "IE",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "nbc",
-      "slug": "nbc",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "commonwealth bank",
-      "slug": "commonwealth-bank",
-      "traffic": 10000,
+      "topic": "2027 australia",
+      "slug": "2027-australia",
+      "traffic": 100000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 2700,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 100000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "alicia keys",
+      "slug": "alicia-keys",
+      "traffic": 20500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "new year's day",
+      "slug": "new-year-s-day",
+      "traffic": 20000,
       "geos": [
         "IE",
-        "ZA",
-        "MY",
-        "NG",
         "KE",
-        "AE",
-        "HK",
         "GH"
       ]
     },
     {
-      "topic": "eve",
-      "slug": "eve",
+      "topic": "bbl",
+      "slug": "bbl",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sbi online banking",
+      "slug": "sbi-online-banking",
       "traffic": 5000,
       "geos": [
-        "IE"
+        "IN"
       ]
     },
     {
-      "topic": "lainey wilson new song",
-      "slug": "lainey-wilson-new-song",
+      "topic": "today",
+      "slug": "today",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is taylor swift pregnant",
-      "slug": "is-taylor-swift-pregnant",
-      "traffic": 2000,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 1400,
       "geos": [
-        "US"
+        "NZ",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -92,25 +91,9 @@
       ]
     },
     {
-      "topic": "petrol price today",
-      "slug": "petrol-price-today",
-      "traffic": 5000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "ricky martin",
-      "slug": "ricky-martin",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "suns vs knicks",
       "slug": "suns-vs-knicks",
-      "traffic": 1000,
+      "traffic": 1100,
       "geos": [
         "GB",
         "NZ",
@@ -119,19 +102,50 @@
       ]
     },
     {
-      "topic": "bengals vs ravens",
-      "slug": "bengals-vs-ravens",
-      "traffic": 1000,
+      "topic": "south australia new year's eve",
+      "slug": "south-australia-new-year-s-eve",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "PH",
-        "IE",
-        "ZA"
+        "AU"
       ]
     },
     {
-      "topic": "nfl playoff bracket",
-      "slug": "nfl-playoff-bracket",
+      "topic": "cyclones qld",
+      "slug": "cyclones-qld",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "time in new york",
+      "slug": "time-in-new-york",
+      "traffic": 1400,
+      "geos": [
+        "PH",
+        "NG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "ryan seacrest julianne hough",
+      "slug": "ryan-seacrest-julianne-hough",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "where to watch chicago new years countdown",
+      "slug": "where-to-watch-chicago-new-years-countdown",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "phaedra parks",
+      "slug": "phaedra-parks",
       "traffic": 1000,
       "geos": [
         "US"
@@ -146,59 +160,83 @@
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 1200,
+      "topic": "eve",
+      "slug": "eve",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "six vs ren",
-      "slug": "six-vs-ren",
-      "traffic": 1000,
-      "geos": [
-        "IN",
-        "AU"
+        "IE"
       ]
     },
     {
       "topic": "new year message",
       "slug": "new-year-message",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "countdown",
-      "slug": "countdown",
-      "traffic": 1200,
+      "topic": "bengals vs ravens",
+      "slug": "bengals-vs-ravens",
+      "traffic": 1100,
       "geos": [
+        "PH",
         "IE",
-        "KE"
+        "ZA"
       ]
     },
     {
-      "topic": "yes bank share price",
-      "slug": "yes-bank-share-price",
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "KE",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "country",
+      "slug": "country",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "AE"
+      ]
+    },
+    {
+      "topic": "south africa plastic bag changes",
+      "slug": "south-africa-plastic-bag-changes",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "malabar gold price january 2027",
+      "slug": "malabar-gold-price-january-2027",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
-      "traffic": 700,
+      "topic": "vehicle",
+      "slug": "vehicle",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "ZA",
-        "MY",
-        "NG"
+        "PK"
+      ]
+    },
+    {
+      "topic": "gas prices",
+      "slug": "gas-prices",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -210,59 +248,21 @@
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
+      "topic": "colin farrell",
+      "slug": "colin-farrell",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
-      "topic": "country",
-      "slug": "country",
-      "traffic": 1000,
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 600,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bengals",
-      "slug": "bengals",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "glastonbury",
-      "slug": "glastonbury",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fazley yaakob",
-      "slug": "fazley-yaakob",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "patanjali share price",
-      "slug": "patanjali-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hindustan copper share price",
-      "slug": "hindustan-copper-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "SG",
+        "MY",
+        "NG"
       ]
     }
   ]
