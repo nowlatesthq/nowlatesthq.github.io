@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T04:01:19+00:00",
+  "updated": "2027-01-01T05:01:17+00:00",
   "items": [
     {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 100000,
+      "traffic": 50000,
       "geos": [
         "AE"
       ]
@@ -12,20 +12,27 @@
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 35000,
+      "traffic": 30000,
       "geos": [
         "IE",
-        "ZA",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "cpf contribution updates 2027",
-      "slug": "cpf-contribution-updates-2027",
+      "topic": "nbc",
+      "slug": "nbc",
       "traffic": 10000,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "commonwealth bank",
+      "slug": "commonwealth-bank",
+      "traffic": 10000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -33,40 +40,47 @@
       "slug": "pelicans-vs-lakers",
       "traffic": 2700,
       "geos": [
-        "SG",
         "IE",
         "ZA",
         "MY",
         "NG",
+        "KE",
         "AE",
         "HK",
         "GH"
       ]
     },
     {
-      "topic": "deaths this year",
-      "slug": "deaths-this-year",
+      "topic": "eve",
+      "slug": "eve",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "IE"
       ]
     },
     {
-      "topic": "chatgpt",
-      "slug": "chatgpt",
-      "traffic": 5000,
-      "geos": [
-        "ZA",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "sam hartman",
-      "slug": "sam-hartman",
+      "topic": "lainey wilson new song",
+      "slug": "lainey-wilson-new-song",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "is taylor swift pregnant",
+      "slug": "is-taylor-swift-pregnant",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "auckland fc vs adelaide united",
+      "slug": "auckland-fc-vs-adelaide-united",
+      "traffic": 2200,
+      "geos": [
+        "NZ",
+        "SG"
       ]
     },
     {
@@ -86,11 +100,41 @@
       ]
     },
     {
-      "topic": "louise arbour",
-      "slug": "louise-arbour",
+      "topic": "ricky martin",
+      "slug": "ricky-martin",
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "suns vs knicks",
+      "slug": "suns-vs-knicks",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bengals vs ravens",
+      "slug": "bengals-vs-ravens",
+      "traffic": 1000,
+      "geos": [
+        "NZ",
+        "PH",
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "nfl playoff bracket",
+      "slug": "nfl-playoff-bracket",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -98,40 +142,35 @@
       "slug": "chemist-warehouse",
       "traffic": 2000,
       "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "six vs ren",
+      "slug": "six-vs-ren",
+      "traffic": 1000,
+      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "cna top stories 2026",
-      "slug": "cna-top-stories-2026",
-      "traffic": 2000,
+      "topic": "new year message",
+      "slug": "new-year-message",
+      "traffic": 2100,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "singaporeans entry malaysia digital card",
-      "slug": "singaporeans-entry-malaysia-digital-card",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "luka dončić",
-      "slug": "luka-doncic",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "PH"
-      ]
-    },
-    {
-      "topic": "queen",
-      "slug": "queen",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "KE",
+        "GH"
       ]
     },
     {
@@ -144,21 +183,11 @@
       ]
     },
     {
-      "topic": "auckland fc vs adelaide united",
-      "slug": "auckland-fc-vs-adelaide-united",
+      "topic": "yes bank share price",
+      "slug": "yes-bank-share-price",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 800,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
@@ -166,104 +195,74 @@
       "slug": "thunder-vs-heat",
       "traffic": 700,
       "geos": [
-        "NZ",
         "SG",
+        "ZA",
         "MY",
         "NG"
       ]
     },
     {
-      "topic": "suns vs knicks",
-      "slug": "suns-vs-knicks",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "happy new year 2027 wishes greetings",
-      "slug": "happy-new-year-2027-wishes-greetings",
+      "topic": "happy new year wishes",
+      "slug": "happy-new-year-wishes",
       "traffic": 2000,
       "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "greta gerwig",
-      "slug": "greta-gerwig",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vince vaughn",
-      "slug": "vince-vaughn",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "data breach",
-      "slug": "data-breach",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "eve",
-      "slug": "eve",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "elon musk",
-      "slug": "elon-musk",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "new year message",
-      "slug": "new-year-message",
-      "traffic": 1100,
-      "geos": [
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "bengals vs ravens",
-      "slug": "bengals-vs-ravens",
-      "traffic": 500,
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 1000,
       "geos": [
-        "NZ",
-        "PH",
-        "IE"
+        "SG"
       ]
     },
     {
-      "topic": "train",
-      "slug": "train",
-      "traffic": 500,
+      "topic": "country",
+      "slug": "country",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "william shatner",
-      "slug": "william-shatner",
+      "topic": "bengals",
+      "slug": "bengals",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "glastonbury",
+      "slug": "glastonbury",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fazley yaakob",
+      "slug": "fazley-yaakob",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "patanjali share price",
+      "slug": "patanjali-share-price",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hindustan copper share price",
+      "slug": "hindustan-copper-share-price",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     }
   ]
