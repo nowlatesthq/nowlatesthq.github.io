@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:01:21+00:00",
+  "updated": "2027-01-01T03:01:21+00:00",
   "items": [
     {
       "topic": "new year's day",
@@ -13,51 +13,42 @@
       ]
     },
     {
+      "topic": "colman domingo",
+      "slug": "colman-domingo",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
       "topic": "pelicans vs lakers",
       "slug": "pelicans-vs-lakers",
-      "traffic": 3600,
+      "traffic": 2200,
       "geos": [
-        "IN",
-        "AU",
         "NZ",
         "SG",
         "IE",
         "ZA",
         "MY",
-        "NG"
+        "NG",
+        "GH"
       ]
     },
     {
-      "topic": "joe burrow",
-      "slug": "joe-burrow",
-      "traffic": 5200,
+      "topic": "nelly",
+      "slug": "nelly",
+      "traffic": 2500,
       "geos": [
         "US",
         "CA"
-      ]
-    },
-    {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "woolworths online shopping restoration",
-      "slug": "woolworths-online-shopping-restoration",
-      "traffic": 5000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -71,50 +62,17 @@
       ]
     },
     {
-      "topic": "cpf",
-      "slug": "cpf",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "uber",
       "slug": "uber",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "GB",
         "ZA"
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "PH"
-      ]
-    },
-    {
-      "topic": "jeff traylor",
-      "slug": "jeff-traylor",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ja'marr chase",
-      "slug": "ja-marr-chase",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nicole kidman",
-      "slug": "nicole-kidman",
+      "topic": "tom holland",
+      "slug": "tom-holland",
       "traffic": 2000,
       "geos": [
         "US"
@@ -129,128 +87,145 @@
       ]
     },
     {
-      "topic": "country",
-      "slug": "country",
+      "topic": "petrol price today",
+      "slug": "petrol-price-today",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "new york times",
+      "slug": "new-york-times",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "emily blunt",
+      "slug": "emily-blunt",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "is market open today",
+      "slug": "is-market-open-today",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "gucci",
-      "slug": "gucci",
-      "traffic": 1400,
-      "geos": [
-        "SG",
-        "PH",
-        "MY"
-      ]
-    },
-    {
-      "topic": "suns vs knicks",
-      "slug": "suns-vs-knicks",
-      "traffic": 900,
+      "topic": "jalen green",
+      "slug": "jalen-green",
+      "traffic": 2100,
       "geos": [
         "AU",
-        "GB",
         "PH"
       ]
     },
     {
-      "topic": "cher",
-      "slug": "cher",
+      "topic": "zac taylor",
+      "slug": "zac-taylor",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eve",
-      "slug": "eve",
-      "traffic": 2000,
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 2200,
       "geos": [
+        "PH",
+        "PK"
+      ]
+    },
+    {
+      "topic": "airstrike",
+      "slug": "airstrike",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
         "IE"
       ]
     },
     {
-      "topic": "new year message",
-      "slug": "new-year-message",
-      "traffic": 2100,
+      "topic": "queen",
+      "slug": "queen",
+      "traffic": 1000,
       "geos": [
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
-      "traffic": 1200,
+      "topic": "reserve bank of india updates",
+      "slug": "reserve-bank-of-india-updates",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "KE",
-        "GH"
+        "IN"
       ]
     },
     {
-      "topic": "canada cyberattack cash advice",
-      "slug": "canada-cyberattack-cash-advice",
+      "topic": "iran strikes",
+      "slug": "iran-strikes",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bengals vs ravens",
-      "slug": "bengals-vs-ravens",
-      "traffic": 700,
+      "topic": "australian woman jailed in singapore",
+      "slug": "australian-woman-jailed-in-singapore",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 600,
       "geos": [
         "AU",
-        "IE"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "petrol price today",
-      "slug": "petrol-price-today",
-      "traffic": 2000,
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 1000,
       "geos": [
-        "PK"
+        "SG",
+        "KE"
       ]
     },
     {
-      "topic": "happy new year 2027",
-      "slug": "happy-new-year-2027",
-      "traffic": 2000,
+      "topic": "happy new year 2027 wishes",
+      "slug": "happy-new-year-2027-wishes",
+      "traffic": 1200,
       "geos": [
+        "KE",
         "GH"
       ]
     },
     {
-      "topic": "hayden christensen",
-      "slug": "hayden-christensen",
+      "topic": "landman season 3 release date",
+      "slug": "landman-season-3-release-date",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "julianne hough",
-      "slug": "julianne-hough",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "road",
-      "slug": "road",
-      "traffic": 1000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "ambulance demand new year's eve",
-      "slug": "ambulance-demand-new-year-s-eve",
+      "topic": "data breach",
+      "slug": "data-breach",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -262,6 +237,31 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "eve",
+      "slug": "eve",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "new year message",
+      "slug": "new-year-message",
+      "traffic": 1100,
+      "geos": [
+        "KE",
+        "GH"
       ]
     }
   ]
