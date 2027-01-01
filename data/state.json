@@ -1,11 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/tornado-watch/",
-    "https://nowlatesthq.github.io/who-is-on-tornado-watch-right-now/",
-    "https://nowlatesthq.github.io/why-tornado-watch/",
-    "https://nowlatesthq.github.io/benni-mccarthy/",
-    "https://nowlatesthq.github.io/adviser/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2027-01-01": 41
   },

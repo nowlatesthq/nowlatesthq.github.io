@@ -1,20 +1,30 @@
 {
-  "updated": "2027-01-01T12:01:40+00:00",
+  "updated": "2027-01-01T13:01:18+00:00",
   "items": [
     {
-      "topic": "world juniors hockey canada vs czechia",
-      "slug": "world-juniors-hockey-canada-vs-czechia",
-      "traffic": 50000,
+      "topic": "hobart hurricanes vs brisbane heat standings",
+      "slug": "hobart-hurricanes-vs-brisbane-heat-standings",
+      "traffic": 12200,
       "geos": [
-        "CA"
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
-      "topic": "tornado watch",
-      "slug": "tornado-watch",
-      "traffic": 10000,
+      "topic": "millwall vs wolves",
+      "slug": "millwall-vs-wolves",
+      "traffic": 7500,
       "geos": [
-        "US"
+        "AU",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -26,24 +36,11 @@
       ]
     },
     {
-      "topic": "benni mccarthy",
-      "slug": "benni-mccarthy",
-      "traffic": 10100,
+      "topic": "nancy mace",
+      "slug": "nancy-mace",
+      "traffic": 5000,
       "geos": [
-        "ZA",
-        "KE"
-      ]
-    },
-    {
-      "topic": "millwall vs wolves",
-      "slug": "millwall-vs-wolves",
-      "traffic": 3400,
-      "geos": [
-        "IN",
-        "GB",
-        "ZA",
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
@@ -55,11 +52,11 @@
       ]
     },
     {
-      "topic": "adviser",
-      "slug": "adviser",
-      "traffic": 10000,
+      "topic": "new canadian regulations 2027",
+      "slug": "new-canadian-regulations-2027",
+      "traffic": 5000,
       "geos": [
-        "ZA"
+        "CA"
       ]
     },
     {
@@ -71,28 +68,19 @@
       ]
     },
     {
-      "topic": "sydney sixers vs melbourne renegades standings",
-      "slug": "sydney-sixers-vs-melbourne-renegades-standings",
-      "traffic": 6000,
+      "topic": "whatsapp",
+      "slug": "whatsapp",
+      "traffic": 5000,
       "geos": [
-        "PK",
-        "AE"
+        "ZA"
       ]
     },
     {
-      "topic": "malaysia digital arrival card rollout",
-      "slug": "malaysia-digital-arrival-card-rollout",
-      "traffic": 5000,
+      "topic": "icici banking",
+      "slug": "icici-banking",
+      "traffic": 2000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uae january 2027 petrol prices",
-      "slug": "uae-january-2027-petrol-prices",
-      "traffic": 5000,
-      "geos": [
-        "AE"
+        "IN"
       ]
     },
     {
@@ -104,33 +92,8 @@
       ]
     },
     {
-      "topic": "taylor swift",
-      "slug": "taylor-swift",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jessie earl rotten tomatoes",
-      "slug": "jessie-earl-rotten-tomatoes",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 3000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "movie times",
-      "slug": "movie-times",
+      "topic": "college gameday",
+      "slug": "college-gameday",
       "traffic": 1000,
       "geos": [
         "US"
@@ -145,11 +108,21 @@
       ]
     },
     {
-      "topic": "fair city new year's day",
-      "slug": "fair-city-new-year-s-day",
+      "topic": "earthquake",
+      "slug": "earthquake",
       "traffic": 2000,
       "geos": [
-        "IE"
+        "AE"
+      ]
+    },
+    {
+      "topic": "vinícius júnior",
+      "slug": "vinicius-junior",
+      "traffic": 1700,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -169,8 +142,8 @@
       ]
     },
     {
-      "topic": "whatsapp",
-      "slug": "whatsapp",
+      "topic": "beneficiary",
+      "slug": "beneficiary",
       "traffic": 2000,
       "geos": [
         "ZA"
@@ -193,61 +166,94 @@
       ]
     },
     {
-      "topic": "jpj luxury vehicle road tax",
-      "slug": "jpj-luxury-vehicle-road-tax",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "dumbleyung",
-      "slug": "dumbleyung",
+      "topic": "tim hortons",
+      "slug": "tim-hortons",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "grace hayden",
-      "slug": "grace-hayden",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "vinícius júnior",
-      "slug": "vinicius-junior",
-      "traffic": 1200,
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
+      "traffic": 1500,
       "geos": [
         "NG",
-        "KE",
         "GH"
       ]
     },
     {
-      "topic": "transfer news",
-      "slug": "transfer-news",
-      "traffic": 2000,
+      "topic": "singapore counselling centre data breach",
+      "slug": "singapore-counselling-centre-data-breach",
+      "traffic": 1000,
       "geos": [
-        "NG"
+        "SG"
       ]
     },
     {
-      "topic": "spirit movie prabhas sandeep vanga",
-      "slug": "spirit-movie-prabhas-sandeep-vanga",
-      "traffic": 2000,
+      "topic": "the twin netflix",
+      "slug": "the-twin-netflix",
+      "traffic": 1000,
       "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs macarthur",
+      "slug": "western-sydney-wanderers-fc-vs-macarthur",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "mahira khan",
+      "slug": "mahira-khan",
+      "traffic": 700,
+      "geos": [
+        "IN",
         "PK"
       ]
     },
     {
-      "topic": "playstation plus january 2027 games",
-      "slug": "playstation-plus-january-2027-games",
+      "topic": "anna woolhouse",
+      "slug": "anna-woolhouse",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "jeremie frimpong",
+      "slug": "jeremie-frimpong",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "university skilled worker visas uk",
+      "slug": "university-skilled-worker-visas-uk",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "adenovirus",
+      "slug": "adenovirus",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "non-birth mother parental rights ruling",
+      "slug": "non-birth-mother-parental-rights-ruling",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
