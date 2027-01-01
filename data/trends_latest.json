@@ -1,15 +1,30 @@
 {
-  "updated": "2027-01-01T18:01:16+00:00",
+  "updated": "2027-01-01T19:01:21+00:00",
   "items": [
     {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
-      "traffic": 42200,
+      "traffic": 38600,
       "geos": [
         "AU",
+        "NZ",
         "SG",
         "PH",
         "MY",
+        "KE",
+        "PK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "traffic": 12000,
+      "geos": [
+        "US",
+        "CA",
+        "ZA",
+        "NG",
         "KE",
         "PK",
         "AE",
@@ -17,38 +32,11 @@
       ]
     },
     {
-      "topic": "maharashtra bank zero balance",
-      "slug": "maharashtra-bank-zero-balance",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "donald trump canada",
-      "slug": "donald-trump-canada",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "neom sc vs al-ahli saudi fc standings",
-      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
-      "traffic": 8000,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "AE"
-      ]
-    },
-    {
       "topic": "burnley vs sheffield united",
       "slug": "burnley-vs-sheffield-united",
-      "traffic": 3800,
+      "traffic": 6900,
       "geos": [
-        "IN",
+        "CA",
         "IE",
         "ZA",
         "MY",
@@ -59,49 +47,79 @@
       ]
     },
     {
-      "topic": "michael reinstein",
-      "slug": "michael-reinstein",
+      "topic": "panthers vs predators",
+      "slug": "panthers-vs-predators",
+      "traffic": 6000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "donald trump cuban",
+      "slug": "donald-trump-cuban",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bristol city vs west ham standings",
+      "slug": "bristol-city-vs-west-ham-standings",
+      "traffic": 8000,
+      "geos": [
+        "IE",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "pakistan cricket saim ayub",
+      "slug": "pakistan-cricket-saim-ayub",
       "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 10000,
+      "geos": [
+        "KE"
+      ]
+    },
+    {
+      "topic": "neom sc vs al-ahli saudi fc standings",
+      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
+      "traffic": 3200,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "jensen huang nvidia stock donation",
+      "slug": "jensen-huang-nvidia-stock-donation",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "youtube tv",
-      "slug": "youtube-tv",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hbo max",
-      "slug": "hbo-max",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "when do democrats take over congress",
-      "slug": "when-do-democrats-take-over-congress",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "line of duty trailer",
-      "slug": "line-of-duty-trailer",
-      "traffic": 5000,
+      "topic": "live darts tonight",
+      "slug": "live-darts-tonight",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hank brown",
-      "slug": "hank-brown",
-      "traffic": 2000,
+      "topic": "generational tobacco ban",
+      "slug": "generational-tobacco-ban",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -109,67 +127,44 @@
     {
       "topic": "bristol city vs west ham",
       "slug": "bristol-city-vs-west-ham",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "2026 gold silver price trends",
-      "slug": "2026-gold-silver-price-trends",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "the rookie 2027 release news",
-      "slug": "the-rookie-2027-release-news",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rnz news",
-      "slug": "rnz-news",
-      "traffic": 2000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "singapore counselling centre data breach",
-      "slug": "singapore-counselling-centre-data-breach",
-      "traffic": 2000,
-      "geos": [
+        "AU",
         "SG"
       ]
     },
     {
-      "topic": "notre dame vs iowa",
-      "slug": "notre-dame-vs-iowa",
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 1200,
+      "geos": [
+        "IE",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "aj odudu",
+      "slug": "aj-odudu",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "turki alalshikh",
-      "slug": "turki-alalshikh",
+      "topic": "m1",
+      "slug": "m1",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lotto result january 1 2027",
-      "slug": "lotto-result-january-1-2027",
-      "traffic": 2000,
+      "topic": "daily russian troop losses ukraine",
+      "slug": "daily-russian-troop-losses-ukraine",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -181,51 +176,74 @@
       ]
     },
     {
-      "topic": "samsung galaxy s27 ultra price",
-      "slug": "samsung-galaxy-s27-ultra-price",
+      "topic": "australian driving licence",
+      "slug": "australian-driving-licence",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new year prophecies 2027",
+      "slug": "new-year-prophecies-2027",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "NG"
+      ]
+    },
+    {
+      "topic": "al nassr",
+      "slug": "al-nassr",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "iulia vantur salman khan",
+      "slug": "iulia-vantur-salman-khan",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     },
     {
       "topic": "arthur sales",
       "slug": "arthur-sales",
-      "traffic": 600,
+      "traffic": 500,
       "geos": [
         "IN",
-        "CA",
         "IE",
-        "NG"
+        "AE"
       ]
     },
     {
-      "topic": "train",
-      "slug": "train",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "bowling",
-      "slug": "bowling",
+      "topic": "mcu r-rated film avengers doomsday",
+      "slug": "mcu-r-rated-film-avengers-doomsday",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonaz walton",
-      "slug": "jonaz-walton",
+      "topic": "tony diaz",
+      "slug": "tony-diaz",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vanessa williams",
-      "slug": "vanessa-williams",
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
       "traffic": 1000,
       "geos": [
         "NZ"
@@ -240,27 +258,19 @@
       ]
     },
     {
-      "topic": "jordan ayew",
-      "slug": "jordan-ayew",
-      "traffic": 500,
+      "topic": "singapore traffic police operation",
+      "slug": "singapore-traffic-police-operation",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "burnley",
-      "slug": "burnley",
-      "traffic": 500,
+      "topic": "traitors uk",
+      "slug": "traitors-uk",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dar e nijaat",
-      "slug": "dar-e-nijaat",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "IE"
       ]
     }
   ]
