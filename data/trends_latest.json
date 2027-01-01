@@ -1,35 +1,10 @@
 {
-  "updated": "2027-01-01T06:01:20+00:00",
+  "updated": "2027-01-01T07:01:17+00:00",
   "items": [
-    {
-      "topic": "2027 australia",
-      "slug": "2027-australia",
-      "traffic": 100000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 100000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "alicia keys",
-      "slug": "alicia-keys",
-      "traffic": 20500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 20000,
+      "traffic": 25000,
       "geos": [
         "IE",
         "KE",
@@ -37,84 +12,70 @@
       ]
     },
     {
-      "topic": "bbl",
-      "slug": "bbl",
-      "traffic": 20000,
+      "topic": "midnight countdown",
+      "slug": "midnight-countdown",
+      "traffic": 10000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "sbi online banking",
-      "slug": "sbi-online-banking",
+      "topic": "chemist warehouse cyber attack",
+      "slug": "chemist-warehouse-cyber-attack",
+      "traffic": 10000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "eve",
+      "slug": "eve",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "IE"
       ]
     },
     {
-      "topic": "today",
-      "slug": "today",
+      "topic": "dallas raines",
+      "slug": "dallas-raines",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 1400,
+      "topic": "new years countdown central time",
+      "slug": "new-years-countdown-central-time",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE"
+        "US"
       ]
     },
     {
-      "topic": "auckland fc vs adelaide united",
-      "slug": "auckland-fc-vs-adelaide-united",
-      "traffic": 2200,
+      "topic": "chicago nye countdown",
+      "slug": "chicago-nye-countdown",
+      "traffic": 2000,
       "geos": [
-        "NZ",
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "fuel",
-      "slug": "fuel",
+      "topic": "south africa plastic bag changes",
+      "slug": "south-africa-plastic-bag-changes",
       "traffic": 5000,
       "geos": [
-        "PK"
+        "ZA"
       ]
     },
     {
-      "topic": "suns vs knicks",
-      "slug": "suns-vs-knicks",
-      "traffic": 1100,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 2600,
       "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "south australia new year's eve",
-      "slug": "south-australia-new-year-s-eve",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cyclones qld",
-      "slug": "cyclones-qld",
-      "traffic": 2000,
-      "geos": [
-        "AU"
+        "IE",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -123,48 +84,16 @@
       "traffic": 1400,
       "geos": [
         "PH",
-        "NG",
-        "AE"
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "ryan seacrest julianne hough",
-      "slug": "ryan-seacrest-julianne-hough",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "where to watch chicago new years countdown",
-      "slug": "where-to-watch-chicago-new-years-countdown",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "phaedra parks",
-      "slug": "phaedra-parks",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chemist warehouse",
-      "slug": "chemist-warehouse",
+      "topic": "imda pick network cyberattack",
+      "slug": "imda-pick-network-cyberattack",
       "traffic": 2000,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "eve",
-      "slug": "eve",
-      "traffic": 2000,
-      "geos": [
-        "IE"
+        "SG"
       ]
     },
     {
@@ -177,50 +106,35 @@
       ]
     },
     {
-      "topic": "bengals vs ravens",
-      "slug": "bengals-vs-ravens",
-      "traffic": 1100,
-      "geos": [
-        "PH",
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "KE",
-        "AE",
-        "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "country",
-      "slug": "country",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "south africa plastic bag changes",
-      "slug": "south-africa-plastic-bag-changes",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "malabar gold price january 2027",
-      "slug": "malabar-gold-price-january-2027",
+      "topic": "marcin rozalski",
+      "slug": "marcin-rozalski",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "new orleans pelicans vs lakers",
+      "slug": "new-orleans-pelicans-vs-lakers",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "bsp bank crisis preparedness rules",
+      "slug": "bsp-bank-crisis-preparedness-rules",
+      "traffic": 2000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "fazley yaakob",
+      "slug": "fazley-yaakob",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -248,6 +162,35 @@
       ]
     },
     {
+      "topic": "new york time",
+      "slug": "new-york-time",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 600,
+      "geos": [
+        "IE",
+        "KE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "stranger things",
+      "slug": "stranger-things",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "colin farrell",
       "slug": "colin-farrell",
       "traffic": 1000,
@@ -256,13 +199,60 @@
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
+      "topic": "dubai weather",
+      "slug": "dubai-weather",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "bengals vs ravens",
+      "slug": "bengals-vs-ravens",
       "traffic": 600,
       "geos": [
-        "SG",
-        "MY",
-        "NG"
+        "IE",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "météo",
+      "slug": "meteo",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nyc time",
+      "slug": "nyc-time",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "jose manalo",
+      "slug": "jose-manalo",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "jamaree bouyea",
+      "slug": "jamaree-bouyea",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "jpj luxury vehicle road tax",
+      "slug": "jpj-luxury-vehicle-road-tax",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     }
   ]
