@@ -1,18 +1,15 @@
 {
-  "updated": "2027-01-01T17:01:28+00:00",
+  "updated": "2027-01-01T18:01:16+00:00",
   "items": [
     {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
-      "traffic": 45700,
+      "traffic": 42200,
       "geos": [
         "AU",
         "SG",
         "PH",
-        "IE",
-        "ZA",
         "MY",
-        "NG",
         "KE",
         "PK",
         "AE",
@@ -20,54 +17,127 @@
       ]
     },
     {
-      "topic": "world junior hockey championships",
-      "slug": "world-junior-hockey-championships",
-      "traffic": 100000,
+      "topic": "maharashtra bank zero balance",
+      "slug": "maharashtra-bank-zero-balance",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "donald trump canada",
+      "slug": "donald-trump-canada",
+      "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "hobby lobby",
-      "slug": "hobby-lobby",
-      "traffic": 10000,
+      "topic": "neom sc vs al-ahli saudi fc standings",
+      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
+      "traffic": 8000,
+      "geos": [
+        "MY",
+        "KE",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "burnley vs sheffield united",
+      "slug": "burnley-vs-sheffield-united",
+      "traffic": 3800,
+      "geos": [
+        "IN",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "michael reinstein",
+      "slug": "michael-reinstein",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chemist warehouse cyber attack",
-      "slug": "chemist-warehouse-cyber-attack",
-      "traffic": 10000,
+      "topic": "youtube tv",
+      "slug": "youtube-tv",
+      "traffic": 5000,
       "geos": [
-        "NZ"
+        "US"
+      ]
+    },
+    {
+      "topic": "hbo max",
+      "slug": "hbo-max",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "when do democrats take over congress",
+      "slug": "when-do-democrats-take-over-congress",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "line of duty trailer",
+      "slug": "line-of-duty-trailer",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hank brown",
+      "slug": "hank-brown",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "bristol city vs west ham",
       "slug": "bristol-city-vs-west-ham",
-      "traffic": 2200,
+      "traffic": 2000,
       "geos": [
         "AU",
         "SG",
-        "MY",
         "GH"
       ]
     },
     {
-      "topic": "zebra loose in flamborough",
-      "slug": "zebra-loose-in-flamborough",
+      "topic": "2026 gold silver price trends",
+      "slug": "2026-gold-silver-price-trends",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "winter olympics",
-      "slug": "winter-olympics",
+      "topic": "the rookie 2027 release news",
+      "slug": "the-rookie-2027-release-news",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "rnz news",
+      "slug": "rnz-news",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -79,37 +149,27 @@
       ]
     },
     {
-      "topic": "johnny moynihan",
-      "slug": "johnny-moynihan",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "uae new year rain",
-      "slug": "uae-new-year-rain",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "neom vs al-ahli",
-      "slug": "neom-vs-al-ahli",
-      "traffic": 1300,
-      "geos": [
-        "AU",
-        "SG",
-        "GH"
-      ]
-    },
-    {
-      "topic": "emma stone",
-      "slug": "emma-stone",
+      "topic": "notre dame vs iowa",
+      "slug": "notre-dame-vs-iowa",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "turki alalshikh",
+      "slug": "turki-alalshikh",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lotto result january 1 2027",
+      "slug": "lotto-result-january-1-2027",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -121,72 +181,54 @@
       ]
     },
     {
-      "topic": "al ahly vs suez petrojet",
-      "slug": "al-ahly-vs-suez-petrojet",
-      "traffic": 1100,
+      "topic": "samsung galaxy s27 ultra price",
+      "slug": "samsung-galaxy-s27-ultra-price",
+      "traffic": 2000,
       "geos": [
-        "NG",
-        "AE"
-      ]
-    },
-    {
-      "topic": "myles lewis-skelly",
-      "slug": "myles-lewis-skelly",
-      "traffic": 1200,
-      "geos": [
-        "IE",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "iowa vs notre dame",
-      "slug": "iowa-vs-notre-dame",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "PH"
       ]
     },
     {
       "topic": "arthur sales",
       "slug": "arthur-sales",
-      "traffic": 700,
+      "traffic": 600,
       "geos": [
-        "GB",
+        "IN",
+        "CA",
+        "IE",
         "NG"
       ]
     },
     {
-      "topic": "burnley vs sheffield united",
-      "slug": "burnley-vs-sheffield-united",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "KE"
-      ]
-    },
-    {
-      "topic": "neom sc vs al-ahli saudi fc standings",
-      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
+      "topic": "train",
+      "slug": "train",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "GH"
       ]
     },
     {
-      "topic": "aaron taylor",
-      "slug": "aaron-taylor",
+      "topic": "bowling",
+      "slug": "bowling",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jordan faison",
-      "slug": "jordan-faison",
+      "topic": "jonaz walton",
+      "slug": "jonaz-walton",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "vanessa williams",
+      "slug": "vanessa-williams",
+      "traffic": 1000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -198,72 +240,27 @@
       ]
     },
     {
-      "topic": "singapore traffic police operation",
-      "slug": "singapore-traffic-police-operation",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "john gibson",
-      "slug": "john-gibson",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "ben white",
-      "slug": "ben-white",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "lotto result january 1 2027",
-      "slug": "lotto-result-january-1-2027",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "samsung galaxy s27 ultra price",
-      "slug": "samsung-galaxy-s27-ultra-price",
-      "traffic": 1000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "derby county vs blackburn rovers",
-      "slug": "derby-county-vs-blackburn-rovers",
+      "topic": "jordan ayew",
+      "slug": "jordan-ayew",
       "traffic": 500,
       "geos": [
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
+        "GB"
       ]
     },
     {
-      "topic": "australian driving licence",
-      "slug": "australian-driving-licence",
+      "topic": "burnley",
+      "slug": "burnley",
       "traffic": 500,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "british royal family 2027 challenges",
-      "slug": "british-royal-family-2027-challenges",
+      "topic": "dar e nijaat",
+      "slug": "dar-e-nijaat",
       "traffic": 500,
       "geos": [
-        "AU"
+        "GB"
       ]
     }
   ]
