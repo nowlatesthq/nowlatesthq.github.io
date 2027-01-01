@@ -1,10 +1,18 @@
 {
-  "updated": "2027-01-01T10:01:21+00:00",
+  "updated": "2027-01-01T11:01:17+00:00",
   "items": [
+    {
+      "topic": "kerala lottery result",
+      "slug": "kerala-lottery-result",
+      "traffic": 50000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "world juniors hockey canada vs czechia",
       "slug": "world-juniors-hockey-canada-vs-czechia",
-      "traffic": 100000,
+      "traffic": 50000,
       "geos": [
         "CA"
       ]
@@ -14,18 +22,32 @@
       "slug": "sydney-sixers-vs-melbourne-renegades-standings",
       "traffic": 21000,
       "geos": [
-        "AU",
         "PK",
         "AE"
       ]
     },
     {
-      "topic": "new year's day",
-      "slug": "new-year-s-day",
-      "traffic": 15000,
+      "topic": "king misuzulu wife",
+      "slug": "king-misuzulu-wife",
+      "traffic": 20000,
       "geos": [
-        "KE",
-        "GH"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "icici bank holidays 2027",
+      "slug": "icici-bank-holidays-2027",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "2027 countdown timer",
+      "slug": "2027-countdown-timer",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -37,11 +59,19 @@
       ]
     },
     {
-      "topic": "misuzulu first wife",
-      "slug": "misuzulu-first-wife",
+      "topic": "benni mccarthy",
+      "slug": "benni-mccarthy",
       "traffic": 10000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "mtn group",
+      "slug": "mtn-group",
+      "traffic": 10000,
+      "geos": [
+        "NG"
       ]
     },
     {
@@ -50,6 +80,14 @@
       "traffic": 10000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "new year's day",
+      "slug": "new-year-s-day",
+      "traffic": 10000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -77,27 +115,13 @@
       ]
     },
     {
-      "topic": "benni mccarthy",
-      "slug": "benni-mccarthy",
-      "traffic": 5000,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 3100,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "what is a mog battle",
-      "slug": "what-is-a-mog-battle",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mtn group",
-      "slug": "mtn-group",
-      "traffic": 5000,
-      "geos": [
-        "NG"
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -109,16 +133,6 @@
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 2600,
-      "geos": [
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
-    {
       "topic": "jr ntr dragon poster",
       "slug": "jr-ntr-dragon-poster",
       "traffic": 2000,
@@ -127,27 +141,11 @@
       ]
     },
     {
-      "topic": "hyderabad",
-      "slug": "hyderabad",
+      "topic": "jessie earl rotten tomatoes",
+      "slug": "jessie-earl-rotten-tomatoes",
       "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nathan ellis",
-      "slug": "nathan-ellis",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "2027",
-      "slug": "2027",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -159,19 +157,11 @@
       ]
     },
     {
-      "topic": "imda pick network cyberattack",
-      "slug": "imda-pick-network-cyberattack",
+      "topic": "dstv",
+      "slug": "dstv",
       "traffic": 2000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new cars 2027",
-      "slug": "new-cars-2027",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "ZA"
       ]
     },
     {
@@ -183,68 +173,79 @@
       ]
     },
     {
-      "topic": "fazley yaakob",
-      "slug": "fazley-yaakob",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "t",
-      "slug": "t",
+      "topic": "taylor swift",
+      "slug": "taylor-swift",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "jessie earl rotten tomatoes",
-      "slug": "jessie-earl-rotten-tomatoes",
+      "topic": "grace hayden",
+      "slug": "grace-hayden",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "seth mclaughlin saints",
-      "slug": "seth-mclaughlin-saints",
-      "traffic": 500,
+      "topic": "spirit movie prabhas sandeep vanga",
+      "slug": "spirit-movie-prabhas-sandeep-vanga",
+      "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rte news",
-      "slug": "rte-news",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "manchester united f.c.",
-      "slug": "manchester-united-f-c",
-      "traffic": 1000,
-      "geos": [
-        "IE"
+        "PK"
       ]
     },
     {
       "topic": "fuel",
       "slug": "fuel",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "NG",
         "GH"
       ]
     },
     {
-      "topic": "jose manalo",
-      "slug": "jose-manalo",
+      "topic": "fair city new year's day",
+      "slug": "fair-city-new-year-s-day",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "IE"
+      ]
+    },
+    {
+      "topic": "tree",
+      "slug": "tree",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs macarthur",
+      "slug": "western-sydney-wanderers-fc-vs-macarthur",
+      "traffic": 700,
+      "geos": [
+        "NZ",
+        "SG"
+      ]
+    },
+    {
+      "topic": "vinícius júnior",
+      "slug": "vinicius-junior",
+      "traffic": 800,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "liverpool echo news",
+      "slug": "liverpool-echo-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     }
   ]
