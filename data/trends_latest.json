@@ -1,43 +1,38 @@
 {
-  "updated": "2027-01-01T16:01:20+00:00",
+  "updated": "2027-01-01T17:01:28+00:00",
   "items": [
     {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
-      "traffic": 4000,
+      "traffic": 45700,
       "geos": [
-        "IN",
+        "AU",
+        "SG",
+        "PH",
+        "IE",
         "ZA",
         "MY",
         "NG",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "neom vs al-ahli",
-      "slug": "neom-vs-al-ahli",
-      "traffic": 5200,
-      "geos": [
-        "SG",
-        "MY",
+        "KE",
         "PK",
         "AE",
         "GH"
       ]
     },
     {
-      "topic": "bristol city vs west ham",
-      "slug": "bristol-city-vs-west-ham",
-      "traffic": 3100,
+      "topic": "world junior hockey championships",
+      "slug": "world-junior-hockey-championships",
+      "traffic": 100000,
       "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "IE",
-        "MY",
-        "AE",
-        "GH"
+        "CA"
+      ]
+    },
+    {
+      "topic": "hobby lobby",
+      "slug": "hobby-lobby",
+      "traffic": 10000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -49,72 +44,27 @@
       ]
     },
     {
-      "topic": "football today",
-      "slug": "football-today",
-      "traffic": 5000,
+      "topic": "bristol city vs west ham",
+      "slug": "bristol-city-vs-west-ham",
+      "traffic": 2200,
       "geos": [
-        "GB"
+        "AU",
+        "SG",
+        "MY",
+        "GH"
       ]
     },
     {
-      "topic": "pdc world championship 2027",
-      "slug": "pdc-world-championship-2027",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "football scores today",
-      "slug": "football-scores-today",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kyiv reports attacks despite truce",
-      "slug": "kyiv-reports-attacks-despite-truce",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wake forest football",
-      "slug": "wake-forest-football",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arthur sales",
-      "slug": "arthur-sales",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "hamilton police zebra",
-      "slug": "hamilton-police-zebra",
+      "topic": "zebra loose in flamborough",
+      "slug": "zebra-loose-in-flamborough",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "al-nassr - al hilal",
-      "slug": "al-nassr-al-hilal",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "democrats",
-      "slug": "democrats",
+      "topic": "winter olympics",
+      "slug": "winter-olympics",
       "traffic": 1000,
       "geos": [
         "US"
@@ -129,31 +79,37 @@
       ]
     },
     {
-      "topic": "wycombe vs leicester city",
-      "slug": "wycombe-vs-leicester-city",
-      "traffic": 1300,
+      "topic": "johnny moynihan",
+      "slug": "johnny-moynihan",
+      "traffic": 2000,
       "geos": [
-        "ZA",
-        "MY",
-        "NG",
-        "KE"
+        "IE"
       ]
     },
     {
-      "topic": "millwall vs wolves",
-      "slug": "millwall-vs-wolves",
-      "traffic": 1500,
+      "topic": "uae new year rain",
+      "slug": "uae-new-year-rain",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "neom vs al-ahli",
+      "slug": "neom-vs-al-ahli",
+      "traffic": 1300,
       "geos": [
         "AU",
+        "SG",
         "GH"
       ]
     },
     {
-      "topic": "lotto result january 1 2027",
-      "slug": "lotto-result-january-1-2027",
-      "traffic": 2000,
+      "topic": "emma stone",
+      "slug": "emma-stone",
+      "traffic": 1000,
       "geos": [
-        "PH"
+        "GB"
       ]
     },
     {
@@ -165,62 +121,69 @@
       ]
     },
     {
-      "topic": "saim ayub 264 scorecard",
-      "slug": "saim-ayub-264-scorecard",
-      "traffic": 1000,
+      "topic": "al ahly vs suez petrojet",
+      "slug": "al-ahly-vs-suez-petrojet",
+      "traffic": 1100,
       "geos": [
-        "IN"
+        "NG",
+        "AE"
       ]
     },
     {
-      "topic": "jerome kym",
-      "slug": "jerome-kym",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "southampton vs cardiff city",
-      "slug": "southampton-vs-cardiff-city",
-      "traffic": 800,
+      "topic": "myles lewis-skelly",
+      "slug": "myles-lewis-skelly",
+      "traffic": 1200,
       "geos": [
         "IE",
-        "ZA",
         "NG",
         "KE"
       ]
     },
     {
-      "topic": "wrexham vs bolton",
-      "slug": "wrexham-vs-bolton",
+      "topic": "iowa vs notre dame",
+      "slug": "iowa-vs-notre-dame",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "arthur sales",
+      "slug": "arthur-sales",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "NG"
+      ]
+    },
+    {
+      "topic": "burnley vs sheffield united",
+      "slug": "burnley-vs-sheffield-united",
       "traffic": 600,
       "geos": [
-        "AU",
-        "IE",
-        "NG",
+        "GB",
         "KE"
       ]
     },
     {
-      "topic": "pat mcafee",
-      "slug": "pat-mcafee",
+      "topic": "neom sc vs al-ahli saudi fc standings",
+      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "aaron taylor",
+      "slug": "aaron-taylor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "la tornado warning",
-      "slug": "la-tornado-warning",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gio lopez",
-      "slug": "gio-lopez",
+      "topic": "jordan faison",
+      "slug": "jordan-faison",
       "traffic": 500,
       "geos": [
         "US"
@@ -243,17 +206,43 @@
       ]
     },
     {
-      "topic": "al ahly vs suez petrojet",
-      "slug": "al-ahly-vs-suez-petrojet",
-      "traffic": 1000,
+      "topic": "john gibson",
+      "slug": "john-gibson",
+      "traffic": 400,
       "geos": [
-        "AE"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "middlesbrough vs preston",
-      "slug": "middlesbrough-vs-preston",
-      "traffic": 600,
+      "topic": "ben white",
+      "slug": "ben-white",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "lotto result january 1 2027",
+      "slug": "lotto-result-january-1-2027",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "samsung galaxy s27 ultra price",
+      "slug": "samsung-galaxy-s27-ultra-price",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "derby county vs blackburn rovers",
+      "slug": "derby-county-vs-blackburn-rovers",
+      "traffic": 500,
       "geos": [
         "IE",
         "ZA",
@@ -262,13 +251,19 @@
       ]
     },
     {
-      "topic": "birmingham vs portsmouth",
-      "slug": "birmingham-vs-portsmouth",
-      "traffic": 400,
+      "topic": "australian driving licence",
+      "slug": "australian-driving-licence",
+      "traffic": 500,
       "geos": [
-        "US",
-        "NG",
-        "KE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "british royal family 2027 challenges",
+      "slug": "british-royal-family-2027-challenges",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     }
   ]
