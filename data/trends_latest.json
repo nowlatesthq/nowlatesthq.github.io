@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T13:01:18+00:00",
+  "updated": "2027-01-01T14:01:19+00:00",
   "items": [
     {
       "topic": "hobart hurricanes vs brisbane heat standings",
       "slug": "hobart-hurricanes-vs-brisbane-heat-standings",
-      "traffic": 12200,
+      "traffic": 15200,
       "geos": [
         "AU",
         "PK",
@@ -14,12 +14,11 @@
     {
       "topic": "millwall vs wolves",
       "slug": "millwall-vs-wolves",
-      "traffic": 7500,
+      "traffic": 7100,
       "geos": [
+        "CA",
         "AU",
         "SG",
-        "IE",
-        "ZA",
         "MY",
         "NG",
         "KE",
@@ -28,19 +27,19 @@
       ]
     },
     {
-      "topic": "king misuzulu wife",
-      "slug": "king-misuzulu-wife",
-      "traffic": 20000,
+      "topic": "neom vs al-ahli",
+      "slug": "neom-vs-al-ahli",
+      "traffic": 4600,
       "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "nancy mace",
-      "slug": "nancy-mace",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "US",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
@@ -52,59 +51,71 @@
       ]
     },
     {
-      "topic": "new canadian regulations 2027",
-      "slug": "new-canadian-regulations-2027",
+      "topic": "johor",
+      "slug": "johor",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "mtn group",
-      "slug": "mtn-group",
-      "traffic": 10000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "whatsapp",
-      "slug": "whatsapp",
-      "traffic": 5000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "icici banking",
-      "slug": "icici-banking",
+      "topic": "kurt warner",
+      "slug": "kurt-warner",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "northern lights aurora borealis forecast",
-      "slug": "northern-lights-aurora-borealis-forecast",
+      "topic": "the invite",
+      "slug": "the-invite",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "college gameday",
-      "slug": "college-gameday",
+      "topic": "rising electricity use great britain",
+      "slug": "rising-electricity-use-great-britain",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ben white",
+      "slug": "ben-white",
+      "traffic": 1300,
+      "geos": [
+        "SG",
+        "IE",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
+      "traffic": 2500,
+      "geos": [
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "ncaa football today",
+      "slug": "ncaa-football-today",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "plaud data breach",
-      "slug": "plaud-data-breach",
-      "traffic": 2000,
+      "topic": "is michaels open on new year's day",
+      "slug": "is-michaels-open-on-new-year-s-day",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -116,13 +127,11 @@
       ]
     },
     {
-      "topic": "vinícius júnior",
-      "slug": "vinicius-junior",
-      "traffic": 1700,
+      "topic": "darts prize money",
+      "slug": "darts-prize-money",
+      "traffic": 1000,
       "geos": [
-        "NG",
-        "KE",
-        "GH"
+        "GB"
       ]
     },
     {
@@ -142,43 +151,46 @@
       ]
     },
     {
-      "topic": "beneficiary",
-      "slug": "beneficiary",
-      "traffic": 2000,
+      "topic": "british royal family",
+      "slug": "british-royal-family",
+      "traffic": 500,
       "geos": [
+        "US",
+        "CA",
+        "IE",
         "ZA"
       ]
     },
     {
-      "topic": "dstv",
-      "slug": "dstv",
+      "topic": "tinubu new year message nigeria",
+      "slug": "tinubu-new-year-message-nigeria",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "NG"
       ]
     },
     {
-      "topic": "bulls",
-      "slug": "bulls",
+      "topic": "saim ayub",
+      "slug": "saim-ayub",
       "traffic": 2000,
       "geos": [
-        "ZA"
+        "PK"
       ]
     },
     {
-      "topic": "tim hortons",
-      "slug": "tim-hortons",
-      "traffic": 1000,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "GH"
       ]
     },
     {
-      "topic": "manchester united f.c.",
-      "slug": "manchester-united-f-c",
-      "traffic": 1500,
+      "topic": "nigeria",
+      "slug": "nigeria",
+      "traffic": 1200,
       "geos": [
-        "NG",
+        "KE",
         "GH"
       ]
     },
@@ -191,69 +203,73 @@
       ]
     },
     {
-      "topic": "the twin netflix",
-      "slug": "the-twin-netflix",
+      "topic": "singapore pools",
+      "slug": "singapore-pools",
       "traffic": 1000,
       "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "western sydney wanderers fc vs macarthur",
-      "slug": "western-sydney-wanderers-fc-vs-macarthur",
-      "traffic": 700,
-      "geos": [
-        "NZ",
         "SG"
       ]
     },
     {
-      "topic": "mahira khan",
-      "slug": "mahira-khan",
-      "traffic": 700,
+      "topic": "byd auto",
+      "slug": "byd-auto",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "PK"
+        "SG"
       ]
     },
     {
-      "topic": "anna woolhouse",
-      "slug": "anna-woolhouse",
+      "topic": "uae education changes 2027",
+      "slug": "uae-education-changes-2027",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "christian horner",
+      "slug": "christian-horner",
+      "traffic": 500,
+      "geos": [
+        "CA",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "formula 1",
+      "slug": "formula-1",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "SG",
+        "IE",
+        "MY"
+      ]
+    },
+    {
+      "topic": "vinícius júnior",
+      "slug": "vinicius-junior",
+      "traffic": 1000,
+      "geos": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "flashscore darts",
+      "slug": "flashscore-darts",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jeremie frimpong",
-      "slug": "jeremie-frimpong",
+      "topic": "arsenal transfer news",
+      "slug": "arsenal-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "university skilled worker visas uk",
-      "slug": "university-skilled-worker-visas-uk",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "adenovirus",
-      "slug": "adenovirus",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "non-birth mother parental rights ruling",
-      "slug": "non-birth-mother-parental-rights-ruling",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     }
   ]
