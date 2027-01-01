@@ -1,38 +1,13 @@
 {
-  "updated": "2027-01-01T14:01:19+00:00",
+  "updated": "2027-01-01T15:01:24+00:00",
   "items": [
-    {
-      "topic": "hobart hurricanes vs brisbane heat standings",
-      "slug": "hobart-hurricanes-vs-brisbane-heat-standings",
-      "traffic": 15200,
-      "geos": [
-        "AU",
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "millwall vs wolves",
-      "slug": "millwall-vs-wolves",
-      "traffic": 7100,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY",
-        "NG",
-        "KE",
-        "AE",
-        "GH"
-      ]
-    },
     {
       "topic": "neom vs al-ahli",
       "slug": "neom-vs-al-ahli",
-      "traffic": 4600,
+      "traffic": 8700,
       "geos": [
-        "US",
-        "GB",
+        "CA",
+        "SG",
         "ZA",
         "MY",
         "NG",
@@ -40,6 +15,23 @@
         "PK",
         "AE",
         "GH"
+      ]
+    },
+    {
+      "topic": "hobart hurricanes vs brisbane heat standings",
+      "slug": "hobart-hurricanes-vs-brisbane-heat-standings",
+      "traffic": 11000,
+      "geos": [
+        "AU",
+        "AE"
+      ]
+    },
+    {
+      "topic": "taylor swift surprise message",
+      "slug": "taylor-swift-surprise-message",
+      "traffic": 10000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -51,46 +43,44 @@
       ]
     },
     {
-      "topic": "johor",
-      "slug": "johor",
-      "traffic": 5000,
+      "topic": "bristol city vs west ham",
+      "slug": "bristol-city-vs-west-ham",
+      "traffic": 3300,
       "geos": [
-        "SG"
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "kurt warner",
-      "slug": "kurt-warner",
+      "topic": "millwall vs wolves",
+      "slug": "millwall-vs-wolves",
+      "traffic": 2500,
+      "geos": [
+        "AU",
+        "SG",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "millie bobby brown family photo",
+      "slug": "millie-bobby-brown-family-photo",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the invite",
-      "slug": "the-invite",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rising electricity use great britain",
-      "slug": "rising-electricity-use-great-britain",
+      "topic": "rochdale vs chesterfield",
+      "slug": "rochdale-vs-chesterfield",
       "traffic": 2000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "ben white",
-      "slug": "ben-white",
-      "traffic": 1300,
-      "geos": [
-        "SG",
-        "IE",
-        "NG",
-        "KE"
       ]
     },
     {
@@ -103,35 +93,19 @@
       ]
     },
     {
-      "topic": "ncaa football today",
-      "slug": "ncaa-football-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is michaels open on new year's day",
-      "slug": "is-michaels-open-on-new-year-s-day",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "earthquake",
-      "slug": "earthquake",
-      "traffic": 2000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "darts prize money",
-      "slug": "darts-prize-money",
+      "topic": "wigan athletic vs bradford city",
+      "slug": "wigan-athletic-vs-bradford-city",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "lotto result january 1 2027",
+      "slug": "lotto-result-january-1-2027",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
@@ -143,46 +117,11 @@
       ]
     },
     {
-      "topic": "jose manalo",
-      "slug": "jose-manalo",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "british royal family",
-      "slug": "british-royal-family",
-      "traffic": 500,
-      "geos": [
-        "US",
-        "CA",
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "tinubu new year message nigeria",
-      "slug": "tinubu-new-year-message-nigeria",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "saim ayub",
-      "slug": "saim-ayub",
+      "topic": "mahira khan",
+      "slug": "mahira-khan",
       "traffic": 2000,
       "geos": [
         "PK"
-      ]
-    },
-    {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 2000,
-      "geos": [
-        "GH"
       ]
     },
     {
@@ -195,6 +134,38 @@
       ]
     },
     {
+      "topic": "premier league schedule",
+      "slug": "premier-league-schedule",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "annette smith-knight",
+      "slug": "annette-smith-knight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "2027 military pay",
+      "slug": "2027-military-pay",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore traffic police operation",
+      "slug": "singapore-traffic-police-operation",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "singapore counselling centre data breach",
       "slug": "singapore-counselling-centre-data-breach",
       "traffic": 1000,
@@ -203,73 +174,95 @@
       ]
     },
     {
-      "topic": "singapore pools",
-      "slug": "singapore-pools",
-      "traffic": 1000,
+      "topic": "wycombe vs leicester city",
+      "slug": "wycombe-vs-leicester-city",
+      "traffic": 600,
       "geos": [
-        "SG"
+        "IN",
+        "NG",
+        "KE"
       ]
     },
     {
-      "topic": "byd auto",
-      "slug": "byd-auto",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uae education changes 2027",
-      "slug": "uae-education-changes-2027",
-      "traffic": 1000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "christian horner",
-      "slug": "christian-horner",
-      "traffic": 500,
-      "geos": [
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "formula 1",
-      "slug": "formula-1",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "SG",
-        "IE",
-        "MY"
-      ]
-    },
-    {
-      "topic": "vinícius júnior",
-      "slug": "vinicius-junior",
-      "traffic": 1000,
-      "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "flashscore darts",
-      "slug": "flashscore-darts",
+      "topic": "leyton orient vs oxford utd",
+      "slug": "leyton-orient-vs-oxford-utd",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arsenal transfer news",
-      "slug": "arsenal-transfer-news",
+      "topic": "blackpool vs doncaster",
+      "slug": "blackpool-vs-doncaster",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "samsung galaxy s27 ultra price",
+      "slug": "samsung-galaxy-s27-ultra-price",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "solar power",
+      "slug": "solar-power",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "ben white",
+      "slug": "ben-white",
+      "traffic": 500,
+      "geos": [
+        "SG",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "jefferies nifty 29500 target 2027",
+      "slug": "jefferies-nifty-29500-target-2027",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "xbox game",
+      "slug": "xbox-game",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ouvert le 1er janvier 2027",
+      "slug": "ouvert-le-1er-janvier-2027",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "non-birth mother parental rights ruling",
+      "slug": "non-birth-mother-parental-rights-ruling",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mrima hill mine",
+      "slug": "mrima-hill-mine",
+      "traffic": 1000,
+      "geos": [
+        "KE"
       ]
     }
   ]
