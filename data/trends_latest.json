@@ -1,16 +1,14 @@
 {
-  "updated": "2027-01-01T21:01:42+00:00",
+  "updated": "2027-01-01T22:01:14+00:00",
   "items": [
     {
       "topic": "leeds vs everton",
       "slug": "leeds-vs-everton",
-      "traffic": 28500,
+      "traffic": 20000,
       "geos": [
         "IN",
-        "AU",
         "NZ",
         "SG",
-        "IE",
         "MY",
         "PK",
         "AE",
@@ -18,51 +16,57 @@
       ]
     },
     {
+      "topic": "the fall",
+      "slug": "the-fall",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
-      "traffic": 31600,
+      "traffic": 10600,
       "geos": [
         "NZ",
-        "SG",
         "PH",
+        "KE"
+      ]
+    },
+    {
+      "topic": "burnley vs sheffield united",
+      "slug": "burnley-vs-sheffield-united",
+      "traffic": 6000,
+      "geos": [
+        "ZA",
         "MY",
         "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "commonwealth bank scam warning 2027",
-      "slug": "commonwealth-bank-scam-warning-2027",
-      "traffic": 20000,
+      "topic": "mike bobo",
+      "slug": "mike-bobo",
+      "traffic": 5000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "rob cross",
+      "slug": "rob-cross",
+      "traffic": 10000,
+      "geos": [
+        "IE"
       ]
     },
     {
       "topic": "dj zinhle songs 2026",
       "slug": "dj-zinhle-songs-2026",
-      "traffic": 20000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "neom sc vs al-ahli saudi fc standings",
-      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
-      "traffic": 8000,
-      "geos": [
-        "MY",
-        "KE",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "luke humphries",
-      "slug": "luke-humphries",
       "traffic": 10000,
       "geos": [
-        "IE"
+        "ZA"
       ]
     },
     {
@@ -74,12 +78,11 @@
       ]
     },
     {
-      "topic": "flyers vs sharks",
-      "slug": "flyers-vs-sharks",
-      "traffic": 2500,
+      "topic": "mitchell starc",
+      "slug": "mitchell-starc",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "AU"
       ]
     },
     {
@@ -87,69 +90,32 @@
       "slug": "bristol-city-vs-west-ham-standings",
       "traffic": 6000,
       "geos": [
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "burnley vs sheffield united",
-      "slug": "burnley-vs-sheffield-united",
-      "traffic": 3000,
-      "geos": [
-        "ZA",
         "MY",
-        "AE"
+        "KE"
       ]
     },
     {
-      "topic": "burnley f.c. vs sheffield united standings",
-      "slug": "burnley-f-c-vs-sheffield-united-standings",
-      "traffic": 3500,
-      "geos": [
-        "IE",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "college football bracket",
-      "slug": "college-football-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "playoff bracket",
-      "slug": "playoff-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "devils vs ducks",
-      "slug": "devils-vs-ducks",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "college football",
-      "slug": "college-football",
+      "topic": "luke littler watch",
+      "slug": "luke-littler-watch",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "indian cricket team",
-      "slug": "indian-cricket-team",
+      "topic": "fall",
+      "slug": "fall",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "spurs vs wizards",
+      "slug": "spurs-vs-wizards",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -161,36 +127,45 @@
       ]
     },
     {
-      "topic": "anne dorval bye bye 2026",
-      "slug": "anne-dorval-bye-bye-2026",
-      "traffic": 2000,
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 1200,
       "geos": [
-        "CA"
+        "AU",
+        "NZ",
+        "PH"
       ]
     },
     {
-      "topic": "luke littler net worth",
-      "slug": "luke-littler-net-worth",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "IE"
-      ]
-    },
-    {
-      "topic": "traitors uk",
-      "slug": "traitors-uk",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "cher",
-      "slug": "cher",
+      "topic": "byu football roster",
+      "slug": "byu-football-roster",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "byu coach",
+      "slug": "byu-coach",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "uae rain cold weather january",
+      "slug": "uae-rain-cold-weather-january",
+      "traffic": 2000,
+      "geos": [
+        "AE"
       ]
     },
     {
@@ -202,11 +177,11 @@
       ]
     },
     {
-      "topic": "pasig city mega market fire",
-      "slug": "pasig-city-mega-market-fire",
+      "topic": "neom sc vs al-ahli saudi fc standings",
+      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
       "traffic": 2000,
       "geos": [
-        "PH"
+        "MY"
       ]
     },
     {
@@ -218,28 +193,28 @@
       ]
     },
     {
-      "topic": "us cuba crisis castro response",
-      "slug": "us-cuba-crisis-castro-response",
+      "topic": "st hubert",
+      "slug": "st-hubert",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lotto powerball winner",
-      "slug": "lotto-powerball-winner",
+      "topic": "commonwealth bank scam warning 2027",
+      "slug": "commonwealth-bank-scam-warning-2027",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "christian horner",
-      "slug": "christian-horner",
-      "traffic": 1000,
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 1200,
       "geos": [
         "NZ",
-        "SG"
+        "ZA"
       ]
     },
     {
@@ -251,21 +226,35 @@
       ]
     },
     {
-      "topic": "misuzulu zulu",
-      "slug": "misuzulu-zulu",
-      "traffic": 1100,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "dean butler",
-      "slug": "dean-butler",
+      "topic": "jemele hill",
+      "slug": "jemele-hill",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "pyramid scheme",
+      "slug": "pyramid-scheme",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "amber o donoghue",
+      "slug": "amber-o-donoghue",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "tax",
+      "slug": "tax",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     }
   ]
