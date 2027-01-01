@@ -1,36 +1,22 @@
 {
-  "updated": "2027-01-01T09:01:17+00:00",
+  "updated": "2027-01-01T10:01:21+00:00",
   "items": [
     {
       "topic": "world juniors hockey canada vs czechia",
       "slug": "world-juniors-hockey-canada-vs-czechia",
-      "traffic": 50000,
+      "traffic": 100000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "kron4",
-      "slug": "kron4",
-      "traffic": 10000,
+      "topic": "sydney sixers vs melbourne renegades standings",
+      "slug": "sydney-sixers-vs-melbourne-renegades-standings",
+      "traffic": 21000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new year bank holidays",
-      "slug": "new-year-bank-holidays",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "2027 countdown timer",
-      "slug": "2027-countdown-timer",
-      "traffic": 10000,
-      "geos": [
-        "CA"
+        "AU",
+        "PK",
+        "AE"
       ]
     },
     {
@@ -51,39 +37,40 @@
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 4100,
+      "topic": "misuzulu first wife",
+      "slug": "misuzulu-first-wife",
+      "traffic": 10000,
       "geos": [
-        "IE",
-        "ZA",
-        "KE",
-        "AE",
-        "GH"
+        "ZA"
       ]
     },
     {
-      "topic": "western sydney wanderers fc vs macarthur",
-      "slug": "western-sydney-wanderers-fc-vs-macarthur",
-      "traffic": 2500,
+      "topic": "n50000 relief grant eligibility",
+      "slug": "n50000-relief-grant-eligibility",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "AU",
-        "NZ",
+        "NG"
+      ]
+    },
+    {
+      "topic": "malaysia digital arrival card rollout",
+      "slug": "malaysia-digital-arrival-card-rollout",
+      "traffic": 5000,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "priest",
-      "slug": "priest",
+      "topic": "uae january 2027 petrol prices",
+      "slug": "uae-january-2027-petrol-prices",
       "traffic": 5000,
       "geos": [
-        "IE"
+        "AE"
       ]
     },
     {
-      "topic": "misuzulu first wife",
-      "slug": "misuzulu-first-wife",
+      "topic": "adviser",
+      "slug": "adviser",
       "traffic": 5000,
       "geos": [
         "ZA"
@@ -98,51 +85,77 @@
       ]
     },
     {
-      "topic": "n50000 relief grant eligibility",
-      "slug": "n50000-relief-grant-eligibility",
+      "topic": "what is a mog battle",
+      "slug": "what-is-a-mog-battle",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mtn group",
+      "slug": "mtn-group",
       "traffic": 5000,
       "geos": [
         "NG"
       ]
     },
     {
-      "topic": "happy new year wishes",
-      "slug": "happy-new-year-wishes",
+      "topic": "bbl 2027",
+      "slug": "bbl-2027",
       "traffic": 5000,
       "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 2600,
+      "geos": [
+        "KE",
+        "AE",
         "GH"
       ]
     },
     {
-      "topic": "gold prices 1 january 2027",
-      "slug": "gold-prices-1-january-2027",
+      "topic": "jr ntr dragon poster",
+      "slug": "jr-ntr-dragon-poster",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lottery sambad today",
-      "slug": "lottery-sambad-today",
+      "topic": "hyderabad",
+      "slug": "hyderabad",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "commonwealth bank data breach",
-      "slug": "commonwealth-bank-data-breach",
+      "topic": "nathan ellis",
+      "slug": "nathan-ellis",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "hur vs hea",
-      "slug": "hur-vs-hea",
+      "topic": "2027",
+      "slug": "2027",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "singapore pools",
+      "slug": "singapore-pools",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -154,27 +167,11 @@
       ]
     },
     {
-      "topic": "saving challenge 2027",
-      "slug": "saving-challenge-2027",
+      "topic": "new cars 2027",
+      "slug": "new-cars-2027",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "bsp bank crisis preparedness rules",
-      "slug": "bsp-bank-crisis-preparedness-rules",
-      "traffic": 2000,
-      "geos": [
-        "PH"
-      ]
-    },
-    {
-      "topic": "adviser",
-      "slug": "adviser",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
       ]
     },
     {
@@ -194,43 +191,35 @@
       ]
     },
     {
-      "topic": "jackjumpers vs wildcats",
-      "slug": "jackjumpers-vs-wildcats",
+      "topic": "t",
+      "slug": "t",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jessie earl rotten tomatoes",
+      "slug": "jessie-earl-rotten-tomatoes",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "big bash tonight",
-      "slug": "big-bash-tonight",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "mtn group",
-      "slug": "mtn-group",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "fundraiser",
-      "slug": "fundraiser",
+      "topic": "seth mclaughlin saints",
+      "slug": "seth-mclaughlin-saints",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "plaud",
-      "slug": "plaud",
+      "topic": "rte news",
+      "slug": "rte-news",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IE"
       ]
     },
     {
@@ -242,11 +231,20 @@
       ]
     },
     {
-      "topic": "ras al khaimah fireworks record",
-      "slug": "ras-al-khaimah-fireworks-record",
+      "topic": "fuel",
+      "slug": "fuel",
+      "traffic": 1100,
+      "geos": [
+        "NG",
+        "GH"
+      ]
+    },
+    {
+      "topic": "jose manalo",
+      "slug": "jose-manalo",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "PH"
       ]
     }
   ]
