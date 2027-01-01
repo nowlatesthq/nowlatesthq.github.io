@@ -1,7 +1,13 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/new-year-s-day/",
+    "https://nowlatesthq.github.io/what-s-new-year-s-day/",
+    "https://nowlatesthq.github.io/when-new-year-s-day/",
+    "https://nowlatesthq.github.io/christian-mccaffrey/",
+    "https://nowlatesthq.github.io/weather-tomorrow/"
+  ],
   "daily": {
-    "2026-12-31": 40
+    "2027-01-01": 5
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
