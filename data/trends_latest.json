@@ -1,30 +1,20 @@
 {
-  "updated": "2027-01-02T09:01:22+00:00",
+  "updated": "2027-01-02T10:01:20+00:00",
   "items": [
+    {
+      "topic": "u.s. travel advisory uae",
+      "slug": "u-s-travel-advisory-uae",
+      "traffic": 100000,
+      "geos": [
+        "AE"
+      ]
+    },
     {
       "topic": "jetblue plane crash fort lauderdale",
       "slug": "jetblue-plane-crash-fort-lauderdale",
       "traffic": 10000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "thu vs sco",
-      "slug": "thu-vs-sco",
-      "traffic": 4200,
-      "geos": [
-        "IN",
-        "AU",
-        "PK"
-      ]
-    },
-    {
-      "topic": "tobacco",
-      "slug": "tobacco",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -36,39 +26,11 @@
       ]
     },
     {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "paul george",
       "slug": "paul-george",
       "traffic": 5000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 2900,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "IE",
-        "KE"
-      ]
-    },
-    {
-      "topic": "leeds united f.c. vs everton f.c. standings",
-      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
-      "traffic": 10000,
-      "geos": [
-        "KE"
       ]
     },
     {
@@ -88,28 +50,14 @@
       ]
     },
     {
-      "topic": "lower hutt",
-      "slug": "lower-hutt",
-      "traffic": 5000,
+      "topic": "otf jam",
+      "slug": "otf-jam",
+      "traffic": 1500,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "sydney fc vs brisbane roar",
-      "slug": "sydney-fc-vs-brisbane-roar",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "insurance",
-      "slug": "insurance",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "CA",
+        "AU",
+        "ZA",
+        "NG"
       ]
     },
     {
@@ -118,6 +66,14 @@
       "traffic": 5000,
       "geos": [
         "NG"
+      ]
+    },
+    {
+      "topic": "sarfaraz khan",
+      "slug": "sarfaraz-khan",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -137,6 +93,24 @@
       ]
     },
     {
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 1700,
+      "geos": [
+        "NZ",
+        "PH",
+        "KE"
+      ]
+    },
+    {
       "topic": "party",
       "slug": "party",
       "traffic": 2200,
@@ -146,8 +120,16 @@
       ]
     },
     {
-      "topic": "bbc news uk",
-      "slug": "bbc-news-uk",
+      "topic": "lower hutt",
+      "slug": "lower-hutt",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
+      "topic": "fans angry over postponed match",
+      "slug": "fans-angry-over-postponed-match",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -162,8 +144,16 @@
       ]
     },
     {
-      "topic": "qatar airways news",
-      "slug": "qatar-airways-news",
+      "topic": "primetime",
+      "slug": "primetime",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "lehecka",
+      "slug": "lehecka",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -178,6 +168,14 @@
       ]
     },
     {
+      "topic": "tsitsipas",
+      "slug": "tsitsipas",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "jimoh ibrahim un envoy recall",
       "slug": "jimoh-ibrahim-un-envoy-recall",
       "traffic": 2000,
@@ -186,11 +184,11 @@
       ]
     },
     {
-      "topic": "amina j. mohammed",
-      "slug": "amina-j-mohammed",
+      "topic": "sheheryar munawar",
+      "slug": "sheheryar-munawar",
       "traffic": 2000,
       "geos": [
-        "NG"
+        "PK"
       ]
     },
     {
@@ -211,25 +209,8 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 1200,
-      "geos": [
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "floyd mayweather",
-      "slug": "floyd-mayweather",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joseph baena",
-      "slug": "joseph-baena",
+      "topic": "karbala",
+      "slug": "karbala",
       "traffic": 500,
       "geos": [
         "US"
@@ -249,6 +230,22 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "dubai news",
+      "slug": "dubai-news",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "pakistan cricket saim ayub",
+      "slug": "pakistan-cricket-saim-ayub",
+      "traffic": 1000,
+      "geos": [
+        "AE"
       ]
     }
   ]
