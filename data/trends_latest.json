@@ -1,17 +1,34 @@
 {
-  "updated": "2027-01-02T12:01:36+00:00",
+  "updated": "2027-01-02T13:01:19+00:00",
   "items": [
     {
       "topic": "brighton vs man utd",
       "slug": "brighton-vs-man-utd",
-      "traffic": 83700,
+      "traffic": 162500,
+      "geos": [
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "PH",
+        "IE",
+        "MY",
+        "KE",
+        "PK",
+        "AE",
+        "HK",
+        "GH"
+      ]
+    },
+    {
+      "topic": "rayo vs atlético",
+      "slug": "rayo-vs-atletico",
+      "traffic": 14600,
       "geos": [
         "US",
-        "IN",
         "CA",
         "AU",
         "SG",
-        "PH",
         "IE",
         "ZA",
         "MY",
@@ -25,20 +42,11 @@
     {
       "topic": "sydney thunder vs perth scorchers standings",
       "slug": "sydney-thunder-vs-perth-scorchers-standings",
-      "traffic": 32200,
+      "traffic": 25200,
       "geos": [
-        "IN",
         "AU",
         "PK",
         "AE"
-      ]
-    },
-    {
-      "topic": "brow",
-      "slug": "brow",
-      "traffic": 10000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -58,163 +66,96 @@
       ]
     },
     {
+      "topic": "haaretz",
+      "slug": "haaretz",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "cagliari vs genoa",
       "slug": "cagliari-vs-genoa",
-      "traffic": 3000,
+      "traffic": 3900,
       "geos": [
-        "US",
-        "IN",
-        "GB",
+        "AU",
+        "SG",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
-      "traffic": 5000,
+      "topic": "rafa benitez",
+      "slug": "rafa-benitez",
+      "traffic": 2400,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "wellington phoenix vs newcastle jets",
-      "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 5000,
-      "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "middle east",
-      "slug": "middle-east",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "david moyes",
-      "slug": "david-moyes",
-      "traffic": 2000,
-      "geos": [
+        "AU",
         "SG",
         "IE",
-        "ZA",
         "MY",
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "topic": "pittsburgh",
-      "slug": "pittsburgh",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "zimbabwe national cricket team",
-      "slug": "zimbabwe-national-cricket-team",
-      "traffic": 3000,
-      "geos": [
-        "PK",
-        "AE"
-      ]
-    },
-    {
-      "topic": "luke shaw",
-      "slug": "luke-shaw",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "oman",
-      "slug": "oman",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "van gogh starry night painting",
-      "slug": "van-gogh-starry-night-painting",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "samsung galaxy s27 ultra",
-      "slug": "samsung-galaxy-s27-ultra",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bbl ladder",
-      "slug": "bbl-ladder",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ben shelton",
-      "slug": "ben-shelton",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "otf jam",
-      "slug": "otf-jam",
-      "traffic": 1200,
-      "geos": [
-        "CA",
         "NG"
       ]
     },
     {
-      "topic": "bbc news",
-      "slug": "bbc-news",
-      "traffic": 1000,
+      "topic": "kenya meteorological department",
+      "slug": "kenya-meteorological-department",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "KE"
       ]
     },
     {
       "topic": "lower hutt",
       "slug": "lower-hutt",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "the traitors episode 2",
-      "slug": "the-traitors-episode-2",
-      "traffic": 2000,
+      "topic": "otf jam",
+      "slug": "otf-jam",
+      "traffic": 2100,
       "geos": [
-        "IE"
+        "CA",
+        "GH"
       ]
     },
     {
-      "topic": "rafa benitez",
-      "slug": "rafa-benitez",
+      "topic": "sling",
+      "slug": "sling",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rayo vallecano - atlético madrid",
+      "slug": "rayo-vallecano-atletico-madrid",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "david moyes",
+      "slug": "david-moyes",
+      "traffic": 1400,
+      "geos": [
+        "GB",
+        "SG",
+        "ZA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "pentagon no-bid contract spacex",
+      "slug": "pentagon-no-bid-contract-spacex",
       "traffic": 1000,
       "geos": [
-        "AU",
-        "IE"
+        "US"
       ]
     },
     {
@@ -226,53 +167,119 @@
       ]
     },
     {
-      "topic": "shopping mall",
-      "slug": "shopping-mall",
+      "topic": "lodirile secondary school fire",
+      "slug": "lodirile-secondary-school-fire",
       "traffic": 2000,
       "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "shevchenko tennis",
+      "slug": "shevchenko-tennis",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bbl ladder",
+      "slug": "bbl-ladder",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ben shelton",
+      "slug": "ben-shelton",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "maxim de cuyper",
+      "slug": "maxim-de-cuyper",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "iulia vântur salman khan",
+      "slug": "iulia-vantur-salman-khan",
+      "traffic": 1000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "cathay pacific",
+      "slug": "cathay-pacific",
+      "traffic": 700,
+      "geos": [
+        "SG",
         "PH"
       ]
     },
     {
-      "topic": "sheheryar munawar",
-      "slug": "sheheryar-munawar",
-      "traffic": 2000,
+      "topic": "cesc fàbregas",
+      "slug": "cesc-fabregas",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "arsenal news",
+      "slug": "arsenal-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "helen zille",
+      "slug": "helen-zille",
+      "traffic": 1000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "GH"
+      ]
+    },
+    {
+      "topic": "intelligence artificielle",
+      "slug": "intelligence-artificielle",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "zimbabwe national cricket team",
+      "slug": "zimbabwe-national-cricket-team",
+      "traffic": 1000,
       "geos": [
         "PK"
       ]
     },
     {
-      "topic": "jordan ayew",
-      "slug": "jordan-ayew",
-      "traffic": 2000,
+      "topic": "jessica alba",
+      "slug": "jessica-alba",
+      "traffic": 500,
       "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "ghana",
-      "slug": "ghana",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "sydney fc vs brisbane roar",
-      "slug": "sydney-fc-vs-brisbane-roar",
-      "traffic": 600,
-      "geos": [
-        "NZ",
-        "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "singapore ministry of foreign affairs",
-      "slug": "singapore-ministry-of-foreign-affairs",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "NZ"
       ]
     }
   ]

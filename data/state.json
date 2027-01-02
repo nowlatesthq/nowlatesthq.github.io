@@ -1,10 +1,5 @@
 {
-  "pending_ping": [
-    "https://nowlatesthq.github.io/oman/",
-    "https://nowlatesthq.github.io/what-is-oman/",
-    "https://nowlatesthq.github.io/who-is-oman/",
-    "https://nowlatesthq.github.io/ben-shelton/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2027-01-02": 42
   },
