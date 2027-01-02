@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:01:16+00:00",
+  "updated": "2027-01-02T08:01:19+00:00",
   "items": [
     {
       "topic": "how many episodes in season 3 of p valley",
@@ -7,15 +7,6 @@
       "traffic": 10000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 20000,
-      "geos": [
-        "KE",
-        "GH"
       ]
     },
     {
@@ -35,25 +26,6 @@
       ]
     },
     {
-      "topic": "wellington phoenix vs newcastle jets",
-      "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 5300,
-      "geos": [
-        "NZ",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 10100,
-      "geos": [
-        "KE",
-        "PK"
-      ]
-    },
-    {
       "topic": "nikita kucherov hockey",
       "slug": "nikita-kucherov-hockey",
       "traffic": 5000,
@@ -62,11 +34,56 @@
       ]
     },
     {
+      "topic": "paul george",
+      "slug": "paul-george",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "new south wales police",
+      "slug": "new-south-wales-police",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 2600,
+      "geos": [
+        "NZ",
+        "SG",
+        "PH",
+        "IE",
+        "MY",
+        "KE"
+      ]
+    },
+    {
       "topic": "leeds vs everton",
       "slug": "leeds-vs-everton",
       "traffic": 10000,
       "geos": [
         "GH"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "wellington phoenix fc vs newcastle jets standings",
+      "slug": "wellington-phoenix-fc-vs-newcastle-jets-standings",
+      "traffic": 5000,
+      "geos": [
+        "NZ"
       ]
     },
     {
@@ -80,107 +97,44 @@
       ]
     },
     {
-      "topic": "rosario dawson",
-      "slug": "rosario-dawson",
-      "traffic": 2000,
+      "topic": "hawks vs taipans",
+      "slug": "hawks-vs-taipans",
+      "traffic": 2200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 1300,
-      "geos": [
-        "GB",
-        "NZ",
-        "SG",
-        "NG"
-      ]
-    },
-    {
-      "topic": "itv news",
-      "slug": "itv-news",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "in a world full of zombies i'm the only one who doesn't get attacked",
-      "slug": "in-a-world-full-of-zombies-i-m-the-only-one-who-doesn-t-get-attacked",
-      "traffic": 1200,
-      "geos": [
-        "US",
+        "AU",
         "PH"
       ]
     },
     {
-      "topic": "nakhrewaalii",
-      "slug": "nakhrewaalii",
+      "topic": "mortgage loan rates today",
+      "slug": "mortgage-loan-rates-today",
       "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "new south wales police",
-      "slug": "new-south-wales-police",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "hawks vs taipans",
-      "slug": "hawks-vs-taipans",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "tasmania jackjumpers",
-      "slug": "tasmania-jackjumpers",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 1600,
-      "geos": [
-        "IE",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "michelle randolph",
-      "slug": "michelle-randolph",
-      "traffic": 1100,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "superbad",
-      "slug": "superbad",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris evans",
-      "slug": "chris-evans",
-      "traffic": 1000,
+      "topic": "january 2027 social grant payouts",
+      "slug": "january-2027-social-grant-payouts",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "ZA"
+      ]
+    },
+    {
+      "topic": "van gogh starry night painting",
+      "slug": "van-gogh-starry-night-painting",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -200,67 +154,107 @@
       ]
     },
     {
-      "topic": "uae travel advisory",
-      "slug": "uae-travel-advisory",
+      "topic": "sky news",
+      "slug": "sky-news",
       "traffic": 2000,
       "geos": [
-        "AE"
+        "IE"
       ]
     },
     {
-      "topic": "qatar",
-      "slug": "qatar",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB",
-        "MY",
-        "AE"
-      ]
-    },
-    {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 1100,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH"
-      ]
-    },
-    {
-      "topic": "qatar airways",
-      "slug": "qatar-airways",
+      "topic": "itv news",
+      "slug": "itv-news",
       "traffic": 1000,
       "geos": [
-        "CA",
-        "MY",
-        "KE",
-        "PK"
+        "GB"
       ]
     },
     {
-      "topic": "january 2027 social grant payouts",
-      "slug": "january-2027-social-grant-payouts",
+      "topic": "bank account hackers south africa",
+      "slug": "bank-account-hackers-south-africa",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "van gogh starry night painting",
-      "slug": "van-gogh-starry-night-painting",
-      "traffic": 1000,
+      "topic": "south africa future load-shedding threats",
+      "slug": "south-africa-future-load-shedding-threats",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "ZA"
       ]
     },
     {
-      "topic": "bushfire perth",
-      "slug": "bushfire-perth",
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 1400,
+      "geos": [
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "icici bank near me",
+      "slug": "icici-bank-near-me",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "max verstappen",
+      "slug": "max-verstappen",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
+      "traffic": 800,
+      "geos": [
+        "NZ",
+        "SG",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 800,
+      "geos": [
+        "IE",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "jimoh ibrahim un envoy recall",
+      "slug": "jimoh-ibrahim-un-envoy-recall",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "prophecy",
+      "slug": "prophecy",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "NG"
       ]
     }
   ]
