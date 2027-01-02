@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-02T04:01:35+00:00",
+  "updated": "2027-01-02T05:01:18+00:00",
   "items": [
-    {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 200000,
-      "geos": [
-        "PK"
-      ]
-    },
     {
       "topic": "weather",
       "slug": "weather",
@@ -18,11 +10,36 @@
       ]
     },
     {
-      "topic": "ban cigarettes",
-      "slug": "ban-cigarettes",
-      "traffic": 5000,
+      "topic": "dubai safety advice phone alert",
+      "slug": "dubai-safety-advice-phone-alert",
+      "traffic": 100000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "celtics",
+      "slug": "celtics",
+      "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "leeds united f.c. vs everton f.c. standings",
+      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "traffic": 20000,
+      "geos": [
+        "KE",
+        "GH"
       ]
     },
     {
@@ -34,22 +51,19 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 3100,
+      "topic": "jetblue plane crash fort lauderdale",
+      "slug": "jetblue-plane-crash-fort-lauderdale",
+      "traffic": 5000,
       "geos": [
-        "IE",
-        "ZA",
-        "KE",
-        "HK"
+        "CA"
       ]
     },
     {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 10000,
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
+      "traffic": 5000,
       "geos": [
-        "KE"
+        "CA"
       ]
     },
     {
@@ -61,71 +75,85 @@
       ]
     },
     {
-      "topic": "megan fox",
-      "slug": "megan-fox",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "las vegas weather",
-      "slug": "las-vegas-weather",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tom holland",
-      "slug": "tom-holland",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 2100,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 2400,
       "geos": [
         "IE",
-        "ZA",
-        "NG",
         "KE",
-        "GH"
+        "HK"
+      ]
+    },
+    {
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "landman season 3",
+      "slug": "landman-season-3",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "qatar",
+      "slug": "qatar",
+      "traffic": 800,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
       "topic": "wellington phoenix vs newcastle jets",
       "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "bucks vs 76ers",
-      "slug": "bucks-vs-76ers",
-      "traffic": 1200,
+      "traffic": 2200,
       "geos": [
         "NZ",
-        "SG",
-        "ZA",
-        "MY",
-        "NG",
-        "AE"
+        "SG"
       ]
     },
     {
-      "topic": "park bo young",
-      "slug": "park-bo-young",
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 5000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "whatsapp sim binding",
+      "slug": "whatsapp-sim-binding",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "is bank open today",
+      "slug": "is-bank-open-today",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
       "traffic": 1600,
       "geos": [
-        "IN",
-        "SG",
-        "MY"
+        "IE",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -137,87 +165,40 @@
       ]
     },
     {
-      "topic": "cold weather advisory",
-      "slug": "cold-weather-advisory",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
       "topic": "paul george",
       "slug": "paul-george",
-      "traffic": 700,
+      "traffic": 900,
       "geos": [
-        "US",
+        "CA",
+        "AU",
         "PH"
       ]
     },
     {
-      "topic": "bristol city vs west ham standings",
-      "slug": "bristol-city-vs-west-ham-standings",
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "grant",
+      "slug": "grant",
       "traffic": 2000,
       "geos": [
         "ZA"
       ]
     },
     {
-      "topic": "jaylen brown",
-      "slug": "jaylen-brown",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "rinku singh",
-      "slug": "rinku-singh",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nba standings",
-      "slug": "nba-standings",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "perth weather",
-      "slug": "perth-weather",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "rockets vs mavericks",
-      "slug": "rockets-vs-mavericks",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "burnley f.c. vs sheffield united standings",
-      "slug": "burnley-f-c-vs-sheffield-united-standings",
+      "topic": "today weather",
+      "slug": "today-weather",
       "traffic": 2000,
       "geos": [
-        "KE"
+        "PK"
       ]
     },
     {
@@ -229,35 +210,53 @@
       ]
     },
     {
-      "topic": "kit harington",
-      "slug": "kit-harington",
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
+      "traffic": 800,
+      "geos": [
+        "SG",
+        "MY",
+        "NG"
+      ]
+    },
+    {
+      "topic": "payton pritchard",
+      "slug": "payton-pritchard",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alperen sengun",
-      "slug": "alperen-sengun",
+      "topic": "newsmax",
+      "slug": "newsmax",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miles teller",
-      "slug": "miles-teller",
+      "topic": "ana gabriela amato cause of death",
+      "slug": "ana-gabriela-amato-cause-of-death",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sky news",
-      "slug": "sky-news",
+      "topic": "mike lawler",
+      "slug": "mike-lawler",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "park bo young",
+      "slug": "park-bo-young",
       "traffic": 1000,
       "geos": [
-        "IE"
+        "SG"
       ]
     }
   ]
