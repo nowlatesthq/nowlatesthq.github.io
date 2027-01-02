@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-02T10:01:20+00:00",
+  "updated": "2027-01-02T11:01:23+00:00",
   "items": [
-    {
-      "topic": "u.s. travel advisory uae",
-      "slug": "u-s-travel-advisory-uae",
-      "traffic": 100000,
-      "geos": [
-        "AE"
-      ]
-    },
     {
       "topic": "jetblue plane crash fort lauderdale",
       "slug": "jetblue-plane-crash-fort-lauderdale",
@@ -18,19 +10,36 @@
       ]
     },
     {
-      "topic": "january 2027 social grant payouts",
-      "slug": "january-2027-social-grant-payouts",
-      "traffic": 10000,
+      "topic": "chuck schumer",
+      "slug": "chuck-schumer",
+      "traffic": 5000,
       "geos": [
-        "ZA"
+        "US"
       ]
     },
     {
-      "topic": "paul george",
-      "slug": "paul-george",
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
       "traffic": 5000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "party",
+      "slug": "party",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kenya meteorological department",
+      "slug": "kenya-meteorological-department",
+      "traffic": 10000,
+      "geos": [
+        "KE"
       ]
     },
     {
@@ -42,35 +51,42 @@
       ]
     },
     {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 10000,
+      "topic": "middle east",
+      "slug": "middle-east",
+      "traffic": 5000,
       "geos": [
-        "GH"
+        "SG"
+      ]
+    },
+    {
+      "topic": "mbr acres break in",
+      "slug": "mbr-acres-break-in",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
       "topic": "otf jam",
       "slug": "otf-jam",
-      "traffic": 1500,
+      "traffic": 1300,
       "geos": [
         "CA",
-        "AU",
         "ZA",
         "NG"
       ]
     },
     {
-      "topic": "brighton vs man united",
-      "slug": "brighton-vs-man-united",
-      "traffic": 5000,
+      "topic": "aaj tak live",
+      "slug": "aaj-tak-live",
+      "traffic": 2000,
       "geos": [
-        "NG"
+        "IN"
       ]
     },
     {
-      "topic": "sarfaraz khan",
-      "slug": "sarfaraz-khan",
+      "topic": "infosys",
+      "slug": "infosys",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -93,30 +109,15 @@
       ]
     },
     {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 1700,
-      "geos": [
-        "NZ",
-        "PH",
-        "KE"
-      ]
-    },
-    {
-      "topic": "party",
-      "slug": "party",
-      "traffic": 2200,
+      "topic": "david moyes",
+      "slug": "david-moyes",
+      "traffic": 1100,
       "geos": [
         "SG",
-        "MY"
+        "IE",
+        "ZA",
+        "NG",
+        "KE"
       ]
     },
     {
@@ -128,113 +129,98 @@
       ]
     },
     {
-      "topic": "fans angry over postponed match",
-      "slug": "fans-angry-over-postponed-match",
+      "topic": "ex husband",
+      "slug": "ex-husband",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 1500,
+      "geos": [
+        "NZ",
+        "PH"
+      ]
+    },
+    {
+      "topic": "uk bank closures 2027 list",
+      "slug": "uk-bank-closures-2027-list",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bank account hackers south africa",
-      "slug": "bank-account-hackers-south-africa",
-      "traffic": 2000,
+      "topic": "coco gauff",
+      "slug": "coco-gauff",
+      "traffic": 700,
       "geos": [
-        "ZA"
+        "US",
+        "AU"
       ]
     },
     {
-      "topic": "primetime",
-      "slug": "primetime",
+      "topic": "will malajczuk",
+      "slug": "will-malajczuk",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "de minaur and cruz hewitt",
+      "slug": "de-minaur-and-cruz-hewitt",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lehecka",
-      "slug": "lehecka",
+      "topic": "lotto results",
+      "slug": "lotto-results",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "saturday lotto",
-      "slug": "saturday-lotto",
+      "topic": "australia national cricket team",
+      "slug": "australia-national-cricket-team",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "tsitsipas",
-      "slug": "tsitsipas",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jimoh ibrahim un envoy recall",
-      "slug": "jimoh-ibrahim-un-envoy-recall",
-      "traffic": 2000,
-      "geos": [
-        "NG"
-      ]
-    },
-    {
-      "topic": "sheheryar munawar",
-      "slug": "sheheryar-munawar",
-      "traffic": 2000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "prophecy",
-      "slug": "prophecy",
-      "traffic": 2000,
-      "geos": [
-        "GH"
-      ]
-    },
-    {
-      "topic": "qatar airways",
-      "slug": "qatar-airways",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "karbala",
-      "slug": "karbala",
+      "topic": "ai chat",
+      "slug": "ai-chat",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ex husband",
-      "slug": "ex-husband",
+      "topic": "us embassy",
+      "slug": "us-embassy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lawrence wong",
+      "slug": "lawrence-wong",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "little professors learning centre pte. ltd.",
-      "slug": "little-professors-learning-centre-pte-ltd",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dubai news",
-      "slug": "dubai-news",
+      "topic": "the traitors episode 2",
+      "slug": "the-traitors-episode-2",
       "traffic": 1000,
       "geos": [
         "IE"
@@ -246,6 +232,22 @@
       "traffic": 1000,
       "geos": [
         "AE"
+      ]
+    },
+    {
+      "topic": "shopping mall",
+      "slug": "shopping-mall",
+      "traffic": 1000,
+      "geos": [
+        "PH"
+      ]
+    },
+    {
+      "topic": "yvette prieto",
+      "slug": "yvette-prieto",
+      "traffic": 1000,
+      "geos": [
+        "PH"
       ]
     }
   ]
