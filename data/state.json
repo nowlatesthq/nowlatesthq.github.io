@@ -1,11 +1,11 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/weather/",
-    "https://nowlatesthq.github.io/television-show/",
-    "https://nowlatesthq.github.io/what-is-television-show/"
+    "https://nowlatesthq.github.io/leeds-vs-everton/",
+    "https://nowlatesthq.github.io/las-vegas-weather/",
+    "https://nowlatesthq.github.io/tom-holland/"
   ],
   "daily": {
-    "2027-01-02": 12
+    "2027-01-02": 15
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T03:01:20+00:00",
+  "updated": "2027-01-02T04:01:35+00:00",
   "items": [
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 200000,
+      "geos": [
+        "PK"
+      ]
+    },
     {
       "topic": "weather",
       "slug": "weather",
@@ -10,46 +18,30 @@
       ]
     },
     {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 10500,
-      "geos": [
-        "IE",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "u.s. cuba",
-      "slug": "u-s-cuba",
+      "topic": "ban cigarettes",
+      "slug": "ban-cigarettes",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rockets",
-      "slug": "rockets",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "heavy rain thunderstorms new zealand",
-      "slug": "heavy-rain-thunderstorms-new-zealand",
+      "topic": "rain",
+      "slug": "rain",
       "traffic": 10000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "burnley vs sheffield united",
-      "slug": "burnley-vs-sheffield-united",
-      "traffic": 5000,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 3100,
       "geos": [
+        "IE",
         "ZA",
         "KE",
-        "GH"
+        "HK"
       ]
     },
     {
@@ -69,18 +61,24 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 2300,
+      "topic": "megan fox",
+      "slug": "megan-fox",
+      "traffic": 2000,
       "geos": [
-        "IE",
-        "ZA",
-        "HK"
+        "US"
       ]
     },
     {
-      "topic": "television show",
-      "slug": "television-show",
+      "topic": "las vegas weather",
+      "slug": "las-vegas-weather",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tom holland",
+      "slug": "tom-holland",
       "traffic": 2000,
       "geos": [
         "US"
@@ -89,9 +87,8 @@
     {
       "topic": "wizards vs spurs",
       "slug": "wizards-vs-spurs",
-      "traffic": 1700,
+      "traffic": 2100,
       "geos": [
-        "SG",
         "IE",
         "ZA",
         "NG",
@@ -100,47 +97,43 @@
       ]
     },
     {
+      "topic": "wellington phoenix vs newcastle jets",
+      "slug": "wellington-phoenix-vs-newcastle-jets",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "bucks vs 76ers",
+      "slug": "bucks-vs-76ers",
+      "traffic": 1200,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA",
+        "MY",
+        "NG",
+        "AE"
+      ]
+    },
+    {
       "topic": "park bo young",
       "slug": "park-bo-young",
-      "traffic": 1400,
+      "traffic": 1600,
       "geos": [
-        "CA",
+        "IN",
         "SG",
-        "PH",
         "MY"
       ]
     },
     {
-      "topic": "cruz hewitt",
-      "slug": "cruz-hewitt",
+      "topic": "northland fisherman swept into water",
+      "slug": "northland-fisherman-swept-into-water",
       "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 2100,
-      "geos": [
-        "GB",
-        "PH"
-      ]
-    },
-    {
-      "topic": "punisher",
-      "slug": "punisher",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bradley cooper",
-      "slug": "bradley-cooper",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "NZ"
       ]
     },
     {
@@ -152,12 +145,61 @@
       ]
     },
     {
-      "topic": "santi aldama",
-      "slug": "santi-aldama",
-      "traffic": 1200,
+      "topic": "paul george",
+      "slug": "paul-george",
+      "traffic": 700,
       "geos": [
         "US",
         "PH"
+      ]
+    },
+    {
+      "topic": "bristol city vs west ham standings",
+      "slug": "bristol-city-vs-west-ham-standings",
+      "traffic": 2000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "jaylen brown",
+      "slug": "jaylen-brown",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "rinku singh",
+      "slug": "rinku-singh",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nba standings",
+      "slug": "nba-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "perth weather",
+      "slug": "perth-weather",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -166,41 +208,16 @@
       "traffic": 600,
       "geos": [
         "GB",
-        "NZ",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "cmkamal up gov in portal",
-      "slug": "cmkamal-up-gov-in-portal",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jkbose results",
-      "slug": "jkbose-results",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "michelle randolph",
-      "slug": "michelle-randolph",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "whatsapp",
-      "slug": "whatsapp",
+      "topic": "burnley f.c. vs sheffield united standings",
+      "slug": "burnley-f-c-vs-sheffield-united-standings",
       "traffic": 2000,
       "geos": [
-        "PK"
+        "KE"
       ]
     },
     {
@@ -212,48 +229,32 @@
       ]
     },
     {
-      "topic": "charlize theron",
-      "slug": "charlize-theron",
+      "topic": "kit harington",
+      "slug": "kit-harington",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "collin murray boyles",
-      "slug": "collin-murray-boyles",
+      "topic": "alperen sengun",
+      "slug": "alperen-sengun",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "supermarket",
-      "slug": "supermarket",
-      "traffic": 1000,
+      "topic": "miles teller",
+      "slug": "miles-teller",
+      "traffic": 500,
       "geos": [
-        "NZ"
-      ]
-    },
-    {
-      "topic": "cna seniors screen time",
-      "slug": "cna-seniors-screen-time",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "US"
       ]
     },
     {
       "topic": "sky news",
       "slug": "sky-news",
-      "traffic": 1000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "doctor foster season 3",
-      "slug": "doctor-foster-season-3",
       "traffic": 1000,
       "geos": [
         "IE"
