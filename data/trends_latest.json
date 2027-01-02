@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-02T08:01:19+00:00",
+  "updated": "2027-01-02T09:01:22+00:00",
   "items": [
-    {
-      "topic": "how many episodes in season 3 of p valley",
-      "slug": "how-many-episodes-in-season-3-of-p-valley",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "jetblue plane crash fort lauderdale",
       "slug": "jetblue-plane-crash-fort-lauderdale",
@@ -18,11 +10,29 @@
       ]
     },
     {
-      "topic": "cuban drones",
-      "slug": "cuban-drones",
+      "topic": "thu vs sco",
+      "slug": "thu-vs-sco",
+      "traffic": 4200,
+      "geos": [
+        "IN",
+        "AU",
+        "PK"
+      ]
+    },
+    {
+      "topic": "tobacco",
+      "slug": "tobacco",
       "traffic": 5000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "january 2027 social grant payouts",
+      "slug": "january-2027-social-grant-payouts",
+      "traffic": 10000,
+      "geos": [
+        "ZA"
       ]
     },
     {
@@ -42,23 +52,22 @@
       ]
     },
     {
-      "topic": "new south wales police",
-      "slug": "new-south-wales-police",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "emirates",
       "slug": "emirates",
-      "traffic": 2600,
+      "traffic": 2900,
       "geos": [
         "NZ",
         "SG",
         "PH",
         "IE",
-        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "leeds united f.c. vs everton f.c. standings",
+      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
+      "traffic": 10000,
+      "geos": [
         "KE"
       ]
     },
@@ -79,46 +88,36 @@
       ]
     },
     {
-      "topic": "wellington phoenix fc vs newcastle jets standings",
-      "slug": "wellington-phoenix-fc-vs-newcastle-jets-standings",
+      "topic": "lower hutt",
+      "slug": "lower-hutt",
       "traffic": 5000,
       "geos": [
         "NZ"
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 2700,
-      "geos": [
-        "IE",
-        "KE",
-        "HK"
-      ]
-    },
-    {
-      "topic": "hawks vs taipans",
-      "slug": "hawks-vs-taipans",
+      "topic": "sydney fc vs brisbane roar",
+      "slug": "sydney-fc-vs-brisbane-roar",
       "traffic": 2200,
       "geos": [
-        "AU",
-        "PH"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "mortgage loan rates today",
-      "slug": "mortgage-loan-rates-today",
+      "topic": "insurance",
+      "slug": "insurance",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "january 2027 social grant payouts",
-      "slug": "january-2027-social-grant-payouts",
+      "topic": "brighton vs man united",
+      "slug": "brighton-vs-man-united",
       "traffic": 5000,
       "geos": [
-        "ZA"
+        "NG"
       ]
     },
     {
@@ -138,32 +137,17 @@
       ]
     },
     {
-      "topic": "lower hutt",
-      "slug": "lower-hutt",
-      "traffic": 2000,
+      "topic": "party",
+      "slug": "party",
+      "traffic": 2200,
       "geos": [
-        "NZ"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "ireland weather warning",
-      "slug": "ireland-weather-warning",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "sky news",
-      "slug": "sky-news",
-      "traffic": 2000,
-      "geos": [
-        "IE"
-      ]
-    },
-    {
-      "topic": "itv news",
-      "slug": "itv-news",
+      "topic": "bbc news uk",
+      "slug": "bbc-news-uk",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -178,63 +162,32 @@
       ]
     },
     {
-      "topic": "south africa future load-shedding threats",
-      "slug": "south-africa-future-load-shedding-threats",
-      "traffic": 2000,
-      "geos": [
-        "ZA"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 1400,
-      "geos": [
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "icici bank near me",
-      "slug": "icici-bank-near-me",
+      "topic": "qatar airways news",
+      "slug": "qatar-airways-news",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "max verstappen",
-      "slug": "max-verstappen",
-      "traffic": 1200,
+      "topic": "saturday lotto",
+      "slug": "saturday-lotto",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "ZA"
-      ]
-    },
-    {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 800,
-      "geos": [
-        "NZ",
-        "SG",
-        "NG"
-      ]
-    },
-    {
-      "topic": "bbc news",
-      "slug": "bbc-news",
-      "traffic": 800,
-      "geos": [
-        "IE",
-        "NG",
-        "KE"
+        "AU"
       ]
     },
     {
       "topic": "jimoh ibrahim un envoy recall",
       "slug": "jimoh-ibrahim-un-envoy-recall",
+      "traffic": 2000,
+      "geos": [
+        "NG"
+      ]
+    },
+    {
+      "topic": "amina j. mohammed",
+      "slug": "amina-j-mohammed",
       "traffic": 2000,
       "geos": [
         "NG"
@@ -255,6 +208,47 @@
       "geos": [
         "CA",
         "NG"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 1200,
+      "geos": [
+        "KE",
+        "HK"
+      ]
+    },
+    {
+      "topic": "floyd mayweather",
+      "slug": "floyd-mayweather",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joseph baena",
+      "slug": "joseph-baena",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ex husband",
+      "slug": "ex-husband",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "little professors learning centre pte. ltd.",
+      "slug": "little-professors-learning-centre-pte-ltd",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     }
   ]
