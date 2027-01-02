@@ -1,38 +1,6 @@
 {
-  "updated": "2027-01-02T05:01:18+00:00",
+  "updated": "2027-01-02T06:01:15+00:00",
   "items": [
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "dubai safety advice phone alert",
-      "slug": "dubai-safety-advice-phone-alert",
-      "traffic": 100000,
-      "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "celtics",
-      "slug": "celtics",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leeds united f.c. vs everton f.c. standings",
-      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
-      "traffic": 20000,
-      "geos": [
-        "IE"
-      ]
-    },
     {
       "topic": "al-nassr vs al hilal sfc standings",
       "slug": "al-nassr-vs-al-hilal-sfc-standings",
@@ -40,14 +8,6 @@
       "geos": [
         "KE",
         "GH"
-      ]
-    },
-    {
-      "topic": "rain",
-      "slug": "rain",
-      "traffic": 10000,
-      "geos": [
-        "NZ"
       ]
     },
     {
@@ -59,11 +19,11 @@
       ]
     },
     {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
-      "traffic": 5000,
+      "topic": "weather today",
+      "slug": "weather-today",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "PK"
       ]
     },
     {
@@ -75,9 +35,21 @@
       ]
     },
     {
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
+      "traffic": 1500,
+      "geos": [
+        "GB",
+        "NZ",
+        "SG",
+        "ZA",
+        "MY"
+      ]
+    },
+    {
       "topic": "iran",
       "slug": "iran",
-      "traffic": 2400,
+      "traffic": 2700,
       "geos": [
         "IE",
         "KE",
@@ -85,64 +57,53 @@
       ]
     },
     {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "landman season 3",
-      "slug": "landman-season-3",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "qatar",
-      "slug": "qatar",
-      "traffic": 800,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "GB"
-      ]
-    },
-    {
       "topic": "wellington phoenix vs newcastle jets",
       "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 2200,
+      "traffic": 2300,
       "geos": [
         "NZ",
-        "SG"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
-      "traffic": 5000,
+      "topic": "hayden christensen",
+      "slug": "hayden-christensen",
+      "traffic": 2000,
       "geos": [
-        "PK"
+        "US"
       ]
     },
     {
-      "topic": "whatsapp sim binding",
-      "slug": "whatsapp-sim-binding",
+      "topic": "are banks open today",
+      "slug": "are-banks-open-today",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "is bank open today",
-      "slug": "is-bank-open-today",
+      "topic": "etats unis attaque iran",
+      "slug": "etats-unis-attaque-iran",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
+      ]
+    },
+    {
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tasmania jackjumpers",
+      "slug": "tasmania-jackjumpers",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -157,6 +118,38 @@
       ]
     },
     {
+      "topic": "superbad",
+      "slug": "superbad",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris evans",
+      "slug": "chris-evans",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fundraiser",
+      "slug": "fundraiser",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lower hutt",
+      "slug": "lower-hutt",
+      "traffic": 2000,
+      "geos": [
+        "NZ"
+      ]
+    },
+    {
       "topic": "northland fisherman swept into water",
       "slug": "northland-fisherman-swept-into-water",
       "traffic": 2000,
@@ -165,24 +158,29 @@
       ]
     },
     {
-      "topic": "paul george",
-      "slug": "paul-george",
-      "traffic": 900,
+      "topic": "cold weather advisory",
+      "slug": "cold-weather-advisory",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "AU",
-        "PH"
+        "IE"
       ]
     },
     {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 700,
+      "topic": "uae travel advisory",
+      "slug": "uae-travel-advisory",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
+      "traffic": 800,
       "geos": [
         "GB",
-        "NZ",
         "SG",
-        "MY"
+        "NG"
       ]
     },
     {
@@ -191,6 +189,52 @@
       "traffic": 2000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "sekolah",
+      "slug": "sekolah",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "holger rune",
+      "slug": "holger-rune",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 800,
+      "geos": [
+        "SG",
+        "PH",
+        "ZA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "volkanovski joe lopez split",
+      "slug": "volkanovski-joe-lopez-split",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "qatar",
+      "slug": "qatar",
+      "traffic": 500,
+      "geos": [
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
@@ -210,53 +254,11 @@
       ]
     },
     {
-      "topic": "rockets vs mavericks",
-      "slug": "rockets-vs-mavericks",
-      "traffic": 800,
-      "geos": [
-        "SG",
-        "MY",
-        "NG"
-      ]
-    },
-    {
-      "topic": "payton pritchard",
-      "slug": "payton-pritchard",
+      "topic": "phoenix weather",
+      "slug": "phoenix-weather",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "newsmax",
-      "slug": "newsmax",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ana gabriela amato cause of death",
-      "slug": "ana-gabriela-amato-cause-of-death",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mike lawler",
-      "slug": "mike-lawler",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "park bo young",
-      "slug": "park-bo-young",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     }
   ]
