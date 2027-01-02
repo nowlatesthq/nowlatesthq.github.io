@@ -1,58 +1,50 @@
 {
-  "updated": "2027-01-02T01:01:18+00:00",
+  "updated": "2027-01-02T02:01:21+00:00",
   "items": [
     {
-      "topic": "cfp bracket",
-      "slug": "cfp-bracket",
-      "traffic": 50000,
+      "topic": "times square",
+      "slug": "times-square",
+      "traffic": 200000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "california weather flooding",
-      "slug": "california-weather-flooding",
+      "topic": "flood",
+      "slug": "flood",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 10400,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 5600,
       "geos": [
         "NZ",
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "PK"
+      ]
+    },
+    {
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 10200,
+      "geos": [
         "IE",
         "ZA"
       ]
     },
     {
-      "topic": "leeds vs everton",
-      "slug": "leeds-vs-everton",
-      "traffic": 13000,
+      "topic": "celtics vs jazz",
+      "slug": "celtics-vs-jazz",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "PK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "mavericks vs rockets",
-      "slug": "mavericks-vs-rockets",
-      "traffic": 5200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 12000,
-      "geos": [
-        "SG",
-        "KE"
+        "US"
       ]
     },
     {
@@ -61,51 +53,6 @@
       "traffic": 10000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 3000,
-      "geos": [
-        "NZ",
-        "SG",
-        "PH",
-        "IE",
-        "ZA",
-        "MY",
-        "PK"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 2800,
-      "geos": [
-        "NZ",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "leeds united f.c. vs everton f.c. standings",
-      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mathrubhumi",
-      "slug": "mathrubhumi",
-      "traffic": 5000,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -119,36 +66,41 @@
       ]
     },
     {
-      "topic": "bristol city vs west ham standings",
-      "slug": "bristol-city-vs-west-ham-standings",
-      "traffic": 6000,
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "traffic": 10000,
       "geos": [
-        "MY",
         "KE"
       ]
     },
     {
-      "topic": "missile attack uae today",
-      "slug": "missile-attack-uae-today",
+      "topic": "leeds vs everton",
+      "slug": "leeds-vs-everton",
+      "traffic": 10000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "emirates",
+      "slug": "emirates",
       "traffic": 5000,
       "geos": [
         "AE"
-      ]
-    },
-    {
-      "topic": "cfb bracket",
-      "slug": "cfb-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael j fox",
-      "slug": "michael-j-fox",
-      "traffic": 2000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -160,31 +112,55 @@
       ]
     },
     {
-      "topic": "fort lauderdale-hollywood international airport",
-      "slug": "fort-lauderdale-hollywood-international-airport",
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "GB",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "john gibson red wings",
+      "slug": "john-gibson-red-wings",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bucks vs 76ers",
-      "slug": "bucks-vs-76ers",
-      "traffic": 1200,
+      "topic": "bewdley ontario",
+      "slug": "bewdley-ontario",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB",
-        "PH"
+        "CA"
       ]
     },
     {
-      "topic": "raptors vs clippers",
-      "slug": "raptors-vs-clippers",
-      "traffic": 1300,
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 1500,
       "geos": [
-        "AU",
-        "GB",
-        "PH"
+        "SG",
+        "MY",
+        "KE"
+      ]
+    },
+    {
+      "topic": "kat dennings",
+      "slug": "kat-dennings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pickaxe mountain",
+      "slug": "pickaxe-mountain",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -196,36 +172,50 @@
       ]
     },
     {
-      "topic": "uae",
-      "slug": "uae",
+      "topic": "abu dhabi news",
+      "slug": "abu-dhabi-news",
+      "traffic": 2000,
+      "geos": [
+        "AE"
+      ]
+    },
+    {
+      "topic": "max verstappen",
+      "slug": "max-verstappen",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "NZ"
+      ]
+    },
+    {
+      "topic": "bucks vs 76ers",
+      "slug": "bucks-vs-76ers",
       "traffic": 700,
       "geos": [
-        "US",
+        "IN",
         "GB"
       ]
     },
     {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 1200,
+      "topic": "latest news",
+      "slug": "latest-news",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "MY",
-        "KE"
+        "IN"
       ]
     },
     {
-      "topic": "pistons vs magic",
-      "slug": "pistons-vs-magic",
-      "traffic": 1200,
+      "topic": "united cup schedule",
+      "slug": "united-cup-schedule",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "PH"
+        "AU"
       ]
     },
     {
-      "topic": "emma raducanu",
-      "slug": "emma-raducanu",
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -240,36 +230,35 @@
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "mayor of kingstown",
-      "slug": "mayor-of-kingstown",
+      "topic": "josh hartnett",
+      "slug": "josh-hartnett",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "college basketball games today",
-      "slug": "college-basketball-games-today",
+      "topic": "chris hansen",
+      "slug": "chris-hansen",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "oscar nominations 2027",
-      "slug": "oscar-nominations-2027",
+      "topic": "christie brinkley",
+      "slug": "christie-brinkley",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "sky news",
+      "slug": "sky-news",
+      "traffic": 1000,
+      "geos": [
+        "IE"
       ]
     }
   ]
