@@ -1,20 +1,75 @@
 {
-  "updated": "2027-01-02T11:01:23+00:00",
+  "updated": "2027-01-02T12:01:36+00:00",
   "items": [
     {
-      "topic": "jetblue plane crash fort lauderdale",
-      "slug": "jetblue-plane-crash-fort-lauderdale",
+      "topic": "brighton vs man utd",
+      "slug": "brighton-vs-man-utd",
+      "traffic": 83700,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "PH",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "sydney thunder vs perth scorchers standings",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "traffic": 32200,
+      "geos": [
+        "IN",
+        "AU",
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "brow",
+      "slug": "brow",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "emirates south africa flight cancellations",
+      "slug": "emirates-south-africa-flight-cancellations",
+      "traffic": 20000,
+      "geos": [
+        "ZA"
+      ]
+    },
+    {
+      "topic": "fort lauderdale jetblue plane crash",
+      "slug": "fort-lauderdale-jetblue-plane-crash",
       "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "chuck schumer",
-      "slug": "chuck-schumer",
-      "traffic": 5000,
+      "topic": "cagliari vs genoa",
+      "slug": "cagliari-vs-genoa",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "GB",
+        "ZA",
+        "MY",
+        "NG",
+        "KE",
+        "GH"
       ]
     },
     {
@@ -26,28 +81,11 @@
       ]
     },
     {
-      "topic": "party",
-      "slug": "party",
-      "traffic": 5500,
+      "topic": "wellington phoenix vs newcastle jets",
+      "slug": "wellington-phoenix-vs-newcastle-jets",
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kenya meteorological department",
-      "slug": "kenya-meteorological-department",
-      "traffic": 10000,
-      "geos": [
-        "KE"
-      ]
-    },
-    {
-      "topic": "leeds vs everton",
-      "slug": "leeds-vs-everton",
-      "traffic": 10000,
-      "geos": [
-        "GH"
+        "NZ"
       ]
     },
     {
@@ -59,34 +97,46 @@
       ]
     },
     {
-      "topic": "mbr acres break in",
-      "slug": "mbr-acres-break-in",
+      "topic": "david moyes",
+      "slug": "david-moyes",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "IE",
+        "ZA",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "pittsburgh",
+      "slug": "pittsburgh",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zimbabwe national cricket team",
+      "slug": "zimbabwe-national-cricket-team",
+      "traffic": 3000,
+      "geos": [
+        "PK",
+        "AE"
+      ]
+    },
+    {
+      "topic": "luke shaw",
+      "slug": "luke-shaw",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "otf jam",
-      "slug": "otf-jam",
-      "traffic": 1300,
-      "geos": [
-        "CA",
-        "ZA",
-        "NG"
-      ]
-    },
-    {
-      "topic": "aaj tak live",
-      "slug": "aaj-tak-live",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "infosys",
-      "slug": "infosys",
+      "topic": "oman",
+      "slug": "oman",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -109,15 +159,37 @@
       ]
     },
     {
-      "topic": "david moyes",
-      "slug": "david-moyes",
-      "traffic": 1100,
+      "topic": "bbl ladder",
+      "slug": "bbl-ladder",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "IE",
-        "ZA",
-        "NG",
-        "KE"
+        "AU"
+      ]
+    },
+    {
+      "topic": "ben shelton",
+      "slug": "ben-shelton",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "otf jam",
+      "slug": "otf-jam",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "NG"
+      ]
+    },
+    {
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -129,125 +201,78 @@
       ]
     },
     {
-      "topic": "ex husband",
-      "slug": "ex-husband",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 1500,
-      "geos": [
-        "NZ",
-        "PH"
-      ]
-    },
-    {
-      "topic": "uk bank closures 2027 list",
-      "slug": "uk-bank-closures-2027-list",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "coco gauff",
-      "slug": "coco-gauff",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "will malajczuk",
-      "slug": "will-malajczuk",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "de minaur and cruz hewitt",
-      "slug": "de-minaur-and-cruz-hewitt",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lotto results",
-      "slug": "lotto-results",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "australia national cricket team",
-      "slug": "australia-national-cricket-team",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ai chat",
-      "slug": "ai-chat",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us embassy",
-      "slug": "us-embassy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lawrence wong",
-      "slug": "lawrence-wong",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "the traitors episode 2",
       "slug": "the-traitors-episode-2",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "IE"
       ]
     },
     {
-      "topic": "pakistan cricket saim ayub",
-      "slug": "pakistan-cricket-saim-ayub",
+      "topic": "rafa benitez",
+      "slug": "rafa-benitez",
       "traffic": 1000,
       "geos": [
-        "AE"
+        "AU",
+        "IE"
+      ]
+    },
+    {
+      "topic": "airline",
+      "slug": "airline",
+      "traffic": 2000,
+      "geos": [
+        "PH"
       ]
     },
     {
       "topic": "shopping mall",
       "slug": "shopping-mall",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "PH"
       ]
     },
     {
-      "topic": "yvette prieto",
-      "slug": "yvette-prieto",
+      "topic": "sheheryar munawar",
+      "slug": "sheheryar-munawar",
+      "traffic": 2000,
+      "geos": [
+        "PK"
+      ]
+    },
+    {
+      "topic": "jordan ayew",
+      "slug": "jordan-ayew",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "ghana",
+      "slug": "ghana",
+      "traffic": 2000,
+      "geos": [
+        "GH"
+      ]
+    },
+    {
+      "topic": "sydney fc vs brisbane roar",
+      "slug": "sydney-fc-vs-brisbane-roar",
+      "traffic": 600,
+      "geos": [
+        "NZ",
+        "SG",
+        "ZA"
+      ]
+    },
+    {
+      "topic": "singapore ministry of foreign affairs",
+      "slug": "singapore-ministry-of-foreign-affairs",
       "traffic": 1000,
       "geos": [
-        "PH"
+        "SG"
       ]
     }
   ]
