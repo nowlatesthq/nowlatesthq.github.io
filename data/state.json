@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://nowlatesthq.github.io/luke-littler/",
+    "https://nowlatesthq.github.io/iran/"
+  ],
   "daily": {
-    "2027-01-01": 41
+    "2027-01-02": 2
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }

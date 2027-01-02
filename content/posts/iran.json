@@ -11,6 +11,7 @@
     "world news"
   ],
   "key_points": [
+    "Explosions are reported across Tehran and other Iranian cities following new U.S. and Israeli strikes.",
     "Iran warns it is ready for war as Trump considers major US strikes following deadlocked talks and deadly attacks.",
     "Iran claims a military strike targeting a US base in Kuwait.",
     "Kuwaiti air defences respond actively to incoming hostile missiles and drones.",
@@ -40,6 +41,21 @@
   ],
   "traffic": 5000,
   "sources": [
+    {
+      "title": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "source": "CNN"
+    },
+    {
+      "title": "U.S., Israel Launch New Strikes on Iran",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
+      "source": "WSJ"
+    },
+    {
+      "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+      "source": "Al Jazeera"
+    },
     {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
@@ -78,10 +94,14 @@
     "credit_url": "https://www.flickr.com/photos/22939124@N08/3902305653"
   },
   "published": "2026-12-22T08:03:37+00:00",
-  "modified": "2027-01-01T01:02:55+00:00",
+  "modified": "2027-01-02T00:01:43+00:00",
   "author": "NowLatestHQ Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2027-01-02T00:01:43+00:00",
+      "html": "<p>A fresh wave of military actions is sweeping across the Middle East. Explosions have rattled major Iranian urban centers, including Mashhad and Tehran, according to regional media reports. The newest developments follow high-level security meetings held by U.S. leaders.</p><p>Simultaneously, joint operations involving the United States and Israel have targeted sites within Iran. While details are still emerging, live updates indicate that widespread blasts continue to shake the area as the regional conflict intensifies.</p>"
+    },
     {
       "date": "2027-01-01T01:02:55+00:00",
       "html": "<p>Tensions in the region continue to escalate rapidly as diplomatic efforts stall following earlier attacks. Tehran has issued a stark warning, declaring itself fully prepared for conflict as the White House weighs its response. Iranian leadership stated that the nation remains on high alert amid the ongoing hostilities.</p><p>President Trump is currently considering significant military options against Iran following a series of lethal incidents and stalled negotiations. Meanwhile, the defiant stance from Tehran underscores a growing risk of a wider regional war. Details are still emerging regarding the specific timeline and scope of potential American actions as officials determine their next moves.</p>"
