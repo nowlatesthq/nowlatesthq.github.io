@@ -1,161 +1,140 @@
 {
-  "updated": "2027-01-02T13:01:19+00:00",
+  "updated": "2027-01-02T14:01:13+00:00",
   "items": [
     {
       "topic": "brighton vs man utd",
       "slug": "brighton-vs-man-utd",
-      "traffic": 162500,
+      "traffic": 195000,
       "geos": [
-        "CA",
         "AU",
         "NZ",
         "SG",
         "PH",
         "IE",
-        "MY",
         "KE",
         "PK",
-        "AE",
         "HK",
-        "GH"
-      ]
-    },
-    {
-      "topic": "rayo vs atlético",
-      "slug": "rayo-vs-atletico",
-      "traffic": 14600,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
-        "NG",
-        "KE",
-        "PK",
-        "AE",
         "GH"
       ]
     },
     {
       "topic": "sydney thunder vs perth scorchers standings",
       "slug": "sydney-thunder-vs-perth-scorchers-standings",
-      "traffic": 25200,
+      "traffic": 25000,
       "geos": [
         "AU",
-        "PK",
-        "AE"
+        "PK"
       ]
     },
     {
-      "topic": "emirates south africa flight cancellations",
-      "slug": "emirates-south-africa-flight-cancellations",
-      "traffic": 20000,
+      "topic": "rayo vs atlético",
+      "slug": "rayo-vs-atletico",
+      "traffic": 13500,
       "geos": [
-        "ZA"
+        "AU",
+        "SG",
+        "IE",
+        "ZA",
+        "KE",
+        "PK",
+        "AE",
+        "GH"
       ]
     },
     {
-      "topic": "fort lauderdale jetblue plane crash",
-      "slug": "fort-lauderdale-jetblue-plane-crash",
+      "topic": "bankruptcy",
+      "slug": "bankruptcy",
       "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "haaretz",
-      "slug": "haaretz",
-      "traffic": 5000,
+      "topic": "rafa benitez",
+      "slug": "rafa-benitez",
+      "traffic": 1800,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cagliari vs genoa",
-      "slug": "cagliari-vs-genoa",
-      "traffic": 3900,
-      "geos": [
+        "CA",
         "AU",
         "SG",
         "ZA",
-        "NG",
-        "KE",
-        "GH"
-      ]
-    },
-    {
-      "topic": "rafa benitez",
-      "slug": "rafa-benitez",
-      "traffic": 2400,
-      "geos": [
-        "AU",
-        "SG",
-        "IE",
         "MY",
         "NG"
       ]
     },
     {
-      "topic": "kenya meteorological department",
-      "slug": "kenya-meteorological-department",
-      "traffic": 10000,
+      "topic": "winter storm warning",
+      "slug": "winter-storm-warning",
+      "traffic": 2200,
       "geos": [
+        "CA",
+        "IE"
+      ]
+    },
+    {
+      "topic": "fiorentina vs lazio",
+      "slug": "fiorentina-vs-lazio",
+      "traffic": 1300,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "NG",
         "KE"
+      ]
+    },
+    {
+      "topic": "flash flooding california",
+      "slug": "flash-flooding-california",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "van gogh paintings starry night",
+      "slug": "van-gogh-paintings-starry-night",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cagliari vs genoa",
+      "slug": "cagliari-vs-genoa",
+      "traffic": 1800,
+      "geos": [
+        "AU",
+        "SG",
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "topic": "manchester united f.c. standings",
+      "slug": "manchester-united-f-c-standings",
+      "traffic": 1100,
+      "geos": [
+        "GB",
+        "MY",
+        "NG",
+        "KE"
+      ]
+    },
+    {
+      "topic": "jerry jones",
+      "slug": "jerry-jones",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "lower hutt",
       "slug": "lower-hutt",
-      "traffic": 5000,
+      "traffic": 2000,
       "geos": [
         "NZ"
-      ]
-    },
-    {
-      "topic": "otf jam",
-      "slug": "otf-jam",
-      "traffic": 2100,
-      "geos": [
-        "CA",
-        "GH"
-      ]
-    },
-    {
-      "topic": "sling",
-      "slug": "sling",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rayo vallecano - atlético madrid",
-      "slug": "rayo-vallecano-atletico-madrid",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "david moyes",
-      "slug": "david-moyes",
-      "traffic": 1400,
-      "geos": [
-        "GB",
-        "SG",
-        "ZA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "pentagon no-bid contract spacex",
-      "slug": "pentagon-no-bid-contract-spacex",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -167,11 +146,11 @@
       ]
     },
     {
-      "topic": "lodirile secondary school fire",
-      "slug": "lodirile-secondary-school-fire",
-      "traffic": 2000,
+      "topic": "pub st hubert christine frechette",
+      "slug": "pub-st-hubert-christine-frechette",
+      "traffic": 1000,
       "geos": [
-        "ZA"
+        "CA"
       ]
     },
     {
@@ -183,37 +162,37 @@
       ]
     },
     {
-      "topic": "bbl ladder",
-      "slug": "bbl-ladder",
-      "traffic": 1000,
+      "topic": "zimbabwe national cricket team",
+      "slug": "zimbabwe-national-cricket-team",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "PK"
       ]
     },
     {
-      "topic": "ben shelton",
-      "slug": "ben-shelton",
-      "traffic": 1000,
+      "topic": "mahama 2027 infrastructure projects",
+      "slug": "mahama-2027-infrastructure-projects",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "GH"
       ]
     },
     {
-      "topic": "maxim de cuyper",
-      "slug": "maxim-de-cuyper",
+      "topic": "manu",
+      "slug": "manu",
       "traffic": 600,
       "geos": [
-        "US",
-        "MY",
+        "GB",
+        "NG",
         "KE"
       ]
     },
     {
-      "topic": "iulia vântur salman khan",
-      "slug": "iulia-vantur-salman-khan",
-      "traffic": 1000,
+      "topic": "mark harmon ncis return update",
+      "slug": "mark-harmon-ncis-return-update",
+      "traffic": 500,
       "geos": [
-        "AE"
+        "US"
       ]
     },
     {
@@ -226,27 +205,51 @@
       ]
     },
     {
-      "topic": "cesc fàbregas",
-      "slug": "cesc-fabregas",
+      "topic": "bryan mbeumo",
+      "slug": "bryan-mbeumo",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arsenal news",
-      "slug": "arsenal-news",
+      "topic": "united game",
+      "slug": "united-game",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "helen zille",
-      "slug": "helen-zille",
+      "topic": "illegal mining",
+      "slug": "illegal-mining",
       "traffic": 1000,
       "geos": [
         "ZA"
+      ]
+    },
+    {
+      "topic": "mu",
+      "slug": "mu",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "selangor f.c. lwn kelantan red warrior f.c.",
+      "slug": "selangor-f-c-lwn-kelantan-red-warrior-f-c",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mark six",
+      "slug": "mark-six",
+      "traffic": 1000,
+      "geos": [
+        "HK"
       ]
     },
     {
@@ -259,27 +262,19 @@
       ]
     },
     {
-      "topic": "intelligence artificielle",
-      "slug": "intelligence-artificielle",
+      "topic": "arthur sales mamelodi sundowns",
+      "slug": "arthur-sales-mamelodi-sundowns",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "doug ford",
+      "slug": "doug-ford",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "zimbabwe national cricket team",
-      "slug": "zimbabwe-national-cricket-team",
-      "traffic": 1000,
-      "geos": [
-        "PK"
-      ]
-    },
-    {
-      "topic": "jessica alba",
-      "slug": "jessica-alba",
-      "traffic": 500,
-      "geos": [
-        "NZ"
       ]
     }
   ]
