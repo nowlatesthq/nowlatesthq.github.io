@@ -1,47 +1,34 @@
 {
-  "updated": "2027-01-02T02:01:21+00:00",
+  "updated": "2027-01-02T03:01:20+00:00",
   "items": [
     {
-      "topic": "times square",
-      "slug": "times-square",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 200000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "flood",
-      "slug": "flood",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 5600,
-      "geos": [
-        "NZ",
-        "SG",
-        "IE",
-        "ZA",
-        "MY",
         "PK"
       ]
     },
     {
       "topic": "luke littler",
       "slug": "luke-littler",
-      "traffic": 10200,
+      "traffic": 10500,
       "geos": [
         "IE",
         "ZA"
       ]
     },
     {
-      "topic": "celtics vs jazz",
-      "slug": "celtics-vs-jazz",
+      "topic": "u.s. cuba",
+      "slug": "u-s-cuba",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockets",
+      "slug": "rockets",
       "traffic": 5000,
       "geos": [
         "US"
@@ -82,82 +69,75 @@
       ]
     },
     {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 2300,
+      "geos": [
+        "IE",
+        "ZA",
+        "HK"
+      ]
+    },
+    {
+      "topic": "television show",
+      "slug": "television-show",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "wizards vs spurs",
       "slug": "wizards-vs-spurs",
-      "traffic": 2200,
+      "traffic": 1700,
       "geos": [
         "SG",
         "IE",
         "ZA",
-        "MY",
         "NG",
         "KE",
         "GH"
       ]
     },
     {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 5000,
+      "topic": "park bo young",
+      "slug": "park-bo-young",
+      "traffic": 1400,
       "geos": [
-        "AE"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rockets vs mavericks",
-      "slug": "rockets-vs-mavericks",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB",
-        "NZ"
-      ]
-    },
-    {
-      "topic": "john gibson red wings",
-      "slug": "john-gibson-red-wings",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bewdley ontario",
-      "slug": "bewdley-ontario",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 1500,
-      "geos": [
+        "CA",
         "SG",
-        "MY",
-        "KE"
+        "PH",
+        "MY"
       ]
     },
     {
-      "topic": "kat dennings",
-      "slug": "kat-dennings",
+      "topic": "cruz hewitt",
+      "slug": "cruz-hewitt",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
+      "traffic": 2100,
+      "geos": [
+        "GB",
+        "PH"
+      ]
+    },
+    {
+      "topic": "punisher",
+      "slug": "punisher",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pickaxe mountain",
-      "slug": "pickaxe-mountain",
+      "topic": "bradley cooper",
+      "slug": "bradley-cooper",
       "traffic": 1000,
       "geos": [
         "US"
@@ -172,53 +152,55 @@
       ]
     },
     {
-      "topic": "abu dhabi news",
-      "slug": "abu-dhabi-news",
-      "traffic": 2000,
+      "topic": "santi aldama",
+      "slug": "santi-aldama",
+      "traffic": 1200,
       "geos": [
-        "AE"
+        "US",
+        "PH"
       ]
     },
     {
-      "topic": "max verstappen",
-      "slug": "max-verstappen",
-      "traffic": 1100,
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
+      "traffic": 600,
       "geos": [
-        "AU",
-        "NZ"
+        "GB",
+        "NZ",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "bucks vs 76ers",
-      "slug": "bucks-vs-76ers",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "latest news",
-      "slug": "latest-news",
+      "topic": "cmkamal up gov in portal",
+      "slug": "cmkamal-up-gov-in-portal",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "united cup schedule",
-      "slug": "united-cup-schedule",
+      "topic": "jkbose results",
+      "slug": "jkbose-results",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "samsung galaxy s27 ultra",
-      "slug": "samsung-galaxy-s27-ultra",
+      "topic": "michelle randolph",
+      "slug": "michelle-randolph",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "whatsapp",
+      "slug": "whatsapp",
+      "traffic": 2000,
+      "geos": [
+        "PK"
       ]
     },
     {
@@ -230,32 +212,48 @@
       ]
     },
     {
-      "topic": "josh hartnett",
-      "slug": "josh-hartnett",
+      "topic": "charlize theron",
+      "slug": "charlize-theron",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris hansen",
-      "slug": "chris-hansen",
+      "topic": "collin murray boyles",
+      "slug": "collin-murray-boyles",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "christie brinkley",
-      "slug": "christie-brinkley",
-      "traffic": 500,
+      "topic": "supermarket",
+      "slug": "supermarket",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "NZ"
+      ]
+    },
+    {
+      "topic": "cna seniors screen time",
+      "slug": "cna-seniors-screen-time",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
       "topic": "sky news",
       "slug": "sky-news",
+      "traffic": 1000,
+      "geos": [
+        "IE"
+      ]
+    },
+    {
+      "topic": "doctor foster season 3",
+      "slug": "doctor-foster-season-3",
       "traffic": 1000,
       "geos": [
         "IE"

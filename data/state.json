@@ -1,11 +1,11 @@
 {
   "pending_ping": [
-    "https://nowlatesthq.github.io/wizards-vs-spurs/",
-    "https://nowlatesthq.github.io/news/",
-    "https://nowlatesthq.github.io/darwin-nunez/"
+    "https://nowlatesthq.github.io/weather/",
+    "https://nowlatesthq.github.io/television-show/",
+    "https://nowlatesthq.github.io/what-is-television-show/"
   ],
   "daily": {
-    "2027-01-02": 9
+    "2027-01-02": 12
   },
   "indexnow_key": "371289cfb45b14fe67afc60ebc7635b5"
 }
